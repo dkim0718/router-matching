@@ -1,0 +1,65 @@
+{
+  "id": "232b0164-c202-4e45-9e27-fa5656c034c9",
+  "model": "sonar-pro",
+  "created": 1752343982,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Tenda_F3-16",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/V7TF3-16",
+    "https://fcc.report/FCC-ID/V7TF3-16/3332668.pdf",
+    "https://fcc.report/FCC-ID/V7TF3-16"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda F3-16 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Tenda_F3-16",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID V7TF3-16 Wireless N300 Easy Setup Router by SHENZHEN ...",
+      "url": "https://fccid.io/V7TF3-16",
+      "date": "2017-03-26",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "[PDF] FCC ID: V7TF3-16",
+      "url": "https://fcc.report/FCC-ID/V7TF3-16/3332668.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V7TF3-16 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TF3-16",
+      "date": "2017-03-26",
+      "last_updated": "2025-02-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TF3-16  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

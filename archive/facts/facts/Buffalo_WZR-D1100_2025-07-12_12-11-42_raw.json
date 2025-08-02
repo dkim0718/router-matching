@@ -1,0 +1,65 @@
+{
+  "id": "dbe18206-9cb9-4026-a424-08749f2b830a",
+  "model": "sonar-pro",
+  "created": 1752336702,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ZKQ-WB100",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/XKR-RN243R4A9",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID ZKQ-WB100 - Micron Electronics LLC.",
+      "url": "https://fccid.io/ZKQ-WB100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "XKR-RN243R4A9 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/XKR-RN243R4A9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e2a16dff-511b-4a1d-9408-2c7738f3ccf5",
+  "model": "sonar-pro",
+  "created": 1752331986,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 98,
+    "total_tokens": 166,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.ispsupplies.com/MikroTik-Routerboard-RB750P-PBr2",
+    "https://www.usermanuals.au/mikrotik/powerbox/manual",
+    "https://mikrotik.com/product/RB750P-PBr2",
+    "https://help.mikrotik.com/docs/spaces/UM/pages/18350162/PowerBox",
+    "https://mtech.co.ke/catalogue/mikrotik-powerbox-64mb-router-rb750p-pbr2/"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik RB750P-PBr2 PowerBox",
+      "url": "https://www.ispsupplies.com/MikroTik-Routerboard-RB750P-PBr2",
+      "date": "2010-01-01",
+      "last_updated": "2025-04-11"
+    },
+    {
+      "title": "User manual Mikrotik PowerBox (English - 4 pages)",
+      "url": "https://www.usermanuals.au/mikrotik/powerbox/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik Routers and Wireless - Products: PowerBox",
+      "url": "https://mikrotik.com/product/RB750P-PBr2",
+      "date": null,
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "PowerBox - User manuals - MikroTik Documentation",
+      "url": "https://help.mikrotik.com/docs/spaces/UM/pages/18350162/PowerBox",
+      "date": "2022-08-25",
+      "last_updated": "2025-01-01"
+    },
+    {
+      "title": "Mikrotik PowerBox 64MB Router RB750P-PBr2 - Mtech",
+      "url": "https://mtech.co.ke/catalogue/mikrotik-powerbox-64mb-router-rb750p-pbr2/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The specific FCCID for the MikroTik RB750P-PBr2 (PowerBox) is not listed in the search results. However, the device is confirmed to be **FCC certified**[5]. Typically, MikroTik routers with similar hardware use FCC IDs in the format **TV7RB750P** or similar, but without an explicit listing, this is an inference based on standard MikroTik practices.\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

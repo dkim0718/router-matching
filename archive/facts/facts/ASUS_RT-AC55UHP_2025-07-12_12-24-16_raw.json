@@ -1,0 +1,65 @@
+{
+  "id": "18d46daa-891a-4abc-b878-fac117fe6722",
+  "model": "sonar-pro",
+  "created": 1752337456,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC55UHP",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC55U",
+    "https://fcc.report/FCC-ID/MSQ-RTAC66U",
+    "https://device.report/asus/rt-ac52u",
+    "https://fcc.report/FCC-ID/MSQ-RTAC55U/2384150.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC55UHP",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC55UHP",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ASUS RT-AC55U",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC55U",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "MSQ-RTAC66U - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAC66U",
+      "date": "2016-05-24",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "ASUS RT-AC52U Wireless AC750 Dual Band Router",
+      "url": "https://device.report/asus/rt-ac52u",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RT-AC55U Rating Label_20140728_v2",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAC55U/2384150.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTAC55U\nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

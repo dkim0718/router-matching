@@ -1,0 +1,65 @@
+{
+  "id": "d538e3aa-3215-413d-a8e6-a9f30c52d380",
+  "model": "sonar-pro",
+  "created": 1752339879,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 108,
+    "total_tokens": 170,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/LevelOne_WBR-6803",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://device.report/c-motech/ccu-550",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6800"
+  ],
+  "search_results": [
+    {
+      "title": "LevelOne WBR-6803 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/LevelOne_WBR-6803",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "C-motech Co., Ltd. CCU 550 - device.report",
+      "url": "https://device.report/c-motech/ccu-550",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "LevelOne WBR-6800 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6800",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TARCCU550  \nsources: [3]\n\nNote: There is no explicit FCC ID listed for the LevelOne WBR-6800 itself in most references, but one source associates the device with the FCC ID for a USB 3G Modem Card (TARCCU550), which may be the internal modem used in the WBR-6800. Other resources specifically state that the FCC ID is \"none specified\" for the router itself[5]. Please verify directly on your device label for confirmation."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6bcb9708-c825-4819-a7a0-243d84de35c3",
+  "model": "sonar-pro",
+  "created": 1752341057,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 84,
+    "total_tokens": 148,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZTE_ZXHN_H218N_v1",
+    "https://fcc.report/FCC-ID/Q78-ZXHNH108NV31/1635303.pdf",
+    "https://openwrt.org/toh/zte/h218n",
+    "https://wikidevi.wi-cat.ru/ZTE_ZXHN_H267A",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE"
+  ],
+  "search_results": [
+    {
+      "title": "ZTE ZXHN H218N v1",
+      "url": "https://wikidevi.wi-cat.ru/ZTE_ZXHN_H218N_v1",
+      "date": "2023-01-06",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "ZXHN H108N User's Manual",
+      "url": "https://fcc.report/FCC-ID/Q78-ZXHNH108NV31/1635303.pdf",
+      "date": null,
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "[OpenWrt Wiki] ZTE ZXHN H218N",
+      "url": "https://openwrt.org/toh/zte/h218n",
+      "date": "2021-04-09",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "ZTE ZXHN H267A",
+      "url": "https://wikidevi.wi-cat.ru/ZTE_ZXHN_H267A",
+      "date": "2020-01-09",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZTE",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not definitively listed for ZTE ZXHN H218N. However, some sources reference FCC ID Q78-ZXHNH268A, which appears to be for a different model (ZTE ZXHN H298A)[1]. There is no direct evidence in the provided sources of an official FCCID for the ZTE ZXHN H218N itself.\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

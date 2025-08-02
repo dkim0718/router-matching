@@ -1,0 +1,65 @@
+{
+  "id": "6981f6de-7b1d-480d-94a0-6193293cc2d7",
+  "model": "sonar-pro",
+  "created": 1752342190,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 12,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Vodafone_DSL-EasyBox_903",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+    "https://fcc.report/FCC-ID/RAXWN7522C",
+    "https://wikidevi.wi-cat.ru/083a",
+    "https://fcc.report/FCC-ID/RAXWN7522CJU"
+  ],
+  "search_results": [
+    {
+      "title": "Vodafone DSL-EasyBox 903 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Vodafone_DSL-EasyBox_903",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-30"
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "raxwn7522c - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RAXWN7522C",
+      "date": "2009-02-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Arcadyan - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/083a",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "raxwn7522cju - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RAXWN7522CJU",
+      "date": "2010-07-06",
+      "last_updated": "2025-06-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none available  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

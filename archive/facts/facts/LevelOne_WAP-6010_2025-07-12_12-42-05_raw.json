@@ -1,0 +1,65 @@
+{
+  "id": "61712d34-bdf4-428d-a7a2-96ae66f6d434",
+  "model": "sonar-pro",
+  "created": 1752338525,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://router-network.com/default-ip-addresses",
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WAP-6010",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://download.level1.info/manual/WAP-6010_UM_V1.0.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "List of LevelOne Wireless Devices - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Default IP Addresses - Router Network",
+      "url": "https://router-network.com/default-ip-addresses",
+      "date": "2010-10-10",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "LevelOne WAP-6010 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WAP-6010",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WAP-6010",
+      "url": "https://download.level1.info/manual/WAP-6010_UM_V1.0.pdf",
+      "date": null,
+      "last_updated": "2025-04-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ULT540605090101  \nsources: ; [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

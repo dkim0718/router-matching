@@ -1,0 +1,65 @@
+{
+  "id": "76f3e695-0e61-4563-9fc8-65e697985b75",
+  "model": "sonar-pro",
+  "created": 1752337081,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=330372&sid=9ad86cdf84446bdd57fb22cbd5ed7bf2",
+    "https://deviwiki.com/wiki/Netgear_R6800",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_R6800",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - my router model chaged from r7450 to r6800",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=330372&sid=9ad86cdf84446bdd57fb22cbd5ed7bf2",
+      "date": "2021-10-02",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear R6800",
+      "url": "https://deviwiki.com/wiki/Netgear_R6800",
+      "date": "2019-07-05",
+      "last_updated": "2024-10-15"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear R6800 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_R6800",
+      "date": "2017-10-30",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316200344  \nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

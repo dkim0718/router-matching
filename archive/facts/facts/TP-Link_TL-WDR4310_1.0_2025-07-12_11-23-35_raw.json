@@ -1,0 +1,65 @@
+{
+  "id": "15225d14-f490-4a24-b2e5-19f303d4f266",
+  "model": "sonar-pro",
+  "created": 1752333815,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 18,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/tp-link/tl-wdr4310_v1",
+    "https://fcc.report/FCC-ID/TE7WR1043NDV3/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR4310",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR4300"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] TP-Link TL-WDR4310",
+      "url": "https://openwrt.org/toh/tp-link/tl-wdr4310_v1",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "TE7WR1043NDV3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR1043NDV3/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WDR4310 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR4310",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK TL-WDR4300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR4300",
+      "date": "2012-06-13",
+      "last_updated": "2025-06-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WDR4300  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "820e1245-81d8-4680-8010-3bc3f84075b9",
+  "model": "sonar-pro",
+  "created": 1752332521,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 28,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/WRTnode_(MT7620N)_v0.1",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://openwrt.org/toh/hwdata/wrtnode/wrtnode_wrtnode_1",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=804559&sid=ddbb00e38c394dabb2200b80b53bd246",
+    "https://techinfodepot.shoutwiki.com/wiki/WRTnode_7"
+  ],
+  "search_results": [
+    {
+      "title": "WRTnode (MT7620N) v0.1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WRTnode_(MT7620N)_v0.1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata - WRTnode",
+      "url": "https://openwrt.org/toh/hwdata/wrtnode/wrtnode_wrtnode_1",
+      "date": "2025-07-02",
+      "last_updated": "2025-02-25"
+    },
+    {
+      "title": "Trying to figure out what the router hardware is... - DD-WRT Forum",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=804559&sid=ddbb00e38c394dabb2200b80b53bd246",
+      "date": "2013-12-14",
+      "last_updated": null
+    },
+    {
+      "title": "WRTnode 7 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WRTnode_7",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID specified for WRTnode 1[1][3].  \nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

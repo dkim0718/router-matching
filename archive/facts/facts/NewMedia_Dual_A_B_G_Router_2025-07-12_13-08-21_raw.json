@@ -1,0 +1,65 @@
+{
+  "id": "48a8ee86-08e9-47cc-afde-01dc93ab70d9",
+  "model": "sonar-pro",
+  "created": 1752340101,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/I88NWD670",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.scribd.com/document/466801191/r2",
+    "https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_routers_ac1200/br-6478ac_v2/",
+    "https://answers.microsoft.com/en-us/windows/forum/all/windows-7-machine-doesnt-recognize-wifi-signal/17311180-aa3c-4482-9683-dff023a9512a"
+  ],
+  "search_results": [
+    {
+      "title": "I88NWD670 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88NWD670",
+      "date": "2008-07-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Device Type Brand Model Fccid Supported Current Rel ...",
+      "url": "https://www.scribd.com/document/466801191/r2",
+      "date": "2025-06-25",
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "AC1200 Gigabit Dual-Band Wi-Fi Router</br>with USB Port & VPN",
+      "url": "https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_routers_ac1200/br-6478ac_v2/",
+      "date": null,
+      "last_updated": "2023-12-28"
+    },
+    {
+      "title": "Windows 7 machine doesn't recognize WiFi signal from ...",
+      "url": "https://answers.microsoft.com/en-us/windows/forum/all/windows-7-machine-doesnt-recognize-wifi-signal/17311180-aa3c-4482-9683-dff023a9512a",
+      "date": "2021-04-09",
+      "last_updated": "2025-04-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NWD670  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

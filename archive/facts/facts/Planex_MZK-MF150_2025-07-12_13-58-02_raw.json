@@ -1,0 +1,65 @@
+{
+  "id": "0619a2a2-e740-4b46-829c-07769d66fa77",
+  "model": "sonar-pro",
+  "created": 1752343082,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Planex_MZK-DP150N",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/AboCom_WR5204",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/SJ9MZK-KR150N/User-Manual/Users-Manual-1614410"
+  ],
+  "search_results": [
+    {
+      "title": "Planex MZK-DP150N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Planex_MZK-DP150N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AboCom WR5204 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AboCom_WR5204",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "MZK-KR150N 11n/g/b Wall-mount Wi-Fi router User Manual",
+      "url": "https://fccid.io/SJ9MZK-KR150N/User-Manual/Users-Manual-1614410",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4WR5204  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

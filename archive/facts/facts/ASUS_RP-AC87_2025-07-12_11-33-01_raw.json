@@ -1,0 +1,65 @@
+{
+  "id": "1581dbf3-3cb5-4761-a350-f9afe4664756",
+  "model": "sonar-pro",
+  "created": 1752334381,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 21,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/MSQ-RPAC4200/User-Manual/User-Manual-4673158",
+    "https://wikidevi.wi-cat.ru/ASUS_RP_series",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RP-AC87",
+    "https://fcc.report/FCC-ID/MSQ-RTAC87U",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "RPAC4200 Wi-Fi AC Repeater User Manual ASUSTeK ... - FCC ID",
+      "url": "https://fccid.io/MSQ-RPAC4200/User-Manual/User-Manual-4673158",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RP series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RP_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RP-AC87 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RP-AC87",
+      "date": "2017-04-21",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "MSQ-RTAC87U - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAC87U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly found for ASUS RP-AC87\n\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

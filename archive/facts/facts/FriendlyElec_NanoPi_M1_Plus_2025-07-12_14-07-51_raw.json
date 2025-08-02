@@ -1,0 +1,65 @@
+{
+  "id": "869d4317-a9ec-4ff0-955d-ef2a9d656d0b",
+  "model": "sonar-pro",
+  "created": 1752343670,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://nanopi.io/nanopi-m1-plus.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M1_Plus",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://tow-boot.org/devices/friendlyElec-nanoPiM1Plus.html"
+  ],
+  "search_results": [
+    {
+      "title": "NanoPi M1 Plus",
+      "url": "http://nanopi.io/nanopi-m1-plus.html",
+      "date": null,
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NanoPi M1 Plus",
+      "url": "https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M1_Plus",
+      "date": "2023-11-14",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FriendlyELEC NanoPi M1 Plus",
+      "url": "https://tow-boot.org/devices/friendlyElec-nanoPiM1Plus.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available in current search results.\n\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

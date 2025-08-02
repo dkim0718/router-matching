@@ -1,0 +1,65 @@
+{
+  "id": "2f80a34d-b0b8-49d8-9ee2-57fa2fe60a60",
+  "model": "sonar-pro",
+  "created": 1752341153,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.netgear.com/discussions/home-wifi-routers-general/on-networks-n300r-ddwrt/1124590",
+    "https://fccid.io/PY315100304",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://www.fccidlookup.com/fcc-id/PY3/10200131/N300-Wireless-Router",
+    "https://techinfodepot.shoutwiki.com/wiki/On_Networks_(Netgear)_N300R"
+  ],
+  "search_results": [
+    {
+      "title": "On Networks n300r ddwrt - the NETGEAR Community",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-general/on-networks-n300r-ddwrt/1124590",
+      "date": "2016-08-08",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY315100304 N300 WiFi Cable Modem Router by ...",
+      "url": "https://fccid.io/PY315100304",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID PY310200131: N300 Wireless Router",
+      "url": "https://www.fccidlookup.com/fcc-id/PY3/10200131/N300-Wireless-Router",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "On Networks (Netgear) N300R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/On_Networks_(Netgear)_N300R",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY310400149  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

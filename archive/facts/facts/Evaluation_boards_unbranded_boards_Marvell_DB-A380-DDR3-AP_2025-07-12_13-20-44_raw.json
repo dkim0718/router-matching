@@ -1,0 +1,58 @@
+{
+  "id": "292a352d-031d-44fa-bb22-cdc60b182c84",
+  "model": "sonar-pro",
+  "created": 1752340844,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 104,
+    "total_tokens": 176,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+    "https://fccid.io/UAY"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "openwrt-table-of-hardware.csv",
+      "url": "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Marvell Semiconductor, Inc. FCC ID Applications (UAY)",
+      "url": "https://fccid.io/UAY",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [1][3][4]\n\nNo FCCID is directly listed for the Marvell DB-A380-DDR3-AP evaluation board in the available sources. Data from OpenWrt hardware tables and FCC grantee records for Marvell Semiconductor do not provide an assigned FCCID for this specific unbranded evaluation board. Many such evaluation or development boards are not certified for end-user commercial use and may not be submitted for individual FCCID assignment[1][3][4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

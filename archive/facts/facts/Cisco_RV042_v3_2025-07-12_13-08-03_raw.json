@@ -1,0 +1,65 @@
+{
+  "id": "9aa3d781-7ca9-4683-ab1c-2b5fbed3c172",
+  "model": "sonar-pro",
+  "created": 1752340083,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 68,
+    "total_tokens": 128,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://www.hardreset.info/devices/cisco/cisco-rv042-v3/faq/default-ip/default-ip/",
+    "https://modemly.com/Cisco-RV042-v3-router-setup",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Toll for check FCC ID",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "CISCO RV042 v3 Default IP, How To",
+      "url": "https://www.hardreset.info/devices/cisco/cisco-rv042-v3/faq/default-ip/default-ip/",
+      "date": null,
+      "last_updated": "2023-10-31"
+    },
+    {
+      "title": "Cisco RV042 v3 Router Login and Password",
+      "url": "https://modemly.com/Cisco-RV042-v3-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The Cisco RV042 v3 does not have an FCCID because it is a wired-only device and does not include wireless capability[1]. According to Cisco support, only devices with wireless capability are required to have an FCCID, and the RV042 v3 is strictly a wired VPN router.\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

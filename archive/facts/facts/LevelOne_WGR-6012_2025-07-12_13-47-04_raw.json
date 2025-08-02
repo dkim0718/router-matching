@@ -1,0 +1,65 @@
+{
+  "id": "c8ff0251-e578-473c-a99e-2462b3b82114",
+  "model": "sonar-pro",
+  "created": 1752342424,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/LevelOne_WGR-6012",
+    "https://wiki.dd-wrt.com/wiki/index.php/Wrt54g_v7",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "LevelOne WGR-6012 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/LevelOne_WGR-6012",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Wrt54g_v7",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+      "date": "2020-08-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PBLCDE570AM  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

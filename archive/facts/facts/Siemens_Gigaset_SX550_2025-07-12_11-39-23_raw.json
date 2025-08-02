@@ -1,0 +1,65 @@
+{
+  "id": "706a2a27-9d0c-479c-af49-041bf6bc0548",
+  "model": "sonar-pro",
+  "created": 1752334763,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://infodepot.fandom.com/wiki/Siemens_Gigaset_SX550",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": null,
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "Siemens Gigaset SX550 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Siemens_Gigaset_SX550",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

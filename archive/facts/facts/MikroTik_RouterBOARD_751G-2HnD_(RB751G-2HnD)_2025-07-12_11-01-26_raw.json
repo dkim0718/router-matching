@@ -1,0 +1,65 @@
+{
+  "id": "3d783bd5-be0c-42af-b521-d6fd2fa72a15",
+  "model": "sonar-pro",
+  "created": 1752332486,
+  "usage": {
+    "prompt_tokens": 78,
+    "completion_tokens": 28,
+    "total_tokens": 106,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/MikroTik_RouterBOARD_751G-2HnD_(RB751G-2HnD)",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/MikroTik",
+    "https://wikidevi.wi-cat.ru/MikroTik_RouterBOARD_751G-2HnD_(RB751G-2HnD)",
+    "https://www.beardy.se/examining-configuring-and-playing-with-the-mikrotik-routerboard-rb751g-2hnd-for-the-first-time",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik RouterBOARD 751G-2HnD (RB751G-2HnD)",
+      "url": "https://deviwiki.com/wiki/MikroTik_RouterBOARD_751G-2HnD_(RB751G-2HnD)",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/MikroTik - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/MikroTik",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RouterBOARD 751G-2HnD (RB751G-2HnD) - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik_RouterBOARD_751G-2HnD_(RB751G-2HnD)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Examining, configuring and playing with the MikroTik ...",
+      "url": "https://www.beardy.se/examining-configuring-and-playing-with-the-mikrotik-routerboard-rb751g-2hnd-for-the-first-time",
+      "date": "2023-10-19",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "MikroTik/FCC ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB751G-2HND  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

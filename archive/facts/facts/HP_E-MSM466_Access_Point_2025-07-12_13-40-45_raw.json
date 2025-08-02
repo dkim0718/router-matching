@@ -1,0 +1,65 @@
+{
+  "id": "8a5dc084-0443-4494-9492-377732351acd",
+  "model": "sonar-pro",
+  "created": 1752342045,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RTP-MRLBB1003S/1386971.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://community.hpe.com/hpeb/attachments/hpeb/wireless-e-series-forum/1851/1/802.11n%20Access%20Points%20Quickstart.pdf",
+    "http://cdn.cnetcontent.com/61/86/6186ea5b-4535-4998-a77e-16f1ff00829f.pdf",
+    "https://support.hpe.com/hpesc/public/docDisplay?docId=c03127714&docLocale=en_US"
+  ],
+  "search_results": [
+    {
+      "title": "MRLBB-1002",
+      "url": "https://fcc.report/FCC-ID/RTP-MRLBB1003S/1386971.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "HP E-MSM430, E-MSM460, and E-MSM466 Access Points ...",
+      "url": "https://community.hpe.com/hpeb/attachments/hpeb/wireless-e-series-forum/1851/1/802.11n%20Access%20Points%20Quickstart.pdf",
+      "date": "2011-01-19",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "[PDF] HP MSM-802.11n Dual Radio Access Point Series",
+      "url": "http://cdn.cnetcontent.com/61/86/6186ea5b-4535-4998-a77e-16f1ff00829f.pdf",
+      "date": null,
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "E-MSM430, E-MSM460, and E-MSM466 802.11n Access ...",
+      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=c03127714&docLocale=en_US",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RTP-MRLBB1003S  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4197fc76-afe6-4c9b-a8d4-4051a029b5ad",
+  "model": "sonar-pro",
+  "created": 1752337967,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 116,
+    "total_tokens": 179,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C58_v1.x",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C58HP_v1.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C58HP_v1.x",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer C58 v1.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C58_v1.x",
+      "date": "2023-05-05",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "TP-LINK Archer C58HP v1.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C58HP_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer C58HP v1.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C58HP_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK",
+      "date": "2023-01-23",
+      "last_updated": "2025-05-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly specified for TP-Link Archer C58 v1. Multiple sources indicate that the FCC ID is **not listed** for this hardware version[1]. Sources referencing the Archer C58HP (a different model) or other similar TP-Link models (e.g., C50, C59) list FCC IDs like TE7C58HP, TE7C50, or TE7C59, but these are not confirmed for the Archer C58 v1[2][3][5].\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

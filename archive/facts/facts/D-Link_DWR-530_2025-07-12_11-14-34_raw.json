@@ -1,0 +1,65 @@
+{
+  "id": "bdf22ee5-1624-4b60-add2-6a948bc54e74",
+  "model": "sonar-pro",
+  "created": 1752333274,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KA2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DWR-530_rev_A1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://fcc.report/company/D-Link-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DWR-530 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWR-530_rev_A1",
+      "date": "2020-09-17",
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WR530A1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

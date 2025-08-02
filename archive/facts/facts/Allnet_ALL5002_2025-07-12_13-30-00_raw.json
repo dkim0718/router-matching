@@ -1,0 +1,65 @@
+{
+  "id": "4daf3e42-0f57-4317-91c4-277c7c69cc93",
+  "model": "sonar-pro",
+  "created": 1752341400,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 48,
+    "total_tokens": 108,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key]",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to locate a definitive FCCID for the Allnet ALL5002 based on the provided search results. No direct match for the FCCID of this device appears in the search results.\n\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

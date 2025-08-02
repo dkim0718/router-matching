@@ -1,0 +1,65 @@
+{
+  "id": "b9edcfa5-ff09-413f-8912-6c7daa41884a",
+  "model": "sonar-pro",
+  "created": 1752339394,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.wifi-stock.com/details/mikrotik-hex-rb750gr3-routeros-level-4.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.cticonnect.com/RB750Gr3",
+    "https://deviwiki.com/wiki/MikroTik_RouterBOARD_hEX_v3_(RB750Gr3)",
+    "https://www.router-switch.com/pdf2html/pdf/mik:rb750gr3-datasheet.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "MIKROTIK RouterBOARD hEX (RB750Gr3) (RouterOS Level 4)",
+      "url": "https://www.wifi-stock.com/details/mikrotik-hex-rb750gr3-routeros-level-4.html",
+      "date": "2025-01-01",
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RouterBOARD 750Gr3 - CTIconnect",
+      "url": "https://www.cticonnect.com/RB750Gr3",
+      "date": null,
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "MikroTik RouterBOARD hEX v3 (RB750Gr3)",
+      "url": "https://deviwiki.com/wiki/MikroTik_RouterBOARD_hEX_v3_(RB750Gr3)",
+      "date": "2019-07-07",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] MIK:RB750Gr3 Datasheet - Router-Switch.com",
+      "url": "https://www.router-switch.com/pdf2html/pdf/mik:rb750gr3-datasheet.pdf",
+      "date": null,
+      "last_updated": "2025-06-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None available  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

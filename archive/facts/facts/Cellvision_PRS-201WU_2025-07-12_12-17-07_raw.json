@@ -1,0 +1,65 @@
+{
+  "id": "d40f2f3f-bb6d-4c7e-a5fe-f6cc292d0714",
+  "model": "sonar-pro",
+  "created": 1752337027,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 31,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Cellvision_PRS-201WU",
+    "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+    "http://wive-ng.wi-cat.ru/Cellvision_PRS-201WU",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/Z-Com_XI-815"
+  ],
+  "search_results": [
+    {
+      "title": "Cellvision PRS-201WU - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Cellvision_PRS-201WU",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User:Omega/List of Wireless Modules Devices",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cellvision PRS-201WU - WikiDevi.Wi-Cat.RU",
+      "url": "http://wive-ng.wi-cat.ru/Cellvision_PRS-201WU",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Z-Com XI-815 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Z-Com_XI-815",
+      "date": "2013-11-02",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QTRPRS10001; M4Y-08150  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

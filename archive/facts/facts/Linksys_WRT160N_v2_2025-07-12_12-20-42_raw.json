@@ -1,0 +1,65 @@
+{
+  "id": "f5d44544-cc7e-40e7-ac76-7da55f79ca1a",
+  "model": "sonar-pro",
+  "created": 1752337242,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q87-WRT160NV2/User-Manual/Manual-942003",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=55666",
+    "https://fccid.io/Q87-WRT160NV2/Label/Label-941997",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT160N_v2"
+  ],
+  "search_results": [
+    {
+      "title": "WRT160NV2 Wireless-N Broadband Router User Manual Linksys ...",
+      "url": "https://fccid.io/Q87-WRT160NV2/User-Manual/Manual-942003",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - wrt160n : how do I know what version it is?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=55666",
+      "date": "2009-07-29",
+      "last_updated": null
+    },
+    {
+      "title": "WRT160NV2 Wireless-N Broadband Router Label Diagram 6002 ...",
+      "url": "https://fccid.io/Q87-WRT160NV2/Label/Label-941997",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Linksys - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT160N v2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT160N_v2",
+      "date": "2010-08-01",
+      "last_updated": "2025-06-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRT160NV2  \nsources: [1];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

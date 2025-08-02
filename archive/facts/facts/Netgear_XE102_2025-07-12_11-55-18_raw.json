@@ -1,0 +1,65 @@
+{
+  "id": "a4859e10-d0ba-48d8-9a78-47e3e87d650d",
+  "model": "sonar-pro",
+  "created": 1752335718,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PY3WG102",
+    "https://wikidevi.wi-cat.ru/Intellon",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/PY3WG102"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear Incorporated ProSafe 802.11g Wireless Access Point WG102",
+      "url": "https://fccid.io/PY3WG102",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intellon - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intellon",
+      "date": "2018-03-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PY3WG102 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY3WG102",
+      "date": "2004-11-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided results.  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2f294c0f-bf71-4b87-8d30-d9a29860d888",
+  "model": "sonar-pro",
+  "created": 1752335413,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Compex",
+    "https://wikidevi.wi-cat.ru/Compex",
+    "https://device.report/compex",
+    "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Compex - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Compex",
+      "date": "2019-12-12",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "Compex",
+      "url": "https://wikidevi.wi-cat.ru/Compex",
+      "date": "2024-10-24",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "COMPEX Device Database",
+      "url": "https://device.report/compex",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Compex Systems Pte Ltd FCC Filings",
+      "url": "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+      "date": "2025-03-24",
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

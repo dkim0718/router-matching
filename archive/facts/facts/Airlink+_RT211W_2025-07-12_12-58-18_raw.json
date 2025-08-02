@@ -1,0 +1,65 @@
+{
+  "id": "f441e584-8084-42e9-b445-ee4426d0cb97",
+  "model": "sonar-pro",
+  "created": 1752339498,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Airlink+_RT211W",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_DD-WRT_firmware_supported_devices/bg"
+  ],
+  "search_results": [
+    {
+      "title": "Airlink+ RT211W - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Airlink+_RT211W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of DD-WRT firmware supported devices/bg - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_DD-WRT_firmware_supported_devices/bg",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8N-RT211W  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

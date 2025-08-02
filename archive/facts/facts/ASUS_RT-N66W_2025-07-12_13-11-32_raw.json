@@ -1,0 +1,65 @@
+{
+  "id": "4f71bf36-bfc6-4f2a-a02c-e3fc9eb9cfbc",
+  "model": "sonar-pro",
+  "created": 1752340292,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-N66W",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N66U",
+    "https://device.report/asus/rt-n66u",
+    "https://fcc.report/FCC-ID/MSQ-RTN66U",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N66W",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N66W",
+      "date": "2019-07-08",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-N66U",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N66U",
+      "date": "2022-10-16",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "RT-N66U - ASUS",
+      "url": "https://device.report/asus/rt-n66u",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID MSQ-RTN66U",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTN66U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTN66U  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

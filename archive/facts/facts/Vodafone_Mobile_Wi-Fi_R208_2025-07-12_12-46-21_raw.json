@@ -1,0 +1,65 @@
+{
+  "id": "4a6b2abd-d872-4ae6-9b4b-a93ae28bc3b4",
+  "model": "sonar-pro",
+  "created": 1752338781,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.vodafone.com/content/dam/vodcom/devices/mobile-broadband-devices/R208specs.pdf",
+    "https://fccid.io/QISR201/User-Manual/User-Manual-2-1277701",
+    "https://deviwiki.com/wiki/Vodafone_Mobile_Wi-Fi_R208",
+    "https://fccid.io/SRQ-R216-Z",
+    "https://techinfodepot.shoutwiki.com/wiki/Vodafone_Mobile_Wi-Fi_R208"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Vodafone Mobile Wi-Fi R208",
+      "url": "https://www.vodafone.com/content/dam/vodcom/devices/mobile-broadband-devices/R208specs.pdf",
+      "date": null,
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "R201 Vodafone Mobile Wi-Fi User Manual QSG_Mobile Wi-Fi ...",
+      "url": "https://fccid.io/QISR201/User-Manual/User-Manual-2-1277701",
+      "date": "2010-05-06",
+      "last_updated": "2024-09-25"
+    },
+    {
+      "title": "Vodafone Mobile Wi-Fi R208 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Vodafone_Mobile_Wi-Fi_R208",
+      "date": "2013-11-02",
+      "last_updated": null
+    },
+    {
+      "title": "ZTE Vodafone Mobile Wi-Fi R216-Z FCC ID SRQ-R216-Z",
+      "url": "https://fccid.io/SRQ-R216-Z",
+      "date": "2014-09-26",
+      "last_updated": "2024-10-10"
+    },
+    {
+      "title": "Vodafone Mobile Wi-Fi R208 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Vodafone_Mobile_Wi-Fi_R208",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISR208  \nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

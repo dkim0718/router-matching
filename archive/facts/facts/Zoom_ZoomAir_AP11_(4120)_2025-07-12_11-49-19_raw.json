@@ -1,0 +1,65 @@
+{
+  "id": "98e001bb-53c8-4d21-b2a4-e0582cd32993",
+  "model": "sonar-pro",
+  "created": 1752335359,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Zoom_ZoomAir_AP11_(4120)",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Zoom_ZoomAir_AP11_(4120)",
+    "https://www.192-168-1-1-ip.co/router/zoom/zoomair-ap11-4120/2750/",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Zoom_ZoomAir_4100"
+  ],
+  "search_results": [
+    {
+      "title": "Zoom ZoomAir AP11 (4120) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Zoom_ZoomAir_AP11_(4120)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Zoom ZoomAir AP11 (4120) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zoom_ZoomAir_AP11_(4120)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom ZoomAir AP11 (4120) Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/zoom/zoomair-ap11-4120/2750/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom ZoomAir 4100 - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Zoom_ZoomAir_4100",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDNWLANPCCRD11  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

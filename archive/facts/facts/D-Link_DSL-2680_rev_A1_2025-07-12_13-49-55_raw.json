@@ -1,0 +1,65 @@
+{
+  "id": "c077b5d2-b034-41ab-ac3a-8391910ebed5",
+  "model": "sonar-pro",
+  "created": 1752342595,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/d-link/d-link_dap-2680_a1",
+    "https://deviwiki.com/wiki/D-Link_DIR-2680",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_devices",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: D-Link DAP-2680 A1",
+      "url": "https://openwrt.org/toh/hwdata/d-link/d-link_dap-2680_a1",
+      "date": "2025-07-06",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "D-Link DIR-2680 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-2680",
+      "date": "2019-07-19",
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_devices",
+      "date": "2025-05-13",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2640 series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

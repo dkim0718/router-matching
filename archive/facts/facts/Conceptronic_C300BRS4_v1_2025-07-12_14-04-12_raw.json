@@ -1,0 +1,65 @@
+{
+  "id": "4d96c0e5-4137-44a0-b944-f4413cf6136c",
+  "model": "sonar-pro",
+  "created": 1752343452,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://download.conceptronic.net/manuals/C04-213_C300BRS4_v2.0_User_Manual_ENG.pdf",
+    "https://www.manualslib.com/manual/30550/Conceptronic-C300brs4.html",
+    "http://download.conceptronic.net/manuals/C04-220_C300BRS4A_v2.0_Extended_User_Manual_ENG.pdf",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Conceptronic",
+    "https://fcc.report/FCC-ID/RRK-C300BRS4/891550.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] CONCEPTRONIC C300BRS4 802.11n Wireless Broadband Router",
+      "url": "http://download.conceptronic.net/manuals/C04-213_C300BRS4_v2.0_User_Manual_ENG.pdf",
+      "date": null,
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "Conceptronic C300BRS4 User Manual",
+      "url": "https://www.manualslib.com/manual/30550/Conceptronic-C300brs4.html",
+      "date": "2012-05-06",
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "[PDF] 300N Wireless LAN Broadband Router - Conceptronic",
+      "url": "http://download.conceptronic.net/manuals/C04-220_C300BRS4A_v2.0_Extended_User_Manual_ENG.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Conceptronic",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Conceptronic",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RRK-C300BRS4/891550.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-C300BRS4  \nsources: [4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

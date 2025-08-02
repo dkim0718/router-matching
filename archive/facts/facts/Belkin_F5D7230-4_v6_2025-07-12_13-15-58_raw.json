@@ -1,0 +1,65 @@
+{
+  "id": "9370ad90-54f5-4bce-8bbc-bfb888a0a2d4",
+  "model": "sonar-pro",
+  "created": 1752340558,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D7234A/467852.pdf",
+    "https://deviwiki.com/wiki/Belkin_F5D7230-4_v2",
+    "https://wikidevi.wi-cat.ru/Belkin_(My_Essentials)_ME1004-R",
+    "https://fcc.report/FCC-ID/K7SF5D7230D/852531.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7230-4_v6"
+  ],
+  "search_results": [
+    {
+      "title": "belkin",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7234A/467852.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7230-4 v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D7230-4_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin (My Essentials) ME1004-R",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_(My_Essentials)_ME1004-R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] WLAN/LAN MAC Address - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7230D/852531.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7230-4 v6 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7230-4_v6",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7230C  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

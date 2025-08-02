@@ -1,0 +1,65 @@
+{
+  "id": "0806ad7f-4708-465e-ae4c-91b79c7f18b3",
+  "model": "sonar-pro",
+  "created": 1752333867,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 27,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PXP000002/394364.pdf",
+    "https://fccid.io",
+    "https://device.report/rfnet-technologies-pte/000002",
+    "https://fccid.io/PXPAP2001G/User-Manual/User-Manual-969557",
+    "https://wikidevi.wi-cat.ru/I-connect_AP880G"
+  ],
+  "search_results": [
+    {
+      "title": "PDF",
+      "url": "https://fcc.report/FCC-ID/PXP000002/394364.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "RFNet Technologies Pte Ltd 000002",
+      "url": "https://device.report/rfnet-technologies-pte/000002",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AP2001G Wireless LAN 802.11b/g AP & Ethernet Bridge User ...",
+      "url": "https://fccid.io/PXPAP2001G/User-Manual/User-Manual-969557",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "i-connect AP880G",
+      "url": "https://wikidevi.wi-cat.ru/I-connect_AP880G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PXP000002; PXPAP2001G\nsources: [1]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

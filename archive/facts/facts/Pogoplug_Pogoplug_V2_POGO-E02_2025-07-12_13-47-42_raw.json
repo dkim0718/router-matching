@@ -1,0 +1,65 @@
+{
+  "id": "5fa20a7c-6f85-457a-bf08-54ff082e185f",
+  "model": "sonar-pro",
+  "created": 1752342462,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 16,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/cloud_engines/pogoplug_pogoplug_e02",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+    "https://fccid.io/VUIPOGOPLUG/User-Manual/User-Manual-1358887",
+    "https://hackaday.com/2017/04/24/pogoplug-hacking-a-step-by-step-guide-to-owning-the-device/",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)"
+  ],
+  "search_results": [
+    {
+      "title": "Cloud Engines Pogoplug V2 POGO-E02",
+      "url": "https://openwrt.org/toh/hwdata/cloud_engines/pogoplug_pogoplug_e02",
+      "date": "2025-05-03",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Cloud Engines Pogoplug V3 (POGO-P21) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "POGOPLUG Multimedia Sharing Device User Manual ...",
+      "url": "https://fccid.io/VUIPOGOPLUG/User-Manual/User-Manual-1358887",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PogoPlug Hacking: A Step By Step Guide To Owning The ...",
+      "url": "https://hackaday.com/2017/04/24/pogoplug-hacking-a-step-by-step-guide-to-owning-the-device/",
+      "date": "2017-04-24",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2023-05-05",
+      "last_updated": "2025-04-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

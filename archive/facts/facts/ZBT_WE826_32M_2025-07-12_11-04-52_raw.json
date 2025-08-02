@@ -1,0 +1,65 @@
+{
+  "id": "ede7ea64-5bb2-4011-9697-d2b9b40a1071",
+  "model": "sonar-pro",
+  "created": 1752332692,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 33,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/ZBT_WE826_B0_32M",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/zbtlink/we-826",
+    "https://deviwiki.com/wiki/MediaTek_MT7620",
+    "https://techinfodepot.shoutwiki.com/wiki/ZBT_WE826"
+  ],
+  "search_results": [
+    {
+      "title": "ZBT WE826 B0 32M - TechInfoDepot",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/ZBT_WE826_B0_32M",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] ZBT WE-826",
+      "url": "https://openwrt.org/toh/zbtlink/we-826",
+      "date": null,
+      "last_updated": "2025-05-07"
+    },
+    {
+      "title": "MediaTek MT7620 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MediaTek_MT7620",
+      "date": "2021-09-24",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "ZBT WE826 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZBT_WE826",
+      "date": "2014-10-03",
+      "last_updated": "2025-03-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XNI-IDS23004; XMR201605EC25A; 2AH9TW826  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

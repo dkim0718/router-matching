@@ -1,0 +1,65 @@
+{
+  "id": "9dcabfbf-87a5-4431-8bf1-19a419672a45",
+  "model": "sonar-pro",
+  "created": 1752338972,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/msqrtachn00/4160191.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC_series",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC85P",
+    "https://fccid.io",
+    "https://fcc.report/FCC-ID/MSQ-RTBE7000"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Model Names Declaration - FCC Report",
+      "url": "https://fcc.report/FCC-ID/msqrtachn00/4160191.pdf",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "ASUS RT-AC series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC85P - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC85P",
+      "date": "2018-12-05",
+      "last_updated": "2025-06-20"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSQ-RTBE7000 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTBE7000",
+      "date": "2024-09-16",
+      "last_updated": "2025-04-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9568791701\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

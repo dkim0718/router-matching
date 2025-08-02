@@ -1,0 +1,65 @@
+{
+  "id": "5a8b002e-cb9f-49a1-8ad4-bc2722593bf0",
+  "model": "sonar-pro",
+  "created": 1752333786,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 20,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-2700AP_rev_A1",
+    "https://legacyfiles.us.dlink.com/DWL-2700AP/REVA/",
+    "https://www.dlink.com/uk/en/products/dwl-2700ap-wireless-g-outdoor-access-point-router",
+    "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks",
+    "http://legacyfiles.us.dlink.com/DWL-2700AP/REVA/DWL-2700AP_QIG_1.03_EN.PDF"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-2700AP rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-2700AP_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "legacyfiles.us.dlink.com - /DWL-2700AP/REVA/",
+      "url": "https://legacyfiles.us.dlink.com/DWL-2700AP/REVA/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DWL-2700AP Wireless-G Outdoor Access Point/Router | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dwl-2700ap-wireless-g-outdoor-access-point-router",
+      "date": "2016-07-16",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "Alpha Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] DWL-2700AP - D-Link",
+      "url": "http://legacyfiles.us.dlink.com/DWL-2700AP/REVA/DWL-2700AP_QIG_1.03_EN.PDF",
+      "date": null,
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA22002090027-1  \nsources: [1]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

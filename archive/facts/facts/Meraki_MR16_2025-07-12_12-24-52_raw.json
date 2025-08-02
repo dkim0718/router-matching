@@ -1,0 +1,65 @@
+{
+  "id": "2c336d71-1300-4d7c-969d-093947e29956",
+  "model": "sonar-pro",
+  "created": 1752337492,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 18,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/UDX-60099010/Label/Label-Info-4580892",
+    "https://wikidevi.wi-cat.ru/Cisco_Meraki_MR16",
+    "https://openwrt.org/toh/hwdata/meraki/meraki_mr16",
+    "https://fccid.io/ANATEL/00325-12-07694/Manual/707D9385-7C31-45EA-B90C-6A68C16BE7F3",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Meraki MR36 60099010 Wi-Fi 6 Access Point Label Diagram ...",
+      "url": "https://fccid.io/UDX-60099010/Label/Label-Info-4580892",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco Meraki MR16 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_Meraki_MR16",
+      "date": "2022-05-20",
+      "last_updated": "2025-05-02"
+    },
+    {
+      "title": "Meraki MR16 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/meraki/meraki_mr16",
+      "date": "2025-04-12",
+      "last_updated": null
+    },
+    {
+      "title": "Manual Manual Meraki MR16, Meraki, Inc. - FCC ID",
+      "url": "https://fccid.io/ANATEL/00325-12-07694/Manual/707D9385-7C31-45EA-B90C-6A68C16BE7F3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UDX-60012010  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

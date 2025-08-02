@@ -1,0 +1,65 @@
+{
+  "id": "805593ac-fc55-49e7-8867-d714784c1234",
+  "model": "sonar-pro",
+  "created": 1752341682,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netis_WF2780",
+    "https://wikidevi.wi-cat.ru/Netis_WF2780",
+    "https://device.report/netis-systems/wf2411",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/Netis_WF2881"
+  ],
+  "search_results": [
+    {
+      "title": "Netis WF2780 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netis_WF2780",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-04"
+    },
+    {
+      "title": "Netis WF2780 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netis_WF2780",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "netis-systems WF2411 - device.report",
+      "url": "https://device.report/netis-systems/wf2411",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netis WF2881 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netis_WF2881",
+      "date": "2019-07-07",
+      "last_updated": "2025-02-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T58WF2780R  \nsources: [5][1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

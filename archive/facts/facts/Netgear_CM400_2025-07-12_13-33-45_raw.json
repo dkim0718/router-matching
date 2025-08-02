@@ -1,0 +1,65 @@
+{
+  "id": "66120417-27f9-4ae8-9209-ff24cd2940e5",
+  "model": "sonar-pro",
+  "created": 1752341625,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.downloads.netgear.com/files/GDC/CM400/CM400_UM_17July2015.pdf",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://fcc.report/company/Netgear-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] CM400 High Speed Cable Modem User Manual - Netgear",
+      "url": "https://www.downloads.netgear.com/files/GDC/CM400/CM400_UM_17July2015.pdf",
+      "date": null,
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3CM400  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

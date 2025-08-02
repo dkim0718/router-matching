@@ -1,0 +1,65 @@
+{
+  "id": "d1f77185-7d35-4f35-9a94-cb47dad3798a",
+  "model": "sonar-pro",
+  "created": 1752339007,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 12,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/t-com/spw502v",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W502V",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+    "https://telekom.tarife-angebote.de/archiv-wlan-router-modem-speedport/w502v"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] T-Home Speedport W 502V",
+      "url": "https://openwrt.org/toh/t-com/spw502v",
+      "date": "2021-10-15",
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "T-Com Speedport W502V - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W502V",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Telekom / T-Home Speedport W502V (WLAN Router, DSL Modem)",
+      "url": "https://telekom.tarife-angebote.de/archiv-wlan-router-modem-speedport/w502v",
+      "date": "2020-12-09",
+      "last_updated": "2025-05-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

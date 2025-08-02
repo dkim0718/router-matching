@@ -1,0 +1,65 @@
+{
+  "id": "9753b350-785a-4c9f-a1c2-5376b54a407f",
+  "model": "sonar-pro",
+  "created": 1752331287,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/D-Link-Corp",
+    "https://ftp.dlink.ru/pub/Printserver/DPR-1040/Description/DPR-1040_A1_Manual_v1.00(WW).pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DPR-1040"
+  ],
+  "search_results": [
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] D-Link DPR-1040 Wireless G Multifunction Print Server Manual",
+      "url": "https://ftp.dlink.ru/pub/Printserver/DPR-1040/Description/DPR-1040_A1_Manual_v1.00(WW).pdf",
+      "date": null,
+      "last_updated": "2024-02-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "D-Link DPR-1040 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DPR-1040",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DPR1040A  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

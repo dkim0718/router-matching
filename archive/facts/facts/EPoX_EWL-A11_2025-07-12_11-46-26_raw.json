@@ -1,0 +1,65 @@
+{
+  "id": "d1ba5cbc-b2d3-4752-b11d-1387bbcf7d9a",
+  "model": "sonar-pro",
+  "created": 1752335186,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 88,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.mouser.com/datasheet/2/883/R41Z-DS-v1.1-1518861.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/2A3ZO-EWL21182-XH"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] R41Z Data Sheet - Mouser Electronics",
+      "url": "https://www.mouser.com/datasheet/2/883/R41Z-DS-v1.1-1518861.pdf",
+      "date": null,
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID 2A3ZO-EWL-21182-XH Wireless Charger by Hong Kong ...",
+      "url": "https://fccid.io/2A3ZO-EWL21182-XH",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][4]\n\nThere is no publicly available FCC ID for the EPoX EWL-A11 in the provided search results. The official FCC and third-party lookup resources do not return a result for this specific model. If you have physical access to the device, the FCC ID is usually printed on a label on the device itself, and you can use that to perform a manual lookup."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

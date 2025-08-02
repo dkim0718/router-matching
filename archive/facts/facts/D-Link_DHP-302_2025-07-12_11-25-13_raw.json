@@ -1,0 +1,65 @@
+{
+  "id": "8e51acb3-2c37-41d1-b4dd-1714e4f87ae4",
+  "model": "sonar-pro",
+  "created": 1752333913,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/-/media/Consumer_Products/DHP/DHP%20303/Manual/DHP_302_Manual_EN_UK.pdf",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://manuals.plus/d-link/dhp-302-power-line-adapter-manual",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/Wired"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DHP_302_Manual_EN_UK.pdf - D-Link",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DHP/DHP%20303/Manual/DHP_302_Manual_EN_UK.pdf",
+      "date": "2008-08-20",
+      "last_updated": "2024-05-18"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DHP-302 Power Line Adapter User Manual",
+      "url": "https://manuals.plus/d-link/dhp-302-power-line-adapter-manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/D-Link/Wired",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/Wired",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL6300VA1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

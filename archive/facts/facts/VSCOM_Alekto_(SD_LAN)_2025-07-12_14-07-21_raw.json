@@ -1,0 +1,58 @@
+{
+  "id": "6788133e-8960-47a7-94d9-df88c128fd44",
+  "model": "sonar-pro",
+  "created": 1752343641,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://infodepot.fandom.com/wiki/VSCOM_Alekto_(SD/LAN)",
+    "https://infodepot.fandom.com/wiki/VSCOM_Alena"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "VSCOM Alekto (SD/LAN) | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/VSCOM_Alekto_(SD/LAN)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VSCOM Alena | InfoDepot Wiki | Fandom",
+      "url": "https://infodepot.fandom.com/wiki/VSCOM_Alena",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

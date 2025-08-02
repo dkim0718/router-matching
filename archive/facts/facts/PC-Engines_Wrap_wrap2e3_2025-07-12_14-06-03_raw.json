@@ -1,0 +1,65 @@
+{
+  "id": "f5ed9d42-7d48-4c62-83b8-4cbcc4a08f28",
+  "model": "sonar-pro",
+  "created": 1752343563,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 104,
+    "total_tokens": 168,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pcengines.ch/wrap2e3.htm",
+    "https://fcc.report/FCC-ID/2ACN3-PC032/2505741.pdf",
+    "https://www.pcengines.ch/wrap1e203.htm",
+    "https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/workabout-pro-3-hand-held-computer-with-windows-ce-5-0-user-manual-english-en-us.pdf",
+    "https://www.smallnetbuilder.com/everything-else/other-reviews/pcengineswirelessrouterapplicationplatformwrap1d2/"
+  ],
+  "search_results": [
+    {
+      "title": "PC Engines wrap2e3 product file",
+      "url": "https://www.pcengines.ch/wrap2e3.htm",
+      "date": "2021-01-01",
+      "last_updated": "2024-12-14"
+    },
+    {
+      "title": "[PDF] FCC ID Label Information",
+      "url": "https://fcc.report/FCC-ID/2ACN3-PC032/2505741.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PC Engines wrap1e103 product file",
+      "url": "https://www.pcengines.ch/wrap1e203.htm",
+      "date": "2021-01-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] WORKABOUT PRO3 Hand-Held Computer with Windows CE 5.0 ...",
+      "url": "https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/workabout-pro-3-hand-held-computer-with-windows-ce-5-0-user-manual-english-en-us.pdf",
+      "date": "2010-02-13",
+      "last_updated": "2024-06-15"
+    },
+    {
+      "title": "PC Engines Wireless Router Application Platform (WRAP) reviewed",
+      "url": "https://www.smallnetbuilder.com/everything-else/other-reviews/pcengineswirelessrouterapplicationplatformwrap1d2/",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nNo FCC ID is directly listed for the PC-Engines WRAP wrap2e3 in the available sources. The device appears to be a system board without integrated radio modules, and typically, FCC IDs are only required for devices that include intentional radiators (wireless transmitters). If you are using this board with a miniPCI wireless card, the FCC ID would generally be associated with the wireless card itself, not the system board."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "1f358b2d-e7a3-4fb4-81aa-ca46296f0d5d",
+  "model": "sonar-pro",
+  "created": 1752337992,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 55,
+    "total_tokens": 127,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7r_wdr7500_v2_cn",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C_series",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C7_v1.x",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/2357"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Archer C7R WDR7500 v2.0 (CN) - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7r_wdr7500_v2_cn",
+      "date": "2025-05-13",
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "TP-LINK Archer C series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C_series",
+      "date": "2019-11-18",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "TP-LINK Archer C7 v1.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C7_v1.x",
+      "date": "2020-03-18",
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/2357",
+      "date": "2023-01-23",
+      "last_updated": "2025-06-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available; the TP-Link Archer C7R WDR7500 v4.0 (CN) version does not have an FCC ID, as it is a China-only model not certified for the US market.\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

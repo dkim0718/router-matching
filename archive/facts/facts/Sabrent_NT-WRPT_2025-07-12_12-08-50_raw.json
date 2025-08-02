@@ -1,0 +1,65 @@
+{
+  "id": "70cfc28f-0f67-4c33-9000-e3d073383f4a",
+  "model": "sonar-pro",
+  "created": 1752336530,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/2AOSADA-H1R1-TX",
+    "https://help.getac.com/kb/article/636-finding-fcc-id/",
+    "https://www.scribd.com/document/673141719/200909-Amber-X-QSG-EN"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "fcc id 2aosada-h1r1-tx - Sabrent",
+      "url": "https://fccid.io/2AOSADA-H1R1-TX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Finding FCC ID",
+      "url": "https://help.getac.com/kb/article/636-finding-fcc-id/",
+      "date": "2025-03-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Amber-X QSG EN | PDF | Wi Fi | Electrostatic Discharge - Scribd",
+      "url": "https://www.scribd.com/document/673141719/200909-Amber-X-QSG-EN",
+      "date": "2025-05-01",
+      "last_updated": "2025-05-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

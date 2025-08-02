@@ -1,0 +1,65 @@
+{
+  "id": "86d88724-eaeb-4e82-b485-0a75cc8aab9e",
+  "model": "sonar-pro",
+  "created": 1752343038,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.avito.ru/moskva/nastolnye_kompyutery?q=number",
+    "https://r2.community.samsung.com/t5/Galaxy-A/FCC-ID-Number/td-p/8097145",
+    "http://www.sane-project.org/sane-backends-1.0.31.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/samsung/smt-g3xx0"
+  ],
+  "search_results": [
+    {
+      "title": "number - \u041a\u0443\u043f\u0438\u0442\u044c \u043a\u043e\u043c\u043f\u044c\u044e\u0442\u0435\u0440 \u0432 \u041c\u043e\u0441\u043a\u0432\u0435 \u0441 \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u043e\u0439",
+      "url": "https://www.avito.ru/moskva/nastolnye_kompyutery?q=number",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number - Samsung Members",
+      "url": "https://r2.community.samsung.com/t5/Galaxy-A/FCC-ID-Number/td-p/8097145",
+      "date": "2025-02-03",
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "SANE: Backends (Drivers)",
+      "url": "http://www.sane-project.org/sane-backends-1.0.31.html",
+      "date": null,
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] Samsung SMT-G3000 series",
+      "url": "https://openwrt.org/toh/samsung/smt-g3xx0",
+      "date": "2019-09-03",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

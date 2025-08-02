@@ -1,0 +1,65 @@
+{
+  "id": "daecde4b-0218-4523-b7b4-f6be9f111e67",
+  "model": "sonar-pro",
+  "created": 1752343153,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 25,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://fcc.report/FCC-ID/W23-JWW6051",
+    "https://fcc.report/FCC-ID/W23-WCTC401",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "W23-JWW6051 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W23-JWW6051",
+      "date": "2019-09-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID W23-WCTC401 - JJPlus Corporation",
+      "url": "https://fcc.report/FCC-ID/W23-WCTC401",
+      "date": "2019-06-12",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the provided search results.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

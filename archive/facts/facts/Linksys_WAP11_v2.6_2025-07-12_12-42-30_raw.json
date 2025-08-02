@@ -1,0 +1,65 @@
+{
+  "id": "f0de16d8-1b9c-4e6b-b620-5b7a5beaaa36",
+  "model": "sonar-pro",
+  "created": 1752338550,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 27,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PKW-WAP11V26/User-Manual/Revised-Users-Manual-287531",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP11_v2.2",
+    "https://forums.cabling-design.com/wireless/wap11-hw-ver-2-6-snmp-management-possible-8160-.htm",
+    "https://fccid.io/Q87-WAP11V28/User-Manual/Users-Manual-Revised-345245"
+  ],
+  "search_results": [
+    {
+      "title": "WAP11V26 Wireless Access Point User Manual WAP11 ver ...",
+      "url": "https://fccid.io/PKW-WAP11V26/User-Manual/Revised-Users-Manual-287531",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Linksys WAP11 v2.2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP11_v2.2",
+      "date": "2002-04-11",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "WAP11 HW ver 2.6 SNMP management possible ?",
+      "url": "https://forums.cabling-design.com/wireless/wap11-hw-ver-2-6-snmp-management-possible-8160-.htm",
+      "date": "2005-03-06",
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "WAP11V28 Wireless-B Access Point User Manual WAP11_V2 ...",
+      "url": "https://fccid.io/Q87-WAP11V28/User-Manual/Users-Manual-Revised-345245",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PKW-WAP11V26; Q87-WAP11V28  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

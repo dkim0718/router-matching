@@ -1,0 +1,65 @@
+{
+  "id": "c4348d59-014b-4302-8788-9de9290f9756",
+  "model": "sonar-pro",
+  "created": 1752337112,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-850L_rev_B1",
+    "https://fccid.io/KA2IR850LA1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-850L_rev_A1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://deviwiki.com/wiki/D-Link_DIR-850L_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-850L rev B1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-850L_rev_B1",
+      "date": "2020-10-26",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "FCC ID KA2IR850LA1 Wireless AC1200 Dual Band Gigabit Cloud ...",
+      "url": "https://fccid.io/KA2IR850LA1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-850L rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-850L_rev_A1",
+      "date": "2020-10-26",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DIR-850L rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-850L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR850LA1  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

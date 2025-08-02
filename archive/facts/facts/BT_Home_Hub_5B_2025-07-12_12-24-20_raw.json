@@ -1,0 +1,65 @@
+{
+  "id": "fca3ad1d-b423-4b2a-821a-fb9cac8cfcf4",
+  "model": "sonar-pro",
+  "created": 1752337460,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 95,
+    "total_tokens": 156,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.gzsa.com/international-rf-type-approval/fcc-id/fcc-id.html",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/Q87-03433",
+    "https://fcc.report/FCC-ID/A7M-RWF01/4291918.pdf",
+    "https://openwrt.org/toh/hwdata/bt/bt_homehub_5_type_a"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID - Guangzhou Standard Accreditation",
+      "url": "https://www.gzsa.com/international-rf-type-approval/fcc-id/fcc-id.html",
+      "date": "2022-01-05",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Q87-03433 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-03433",
+      "date": "2019-09-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] RWF01 OEM Installation Manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/A7M-RWF01/4291918.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BT Home Hub 5 Type A - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/bt/bt_homehub_5_type_a",
+      "date": "2025-05-14",
+      "last_updated": "2025-01-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [5]\n\nNo FCCID specific to the **BT Home Hub 5B** was located in the provided search results. The OpenWrt Wiki lists information and an FCCID for the BT Home Hub 5 Type A, but not for the 5B variant[5]. If you require the FCCID for the 5B version, you may need to check the device's label directly or consult additional regulatory databases."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

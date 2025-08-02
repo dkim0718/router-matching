@@ -1,0 +1,65 @@
+{
+  "id": "fcb38179-d23c-418b-ad55-e8ef61babd61",
+  "model": "sonar-pro",
+  "created": 1752338590,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DAP-1320_rev_B1",
+    "https://fccid.io/KA2AP1320B1/RF-Exposure-Info/RF-Exposure-2289810",
+    "https://www.dlink.com/-/media/Consumer_Products/DAP/DAP%201320/Manual/DAP_1320_B1_Manual_2_00_EU.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/-/media/Consumer_Products/DAP/DAP%201320/Manual/DAP_1320_Manual_EU.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1320 rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1320_rev_B1",
+      "date": "2017-03-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "RF Exposure - D Link Wireless Range Extender N300",
+      "url": "https://fccid.io/KA2AP1320B1/RF-Exposure-Info/RF-Exposure-2289810",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Manual - D-Link",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DAP/DAP%201320/Manual/DAP_1320_B1_Manual_2_00_EU.pdf",
+      "date": null,
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Manual - D-Link",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DAP/DAP%201320/Manual/DAP_1320_Manual_EU.pdf",
+      "date": null,
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1320B1  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

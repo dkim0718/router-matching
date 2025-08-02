@@ -1,0 +1,65 @@
+{
+  "id": "cffc40c1-fd91-41c7-9e4e-7e19320b2b68",
+  "model": "sonar-pro",
+  "created": 1752337323,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 25,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-825_rev_E1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-825_rev_G1",
+    "https://deviwiki.com/wiki/D-Link_DIR-825_rev_G1",
+    "https://deviwiki.com/wiki/D-Link_DIR-825_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-825 rev E1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-825_rev_E1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-825 rev G1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-825_rev_G1",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "D-Link DIR-825 rev G1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-825_rev_G1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-825 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-825_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR825G1; KA2IR825E1  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

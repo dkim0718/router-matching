@@ -1,0 +1,65 @@
+{
+  "id": "d1f1b252-b8fd-4524-b642-7bb5895d607a",
+  "model": "sonar-pro",
+  "created": 1752335629,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 16,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/LDKBRB4K1779",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Cisco",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Cisco",
+    "https://fcc.report/FCC-ID/LDK102104"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID LDKBRB4K1779 Aironet 802.11ac Dual Band ...",
+      "url": "https://fccid.io/LDKBRB4K1779",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Cisco",
+      "url": "https://wikidevi.wi-cat.ru/Cisco",
+      "date": "2024-11-11",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Cisco - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Cisco",
+      "date": "2022-12-13",
+      "last_updated": null
+    },
+    {
+      "title": "LDK102104 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/LDK102104",
+      "date": "2016-10-25",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102035  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

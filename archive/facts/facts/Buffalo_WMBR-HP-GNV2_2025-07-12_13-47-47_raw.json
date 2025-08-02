@@ -1,0 +1,65 @@
+{
+  "id": "009f4552-3227-4f34-96b2-fdfd547d2cff",
+  "model": "sonar-pro",
+  "created": 1752342467,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WBMR-HP-GNV2",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://fcc.report/FCC-ID/2ATV2-WMBR-1",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WBMR-HP-GNV2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WBMR-HP-GNV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "2ATV2-WMBR-1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2ATV2-WMBR-1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101887-0  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

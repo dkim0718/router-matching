@@ -1,0 +1,65 @@
+{
+  "id": "52a38b69-04c2-4aff-93a8-b694f0a139ef",
+  "model": "sonar-pro",
+  "created": 1752341612,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 25,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ALFA_Network_AIP-W411",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=983443&sid=692c325aa66bdca743ced449c407cfa4"
+  ],
+  "search_results": [
+    {
+      "title": "ALFA Network AIP-W411 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ALFA_Network_AIP-W411",
+      "date": "2024-11-26",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ALFA Network ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 802.11n - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+      "date": "2025-02-12",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "View topic - Alfa Networks AIP-W411 Support - DD-WRT",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=983443&sid=692c325aa66bdca743ced449c407cfa4",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UQ2W411; TE7WR741NDV2  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

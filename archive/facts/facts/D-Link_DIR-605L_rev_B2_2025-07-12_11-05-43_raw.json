@@ -1,0 +1,65 @@
+{
+  "id": "78b028f4-86a7-4a98-9b6d-1caffd788c0a",
+  "model": "sonar-pro",
+  "created": 1752332743,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.de/dir/dir-605l/documentation/DIR-605L_man_revb2_Manual_en.pdf",
+    "https://openwrt.org/toh/d-link/dir-615",
+    "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] User Manual - DLink FTP",
+      "url": "https://ftp.dlink.de/dir/dir-605l/documentation/DIR-605L_man_revb2_Manual_en.pdf",
+      "date": "2014-02-12",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DIR-615",
+      "url": "https://openwrt.org/toh/d-link/dir-615",
+      "date": "2025-03-11",
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "D-Link DIR-605L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "D-Link DIR-605L rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR605LB1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

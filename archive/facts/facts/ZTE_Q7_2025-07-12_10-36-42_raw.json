@@ -1,0 +1,65 @@
+{
+  "id": "660e8452-18a4-4e8d-991e-bd3bc1b177f2",
+  "model": "sonar-pro",
+  "created": 1752331002,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 22,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q78-ZTEA37",
+    "https://www.techinfodepot.shoutwiki.com/wiki/ZTE_Q7",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+    "https://fccid.io/Q78-ZTECQ210",
+    "https://fccid.io/Q78-ZTECS186"
+  ],
+  "search_results": [
+    {
+      "title": "Q78-ZTEA37 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q78-ZTEA37",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZTE Q7 - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/ZTE_Q7",
+      "date": "2024-11-06",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZTE",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZTE CDMA 1X Digital Mobile Phone ZTECQ210 FCC ID Q78 ...",
+      "url": "https://fccid.io/Q78-ZTECQ210",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q78-ZTECS186 CDMA 1X Digital Mobile Phone with ...",
+      "url": "https://fccid.io/Q78-ZTECS186",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No specific FCCID for ZTE Q7 found.\n\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

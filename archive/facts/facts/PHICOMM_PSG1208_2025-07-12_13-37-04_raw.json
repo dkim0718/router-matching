@@ -1,0 +1,65 @@
+{
+  "id": "5bd93bc5-9870-4aed-8477-4bc7ee69b27a",
+  "model": "sonar-pro",
+  "created": 1752341824,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/PHICOMM_PSG1208",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Phicomm_K2P",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Phicomm_K2T"
+  ],
+  "search_results": [
+    {
+      "title": "Phicomm K1 K1S PSG1208 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/PHICOMM_PSG1208",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Phicomm K2P - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Phicomm_K2P",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Phicomm K2T - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Phicomm_K2T",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

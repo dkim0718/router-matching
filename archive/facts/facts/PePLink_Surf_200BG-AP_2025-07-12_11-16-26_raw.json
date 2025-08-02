@@ -1,0 +1,65 @@
+{
+  "id": "238bbc23-25bf-4c61-b0b2-43ffe31c596d",
+  "model": "sonar-pro",
+  "created": 1752333386,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 35,
+    "total_tokens": 99,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://paloaltobridge.org/dotcom-files/bridgecenter/manuals/PePLink_Surf_howto_home_AP_setup_guide.pdf",
+    "https://wikidevi.wi-cat.ru/Compex_WP54G",
+    "https://fcc.report/FCC-ID/SAN-SURF200BG-C/711878.pdf",
+    "https://fcc.report/company/Peplink-L-T-D",
+    "https://deviwiki.com/wiki/PePLink_Surf_200BG-AP"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Wirelessly Connecting a Home Network via PePLink Surf 200BG-AP",
+      "url": "https://paloaltobridge.org/dotcom-files/bridgecenter/manuals/PePLink_Surf_howto_home_AP_setup_guide.pdf",
+      "date": null,
+      "last_updated": "2024-11-28"
+    },
+    {
+      "title": "Compex WP54G - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Compex_WP54G",
+      "date": "2019-10-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/SAN-SURF200BG-C/711878.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PePLink Ltd FCC Filings",
+      "url": "https://fcc.report/company/Peplink-L-T-D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PePLink Surf 200BG-AP - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/PePLink_Surf_200BG-AP",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SAN-SURF200BG-C; SAN-SURF200BG-C5  \nsources: [2]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "340856ef-c88b-4e84-a606-3746efc785aa",
+  "model": "sonar-pro",
+  "created": 1752343463,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AXJ4WPA8631PV3",
+    "https://fccid.io/2AXJ4BE805",
+    "https://manual-pdf.com/brands/tp-link/tl-pa8010p",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TP-LINK",
+    "https://www.tp-link.com/ph/home-networking/powerline/tl-pa8010p-kit/"
+  ],
+  "search_results": [
+    {
+      "title": "2AXJ4WPA8631PV3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AXJ4WPA8631PV3",
+      "date": "2023-01-19",
+      "last_updated": "2025-02-25"
+    },
+    {
+      "title": "TP-Link BE19000 Tri-Band Wi-Fi 7 Router BE805 ... - FCC ID",
+      "url": "https://fccid.io/2AXJ4BE805",
+      "date": null,
+      "last_updated": "2024-09-12"
+    },
+    {
+      "title": "TP-Link TL-PA8010P User Manual",
+      "url": "https://manual-pdf.com/brands/tp-link/tl-pa8010p",
+      "date": "2014-01-01",
+      "last_updated": "2025-02-21"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/TP-LINK - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TP-LINK",
+      "date": "2024-10-10",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "TL-PA8010P KIT | AV1200 Gigabit Passthrough Powerline Starter Kit",
+      "url": "https://www.tp-link.com/ph/home-networking/powerline/tl-pa8010p-kit/",
+      "date": "2024-12-30",
+      "last_updated": "2025-02-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7PA8010P  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

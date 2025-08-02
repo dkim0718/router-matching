@@ -1,0 +1,65 @@
+{
+  "id": "c9c024b1-f9f4-4a23-9fa3-154b0bca0866",
+  "model": "sonar-pro",
+  "created": 1752340303,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 89,
+    "total_tokens": 148,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://groups.io/g/Primetimeshortwave/topics?page=207&after=1475685287000000000"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Primetimeshortwave@groups.io | Topics",
+      "url": "https://groups.io/g/Primetimeshortwave/topics?page=207&after=1475685287000000000",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][4]\n\nNo FCCID for the Netcore NW702 was found in the available search results or through FCC and specialized equipment databases. If the device is not FCC certified under this specific name or model, it may be marketed under a different brand, model, or with a different identifier. For precise identification, checking the device's physical label or consulting its user manual is recommended."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

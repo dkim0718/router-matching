@@ -1,0 +1,65 @@
+{
+  "id": "762a8c76-0b51-452b-a9bc-998e23c0fedb",
+  "model": "sonar-pro",
+  "created": 1752343171,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/asus/asus_wl-500gdeluxe",
+    "https://wiki.dd-wrt.com/wiki/index.php/Asus_WL500--_old_descriptions",
+    "https://wikidevi.wi-cat.ru/ASUS_WL-500gP_v1",
+    "https://wl500g.info/forumdisplay.php?67-WL-500gx-Pics-amp-Specs",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_WL-500g"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS WL-500g Deluxe - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/asus/asus_wl-500gdeluxe",
+      "date": "2025-05-13",
+      "last_updated": "2024-10-14"
+    },
+    {
+      "title": "Asus WL500-- old descriptions - Main Page - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Asus_WL500--_old_descriptions",
+      "date": "2010-04-30",
+      "last_updated": "2024-07-18"
+    },
+    {
+      "title": "ASUS WL-500gP v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_WL-500gP_v1",
+      "date": "2022-09-17",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "Forum: WL-500gx Pics & Specs",
+      "url": "https://wl500g.info/forumdisplay.php?67-WL-500gx-Pics-amp-Specs",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS WL-500g - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_WL-500g",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQWL500GD\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

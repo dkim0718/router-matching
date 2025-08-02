@@ -1,0 +1,65 @@
+{
+  "id": "138eaa22-5e0d-4456-8822-74b74e1ed955",
+  "model": "sonar-pro",
+  "created": 1752343015,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DI-604_rev_E3",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+    "https://fccid.io",
+    "https://forum.archive.openwrt.org/viewtopic.php?id=23687"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-604 rev E3 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DI-604_rev_E3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DI-604 IP Router for DSL/Cable Modems with 4-Port 10 ... - D-Link",
+      "url": "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Topic: Modded DI-604 Ver.E3 - OpenWrt Forum Archive",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=23687",
+      "date": "2010-02-20",
+      "last_updated": "2025-03-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI604E3\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

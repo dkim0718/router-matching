@@ -1,0 +1,65 @@
+{
+  "id": "8f73fd56-46b7-4444-8c15-59dee5b7cb55",
+  "model": "sonar-pro",
+  "created": 1752338532,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 101,
+    "total_tokens": 165,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMC7904WBRA2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manualslib.com/manual/872832/Smc-Networks-Smc7904wbra-N.html",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7904WBRA-N2"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC7904WBRA2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMC7904WBRA2",
+      "date": "2021-10-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC Networks SMC7904WBRA-N User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/872832/Smc-Networks-Smc7904wbra-N.html",
+      "date": "2015-05-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMC7904WBRA-N2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7904WBRA-N2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID directly found for SMC SMC7904WBRA-N. The closely related SMC7904WBRA2 has FCCID: RAXAR4505NW[1], and the SMC7904WBRA-N2 version has FCCID: YZKSMC7904WBRA-N2[5]. No explicit FCC ID is confirmed for the SMC7904WBRA-N model in the provided results.\n\nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

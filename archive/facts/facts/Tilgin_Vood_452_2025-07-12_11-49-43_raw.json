@@ -1,0 +1,65 @@
+{
+  "id": "aad25593-237b-4968-af3a-8d9385db8987",
+  "model": "sonar-pro",
+  "created": 1752335383,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://portforward.com/tilgin/vood-452w/v1/",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://portforward.com/tilgin/vood-452w/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks"
+  ],
+  "search_results": [
+    {
+      "title": "Tilgin Vood 452W Router Port Forwarding Instructions",
+      "url": "https://portforward.com/tilgin/vood-452w/v1/",
+      "date": "2024-05-24",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Simple Tilgin Vood 452w Router Open Port Guide",
+      "url": "https://portforward.com/tilgin/vood-452w/",
+      "date": "2024-05-24",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Alpha Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1650A1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

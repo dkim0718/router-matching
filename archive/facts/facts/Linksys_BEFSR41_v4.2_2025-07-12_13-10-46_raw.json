@@ -1,0 +1,65 @@
+{
+  "id": "54d457c7-988b-4ccc-9f74-46cd15b5c376",
+  "model": "sonar-pro",
+  "created": 1752340246,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFSR41_v4.2",
+    "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+    "https://www.mtmnet.com/PDF_FILES/LinkSys_BEFSR41_UserGuide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys/Linksys Page 3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Linksys BEFSR41 v4.2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFSR41_v4.2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "[PDF] EtherFast\u00ae Cable/DSL Routers - MTMnet",
+      "url": "https://www.mtmnet.com/PDF_FILES/LinkSys_BEFSR41_UserGuide.pdf",
+      "date": null,
+      "last_updated": "2025-01-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-BEFSR41\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

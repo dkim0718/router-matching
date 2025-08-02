@@ -1,0 +1,65 @@
+{
+  "id": "d3e7c11f-b6b2-4cc6-9d16-36ff6735677c",
+  "model": "sonar-pro",
+  "created": 1752343336,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 18,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Motorola-Solutions-Inc",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+    "https://fcc.report/company/Motorola-Mobility-L-L-C",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=lvjqO6D4aqw"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola Solutions, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Motorola-Solutions-Inc",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Motorola - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+      "date": "2020-12-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Motorola Mobility LLC FCC Filings",
+      "url": "https://fcc.report/company/Motorola-Mobility-L-L-C",
+      "date": null,
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find fcc id for key fob? - YouTube",
+      "url": "https://www.youtube.com/watch?v=lvjqO6D4aqw",
+      "date": "2023-06-30",
+      "last_updated": "2024-04-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

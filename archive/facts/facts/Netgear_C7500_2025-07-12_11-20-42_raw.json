@@ -1,0 +1,65 @@
+{
+  "id": "46645aff-636f-466c-b30e-a00eee3070f5",
+  "model": "sonar-pro",
+  "created": 1752333642,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://fccid.io/PY317100376/User-Manual/User-Manual-3561724",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_C7500",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Netgear orporated AC3200 WiFi Cable Modem Router - FCC ID",
+      "url": "https://fccid.io/PY317100376/User-Manual/User-Manual-3561724",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear C7500 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_C7500",
+      "date": "2017-09-14",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-05-02",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY317100376  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

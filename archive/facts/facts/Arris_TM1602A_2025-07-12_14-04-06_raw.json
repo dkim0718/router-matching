@@ -1,0 +1,65 @@
+{
+  "id": "1ccf2685-82ea-4bb0-9f8f-888a342b4c7f",
+  "model": "sonar-pro",
+  "created": 1752343446,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Arris",
+    "https://fcc.report/FCC-ID/UIDDG3450",
+    "https://fcc.report/company/Arris-Group-Inc",
+    "https://modemly.com/Arris-TM1602-router-setup",
+    "https://wikidevi.wi-cat.ru/Intel/Intel_Puma"
+  ],
+  "search_results": [
+    {
+      "title": "ARRIS Group, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Arris",
+      "date": "2023-12-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID UIDDG3450",
+      "url": "https://fcc.report/FCC-ID/UIDDG3450",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ARRIS Group, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Arris-Group-Inc",
+      "date": "2018-01-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Arris TM1602 Router Login and Password - Modemly",
+      "url": "https://modemly.com/Arris-TM1602-router-setup",
+      "date": null,
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "Intel/Intel Puma - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intel/Intel_Puma",
+      "date": "2025-02-17",
+      "last_updated": "2025-02-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDTM1602  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

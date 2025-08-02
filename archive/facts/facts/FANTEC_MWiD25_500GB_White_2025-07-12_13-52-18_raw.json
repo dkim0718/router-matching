@@ -1,0 +1,65 @@
+{
+  "id": "ca43f110-eaea-4fbf-8fd3-6ffc37906452",
+  "model": "sonar-pro",
+  "created": 1752342738,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 75,
+    "total_tokens": 141,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fantecshop.de/en/p/fantec-mwid25-ds-white",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://openwrt.org/toh/intenso/memory_2_move",
+    "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+    "https://www.fantec.de/fileadmin/downloads/products/dockingstationen/MWiD25-DS/datasheet/FANTEC_MWiD25-DS_datasheet_white_en.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FANTEC MWiD25-DS (white)",
+      "url": "https://fantecshop.de/en/p/fantec-mwid25-ds-white",
+      "date": "2021-08-30",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] Intenso 2,5\" Memory 2 Move USB 3.0",
+      "url": "https://openwrt.org/toh/intenso/memory_2_move",
+      "date": null,
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "Help me compile all the Fanatec Wheelbase windows device names ...",
+      "url": "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+      "date": "2024-05-29",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FANTEC MWiD25-DSWT (White)",
+      "url": "https://www.fantec.de/fileadmin/downloads/products/dockingstationen/MWiD25-DS/datasheet/FANTEC_MWiD25-DS_datasheet_white_en.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][5]\n\nNo FCCID could be located for the FANTEC MWiD25 500GB White or its variant MWiD25-DS in the provided sources. The product datasheet and official product listings do not reference an FCCID, and no evidence of FCC certification is present in the available documentation."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d849529d-356d-4809-b40f-08b82e919b47",
+  "model": "sonar-pro",
+  "created": 1752332371,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 25,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Intermec_2016",
+    "https://sps-support.honeywell.com/s/article/Where-to-find-the-Harmonized-Tariff-Code-Country-of-Origin-or-the-FCC-ID-for-Intermec-Devices",
+    "https://device.report/intermec-technologies",
+    "https://fcc.report/FCC-ID/EHA-03CN3",
+    "https://fcc.report/FCC-ID/EHA-1000CP01UX1"
+  ],
+  "search_results": [
+    {
+      "title": "Intermec 2016 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intermec_2016",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Where to find the Harmonized Tariff Code, Country of ...",
+      "url": "https://sps-support.honeywell.com/s/article/Where-to-find-the-Harmonized-Tariff-Code-Country-of-Origin-or-the-FCC-ID-for-Intermec-Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intermec Technologies Corporation Device Database",
+      "url": "https://device.report/intermec-technologies",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EHA-03CN3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/EHA-03CN3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EHA-1000CP01UX1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/EHA-1000CP01UX1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HN22106; PPD-AR5BAP-00030  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

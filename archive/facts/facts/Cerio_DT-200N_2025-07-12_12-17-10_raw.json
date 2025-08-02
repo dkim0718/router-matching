@@ -1,0 +1,65 @@
+{
+  "id": "45a78b13-17b7-4cc6-98b5-4a5cb705b958",
+  "model": "sonar-pro",
+  "created": 1752337030,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netcore",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Netcore"
+  ],
+  "search_results": [
+    {
+      "title": "Netcore - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netcore",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netcore - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netcore",
+      "date": "2009-12-01",
+      "last_updated": "2025-03-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T58605GR2006M1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

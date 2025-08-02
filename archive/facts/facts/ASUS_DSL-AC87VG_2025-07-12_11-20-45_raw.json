@@ -1,0 +1,65 @@
+{
+  "id": "6f7a922d-6770-426c-b73e-8e121cf289b4",
+  "model": "sonar-pro",
+  "created": 1752333645,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/MSQ-RTAC87U",
+    "https://fcc.report/FCC-ID/MSQ-EAAC87",
+    "https://fcc.report/FCC-ID/MSQ-RTAC8800",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL_series",
+    "https://fccid.io/MSQ-RTAC87U"
+  ],
+  "search_results": [
+    {
+      "title": "MSQ-RTAC87U - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAC87U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSQ-EAAC87 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-EAAC87",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSQ-RTAC8800 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAC8800",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS DSL series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID MSQ-RTAC87U - ASUSTeK Computer Inc",
+      "url": "https://fccid.io/MSQ-RTAC87U",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTAC87U\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

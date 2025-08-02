@@ -1,0 +1,65 @@
+{
+  "id": "dab3e761-595f-49a9-9605-ee15998103ed",
+  "model": "sonar-pro",
+  "created": 1752340835,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 15,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Microsemi",
+    "https://images10.newegg.com/User-Manual/User_Manual_33-420-563.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Microsemi",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Microsemi - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Microsemi",
+      "date": "2024-09-17",
+      "last_updated": "2025-04-02"
+    },
+    {
+      "title": "[PDF] Cisco Aironet 1550 Series Outdoor Mesh Access Points",
+      "url": "https://images10.newegg.com/User-Manual/User_Manual_33-420-563.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Microsemi - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Microsemi",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102074P  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

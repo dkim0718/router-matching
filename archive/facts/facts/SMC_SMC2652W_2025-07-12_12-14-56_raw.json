@@ -1,0 +1,65 @@
+{
+  "id": "a92afc41-b5c1-4255-a9b0-e1db33d72c1a",
+  "model": "sonar-pro",
+  "created": 1752336896,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMC2652W",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC2632W_v1",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://deviwiki.com/wiki/Eumitcom_WL11000P"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC2652W - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMC2652W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC SMC2632W v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC2632W_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/SMC - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+      "date": "2020-12-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Eumitcom WL11000P - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Eumitcom_WL11000P",
+      "date": "2017-09-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LLM007WL11000-2  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

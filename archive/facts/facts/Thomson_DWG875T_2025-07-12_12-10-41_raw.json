@@ -1,0 +1,65 @@
+{
+  "id": "9081af0b-2bde-48d3-867f-5756a6a6dde0",
+  "model": "sonar-pro",
+  "created": 1752336641,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Thomson-Inc",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Thomson_TWG870",
+    "https://www.youtube.com/watch?v=eqLounOhtA8"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Thomson Inc. FCC Filings",
+      "url": "https://fcc.report/company/Thomson-Inc",
+      "date": "2009-09-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Thomson TWG870 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Thomson_TWG870",
+      "date": "2010-07-30",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-18",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8NPKE938  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

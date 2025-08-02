@@ -1,0 +1,65 @@
+{
+  "id": "a956b677-b604-420e-916e-b43ced3f1e5f",
+  "model": "sonar-pro",
+  "created": 1752336380,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_Meraki_MR34",
+    "https://fccid.io/UDX-60083010",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Cisco"
+  ],
+  "search_results": [
+    {
+      "title": "Toll for check FCC ID",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "Cisco Meraki MR34 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_Meraki_MR34",
+      "date": "2013-09-16",
+      "last_updated": "2025-02-25"
+    },
+    {
+      "title": "FCC ID UDX-60083010 - Cisco Systems, Inc.",
+      "url": "https://fccid.io/UDX-60083010",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cisco",
+      "url": "https://wikidevi.wi-cat.ru/Cisco",
+      "date": "2024-11-11",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UDX-60025010\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

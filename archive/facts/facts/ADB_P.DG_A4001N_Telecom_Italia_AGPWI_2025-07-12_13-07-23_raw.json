@@ -1,0 +1,65 @@
+{
+  "id": "e686c521-536d-4b5d-9d29-3760c0180f0a",
+  "model": "sonar-pro",
+  "created": 1752340043,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ADB_P.DG_A4001N",
+    "https://wikidevi.wi-cat.ru/ADB_P.DG_A4001N1",
+    "https://openwrt.org/toh/adb/p.dg_a4001n",
+    "https://www.speedguide.net/routers/adb-pirelli-pdg-a4001n-adsl2-wireless-router-2343",
+    "https://www.youtube.com/watch?v=HDk1MJLi8R4"
+  ],
+  "search_results": [
+    {
+      "title": "ADB P.DG A4001N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ADB_P.DG_A4001N",
+      "date": "2020-10-08",
+      "last_updated": "2024-11-09"
+    },
+    {
+      "title": "ADB P.DG A4001N1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ADB_P.DG_A4001N1",
+      "date": "2020-10-08",
+      "last_updated": "2024-12-17"
+    },
+    {
+      "title": "[OpenWrt Wiki] ADB P.DG A4001N",
+      "url": "https://openwrt.org/toh/adb/p.dg_a4001n",
+      "date": "2024-02-12",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "ADB / Pirelli P.DG A4001N DSL Wireless Router - SpeedGuide",
+      "url": "https://www.speedguide.net/routers/adb-pirelli-pdg-a4001n-adsl2-wireless-router-2343",
+      "date": "2012-01-24",
+      "last_updated": "2024-12-17"
+    },
+    {
+      "title": "Unlock ADSL2+ Wi-Fi N P.DG A4001N Telecom Italia - YouTube",
+      "url": "https://www.youtube.com/watch?v=HDk1MJLi8R4",
+      "date": "2018-08-09",
+      "last_updated": "2023-10-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RS3A4001N  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

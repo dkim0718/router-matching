@@ -1,0 +1,65 @@
+{
+  "id": "a5680618-aea3-4490-8bed-25987dc7a91f",
+  "model": "sonar-pro",
+  "created": 1752337739,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GP2",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54GP2A-AT",
+    "https://fcc.report/FCC-ID/Q87-WRT54GCV2",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=52697",
+    "https://fccid.io/Q87-WRT54GX2"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRT54GP2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GP2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT54GP2A-AT",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54GP2A-AT",
+      "date": "2021-01-01",
+      "last_updated": "2025-06-13"
+    },
+    {
+      "title": "Q87-WRT54GCV2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WRT54GCV2",
+      "date": "2006-03-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - dd-wrt for O2 Surf@Home II 3G Router? (Xscale)",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=52697",
+      "date": "2009-05-31",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q87-WRT54GX2",
+      "url": "https://fccid.io/Q87-WRT54GX2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRV54GP2M  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

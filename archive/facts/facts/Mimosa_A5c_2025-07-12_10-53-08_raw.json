@@ -1,0 +1,65 @@
+{
+  "id": "27195fa1-bfca-43e4-b1c1-9d843a64f439",
+  "model": "sonar-pro",
+  "created": 1752331988,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2ABZJ-100-00057/3111963",
+    "https://techinfodepot.shoutwiki.com/wiki/Mimosa_A5",
+    "https://fccid.io/2ABZJ-100-00037/Test-Report/Test-Report-pt-1-3120393.pdf",
+    "http://mimosa.co/products/a5c",
+    "https://wdi.rfwel.com/wireless-devices-info/mimosa-networks-a5c-5ghz-1-gbps-4x4-mu-mimo-ap/"
+  ],
+  "search_results": [
+    {
+      "title": "Test report -01 2ABZJ-100-00057 Test Report - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2ABZJ-100-00057/3111963",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Mimosa A5 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Mimosa_A5",
+      "date": null,
+      "last_updated": "2024-04-15"
+    },
+    {
+      "title": "[PDF] \u00a92016 MiCOM Labs Inc. - FCC ID",
+      "url": "https://fccid.io/2ABZJ-100-00037/Test-Report/Test-Report-pt-1-3120393.pdf",
+      "date": "2016-08-02",
+      "last_updated": null
+    },
+    {
+      "title": "A5c - Mimosa Networks",
+      "url": "http://mimosa.co/products/a5c",
+      "date": "2024-09-01",
+      "last_updated": "2025-03-02"
+    },
+    {
+      "title": "Mimosa Networks A5c 5GHz 1 Gbps+ 4x4 MU-MIMO AP",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/mimosa-networks-a5c-5ghz-1-gbps-4x4-mu-mimo-ap/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABZJ-100-00037  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

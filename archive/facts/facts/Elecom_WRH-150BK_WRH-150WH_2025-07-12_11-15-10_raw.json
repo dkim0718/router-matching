@@ -1,0 +1,65 @@
+{
+  "id": "be6adfe4-4854-4b6d-ba96-14083fa5fad9",
+  "model": "sonar-pro",
+  "created": 1752333310,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 22,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.japantrendshop.com/elecom-travel-mobile-wifi-router-wrh150-p-1888.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/o57a3300hv/2424482.pdf",
+    "https://www.manua.ls/elecom/wrh-150wh-g/manual",
+    "https://fccid.io/YWO-ELECOM10"
+  ],
+  "search_results": [
+    {
+      "title": "Elecom Travel Mobile WiFi Router WRH-150",
+      "url": "https://www.japantrendshop.com/elecom-travel-mobile-wifi-router-wrh150-p-1888.html",
+      "date": "2024-10-01",
+      "last_updated": "2025-01-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Read first-Regulatory information",
+      "url": "https://fcc.report/FCC-ID/o57a3300hv/2424482.pdf",
+      "date": null,
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "User manual Elecom WRH-150WH-G (English - 106 pages)",
+      "url": "https://www.manua.ls/elecom/wrh-150wh-g/manual",
+      "date": "2020-08-14",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "ELECOM , . Wireless Receiver ELECOM10 FCC ID YWO ...",
+      "url": "https://fccid.io/YWO-ELECOM10",
+      "date": "2018-04-04",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YWO-WRH150; YWO-WRH150W  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

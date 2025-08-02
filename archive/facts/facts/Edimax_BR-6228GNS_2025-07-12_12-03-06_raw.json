@@ -1,0 +1,65 @@
+{
+  "id": "a599ca4c-6726-485a-8ef6-54e8036dab11",
+  "model": "sonar-pro",
+  "created": 1752336186,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Edimax_BR-6228GNS",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/NDD9564281409",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6228GNS - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6228GNS",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "NDD9564281409 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564281409",
+      "date": "2015-03-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Edimax",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562281205\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

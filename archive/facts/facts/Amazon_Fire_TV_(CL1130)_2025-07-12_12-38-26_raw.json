@@ -1,0 +1,65 @@
+{
+  "id": "92517279-e71c-4261-a350-1f5761693b5a",
+  "model": "sonar-pro",
+  "created": 1752338306,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 26,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Amazon_Fire_TV_(CL1130)",
+    "https://developer.amazon.com/docs/fire-tv/identify-amazon-fire-tv-devices.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Amazon_Fire_TV_(CL1130)",
+    "https://www.youtube.com/watch?v=g-z_9FRx1So",
+    "https://picclick.co.uk/Amazon-Fire-TV-Model-CL1130-FCC-ID-S59-4891-123478334005.html"
+  ],
+  "search_results": [
+    {
+      "title": "Amazon Fire TV (CL1130)",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Fire_TV_(CL1130)",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "Identifying Fire TV Devices - Amazon Developers",
+      "url": "https://developer.amazon.com/docs/fire-tv/identify-amazon-fire-tv-devices.html",
+      "date": "2025-05-29",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "Amazon Fire TV (CL1130) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Amazon_Fire_TV_(CL1130)",
+      "date": "2014-03-12",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "How to Find Device Name & Model or Serial Number on Amazon ...",
+      "url": "https://www.youtube.com/watch?v=g-z_9FRx1So",
+      "date": "2023-04-14",
+      "last_updated": null
+    },
+    {
+      "title": "Amazon Fire TV (Model: CL1130, FCC ID: S59-4891)",
+      "url": "https://picclick.co.uk/Amazon-Fire-TV-Model-CL1130-FCC-ID-S59-4891-123478334005.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S59-4891; PPD-QCA6234  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e2fff18c-0f2e-42b5-a4d6-a7eb0add53e1",
+  "model": "sonar-pro",
+  "created": 1752337834,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 70,
+    "total_tokens": 132,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_I",
+    "https://openwrt.org/toh/actiontec/mi424wr",
+    "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_C",
+    "https://wdi.rfwel.com/wireless-devices-info/actiontec-mi424wr-rev-g-wireless-broadband-router-verizon-fios-/",
+    "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_D"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec MI424WR rev I - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_I",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] Actiontec MI424WR",
+      "url": "https://openwrt.org/toh/actiontec/mi424wr",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "Actiontec MI424WR rev C - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_C",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Actiontec MI424WR rev. G - Wireless Devices",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/actiontec-mi424wr-rev-g-wireless-broadband-router-verizon-fios-/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Actiontec MI424WR rev D - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_D",
+      "date": "2020-10-24",
+      "last_updated": "2025-03-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FCC ID for Actiontec MI424WR rev G cannot be conclusively identified from available sources. No FCC ID is listed in the search results for rev G, and at least one source notes that \"FCC ID for MI424WR rev. G [is] not found in our database\"[4].\n\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

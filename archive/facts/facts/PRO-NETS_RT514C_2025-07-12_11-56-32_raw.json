@@ -1,0 +1,65 @@
+{
+  "id": "271815e0-cdb0-42e3-b4c7-e85a159d2d6b",
+  "model": "sonar-pro",
+  "created": 1752335792,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 27,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/PRO-NETS_RT514C",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/RXZ-WR514R",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/RXZ-WR514R2"
+  ],
+  "search_results": [
+    {
+      "title": "PRO-NETS RT514C - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/PRO-NETS_RT514C",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "RXZ-WR514R - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RXZ-WR514R",
+      "date": "2006-05-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "RXZ-WR514R2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RXZ-WR514R2",
+      "date": "2008-05-20",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RXZ-WR514R; RXZ-WR514R2  \nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

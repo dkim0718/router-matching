@@ -1,0 +1,65 @@
+{
+  "id": "acd5e6e5-d508-4f2b-a57a-748f98a2fa18",
+  "model": "sonar-pro",
+  "created": 1752339467,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_JWNR2000v1",
+    "https://deviwiki.com/wiki/Netgear_JNR1010v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://www.downloads.netgear.com/files/JWNR2000_UM_21Sept09.pdf",
+    "https://fcc.report/FCC-ID/PY320100480"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear JWNR2000v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_JWNR2000v1",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-25"
+    },
+    {
+      "title": "Netgear JNR1010v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_JNR1010v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "[PDF] NETGEAR Wireless-N 300 Router JWNR2000 User Manual",
+      "url": "https://www.downloads.netgear.com/files/JWNR2000_UM_21Sept09.pdf",
+      "date": "2009-09-01",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "FCC ID PY320100480",
+      "url": "https://fcc.report/FCC-ID/PY320100480",
+      "date": "2020-08-27",
+      "last_updated": "2024-10-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY309100106  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

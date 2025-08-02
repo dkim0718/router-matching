@@ -1,0 +1,65 @@
+{
+  "id": "6ba04cf5-5efc-40ab-b1d4-4f99213d5b9d",
+  "model": "sonar-pro",
+  "created": 1752334375,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TKZAWBRG2404",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Asiarf-L-T-D",
+    "https://fcc.report/FCC-ID/TKZAWM003",
+    "https://techinfodepot.shoutwiki.com/wiki/AsiaRF_AWM003"
+  ],
+  "search_results": [
+    {
+      "title": "AsiaRF WLAN 11g Router AWBRG2404 FCC ID TKZAWBRG2404",
+      "url": "https://fccid.io/TKZAWBRG2404",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AsiaRF Ltd. FCC Filings",
+      "url": "https://fcc.report/company/Asiarf-L-T-D",
+      "date": "2025-03-05",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "tkzawm003 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TKZAWM003",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AsiaRF AWM003 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AsiaRF_AWM003",
+      "date": "2017-01-06",
+      "last_updated": "2025-01-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TKZAWM003  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9c6d0be6-da5b-44c3-b8ba-a5ee3bd28cdc",
+  "model": "sonar-pro",
+  "created": 1752341844,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Linksys_EA9400_v1",
+    "https://deviwiki.com/wiki/Linksys_EA9400_v2",
+    "https://deviwiki.com/wiki/Linksys_EA9500_v1.1",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+    "https://wikidevi.wi-cat.ru/Linksys_EA9500_v1.1"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys EA9400 v1",
+      "url": "https://deviwiki.com/wiki/Linksys_EA9400_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Linksys EA9400 v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_EA9400_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys EA9500 v1.1",
+      "url": "https://deviwiki.com/wiki/Linksys_EA9500_v1.1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Linksys - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+      "date": "2022-12-13",
+      "last_updated": "2024-11-03"
+    },
+    {
+      "title": "Linksys EA9500 v1.1",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_EA9500_v1.1",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-EA9500V11  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

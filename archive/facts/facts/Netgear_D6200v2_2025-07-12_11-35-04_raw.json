@@ -1,0 +1,65 @@
+{
+  "id": "0eebcb0c-a392-43f2-862c-f2c246758089",
+  "model": "sonar-pro",
+  "created": 1752334504,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY314200267/2311311.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/Netgear_D6200v1",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_D_series"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FCC RF Exposure Report",
+      "url": "https://fcc.report/FCC-ID/PY314200267/2311311.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear D6200v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_D6200v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Netgear D series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_D_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY314200267  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

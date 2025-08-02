@@ -1,0 +1,65 @@
+{
+  "id": "4aa1b464-a07e-4b11-9d2e-10913f5f3074",
+  "model": "sonar-pro",
+  "created": 1752335762,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://service.mercurycom.com.cn/article-584.html",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841ND_v8.x",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR841ND_v8.x",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.192-168-0-1login.org/router/mercury/mw300r-v3x/4678/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] MW300R/MW305R/MW305R+ - 300M",
+      "url": "https://service.mercurycom.com.cn/article-584.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR841ND v8.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841ND_v8.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "TP-LINK TL-WR841ND v8.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR841ND_v8.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Mercury MW300R v3.x Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/mercury/mw300r-v3x/4678/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR841NXV8  \nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

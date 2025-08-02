@@ -1,0 +1,65 @@
+{
+  "id": "7a8a9070-da74-4de3-a3cb-c508e68a44e6",
+  "model": "sonar-pro",
+  "created": 1752339502,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=P2dBltK8sNY",
+    "https://wikidevi.wi-cat.ru/Freescale",
+    "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5400-single-board-computer/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Gateworks"
+  ],
+  "search_results": [
+    {
+      "title": "Gateworks Ventana GW5400 Embedded Wireless Single ...",
+      "url": "https://www.youtube.com/watch?v=P2dBltK8sNY",
+      "date": null,
+      "last_updated": "2025-02-10"
+    },
+    {
+      "title": "Freescale - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Freescale",
+      "date": "2021-10-28",
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "Ventana GW5400 Single Board Computer",
+      "url": "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5400-single-board-computer/",
+      "date": null,
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Gateworks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateworks",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: not found  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

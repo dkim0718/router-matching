@@ -1,0 +1,65 @@
+{
+  "id": "0681efd2-0f84-41d5-b096-cf25a51d7939",
+  "model": "sonar-pro",
+  "created": 1752339969,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 13,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/EZURiO_WISM_SLIP",
+    "https://www.farnell.com/datasheets/5807.pdf?COM=e14c-direct-ugc&CMP=e14c-direct-ugc&osetc=e14c-direct-ugc",
+    "https://www.farnell.com/datasheets/5805.pdf",
+    "https://fcc.report/company/Ezurio-L-T-D",
+    "https://media.digikey.com/pdf/Data%20Sheets/Laird%20Technologies/WISMC03BI.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "EZURiO WISM SLIP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EZURiO_WISM_SLIP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WISMC04 Wireless LAN Module Data Sheet",
+      "url": "https://www.farnell.com/datasheets/5807.pdf?COM=e14c-direct-ugc&CMP=e14c-direct-ugc&osetc=e14c-direct-ugc",
+      "date": null,
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "[PDF] WISMC01 Wireless LAN Module Data Sheet - Farnell",
+      "url": "https://www.farnell.com/datasheets/5805.pdf",
+      "date": null,
+      "last_updated": "2025-06-20"
+    },
+    {
+      "title": "Ezurio Ltd FCC Filings",
+      "url": "https://fcc.report/company/Ezurio-L-T-D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] WISMC03 Wireless LAN Module Data Sheet - uri=media.digikey",
+      "url": "https://media.digikey.com/pdf/Data%20Sheets/Laird%20Technologies/WISMC03BI.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PI405W  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

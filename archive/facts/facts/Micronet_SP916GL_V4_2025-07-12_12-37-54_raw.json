@@ -1,0 +1,65 @@
+{
+  "id": "2425e691-3c80-4eb3-ad73-171f4339de39",
+  "model": "sonar-pro",
+  "created": 1752338274,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Micronet_SP916GL_V4",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Z-Com_XG-623G",
+    "https://fcc.report/FCC-ID/UZ7TC530E"
+  ],
+  "search_results": [
+    {
+      "title": "Micronet SP916GL V4 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Micronet_SP916GL_V4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Z-Com XG-623G - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Z-Com_XG-623G",
+      "date": "2013-11-02",
+      "last_updated": null
+    },
+    {
+      "title": "UZ7TC530E - FCC ID",
+      "url": "https://fcc.report/FCC-ID/UZ7TC530E",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-XG-623G\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

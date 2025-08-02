@@ -1,0 +1,65 @@
+{
+  "id": "96225682-30f2-4448-820e-364c500c6365",
+  "model": "sonar-pro",
+  "created": 1752338730,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/BDN-SERIES1084/Schematics/Schematic-1325952",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/zoom/25-115-112/5590_X6_2_2.pdf",
+    "https://www.hardreset.info/devices/zoom/zoom-x6-adsl-modem-series-1084/faq/change-name/change-router-name/",
+    "https://techinfodepot.shoutwiki.com/wiki/Zoom_X6_ADSL_Router,_Series_1046_(5590A)"
+  ],
+  "search_results": [
+    {
+      "title": "SERIES1084 X6 ADSL MODEM Schematics 6333 Zoom ... - FCC ID",
+      "url": "https://fccid.io/BDN-SERIES1084/Schematics/Schematic-1325952",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Zoom ADSL X6",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/zoom/25-115-112/5590_X6_2_2.pdf",
+      "date": null,
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "Change ZOOM X6 ADSL Modem, Series 1084 Name, How ...",
+      "url": "https://www.hardreset.info/devices/zoom/zoom-x6-adsl-modem-series-1084/faq/change-name/change-router-name/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom X6 ADSL Router, Series 1046 (5590A) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zoom_X6_ADSL_Router,_Series_1046_(5590A)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDN-SERIES1084\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

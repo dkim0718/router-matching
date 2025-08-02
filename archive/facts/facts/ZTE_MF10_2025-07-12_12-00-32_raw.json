@@ -1,0 +1,65 @@
+{
+  "id": "6defb0c4-1e97-4860-ab24-a8cffb71dc81",
+  "model": "sonar-pro",
+  "created": 1752336032,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 20,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q78-ZXV10B866V2",
+    "https://techinfodepot.shoutwiki.com/wiki/ZTE_MF10",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+    "https://fccid.io/Q78-ZTEMF10/User-Manual/User-manual-1191716",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Q78-ZXV10B866V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q78-ZXV10B866V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZTE MF10 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZTE_MF10",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZTE",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZTEMF10 3G Wireless Adapter User Manual MF10 3G ... - FCC ID",
+      "url": "https://fccid.io/Q78-ZTEMF10/User-Manual/User-manual-1191716",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q78-ZTEMF10  \nsources: [2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

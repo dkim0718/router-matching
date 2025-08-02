@@ -1,0 +1,65 @@
+{
+  "id": "724e0d73-7a83-4dde-a00f-1444c5cce232",
+  "model": "sonar-pro",
+  "created": 1752339228,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 18,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://github.com/wingspinner/HooToo-Tripmate-HT-TM02-OpenWRT",
+    "https://openwrt.org/toh/hootoo/tripmate-nano",
+    "https://images-na.ssl-images-amazon.com/images/I/C1v+ttcWjvS.pdf",
+    "https://forum.archive.openwrt.org/viewtopic.php?id=53014&p=19",
+    "https://device.report/hootoo"
+  ],
+  "search_results": [
+    {
+      "title": "wingspinner/HooToo-Tripmate-HT-TM02-OpenWRT - GitHub",
+      "url": "https://github.com/wingspinner/HooToo-Tripmate-HT-TM02-OpenWRT",
+      "date": "2014-09-28",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "[OpenWrt Wiki] HooToo HT-TM01, HT-TM02, HT-TM03, HT ...",
+      "url": "https://openwrt.org/toh/hootoo/tripmate-nano",
+      "date": null,
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "[PDF] HT-TM02 TripMate Nano V 1.0",
+      "url": "https://images-na.ssl-images-amazon.com/images/I/C1v+ttcWjvS.pdf",
+      "date": null,
+      "last_updated": "2024-07-01"
+    },
+    {
+      "title": "Topic: Files and install instructions for HooToo HT-TM02 ...",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=53014&p=19",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "hootoo com inc Device Database",
+      "url": "https://device.report/hootoo",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AHVHWR3005  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

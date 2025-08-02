@@ -1,0 +1,65 @@
+{
+  "id": "96dfe93d-f181-426a-9146-626470fab751",
+  "model": "sonar-pro",
+  "created": 1752334043,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Billion_BiPAC_5200N_RC",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+    "https://fccid.io/QI3-5200NRC",
+    "https://router-network.com/billion/bipac-5200n-rc",
+    "https://deviwiki.com/wiki/Billion_BiPAC_5200G_R4"
+  ],
+  "search_results": [
+    {
+      "title": "Billion BiPAC 5200N RC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Billion_BiPAC_5200N_RC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Billion - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID QI3-5200NRC - Firewall Router",
+      "url": "https://fccid.io/QI3-5200NRC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Billion - BiPAC 5200N RC Default Login and Password",
+      "url": "https://router-network.com/billion/bipac-5200n-rc",
+      "date": null,
+      "last_updated": "2024-10-21"
+    },
+    {
+      "title": "Billion BiPAC 5200G R4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Billion_BiPAC_5200G_R4",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3-5200NRC  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

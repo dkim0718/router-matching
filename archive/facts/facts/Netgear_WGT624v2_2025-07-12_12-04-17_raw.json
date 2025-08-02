@@ -1,0 +1,65 @@
+{
+  "id": "60e08046-a13b-494a-b963-8a9c2cc9b17e",
+  "model": "sonar-pro",
+  "created": 1752336257,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=33975",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://infodepot.fandom.com/wiki/Netgear_WGT624_v2.0",
+    "https://www.netgear.com/support/product/wgt624v2/",
+    "https://fccid.io/PY3WGR614V2/Label/FCC-ID-label-format-and-location-336902"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - DD-WRT on Netgear WGT624 V2 (and V1)",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=33975",
+      "date": "2008-06-25",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear WGT624 v2.0 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Netgear_WGT624_v2.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WGT624v2 \u2014 108 Mbps Wireless Firewall Router - Netgear",
+      "url": "https://www.netgear.com/support/product/wgt624v2/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WGR614V2 802.11b/g Wireless Router Label Diagram ... - FCC ID",
+      "url": "https://fccid.io/PY3WGR614V2/Label/FCC-ID-label-format-and-location-336902",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3WGR614V2\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

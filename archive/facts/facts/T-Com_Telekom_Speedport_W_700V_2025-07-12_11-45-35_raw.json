@@ -1,0 +1,65 @@
+{
+  "id": "79f3ff69-636e-4228-9665-6c2bd9bd1ac7",
+  "model": "sonar-pro",
+  "created": 1752335135,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 129,
+    "total_tokens": 196,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/t-com/spw700v",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+    "https://router-network.com/t-com/speedport-w700v"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] T-Home Speedport W 700V",
+      "url": "https://openwrt.org/toh/t-com/spw700v",
+      "date": "2025-06-16",
+      "last_updated": "2024-09-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T-Com - Speedport W700V Default Login and Password",
+      "url": "https://router-network.com/t-com/speedport-w700v",
+      "date": null,
+      "last_updated": "2025-06-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no FCCID available in the provided search results for the T-Com / Telekom Speedport W 700V. None of the sources list or reference an FCCID for this device. However, the device is manufactured by Arcadyan for Siemens and then resold to Deutsche Telekom[1]; similar Arcadyan models often have FCCIDs starting with \"RAX\" or \"WX5\" (such as RAXAR7516VW for a related Arcadyan device)[4], but this specific model's FCCID is not confirmed in the available data.\n\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

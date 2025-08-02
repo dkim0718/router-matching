@@ -1,0 +1,65 @@
+{
+  "id": "4a03ea42-8674-4f5e-b838-c5c3394ea330",
+  "model": "sonar-pro",
+  "created": 1752339923,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Open-Mesh",
+    "https://wikidevi.wi-cat.ru/Senao"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Open-Mesh - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Open-Mesh",
+      "date": "2024-07-15",
+      "last_updated": null
+    },
+    {
+      "title": "Senao - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao",
+      "date": "2024-07-17",
+      "last_updated": "2025-03-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR7750  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

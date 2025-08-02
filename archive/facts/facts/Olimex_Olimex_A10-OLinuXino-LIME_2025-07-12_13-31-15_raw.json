@@ -1,0 +1,65 @@
+{
+  "id": "c8999a7a-9606-4ad2-93f5-2b9562816b94",
+  "model": "sonar-pro",
+  "created": 1752341475,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 112,
+    "total_tokens": 182,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-n4GB/open-source-hardware",
+    "https://linux-sunxi.org/Olimex_A10-OLinuXino-Lime",
+    "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-n4GB/resources/A10-OLinuXino-LIME_manual.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-BOX/"
+  ],
+  "search_results": [
+    {
+      "title": "A10-OLinuXino-LIME - Open Source Hardware Board",
+      "url": "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-n4GB/open-source-hardware",
+      "date": "2014-11-27",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "Olimex A10-OLinuXino-Lime - linux-sunxi.org",
+      "url": "https://linux-sunxi.org/Olimex_A10-OLinuXino-Lime",
+      "date": "2015-10-21",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "A10-OLinuXino-LIME user's manual",
+      "url": "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-n4GB/resources/A10-OLinuXino-LIME_manual.pdf",
+      "date": "2014-05-30",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A10-OLinuXino-LIME-BOX",
+      "url": "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-BOX/",
+      "date": null,
+      "last_updated": "2025-04-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]\n\nThere is no evidence in the provided search results that the Olimex A10-OLinuXino-LIME has an FCCID. The FCC's own database does not return results for this device, and all available technical documentation and product listings do not mention FCC certification or an FCC ID. This is common for development boards that do not include built-in wireless transmitters. If a specific add-on wireless module is used, its FCCID would apply instead."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

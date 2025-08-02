@@ -1,0 +1,65 @@
+{
+  "id": "81a2f004-9bb7-4d5a-a3d9-02282add396b",
+  "model": "sonar-pro",
+  "created": 1752331275,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.alternetivo.cz/img.asp?attid=23711",
+    "https://fcc.report/FCC-ID/O9C-WA2610EAGN/1213020.pdf",
+    "https://fcc.report/FCC-ID/O9C-WA2620XAGNP/1536311",
+    "https://wikidevi.wi-cat.ru/Lite-On",
+    "https://techinfodepot.shoutwiki.com/wiki/H3C_WA2620-AGN"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] H3C Wireless WA2600 11a/b/g/n Access Points",
+      "url": "https://www.alternetivo.cz/img.asp?attid=23711",
+      "date": null,
+      "last_updated": "2025-05-07"
+    },
+    {
+      "title": "H3C WA2600 Series WLAN Access Points Installation Manual",
+      "url": "https://fcc.report/FCC-ID/O9C-WA2610EAGN/1213020.pdf",
+      "date": null,
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "RF-FCC-15.407-Tx _802.11an_ O9C-WA2620XAGNP Test Report",
+      "url": "https://fcc.report/FCC-ID/O9C-WA2620XAGNP/1536311",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Lite-On",
+      "url": "https://wikidevi.wi-cat.ru/Lite-On",
+      "date": "2022-11-15",
+      "last_updated": "2025-01-09"
+    },
+    {
+      "title": "H3C WA2620-AGN - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/H3C_WA2620-AGN",
+      "date": "2008-06-20",
+      "last_updated": "2025-05-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O9C-WL605\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

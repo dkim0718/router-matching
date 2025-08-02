@@ -1,0 +1,65 @@
+{
+  "id": "bc947425-b78b-4853-a87b-51372313d184",
+  "model": "sonar-pro",
+  "created": 1752337329,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 12,
+    "total_tokens": 71,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/IpTIME_N904",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ipTIME N904 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/IpTIME_N904",
+      "date": "2013-01-05",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

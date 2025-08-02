@@ -1,0 +1,65 @@
+{
+  "id": "ab6d8ec2-8cbd-4967-9fdf-519c1595c518",
+  "model": "sonar-pro",
+  "created": 1752332667,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640T",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/D-Link_DSL-2640T",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://fcc.report/FCC-ID/KA2DSL-2640U"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2640T - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640T",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSL-2640T - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2640T",
+      "date": "2019-07-05",
+      "last_updated": "2024-07-23"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": null
+    },
+    {
+      "title": "KA2DSL-2640U - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DSL-2640U",
+      "date": "2010-12-24",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2640T\n\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

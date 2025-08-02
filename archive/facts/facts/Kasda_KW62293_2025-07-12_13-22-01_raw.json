@@ -1,0 +1,65 @@
+{
+  "id": "7ee01f05-2d3e-4107-b496-693bca955367",
+  "model": "sonar-pro",
+  "created": 1752340921,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 48,
+    "total_tokens": 108,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/OWI-KW58293/User-Manual/Users-Manual-2352523",
+    "https://techinfodepot.shoutwiki.com/wiki/Kasda_KW62293",
+    "https://wikidevi.wi-cat.ru/Kasda_KA1750",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://modemly.com/Kasda-KW62293-router-setup"
+  ],
+  "search_results": [
+    {
+      "title": "KW58293 ADSL Wireless Router User Manual Kasda Networks",
+      "url": "https://fccid.io/OWI-KW58293/User-Manual/Users-Manual-2352523",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Kasda KW62293 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Kasda_KW62293",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Kasda KA1750",
+      "url": "https://wikidevi.wi-cat.ru/Kasda_KA1750",
+      "date": "2020-09-10",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Kasda KW62293 Router Login and Password",
+      "url": "https://modemly.com/Kasda-KW62293-router-setup",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly confirmed in the results. However, based on device family and associated documentation, the most likely FCCID for the Kasda KW62293 is OWI-KW58293[2].\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

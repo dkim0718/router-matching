@@ -1,0 +1,65 @@
+{
+  "id": "5409ca50-3476-4710-8a84-dcff28cd81d4",
+  "model": "sonar-pro",
+  "created": 1752339004,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_3_Model_B",
+    "https://forums.raspberrypi.com/viewtopic.php?t=96665",
+    "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_series",
+    "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_Zero_2_W",
+    "https://www.adafruit.com/product/998"
+  ],
+  "search_results": [
+    {
+      "title": "RPF Raspberry Pi 3 Model B - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_3_Model_B",
+      "date": "2024-02-02",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "B+ FCC ID? - Raspberry Pi Forums",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=96665",
+      "date": "2015-01-14",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "RPF Raspberry Pi series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_series",
+      "date": "2025-05-10",
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "RPF Raspberry Pi Zero 2 W - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_Zero_2_W",
+      "date": "2022-02-19",
+      "last_updated": null
+    },
+    {
+      "title": "Raspberry Pi Model B 512MB RAM : ID 998 - Adafruit",
+      "url": "https://www.adafruit.com/product/998",
+      "date": null,
+      "last_updated": "2025-07-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABCB-RPI21  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

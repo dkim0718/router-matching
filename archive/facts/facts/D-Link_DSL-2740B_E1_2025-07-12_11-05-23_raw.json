@@ -1,0 +1,65 @@
+{
+  "id": "dfef11d2-bf54-45c5-8303-2235ee6382ec",
+  "model": "sonar-pro",
+  "created": 1752332723,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 25,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2740B_rev_F1",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL_series",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2740B_rev_E1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/-/media/Consumer_Products/DSL/DSL%202740B/Manual/DSL_2740B_F1_Manual_v2_10_EU.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2740B rev F1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2740B_rev_F1",
+      "date": "2024-01-20",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "D-Link DSL series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL_series",
+      "date": "2024-12-09",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "D-Link DSL-2740B rev E1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2740B_rev_E1",
+      "date": "2025-05-03",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] DSL-2740B(EU)V2.0 UserMenual - D-Link",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DSL/DSL%202740B/Manual/DSL_2740B_F1_Manual_v2_10_EU.pdf",
+      "date": null,
+      "last_updated": "2024-11-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for D-Link DSL-2740B E1[3].\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

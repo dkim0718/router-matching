@@ -1,0 +1,65 @@
+{
+  "id": "bec13872-eb5a-4cda-bff5-d4d16ce2a7a1",
+  "model": "sonar-pro",
+  "created": 1752343915,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/quanta-computer",
+    "https://fccid.io/HFS-CS101/Label/Label-Sample-2128157",
+    "https://fcc.report/FCC-ID/2BCQA-G12/6806259.pdf",
+    "https://fcc.report/FCC-ID/HFS-C500",
+    "https://device.report/clover-network"
+  ],
+  "search_results": [
+    {
+      "title": "Quanta Computer Inc. Device Database",
+      "url": "https://device.report/quanta-computer",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Label Sample - Quanta Computer CLOVER STATION 1.0 - FCC ID",
+      "url": "https://fccid.io/HFS-CS101/Label/Label-Sample-2128157",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] G12 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2BCQA-G12/6806259.pdf",
+      "date": "2023-09-05",
+      "last_updated": "2024-07-16"
+    },
+    {
+      "title": "HFS-C500 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/HFS-C500",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Clover Network Inc. Device Database",
+      "url": "https://device.report/clover-network",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HFS-CS101  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

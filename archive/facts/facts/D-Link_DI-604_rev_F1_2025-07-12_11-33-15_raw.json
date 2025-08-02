@@ -1,0 +1,65 @@
+{
+  "id": "7172cfe5-c2ca-400b-99f4-cf61ef30cae8",
+  "model": "sonar-pro",
+  "created": 1752334395,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://hri.sourceforge.net/di_604/index.html",
+    "https://ftp.dlink.ru/pub/Router/DI-604/Description/di604_manual_203.pdf",
+    "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+    "https://cache.industry.siemens.com/dl/files/713/109757713/att_994893/v1/HB_CP-802x_CP-8000_ENG.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Looking Under Hood : DI-604 Residential Broadband Router",
+      "url": "https://hri.sourceforge.net/di_604/index.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Express EtherNetwork DI-604 - D-Link",
+      "url": "https://ftp.dlink.ru/pub/Router/DI-604/Description/di604_manual_203.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DI-604 IP Router for DSL/Cable Modems with 4-Port 10 ...",
+      "url": "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "[PDF] SICAM A8000 / CP-8000 \u2022 CP-8021 \u2022 CP-8022 Manual",
+      "url": "https://cache.industry.siemens.com/dl/files/713/109757713/att_994893/v1/HB_CP-802x_CP-8000_ENG.pdf",
+      "date": "2019-01-30",
+      "last_updated": "2024-02-07"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

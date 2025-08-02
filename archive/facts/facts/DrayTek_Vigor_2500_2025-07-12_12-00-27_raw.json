@@ -1,0 +1,65 @@
+{
+  "id": "1675bd21-c025-4d38-97e4-8f3e936d2a3a",
+  "model": "sonar-pro",
+  "created": 1752336027,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 102,
+    "total_tokens": 165,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/VGY2767AX",
+    "https://wikidevi.wi-cat.ru/0675",
+    "https://fccid.io/VGY2865AX",
+    "https://www.draytek.co.uk/support/guides/kb-vigor-serial-number",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek"
+  ],
+  "search_results": [
+    {
+      "title": "VGY2767AX - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VGY2767AX",
+      "date": "2024-09-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DrayTek - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/0675",
+      "date": "2023-07-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Draytek 35b & G.Fast Security Router 2865AX FCC ID VGY2865AX",
+      "url": "https://fccid.io/VGY2865AX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Finding your router serial number - DrayTek",
+      "url": "https://www.draytek.co.uk/support/guides/kb-vigor-serial-number",
+      "date": "2021-04-22",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/DrayTek",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly found in the provided search results.\n\nsources: [5]\n\nThe search results indicate that the DrayTek Vigor 2500 is listed as a device with external images and as a router/DSL modem, but they do not explicitly provide the FCCID for this model. If you require the exact FCCID, it is recommended to check the label on the physical device or consult official DrayTek documentation, as the FCCID is not directly stated in the current search results."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

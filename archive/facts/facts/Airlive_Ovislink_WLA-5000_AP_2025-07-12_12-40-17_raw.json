@@ -1,0 +1,65 @@
+{
+  "id": "98eb3ff7-8f04-424f-b89d-599f4db4900b",
+  "model": "sonar-pro",
+  "created": 1752338417,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 82,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.wifishop.cz/img.asp?attid=3911",
+    "https://techinfodepot.shoutwiki.com/wiki/1b75",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/ODMCW720IR"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User's Guide WLA-5000AP - WiFiShop.cz",
+      "url": "https://www.wifishop.cz/img.asp?attid=3911",
+      "date": null,
+      "last_updated": "2024-04-11"
+    },
+    {
+      "title": "OvisLink - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/1b75",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "odmcw720ir - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ODMCW720IR",
+      "date": "2014-12-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nNo definitive FCCID is available in the provided search results for the Airlive / Ovislink WLA-5000 AP. While related Ovislink/Airlive products have known FCCIDs, none specifically match the WLA-5000 AP. Please check the device label or official documentation for the precise FCCID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

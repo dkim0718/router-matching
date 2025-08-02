@@ -1,0 +1,65 @@
+{
+  "id": "2e28ffd0-c167-4e49-8ce0-7325ce1315a1",
+  "model": "sonar-pro",
+  "created": 1752342926,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 28,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.ru/mn/products/3/647.html",
+    "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+    "https://fccid.io/KA2DSL-2640U/User-Manual/manual-1394720",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640_series",
+    "https://www.cleancss.com/router-default/D-Link/DSL-2540U"
+  ],
+  "search_results": [
+    {
+      "title": "DSL-2540U - D-Link",
+      "url": "https://www.dlink.ru/mn/products/3/647.html",
+      "date": "2000-01-01",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "D-Link DSL-2500U - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+      "date": "2019-05-01",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "DSL-2640U ADSL2+ 4-port Wireless Router User Manual ... - FCC ID",
+      "url": "https://fccid.io/KA2DSL-2640U/User-Manual/manual-1394720",
+      "date": null,
+      "last_updated": "2025-01-18"
+    },
+    {
+      "title": "D-Link DSL-2640 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640_series",
+      "date": "2010-12-24",
+      "last_updated": "2025-03-25"
+    },
+    {
+      "title": "D-Link DSL-2540U Default Router Login and Password - Clean CSS",
+      "url": "https://www.cleancss.com/router-default/D-Link/DSL-2540U",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources; likely not FCC certified or region-specific model.\n\nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

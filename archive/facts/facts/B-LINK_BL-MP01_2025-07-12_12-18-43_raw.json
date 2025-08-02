@@ -1,0 +1,65 @@
+{
+  "id": "2b426c95-c877-4059-86a1-f124a2a6b739",
+  "model": "sonar-pro",
+  "created": 1752337123,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/B-LINK_BL-MP01",
+    "https://www.scribd.com/document/325780760/BL-MP01-rasp-pdf",
+    "https://fccid.io/X2NBL-MP01/User-Manual/Users-Manual-1660625",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/B-LINK_BL-MP01"
+  ],
+  "search_results": [
+    {
+      "title": "B-LINK BL-MP01 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/B-LINK_BL-MP01",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "BL MP01 Rasp PDF | PDF | Ip Address | Wireless Lan - Scribd",
+      "url": "https://www.scribd.com/document/325780760/BL-MP01-rasp-pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BL-MP01 11N 150M WIRELESS Router User Manual BL ... - FCC ID",
+      "url": "https://fccid.io/X2NBL-MP01/User-Manual/Users-Manual-1660625",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "B-LINK BL-MP01 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/B-LINK_BL-MP01",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X2NBL-MP01  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

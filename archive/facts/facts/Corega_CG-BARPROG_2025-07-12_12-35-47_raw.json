@@ -1,0 +1,44 @@
+{
+  "id": "9a837c13-9c63-45cb-8e28-182f0e4a5e73",
+  "model": "sonar-pro",
+  "created": 1752338147,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SerComm"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SerComm - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+      "date": "2009-08-10",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (no FCC ID assigned or listed for Corega CG-BARPROG)\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

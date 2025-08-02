@@ -1,0 +1,65 @@
+{
+  "id": "b47b34d8-577d-46d5-ad1f-d07b946a33f4",
+  "model": "sonar-pro",
+  "created": 1752340305,
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 15,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A4RHOA\n\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

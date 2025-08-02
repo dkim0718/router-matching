@@ -1,0 +1,65 @@
+{
+  "id": "f5f77945-1b5e-4931-9813-7701f3acdb9e",
+  "model": "sonar-pro",
+  "created": 1752339988,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manua.ls/fitbit/aria/manual",
+    "https://fcc.report/FCC-ID/XRAFB202/3510922.pdf",
+    "https://fccid.io/XRAFB201A",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/XRAFB201A/User-Manual/Users-Manaul-1730127.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "User manual Fitbit Aria (English - 14 pages)",
+      "url": "https://www.manua.ls/fitbit/aria/manual",
+      "date": "2021-05-05",
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "[PDF] Product Manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/XRAFB202/3510922.pdf",
+      "date": null,
+      "last_updated": "2025-04-13"
+    },
+    {
+      "title": "Fitbit, . Fitbit Aria WiFi Smart Scale FB201A FCC ID XRAFB201A",
+      "url": "https://fccid.io/XRAFB201A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Aria User Manual - FCC ID",
+      "url": "https://fccid.io/XRAFB201A/User-Manual/Users-Manaul-1730127.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XRAFB201A\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e9d1ae24-bdeb-4a83-9525-4374564e9fb1",
+  "model": "sonar-pro",
+  "created": 1752343009,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.netgear.com/discussions/aircard/i-need-to-know-what-is-the-fcc-id-of-the-netgear-lm1200-modem/2250415",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+    "https://fccid.io/PY320300503",
+    "https://fccid.io/PY3",
+    "https://wikidevi.wi-cat.ru/Netgear"
+  ],
+  "search_results": [
+    {
+      "title": "I need to know what is the FCC ID of the Netgear LM1200 modem",
+      "url": "https://community.netgear.com/discussions/aircard/i-need-to-know-what-is-the-fcc-id-of-the-netgear-lm1200-modem/2250415",
+      "date": "2022-08-21",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "Netgear - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+      "date": "2017-10-22",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "Netgear orporated LTE Module 20300503 FCC ID PY320300503",
+      "url": "https://fccid.io/PY320300503",
+      "date": null,
+      "last_updated": "2024-09-05"
+    },
+    {
+      "title": "Netgear Incorporated FCC ID Applications (PY3)",
+      "url": "https://fccid.io/PY3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY315200311  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

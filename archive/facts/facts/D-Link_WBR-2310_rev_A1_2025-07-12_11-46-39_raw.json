@@ -1,0 +1,65 @@
+{
+  "id": "b708ca42-4c83-4ce9-800d-e60b69ba2bba",
+  "model": "sonar-pro",
+  "created": 1752335199,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_WBR-2310_rev_A1",
+    "http://legacyfiles.us.dlink.com/WBR-2310/REVA/",
+    "https://wikidevi.wi-cat.ru/D-Link_WBR-2310_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+    "https://deviwiki.com/wiki/D-Link_WBR-2310_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link WBR-2310 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_WBR-2310_rev_A1",
+      "date": "2011-09-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "legacyfiles.us.dlink.com - /WBR-2310/REVA/",
+      "url": "http://legacyfiles.us.dlink.com/WBR-2310/REVA/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link WBR-2310 rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_WBR-2310_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link WBR-2310 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_WBR-2310_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI624D2  \nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

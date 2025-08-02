@@ -1,0 +1,65 @@
+{
+  "id": "ebac07d2-d644-4e97-91b7-bba3aa1a9d48",
+  "model": "sonar-pro",
+  "created": 1752336010,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 35,
+    "total_tokens": 99,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Winstars_WS-WN577A2",
+    "https://deviwiki.com/wiki/List_of_802.11ac_Hardware/Access_Points",
+    "https://manuals.plus/m/d96dab1d4b62b48452b0fc77e4b5c49947c9a6cbf6ffccf73aeaa25052f56a91",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Winstars"
+  ],
+  "search_results": [
+    {
+      "title": "Winstars WS-WN577A2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Winstars_WS-WN577A2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of 802.11ac Hardware/Access Points",
+      "url": "https://deviwiki.com/wiki/List_of_802.11ac_Hardware/Access_Points",
+      "date": "2017-03-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC label sample with DoC Label Sample - Manuals.plus",
+      "url": "https://manuals.plus/m/d96dab1d4b62b48452b0fc77e4b5c49947c9a6cbf6ffccf73aeaa25052f56a91",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Winstars - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Winstars",
+      "date": "2018-07-25",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NZ3WS-WN566A2; 2ADQY525695  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

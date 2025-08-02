@@ -1,0 +1,65 @@
+{
+  "id": "76e6efd3-0880-405b-8fb3-7053cbb88b42",
+  "model": "sonar-pro",
+  "created": 1752343003,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 13,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/UIDW61",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/PY322100561",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID UIDW61",
+      "url": "https://fcc.report/FCC-ID/UIDW61",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID PY322100561 AX1600 WiFi Router by Netgear Incorporated",
+      "url": "https://fccid.io/PY322100561",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDW61  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

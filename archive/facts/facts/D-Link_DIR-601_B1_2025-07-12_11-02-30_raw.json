@@ -1,0 +1,65 @@
+{
+  "id": "1a82cede-094d-45c5-9131-684a36317da3",
+  "model": "sonar-pro",
+  "created": 1752332549,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-601_rev_B1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_series",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-601 rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-601_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-600 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR601B1  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

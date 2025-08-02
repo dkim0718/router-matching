@@ -1,0 +1,65 @@
+{
+  "id": "74863a4b-ac48-409e-b04f-51c6ac85d1da",
+  "model": "sonar-pro",
+  "created": 1752338845,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_WNR2000v5",
+    "https://community.netgear.com/discussions/home-wifi-routers-general/on-networks-n300r-ddwrt/1124590",
+    "https://techinfodepot.shoutwiki.com/wiki/NETGEAR_WNR2000",
+    "https://fccid.io/PY315100304/User-Manual/User-Manual-pdf-2671856",
+    "https://fccid.io/PY314100256/Label/Label-and-Location-PDF-2326993"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNR2000v5 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WNR2000v5",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "On Networks n300r ddwrt - the NETGEAR Community",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-general/on-networks-n300r-ddwrt/1124590",
+      "date": "2016-08-08",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNR2000 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NETGEAR_WNR2000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "15100304 N300 WiFi Cable Modem Router User Manual Netgear ...",
+      "url": "https://fccid.io/PY315100304/User-Manual/User-Manual-pdf-2671856",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "14100256 N300 WiFi Router Label Diagram WNR2000V5 TOP ...",
+      "url": "https://fccid.io/PY314100256/Label/Label-and-Location-PDF-2326993",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY314100256\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "757ad5c2-06cb-4448-9438-affa1c43fe33",
+  "model": "sonar-pro",
+  "created": 1752343810,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 83,
+    "total_tokens": 153,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://deviwiki.com/wiki/List_of_PowerLine_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "List of PowerLine Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of PowerLine Devices",
+      "url": "https://deviwiki.com/wiki/List_of_PowerLine_Devices",
+      "date": "2018-03-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][5]\n\nThere is no publicly listed FCCID for the NuCom NU-Pi699E2.4P12A-3 in the available searchable databases and device lists. Both device lists reference the model but do not provide an FCCID, indicating it may not have been certified under an FCCID, or it is not readily available in public records."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

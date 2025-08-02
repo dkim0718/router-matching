@@ -1,0 +1,65 @@
+{
+  "id": "24c9aa74-799d-4304-8163-270958e360bf",
+  "model": "sonar-pro",
+  "created": 1752340111,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/PY320100478",
+    "https://fccid.io/PY313200234/User-Manual/user-manual-2082732",
+    "https://wikidevi.wi-cat.ru/Netgear"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+      "date": "2017-10-22",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "User Manual - Netgear orporated N300 Personal Router - FCC ID",
+      "url": "https://fccid.io/PY313200234/User-Manual/user-manual-2082732",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY313200234  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

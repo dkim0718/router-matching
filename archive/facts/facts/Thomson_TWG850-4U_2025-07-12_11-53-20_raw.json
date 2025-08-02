@@ -1,0 +1,65 @@
+{
+  "id": "68f4770f-822c-42e4-964f-2a1fbaf3ab15",
+  "model": "sonar-pro",
+  "created": 1752335600,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://shop.optiwella.com/node/414",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Askey",
+    "https://www.cleancss.com/router-default/Thomson/TWG850-4U",
+    "https://deviwiki.com/wiki/Askey"
+  ],
+  "search_results": [
+    {
+      "title": "Thomson TWG850-4 Wireless and VoIP Cable Gateway - Optiwella",
+      "url": "https://shop.optiwella.com/node/414",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Askey - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Askey",
+      "date": "2019-05-08",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Thomson TWG850-4U Default Router Login and Password",
+      "url": "https://www.cleancss.com/router-default/Thomson/TWG850-4U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Askey - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Askey",
+      "date": "2019-05-08",
+      "last_updated": "2025-03-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8NDWG855V21  \nsources: [3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

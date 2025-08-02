@@ -1,0 +1,65 @@
+{
+  "id": "10e87c4f-8900-4f0c-a715-f10bf13a5448",
+  "model": "sonar-pro",
+  "created": 1752341810,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 29,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AWKO-IE1200M/4843780.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/2AZES-E1",
+    "https://device.report/manual/5802843",
+    "https://www.youtube.com/watch?v=-Pqi0Ci7ZGU"
+  ],
+  "search_results": [
+    {
+      "title": "User Manual WiFi-AC Booster IE-1200M Innovative Energy ...",
+      "url": "https://fcc.report/FCC-ID/2AWKO-IE1200M/4843780.pdf",
+      "date": null,
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID 2AZES-E1 1 AC1200 Dual Band WiFi Extender 2 ...",
+      "url": "https://fccid.io/2AZES-E1",
+      "date": "2021-12-17",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "cudy RE1200 WiFi Range Extender Installation Guide - device.report",
+      "url": "https://device.report/manual/5802843",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BT 11ac Dual-Band WiFi Extender 1200 {Review, Setup ...",
+      "url": "https://www.youtube.com/watch?v=-Pqi0Ci7ZGU",
+      "date": null,
+      "last_updated": "2024-05-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AWKO-IE1200M; 2AZES-E1\nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

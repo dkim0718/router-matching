@@ -1,0 +1,65 @@
+{
+  "id": "9b01a8b9-3849-4b97-8ba8-77e0191f6397",
+  "model": "sonar-pro",
+  "created": 1752336451,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 117,
+    "total_tokens": 178,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://global.download.synology.com/download/Document/Hardware/DataSheet/DiskStation/12-year/DS412+/enu/Synology_DS412_Plus_Data_Sheet_enu.pdf",
+    "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/12-year/DS412+/enu/Syno_QIG_4bay_enu.pdf",
+    "https://www.youtube.com/watch?v=p9pZ7iSBHs8",
+    "https://www.synology.com/en-us/support/download/DS412+",
+    "https://www.bhphotovideo.com/c/product/857278-REG/Synology_DS412_DiskStation_DS412_4_Bay_All_In_1.html"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Synology DiskStation DS412+ - Download Center",
+      "url": "https://global.download.synology.com/download/Document/Hardware/DataSheet/DiskStation/12-year/DS412+/enu/Synology_DS412_Plus_Data_Sheet_enu.pdf",
+      "date": null,
+      "last_updated": "2025-03-30"
+    },
+    {
+      "title": "Synology DiskStation DS412+ - Download Center",
+      "url": "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/12-year/DS412+/enu/Syno_QIG_4bay_enu.pdf",
+      "date": null,
+      "last_updated": "2024-02-02"
+    },
+    {
+      "title": "Synology Diskstation DS412+ Review - YouTube",
+      "url": "https://www.youtube.com/watch?v=p9pZ7iSBHs8",
+      "date": "2013-02-15",
+      "last_updated": "2024-08-17"
+    },
+    {
+      "title": "Download Center - DS412+",
+      "url": "https://www.synology.com/en-us/support/download/DS412+",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Synology DiskStation DS412+ 4-Bay All-In-1 NAS Server ... - B&H",
+      "url": "https://www.bhphotovideo.com/c/product/857278-REG/Synology_DS412_DiskStation_DS412_4_Bay_All_In_1.html",
+      "date": null,
+      "last_updated": "2025-05-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable or not found  \nsources: [1][2][5]\n\nThere is no evidence from the available product datasheets, quick installation guides, or reputable retailers that the **Synology DiskStation DS412+** contains any wireless communication module requiring FCC certification and an FCCID. NAS devices like the DS412+ typically use wired LAN and USB/eSATA interfaces only[1][2][5]. If a specific wireless module is added via USB or another interface, its FCCID would be associated with the wireless module itself, not the DiskStation unit."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

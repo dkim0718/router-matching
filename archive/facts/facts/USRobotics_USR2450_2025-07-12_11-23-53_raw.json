@@ -1,0 +1,65 @@
+{
+  "id": "fd7c6189-4089-4599-acd2-da26d2cf77bf",
+  "model": "sonar-pro",
+  "created": 1752333833,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+    "https://fcc.report/FCC-ID/2AG87RM2450-2J/6250615.pdf",
+    "https://fcc.report/FCC-ID/HSW-2450",
+    "https://fcc.report/FCC-ID/4922450",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/USRobotics ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] RM-2450 - Doodle Labs Smart Radio - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2AG87RM2450-2J/6250615.pdf",
+      "date": null,
+      "last_updated": "2025-01-31"
+    },
+    {
+      "title": "HSW-2450 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/HSW-2450",
+      "date": "2018-06-28",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "4922450 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/4922450",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LLM007WL11000-2\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

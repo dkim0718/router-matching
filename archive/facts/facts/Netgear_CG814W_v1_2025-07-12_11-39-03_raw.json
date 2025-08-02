@@ -1,0 +1,65 @@
+{
+  "id": "f56800b9-0e57-45c3-bae1-0c00854951f3",
+  "model": "sonar-pro",
+  "created": 1752334743,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY3CG814WB",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://armstrongonewire.com/Content/Documents/cg814_manual.pdf",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://fccid.io/PY3CG814W"
+  ],
+  "search_results": [
+    {
+      "title": "PY3CG814WB - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY3CG814WB",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Reference Manual for the Wireless Cable Modem Gateway ...",
+      "url": "https://armstrongonewire.com/Content/Documents/cg814_manual.pdf",
+      "date": "2005-01-01",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "FCC ID PY3CG814W - Wireless Cable Modem/Router",
+      "url": "https://fccid.io/PY3CG814W",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3CG814W  \nsources: [2];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

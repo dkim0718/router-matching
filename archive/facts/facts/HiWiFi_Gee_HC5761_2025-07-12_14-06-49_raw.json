@@ -1,0 +1,65 @@
+{
+  "id": "a2cffbf7-e13b-4660-aec9-a7bc947905e0",
+  "model": "sonar-pro",
+  "created": 1752343609,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 58,
+    "total_tokens": 120,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/hiwifi_gee/hiwifi_gee_hc5761",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://openwrt.org/toh/hiwifi/hc5661",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://techinfodepot.shoutwiki.com/wiki/HiWiFi_HC6361"
+  ],
+  "search_results": [
+    {
+      "title": "HiWiFi/Gee HC5761 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/hiwifi_gee/hiwifi_gee_hc5761",
+      "date": "2025-03-30",
+      "last_updated": "2024-08-08"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "HiWiFi/Gee HC5661/HC5761/HC5861 - OpenWRT",
+      "url": "https://openwrt.org/toh/hiwifi/hc5661",
+      "date": "2024-02-12",
+      "last_updated": "2024-08-08"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "HiWiFi HC6361 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HiWiFi_HC6361",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no FCCID directly listed for the HiWiFi/Gee HC5761 in the provided search results[1][3]. The OpenWrt documentation includes extensive hardware details but does not specify an FCCID for this model. \n\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

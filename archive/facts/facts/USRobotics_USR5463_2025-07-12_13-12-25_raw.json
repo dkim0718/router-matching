@@ -1,0 +1,65 @@
+{
+  "id": "65c2a7b8-9c30-40b1-a0a2-30f60eb6f305",
+  "model": "sonar-pro",
+  "created": 1752340345,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+    "https://www.manualslib.com/manual/334148/Us-Robotics-Usr5462.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://fccid.io/A3LSMA546E"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/USRobotics ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "US Robotics USR5462 User Manual",
+      "url": "https://www.manualslib.com/manual/334148/Us-Robotics-Usr5462.html",
+      "date": "2012-07-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "FCC ID A3LSMA546E - Samsung Electronics Co Ltd",
+      "url": "https://fccid.io/A3LSMA546E",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWG4005G  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

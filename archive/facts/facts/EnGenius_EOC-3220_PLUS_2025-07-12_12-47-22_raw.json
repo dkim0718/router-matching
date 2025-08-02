@@ -1,0 +1,65 @@
+{
+  "id": "d53e3adf-aea3-4c06-b617-b0f831ec7d9e",
+  "model": "sonar-pro",
+  "created": 1752338842,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/EnGenius_EOC-3220",
+    "https://fcc.report/FCC-ID/A8J-SPR922U1",
+    "http://www.engeniustech.com.au/EnGenius/_download/EOC-3220PLUS/EOC-3220%20PLUS.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC-3220_PLUS"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius EOC-3220 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_EOC-3220",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "A8J-SPR922U1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-SPR922U1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] EOC-3220 PLUS - EnGenius Australia",
+      "url": "http://www.engeniustech.com.au/EnGenius/_download/EOC-3220PLUS/EOC-3220%20PLUS.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "EnGenius EOC-3220 PLUS - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC-3220_PLUS",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-OC32106001  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

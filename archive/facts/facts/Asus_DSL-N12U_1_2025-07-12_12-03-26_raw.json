@@ -1,0 +1,65 @@
+{
+  "id": "08de7388-9714-46f0-b7a5-2a195929d5fe",
+  "model": "sonar-pro",
+  "created": 1752336206,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.asus.com/supportonly/dsln12u_(verb1)/helpdesk_knowledge/",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL_series",
+    "https://fccid.io/MSQDSLN12U",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+    "https://fcc.report/FCC-ID/MSQDSLN12U/1476134.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "DSL-N12U B1 - Support - ASUS",
+      "url": "https://www.asus.com/supportonly/dsln12u_(verb1)/helpdesk_knowledge/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS DSL series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUSTeK Computer Wireless Home Gateway DSLN12U FCC ID ...",
+      "url": "https://fccid.io/MSQDSLN12U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "[PDF] 1.\u4f9b\u61c9\u5546\uff1a 2.\u88ab\u8cbc\u7269\u6750\u8cea - FCC Report",
+      "url": "https://fcc.report/FCC-ID/MSQDSLN12U/1476134.pdf",
+      "date": "2011-03-21",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQDSLN12U  \nsources: [3], [5], [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

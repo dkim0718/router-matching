@@ -1,0 +1,65 @@
+{
+  "id": "ba5c6071-c0a5-412a-90d1-39e5a406b3de",
+  "model": "sonar-pro",
+  "created": 1752339812,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.alliedtelesis.com/sites/default/files/documents/datasheets/wa1104_ds.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/AboCom_WR254_E",
+    "https://www.192-168-1-1-ip.co/router/allied-telesyn/at-wa1104g/3521/",
+    "https://wikidevi.wi-cat.ru/AboCom_WR254_E"
+  ],
+  "search_results": [
+    {
+      "title": "AT-WA1104G SOHO Wireless Router",
+      "url": "https://www.alliedtelesis.com/sites/default/files/documents/datasheets/wa1104_ds.pdf",
+      "date": null,
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AboCom WR254 E - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AboCom_WR254_E",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Allied Telesyn AT-WA1104G Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/allied-telesyn/at-wa1104g/3521/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AboCom WR254 E",
+      "url": "https://wikidevi.wi-cat.ru/AboCom_WR254_E",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4WR254E\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

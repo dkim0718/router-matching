@@ -1,0 +1,65 @@
+{
+  "id": "4ad7c4b0-4508-4617-b87b-9d44943549c1",
+  "model": "sonar-pro",
+  "created": 1752335379,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Vodafone_DSL-EasyBox_802",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://router-network.com/vodafone/dsl-easybox-802",
+    "https://en.ipshu.com/router/4224",
+    "https://ouyi.github.io/post/2016/09/29/easybox-as-router.html"
+  ],
+  "search_results": [
+    {
+      "title": "Vodafone DSL-EasyBox 802 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Vodafone_DSL-EasyBox_802",
+      "date": "2023-12-10",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Vodafone - DSL-EasyBox 802 Default Login and Password",
+      "url": "https://router-network.com/vodafone/dsl-easybox-802",
+      "date": null,
+      "last_updated": "2024-10-23"
+    },
+    {
+      "title": "Vodafone DSL-EasyBox 802 Login Page Username Password",
+      "url": "https://en.ipshu.com/router/4224",
+      "date": "2022-08-17",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "Configure Vodafone DSL-EasyBox 802 as a router and a wifi access ...",
+      "url": "https://ouyi.github.io/post/2016/09/29/easybox-as-router.html",
+      "date": "2016-09-29",
+      "last_updated": "2025-06-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none available  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

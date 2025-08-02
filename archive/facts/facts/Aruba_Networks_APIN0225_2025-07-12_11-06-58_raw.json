@@ -1,0 +1,65 @@
+{
+  "id": "5c3a6d62-62e8-48fa-9fc1-3cd517503820",
+  "model": "sonar-pro",
+  "created": 1752332818,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks_AP-225_(APIN0225)",
+    "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks",
+    "https://wikidevi.wi-cat.ru/Aruba_Networks_AP-225_(APIN0225)",
+    "https://fcc.report/FCC-ID/Q9DWAP3212-001/2581378.pdf",
+    "https://fcc.report/FCC-ID/Q9DAPIN0224225"
+  ],
+  "search_results": [
+    {
+      "title": "Aruba Networks AP-225 (APIN0225) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks_AP-225_(APIN0225)",
+      "date": "2013-05-17",
+      "last_updated": "2025-05-18"
+    },
+    {
+      "title": "Aruba Networks - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks AP-225 (APIN0225) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks_AP-225_(APIN0225)",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "Test of Aruba Networks, WAP3212 To",
+      "url": "https://fcc.report/FCC-ID/Q9DWAP3212-001/2581378.pdf",
+      "date": "2015-02-04",
+      "last_updated": null
+    },
+    {
+      "title": "q9dapin0224225 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q9DAPIN0224225",
+      "date": "2016-07-20",
+      "last_updated": "2025-01-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DAPIN0224225\nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

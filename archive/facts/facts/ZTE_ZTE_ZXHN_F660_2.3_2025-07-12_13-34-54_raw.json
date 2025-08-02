@@ -1,0 +1,65 @@
+{
+  "id": "295d84a9-73a5-4988-9d5c-08d3702c7456",
+  "model": "sonar-pro",
+  "created": 1752341694,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 31,
+    "total_tokens": 98,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q78-ZXHNF660V52/Label/06-07-ZXHN-F660-LabelSmpl-Loc-3438261",
+    "https://fcc.report/FCC-ID/SRQ-K88",
+    "https://device.report/fccid/Q78ZXHNF660V52",
+    "https://fcc.report/FCC-ID/Q78MF193",
+    "https://fccid.io/Q78-ZXHNF660/User-Manual/Users-Manual-1606423"
+  ],
+  "search_results": [
+    {
+      "title": "06-07_ZXHN F660 LabelSmpl-Loc - ZTE GPON ONT - FCC ID",
+      "url": "https://fccid.io/Q78-ZXHNF660V52/Label/06-07-ZXHN-F660-LabelSmpl-Loc-3438261",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SRQ-K88 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SRQ-K88",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GPON ONT - ZTE Corporation - device.report",
+      "url": "https://device.report/fccid/Q78ZXHNF660V52",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Q78MF193 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q78MF193",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZXHNF660 GPON ONT User Manual ZTE - FCC ID",
+      "url": "https://fccid.io/Q78-ZXHNF660/User-Manual/Users-Manual-1606423",
+      "date": null,
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q78-ZXHNF660V52; Q78-ZXHNF660  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

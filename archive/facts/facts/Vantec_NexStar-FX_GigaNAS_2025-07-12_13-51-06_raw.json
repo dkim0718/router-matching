@@ -1,0 +1,65 @@
+{
+  "id": "1951ce40-ebf5-4af3-acc1-1fb11f8da110",
+  "model": "sonar-pro",
+  "created": 1752342666,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Storlink",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/List_of_NAS_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Cortina",
+    "https://deviwiki.com/wiki/List_of_NAS_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Storlink - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Storlink",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "List of NAS Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_NAS_Devices",
+      "date": "2022-03-27",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "Cortina - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cortina",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of NAS Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_NAS_Devices",
+      "date": "2018-11-15",
+      "last_updated": "2025-05-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-WMPND02A1  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

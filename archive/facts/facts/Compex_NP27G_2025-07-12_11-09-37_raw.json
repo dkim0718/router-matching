@@ -1,0 +1,65 @@
+{
+  "id": "44e70e86-bf5f-47db-b297-753df045c03d",
+  "model": "sonar-pro",
+  "created": 1752332977,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Compex Systems Pte Ltd - FCC Report",
+      "url": "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+      "date": "2025-03-24",
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Compex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+      "date": "2015-05-21",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

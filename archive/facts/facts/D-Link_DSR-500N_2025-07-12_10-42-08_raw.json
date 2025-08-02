@@ -1,0 +1,65 @@
+{
+  "id": "15ce5416-bd04-4ea6-85f0-2790a703806e",
+  "model": "sonar-pro",
+  "created": 1752331328,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DSR-500N",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSR-500",
+    "https://www.dlink.com.my/product/2-wan-4-lan-unified-service-router-copy/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DSR-500N"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSR-500N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSR-500N",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-27"
+    },
+    {
+      "title": "D-Link DSR-500 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSR-500",
+      "date": null,
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "2 WAN, 4 LAN Unified Service Router - DSR-500 - D-Link - Malaysia",
+      "url": "https://www.dlink.com.my/product/2-wan-4-lan-unified-service-router-copy/",
+      "date": "2022-06-08",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DSR-500N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSR-500N",
+      "date": "2020-03-08",
+      "last_updated": "2025-02-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SR500NA1; PPD-AR5BMB81  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

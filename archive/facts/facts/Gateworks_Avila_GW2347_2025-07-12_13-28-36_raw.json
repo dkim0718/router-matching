@@ -1,0 +1,65 @@
+{
+  "id": "4b390983-a46b-4373-ac1c-8d3306de21d1",
+  "model": "sonar-pro",
+  "created": 1752341316,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Gateworks_Avila_GW2347",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://techinfodepot.shoutwiki.com/wiki/Intel/Intel_XScale_Processors",
+    "https://fcc.report/FCC-ID/VRD-GW2"
+  ],
+  "search_results": [
+    {
+      "title": "Gateworks Avila GW2347 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateworks_Avila_GW2347",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Intel XScale Processors - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intel/Intel_XScale_Processors",
+      "date": "2009-10-02",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "VRD-GW2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VRD-GW2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VRD-GW2  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

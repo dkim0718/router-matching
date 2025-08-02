@@ -1,0 +1,65 @@
+{
+  "id": "49012ed0-7ba3-460e-be0c-8df5ac52df17",
+  "model": "sonar-pro",
+  "created": 1752334909,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_E8400",
+    "https://fccid.io/Q87-EA8300",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_Linksys_Wireless_Devices",
+    "https://fcc.report/company/Linksys-L-L-C"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys E8400",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_E8400",
+      "date": "2020-10-21",
+      "last_updated": "2025-01-04"
+    },
+    {
+      "title": "FCC ID Q87-EA8300 Linksys Tri-Band Wireless-AC Router by ...",
+      "url": "https://fccid.io/Q87-EA8300",
+      "date": "2018-09-04",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of Linksys Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Linksys_Wireless_Devices",
+      "date": "2021-04-09",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "LINKSYS LLC FCC Filings",
+      "url": "https://fcc.report/company/Linksys-L-L-C",
+      "date": "2020-08-12",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-E8350\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

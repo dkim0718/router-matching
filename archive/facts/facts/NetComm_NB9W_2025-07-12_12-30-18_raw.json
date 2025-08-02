@@ -1,0 +1,65 @@
+{
+  "id": "d11ed1e8-d4fb-4dab-8144-a699b8cba2d5",
+  "model": "sonar-pro",
+  "created": 1752337818,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/NetComm_NB6Plus4Wn",
+    "https://fcc.report/company/Netcomm-Wireless-L-T-D",
+    "https://fcc.report/company/Netcomm-Wireless-Pty-L-T-D",
+    "https://fccid.io/XIA",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "NetComm NB6Plus4Wn - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/NetComm_NB6Plus4Wn",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NetComm Wireless Limited - FCC Report",
+      "url": "https://fcc.report/company/Netcomm-Wireless-L-T-D",
+      "date": "2023-08-06",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "NetComm Wireless Pty Ltd - FCC Report",
+      "url": "https://fcc.report/company/Netcomm-Wireless-Pty-L-T-D",
+      "date": "2023-08-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NetComm Wireless Pty Ltd FCC ID Applications (XIA)",
+      "url": "https://fccid.io/XIA",
+      "date": "2013-06-03",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

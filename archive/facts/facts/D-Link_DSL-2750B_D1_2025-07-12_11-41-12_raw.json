@@ -1,0 +1,65 @@
+{
+  "id": "1d95f624-ab22-4798-bfaf-10d74fb01783",
+  "model": "sonar-pro",
+  "created": 1752334872,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 98,
+    "total_tokens": 163,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2750B_rev_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2750U",
+    "https://openwrt.org/toh/hwdata/d-link/d-link_dsl-2750b_d1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://www.dlink.com/uk/en/products/dsl-2750b-wireless-n-adsl2-plus-modem-router"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2750B rev B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2750B_rev_B1",
+      "date": "2020-09-29",
+      "last_updated": "2024-12-19"
+    },
+    {
+      "title": "D-Link DSL-2750U - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2750U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2750B D1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/d-link/d-link_dsl-2750b_d1",
+      "date": "2025-05-27",
+      "last_updated": "2024-11-27"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "DSL-2750B Wireless N300 ADSL2+ Modem Router | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dsl-2750b-wireless-n-adsl2-plus-modem-router",
+      "date": "2021-05-11",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the search results for D-Link DSL-2750B D1 specifically. Related models and revisions have the following FCCIDs: KA2SL2740BF1 (rev B1)[1], KA2SL2750UT1 (rev T1 and possibly D1)[2][4]; however, the exact FCCID for D1 is not explicitly listed in the provided results.\n\nsources: [1]; [2]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

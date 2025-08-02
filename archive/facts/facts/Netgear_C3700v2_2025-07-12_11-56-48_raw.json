@@ -1,0 +1,65 @@
+{
+  "id": "44444286-1a5c-4c9a-834d-b7e021cf242a",
+  "model": "sonar-pro",
+  "created": 1752335808,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_C3700v2",
+    "https://fcc.report/FCC-ID/PY314300285",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://deviwiki.com/wiki/Netgear_C3700v2",
+    "https://fcc.report/company/Netgear-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear C3700v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_C3700v2",
+      "date": "2017-05-04",
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "PY314300285 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY314300285",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear C3700v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_C3700v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316100336  \nsources: [1]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

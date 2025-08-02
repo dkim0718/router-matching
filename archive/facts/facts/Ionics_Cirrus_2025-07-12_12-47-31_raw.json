@@ -1,0 +1,65 @@
+{
+  "id": "b176c03a-5604-43d4-b9b4-69e67058b39b",
+  "model": "sonar-pro",
+  "created": 1752338851,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 27,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://remotesandkeys.com/products/1999-chrysler-cirrus-regular-remote-5106",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "1999 Chrysler Cirrus Remote FCC ID: KYPT03C98JA,PN: 4608229AB",
+      "url": "https://remotesandkeys.com/products/1999-chrysler-cirrus-regular-remote-5106",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for \"Ionics Cirrus\" in the provided sources.\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

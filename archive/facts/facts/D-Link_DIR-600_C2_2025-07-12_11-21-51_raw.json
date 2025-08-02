@@ -1,0 +1,65 @@
+{
+  "id": "2331e204-0147-4a42-be26-cf028d416155",
+  "model": "sonar-pro",
+  "created": 1752333711,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-600",
+    "https://fccid.io/KA2DIR600C2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-600_rev_C1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-600 rev B1/B2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-600",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-600",
+      "date": "2020-04-09",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "FCC ID KA2DIR600C2 WIRELESS N 150 HOME ROUTER by D ...",
+      "url": "https://fccid.io/KA2DIR600C2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-600 rev C1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-600_rev_C1",
+      "date": "2020-04-09",
+      "last_updated": "2024-11-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR600C2  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

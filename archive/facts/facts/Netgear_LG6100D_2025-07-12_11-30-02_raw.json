@@ -1,0 +1,65 @@
+{
+  "id": "e76eed26-7303-4577-ae68-32648554a090",
+  "model": "sonar-pro",
+  "created": 1752334202,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_LG6100D",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/PY313200233",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_LG6100D"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear LG6100D",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_LG6100D",
+      "date": "2021-01-21",
+      "last_updated": "2024-12-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PY313200233 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313200233",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear LG6100D - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_LG6100D",
+      "date": "2013-11-13",
+      "last_updated": "2024-12-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY313200235; PY3NM7371  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

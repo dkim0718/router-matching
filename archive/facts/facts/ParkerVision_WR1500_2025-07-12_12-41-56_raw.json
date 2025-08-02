@@ -1,0 +1,51 @@
+{
+  "id": "1489e4a9-4720-4b87-ab3f-fb4d898ef75c",
+  "model": "sonar-pro",
+  "created": 1752338516,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 75,
+    "total_tokens": 135,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AD8UFW2RMBOM1/4173229.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/JFE"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RF Transmitter Certification Test Report",
+      "url": "https://fcc.report/FCC-ID/2AD8UFW2RMBOM1/4173229.pdf",
+      "date": "2019-02-15",
+      "last_updated": "2024-07-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ParkerVision Inc FCC ID Applications (JFE)",
+      "url": "https://fccid.io/JFE",
+      "date": "2003-09-29",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3]\n\nNo FCC ID matching \"ParkerVision WR1500\" was found in the provided search results. While ParkerVision Inc has registered FCC IDs (e.g., JFE-related codes), there is no direct evidence or listing connecting an FCC ID to the WR1500 model in the available sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

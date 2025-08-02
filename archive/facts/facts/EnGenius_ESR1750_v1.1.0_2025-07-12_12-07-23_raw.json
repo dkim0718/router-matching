@@ -1,0 +1,65 @@
+{
+  "id": "4be822ff-e2f7-46bb-8403-a9416067e0cf",
+  "model": "sonar-pro",
+  "created": 1752336443,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 16,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/A8J-EAP1750H/RF-Exposure-Info/RF-Exposure-Info-MPE-pdf-2724258",
+    "https://fcc.report/FCC-ID/A8J-ENH1750EXT",
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/EnGenius%20Technologies/Datasheet_ESR1750_v1.31446078278443.pdf",
+    "https://router-network.com/engenius/esr1750",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/engenius-dual-band-wireless-ac1750-cloud-gigabit-router-with-usb-port-and-enshare-reviewed/"
+  ],
+  "search_results": [
+    {
+      "title": "EAP1750H Dual Band AC1750 Access Point RF Exposure Info ...",
+      "url": "https://fccid.io/A8J-EAP1750H/RF-Exposure-Info/RF-Exposure-Info-MPE-pdf-2724258",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A8J-ENH1750EXT - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-ENH1750EXT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] ESR1750",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/EnGenius%20Technologies/Datasheet_ESR1750_v1.31446078278443.pdf",
+      "date": null,
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "EnGenius - ESR1750 Default Login and Password - Router Network",
+      "url": "https://router-network.com/engenius/esr1750",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Dual Band Wireless AC1750 Cloud Gigabit Router with ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/engenius-dual-band-wireless-ac1750-cloud-gigabit-router-with-usb-port-and-enshare-reviewed/",
+      "date": "2013-10-02",
+      "last_updated": "2024-09-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8JESR900  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

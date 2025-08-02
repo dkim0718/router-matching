@@ -1,0 +1,65 @@
+{
+  "id": "fd32d5a0-0e6c-433d-a9e2-85835bd83eb0",
+  "model": "sonar-pro",
+  "created": 1752343528,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 84,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/sagemcom/fast2504n_v.6",
+    "https://wikidevi.wi-cat.ru/Sagemcom",
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_2504n",
+    "https://deviwiki.com/wiki/Sagemcom",
+    "https://www.ph-mb.com/products/2504n-firmware"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Sagem F@ST2504n v.6",
+      "url": "https://openwrt.org/toh/sagemcom/fast2504n_v.6",
+      "date": "2024-02-12",
+      "last_updated": "2024-12-07"
+    },
+    {
+      "title": "Sagemcom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Sagemcom",
+      "date": "2024-12-09",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Sagemcom F@ST 2504n - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_2504n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sagemcom - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Sagemcom",
+      "date": "2019-09-29",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "Custom Sagemcom F@ST 2504N Firmware - pH-Mb",
+      "url": "https://www.ph-mb.com/products/2504n-firmware",
+      "date": "2016-01-01",
+      "last_updated": "2025-01-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in current results. The referenced sources do not explicitly list an FCC ID for the Sagem F@ST2504n v.6. Multiple technical references and community wikis discuss the hardware but leave the FCC ID field blank, and other sources only provide FCC IDs for different Sagemcom models[2][3][4].  \nsources: [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

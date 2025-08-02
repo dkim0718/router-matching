@@ -1,0 +1,65 @@
+{
+  "id": "ad227f61-13b9-45d7-af2c-2e998c72f645",
+  "model": "sonar-pro",
+  "created": 1752338801,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 83,
+    "total_tokens": 146,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.ru/pub/Router/DIR-320A_D1/Description/DIR-320_A_D1_User%20Manual_v.2.5.15_23.11.2015_EN.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-320_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-320_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-320_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DIR-320 - D-Link",
+      "url": "https://ftp.dlink.ru/pub/Router/DIR-320A_D1/Description/DIR-320_A_D1_User%20Manual_v.2.5.15_23.11.2015_EN.pdf",
+      "date": null,
+      "last_updated": "2024-06-09"
+    },
+    {
+      "title": "D-Link DIR-320 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-320_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "D-Link DIR-320 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-320_rev_A1",
+      "date": "2007-09-20",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "D-Link DIR-600 rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-320 rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-320_rev_B1",
+      "date": "2022-03-07",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to locate a confirmed FCCID for D-Link DIR-320 B1 in the provided search results. The available sources reference only the DIR-320 rev A1 (FCCID: KA2DIR320A1)[2][3]. No direct reference or documentation for the B1 hardware revision's FCCID is present in the provided sources.\n\nsources: [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

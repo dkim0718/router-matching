@@ -1,0 +1,65 @@
+{
+  "id": "580a8541-d59e-4006-93a6-703b4f2a3c0c",
+  "model": "sonar-pro",
+  "created": 1752334552,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_Cepa_China_W906",
+    "https://fccid.io/2A9O6",
+    "https://fccid.io/YPX-W906/Label/Label-1647888",
+    "https://fcc.report/FCC-ID/ZY9-SPC906",
+    "https://fcc.report/FCC-ID/YPX-W906/1647886.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Shenzhen Cepa China W906 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_Cepa_China_W906",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen Youzhisheng Technology Co., Ltd. FCC Wireless ...",
+      "url": "https://fccid.io/2A9O6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "W906 WIRELESS AP Label Diagram YPX-W906_FCC ID Label ...",
+      "url": "https://fccid.io/YPX-W906/Label/Label-1647888",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZY9-SPC906 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ZY9-SPC906",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Shenzhen Cepa China Limited - FCC Report",
+      "url": "https://fcc.report/FCC-ID/YPX-W906/1647886.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YPX-W906  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e362ae4f-25e0-4ba5-92ef-ad126710afc1",
+  "model": "sonar-pro",
+  "created": 1752336333,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_Keenetic_Ultra_II",
+    "https://modemly.com/ZyXEL-Keenetic-Ultra-II-router-setup",
+    "https://e-catalog.com/cmp/24296/keenetic-extra-ii-vs-keenetic-ultra/",
+    "https://fcc.report/company/Zyxel-Communications-Corp",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_Ultra_II"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL Keenetic Ultra II",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_Keenetic_Ultra_II",
+      "date": "2021-06-03",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "ZyXEL Keenetic Ultra II Router Login and Password - Modemly",
+      "url": "https://modemly.com/ZyXEL-Keenetic-Ultra-II-router-setup",
+      "date": null,
+      "last_updated": "2024-06-15"
+    },
+    {
+      "title": "Comparison Zyxel Keenetic Extra II vs Zyxel Keenetic Ultra",
+      "url": "https://e-catalog.com/cmp/24296/keenetic-extra-ii-vs-keenetic-ultra/",
+      "date": "2023-01-01",
+      "last_updated": "2024-12-22"
+    },
+    {
+      "title": "ZyXEL Communications Corporation - FCC Report",
+      "url": "https://fcc.report/company/Zyxel-Communications-Corp",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL Keenetic Ultra II - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_Ultra_II",
+      "date": "2017-09-28",
+      "last_updated": "2025-06-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none available\nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

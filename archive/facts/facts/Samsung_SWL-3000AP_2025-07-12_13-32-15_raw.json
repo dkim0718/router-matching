@@ -1,0 +1,65 @@
+{
+  "id": "8d4252d6-f7ad-483a-b8de-735fbb57d3f9",
+  "model": "sonar-pro",
+  "created": 1752341535,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/A3LEPP9500",
+    "https://fcc.report/company/Samsung-Electronics-Co-L-T-D",
+    "https://fcc.report/FCC-ID/A3LSWL-B70F",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/A3LS200/133710.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID A3LEPP9500 SmartThings Station by Samsung ...",
+      "url": "https://fccid.io/A3LEPP9500",
+      "date": "2022-11-24",
+      "last_updated": "2024-11-08"
+    },
+    {
+      "title": "Samsung Electronics Co Ltd FCC Filings",
+      "url": "https://fcc.report/company/Samsung-Electronics-Co-L-T-D",
+      "date": null,
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "A3LSWL-B70F - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A3LSWL-B70F",
+      "date": "2013-12-23",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EMI TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/A3LS200/133710.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: E2XSWL-2000N  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

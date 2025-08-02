@@ -1,0 +1,65 @@
+{
+  "id": "1519c56d-16ba-44ed-814a-e39f6ba37059",
+  "model": "sonar-pro",
+  "created": 1752333466,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 26,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-WA901ND_v4.x",
+    "https://fccid.io/TE7WA901NDV4/User-Manual/User-Manual-rev-2639147",
+    "https://fccid.io/TE7WA901NDV4/Letter/Cover-Letter-Agent-Authorization-2639126",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wa901nd_v3",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WA901ND_v4.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WA901ND v4.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WA901ND_v4.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-09"
+    },
+    {
+      "title": "WA901NDV4 450Mbps Wireless N Access Point User Manual _rev ...",
+      "url": "https://fccid.io/TE7WA901NDV4/User-Manual/User-Manual-rev-2639147",
+      "date": "2015-06-08",
+      "last_updated": "2025-02-15"
+    },
+    {
+      "title": "WA901NDV4 450Mbps Wireless N Access Point Cover Letter Cover ...",
+      "url": "https://fccid.io/TE7WA901NDV4/Letter/Cover-Letter-Agent-Authorization-2639126",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TL-WA901ND v3 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wa901nd_v3",
+      "date": "2025-05-17",
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "TP-LINK TL-WA901ND v4.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WA901ND_v4.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA901NDV4  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

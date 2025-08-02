@@ -1,0 +1,65 @@
+{
+  "id": "18ae8ada-2715-471d-b9ac-836b9fd06a36",
+  "model": "sonar-pro",
+  "created": 1752332476,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 24,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Rosewill_RNX-EasyN400",
+    "https://fcc.report/FCC-ID/W6RRNX-N250PC2",
+    "https://fcc.report/company/Rosewill-Inc",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Rosewill",
+    "https://wikidevi.wi-cat.ru/Rosewill_RNX-EasyN400"
+  ],
+  "search_results": [
+    {
+      "title": "Rosewill RNX-EasyN400 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Rosewill_RNX-EasyN400",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "W6RRNX-N250PC2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W6RRNX-N250PC2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Rosewill Inc. FCC Filings",
+      "url": "https://fcc.report/company/Rosewill-Inc",
+      "date": "2021-11-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Rosewill - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Rosewill",
+      "date": "2020-12-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Rosewill RNX-EasyN400 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Rosewill_RNX-EasyN400",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR97908005  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

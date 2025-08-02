@@ -1,0 +1,65 @@
+{
+  "id": "c9f5783b-b516-4e7d-aff2-86c84705df68",
+  "model": "sonar-pro",
+  "created": 1752332136,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 23,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WR841NXV9/Test-Report/TL-WR841N-FCC-ID-Report-Part2-2192214",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=736633",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841nd_v3",
+    "https://fcc.report/FCC-ID/TE7WR841NXV9/2192213",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841n_v9"
+  ],
+  "search_results": [
+    {
+      "title": "WR841NXV9 300Mbps Wireless N Router Test Report TP-Link ...",
+      "url": "https://fccid.io/TE7WR841NXV9/Test-Report/TL-WR841N-FCC-ID-Report-Part2-2192214",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - TP-LINK TL-WR841N FCCID: TE7WR841NXV8",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=736633",
+      "date": "2013-01-27",
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TL-WR841N(D) v3 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841nd_v3",
+      "date": "2025-05-16",
+      "last_updated": "2024-10-27"
+    },
+    {
+      "title": "TL-WR841N-FCC ID Report-Part1 TE7WR841NXV9 Test Report",
+      "url": "https://fcc.report/FCC-ID/TE7WR841NXV9/2192213",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TL-WR841N(D) v9 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841n_v9",
+      "date": "2025-05-16",
+      "last_updated": "2025-04-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR841NXV9\nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

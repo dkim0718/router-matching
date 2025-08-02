@@ -1,0 +1,65 @@
+{
+  "id": "dac750fa-7c14-4eba-8a6a-dee8501ffbad",
+  "model": "sonar-pro",
+  "created": 1752337136,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 15,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://static.tp-link.com/res/down/doc/TD-8616_V8_UG.pdf",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+    "https://www.tp-link.com/us/support/faq/2053/",
+    "https://www.tp-link.com/us/home-networking/dsl-modem-router/td-8616/"
+  ],
+  "search_results": [
+    {
+      "title": "TD-8616 ADSL2+ Modem - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TD-8616_V8_UG.pdf",
+      "date": null,
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+      "date": "2017-10-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find the model number of your TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/2053/",
+      "date": "2025-07-01",
+      "last_updated": null
+    },
+    {
+      "title": "TD-8616 | ADSL2+ Modem - TP-Link",
+      "url": "https://www.tp-link.com/us/home-networking/dsl-modem-router/td-8616/",
+      "date": "2024-12-30",
+      "last_updated": "2025-03-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TD8616  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

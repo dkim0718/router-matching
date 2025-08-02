@@ -1,0 +1,65 @@
+{
+  "id": "60993df5-7bac-4dfb-9d49-f28ce019250a",
+  "model": "sonar-pro",
+  "created": 1752333172,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Actiontec_R3010UW(AP)",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/Q9DAPIN0735",
+    "https://wikidevi.wi-cat.ru/GlobespanVirata",
+    "https://wikidevi.wi-cat.ru/Actiontec_R3010UW"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec R3010UW(AP) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Actiontec_R3010UW(AP)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "fcc id q9dapin0735 - Hewlett Packard Enterprise Company",
+      "url": "https://fccid.io/Q9DAPIN0735",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GlobespanVirata - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/GlobespanVirata",
+      "date": "2020-10-31",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "Actiontec R3010UW - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Actiontec_R3010UW",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQR3010UW  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

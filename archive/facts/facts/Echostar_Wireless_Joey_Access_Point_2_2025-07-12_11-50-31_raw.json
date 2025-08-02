@@ -1,0 +1,65 @@
+{
+  "id": "81ee2121-0f9d-46e8-81ff-815feefa4951",
+  "model": "sonar-pro",
+  "created": 1752335431,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Echostar_Wireless_Joey_Access_Point_2",
+    "https://dish-network.universal-remote.org/products/dish-network-echostar-wireless-joey-access-point.html",
+    "https://device.report/fccid/RAXWA8001BAC2",
+    "https://fcc.report/FCC-ID/DKNCR90/2190837.pdf",
+    "https://fcc.report/FCC-ID/RAXWA8001BAC2/2913024.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Echostar Wireless Joey Access Point 2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Echostar_Wireless_Joey_Access_Point_2",
+      "date": "2016-05-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Dish Network Echostar Wireless Joey Access Point 2 DN010888",
+      "url": "https://dish-network.universal-remote.org/products/dish-network-echostar-wireless-joey-access-point.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wireless Joey Access Point 2",
+      "url": "https://device.report/fccid/RAXWA8001BAC2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Wireless Joey - FCC Report",
+      "url": "https://fcc.report/FCC-ID/DKNCR90/2190837.pdf",
+      "date": null,
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "Arcadyan Technology Corporation",
+      "url": "https://fcc.report/FCC-ID/RAXWA8001BAC2/2913024.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWA8001BAC2  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

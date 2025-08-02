@@ -1,0 +1,65 @@
+{
+  "id": "3d89d0cc-3ed4-4341-ba74-3e2f75e68789",
+  "model": "sonar-pro",
+  "created": 1752340507,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 17,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://infodepot.fandom.com/wiki/Asus_WL-300g",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://fcc.report/FCC-ID/MSQWL127/332455.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "Asus WL-300g | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Asus_WL-300g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Asus routers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WL-127",
+      "url": "https://fcc.report/FCC-ID/MSQWL127/332455.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQWL300G  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

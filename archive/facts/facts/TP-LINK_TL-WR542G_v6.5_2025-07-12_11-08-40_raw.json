@@ -1,0 +1,65 @@
+{
+  "id": "be6d4955-5d83-49fb-9fa9-cb74640047e7",
+  "model": "sonar-pro",
+  "created": 1752332920,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 19,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WR54XG",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR542G_v6.5",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR541G_v6.x",
+    "https://www.hardreset.info/devices/tp-link/tp-link-tl-wr542g-v65/faq/default-login/default-login-tplink/"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Technologies Wireless Router WR54XG FCC ID TE7WR54XG",
+      "url": "https://fccid.io/TE7WR54XG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK TL-WR542G v6.5 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR542G_v6.5",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR541G v6.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR541G_v6.x",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR542G v6.5 Default Login, How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/tp-link/tp-link-tl-wr542g-v65/faq/default-login/default-login-tplink/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR54XGV2  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

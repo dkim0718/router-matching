@@ -1,0 +1,65 @@
+{
+  "id": "2bcf0c45-6ea0-478f-a572-374c5f11571a",
+  "model": "sonar-pro",
+  "created": 1752332558,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manualslib.com/manual/202444/Samsung-Sch-Lc11.html",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://techinfodepot.shoutwiki.com/wiki/Samsung_SCH-LC11_(Verizon)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.phonearena.com/news/Samsung-Portable-Wireless-Router-SCH-LC11-hits-the-FCC-is-Verizon-bound_id15217"
+  ],
+  "search_results": [
+    {
+      "title": "Samsung SCH-LC11 User Manual - Wireless Router - ManualsLib",
+      "url": "https://www.manualslib.com/manual/202444/Samsung-Sch-Lc11.html",
+      "date": "2012-05-20",
+      "last_updated": "2025-06-04"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "Samsung SCH-LC11 (Verizon) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Samsung_SCH-LC11_(Verizon)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Samsung Portable Wireless Router SCH-LC11 hits the FCC, is ...",
+      "url": "https://www.phonearena.com/news/Samsung-Portable-Wireless-Router-SCH-LC11-hits-the-FCC-is-Verizon-bound_id15217",
+      "date": "2010-12-09",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A3LSCHLC11  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

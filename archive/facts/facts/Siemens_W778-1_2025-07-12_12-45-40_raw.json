@@ -1,0 +1,65 @@
+{
+  "id": "a40fb945-fe48-4a50-8ffc-662149c5adb4",
+  "model": "sonar-pro",
+  "created": 1752338740,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 22,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Siemens_W778-1",
+    "https://mall.industry.siemens.com/mall/en/be/Catalog/Products/10314493",
+    "https://mall.industry.siemens.com/mall/en/kr/Catalog/Products/10314493",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.industry-mobile-support.siemens-info.com/en/article/detail/109747232"
+  ],
+  "search_results": [
+    {
+      "title": "Siemens W778-1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Siemens_W778-1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SCALANCE W778-1 M12 for indoor use - Industry Mall - Siemens",
+      "url": "https://mall.industry.siemens.com/mall/en/be/Catalog/Products/10314493",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SCALANCE W778-1 M12 for indoor use - Industry Mall - Siemens",
+      "url": "https://mall.industry.siemens.com/mall/en/kr/Catalog/Products/10314493",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SIMATIC NET: Industrial Wireless LAN SCALANCE W778-1 / W738-1",
+      "url": "https://www.industry-mobile-support.siemens-info.com/en/article/detail/109747232",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LYHMSN65V1  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

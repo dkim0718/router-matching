@@ -1,0 +1,65 @@
+{
+  "id": "229df9bc-c9dd-4353-9fd9-42b291b8c0af",
+  "model": "sonar-pro",
+  "created": 1752331926,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 23,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Geniatech_Enjoy_TV_Box_Nano2_(ATV500)",
+    "https://fccid.io/ZJU-ATV500/User-Manual/User-Manual-1608527",
+    "https://wikidevi.wi-cat.ru/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+    "https://fcc.report/FCC-ID/ZJU-ATV500",
+    "https://deviwiki.com/wiki/List_of_Media_Players"
+  ],
+  "search_results": [
+    {
+      "title": "Geniatech Enjoy TV Box Nano2 (ATV500) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Geniatech_Enjoy_TV_Box_Nano2_(ATV500)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ATV500 Android TV BOX User Manual Enjoy TV Box 1.4 ...",
+      "url": "https://fccid.io/ZJU-ATV500/User-Manual/User-Manual-1608527",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Geniatech Enjoy TV Nano (ATV310B) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZJU-ATV500 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ZJU-ATV500",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Media Players - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_Media_Players",
+      "date": "2019-04-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZJU-ATV500  \nsources: [1][2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

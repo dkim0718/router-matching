@@ -1,0 +1,65 @@
+{
+  "id": "d9c0ffde-6fbe-439b-8b10-e1600965c28b",
+  "model": "sonar-pro",
+  "created": 1752335301,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 28,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/sa/home-networking/powerline/tl-pa211/",
+    "https://www.tp-link.com/support/faq/46/?app=tether",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Powerline_series",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "TL-PA211 | AV200 Mini Multi-Streaming Powerline Adapter - TP-Link",
+      "url": "https://www.tp-link.com/sa/home-networking/powerline/tl-pa211/",
+      "date": "2024-12-30",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/support/faq/46/?app=tether",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK Powerline series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Powerline_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "List of PowerLine Devices - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None (no FCC ID listed for TL-PA211 V1.0)\nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

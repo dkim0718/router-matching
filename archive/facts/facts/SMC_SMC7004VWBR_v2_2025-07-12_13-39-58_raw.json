@@ -1,0 +1,65 @@
+{
+  "id": "f69c1656-3c3d-41db-b8c0-ad94596253c5",
+  "model": "sonar-pro",
+  "created": 1752341998,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://wikidevi.wi-cat.ru/SMC_SMC7004VWBR_v2",
+    "https://deviwiki.com/wiki/SMC_SMC7004VWBR_v1",
+    "https://wikidevi.wi-cat.ru/SMC_SMC7004VWBR_v1",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC2632W_v2",
+    "https://hri.sourceforge.net/SMC7004/"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC7004VWBR v2 - WikiDevi.Wi-Cat.RU",
+      "url": "http://wikidevi.wi-cat.ru/SMC_SMC7004VWBR_v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMC7004VWBR v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMC7004VWBR_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC SMC7004VWBR v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMC7004VWBR_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC SMC2632W v2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC2632W_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Looking Under Hood : SMC7004 WiFi Broadband Router",
+      "url": "https://hri.sourceforge.net/SMC7004/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWG3005DACC  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

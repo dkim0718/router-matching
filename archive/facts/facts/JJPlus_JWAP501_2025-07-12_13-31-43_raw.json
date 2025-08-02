@@ -1,0 +1,65 @@
+{
+  "id": "24b5534a-eeb4-45f5-bb75-d61b206cc1b4",
+  "model": "sonar-pro",
+  "created": 1752341503,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://fcc.report/FCC-ID/W23-WCTC401",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID W23-WCTC401 - JJPlus Corporation",
+      "url": "https://fcc.report/FCC-ID/W23-WCTC401",
+      "date": "2019-06-12",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

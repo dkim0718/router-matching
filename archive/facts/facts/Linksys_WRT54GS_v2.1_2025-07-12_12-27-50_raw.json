@@ -1,0 +1,65 @@
+{
+  "id": "fe184005-3dda-4722-ba5b-cc69cb6b7d89",
+  "model": "sonar-pro",
+  "created": 1752337670,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54GS_v1.0",
+    "https://www.linksysinfo.org/index.php?threads%2Fwhich-version-is-my-wrt54g-router.5811%2Flatest",
+    "https://fcc.report/FCC-ID/Q87-WRT54G2V1",
+    "https://fccid.io/Q87-WRT54GSV7/User-Manual/User-manual-2-746529",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GS_1.0,_1.1,_2.0"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRT54GS v1.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54GS_v1.0",
+      "date": "2024-10-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Which version is my WRT54G Router",
+      "url": "https://www.linksysinfo.org/index.php?threads%2Fwhich-version-is-my-wrt54g-router.5811%2Flatest",
+      "date": "2005-06-21",
+      "last_updated": null
+    },
+    {
+      "title": "Q87-WRT54G2V1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WRT54G2V1",
+      "date": "2008-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LINKSYS Wireless-G Broadband Router with 4-Port Switch",
+      "url": "https://fccid.io/Q87-WRT54GSV7/User-Manual/User-manual-2-746529",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT54GS series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GS_1.0,_1.1,_2.0",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRT54GV2  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

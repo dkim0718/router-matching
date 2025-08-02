@@ -1,0 +1,65 @@
+{
+  "id": "bd102c03-50cd-4790-b285-ddea4f198f3e",
+  "model": "sonar-pro",
+  "created": 1752335743,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 26,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/H8N-RT210W",
+    "https://fccid.io/H8NRT5010W-D350",
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/Askey_RT2100W",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://fcc.report/company/Askey-Computer-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "Askey Computer WIRELESS ROUTER RT210W FCC ID H8N ...",
+      "url": "https://fccid.io/H8N-RT210W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID H8NRT5010W-D350 - Askey Computer Corp",
+      "url": "https://fccid.io/H8NRT5010W-D350",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Askey RT2100W",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/Askey_RT2100W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Askey Computer Corp FCC Filings",
+      "url": "https://fcc.report/company/Askey-Computer-Corp",
+      "date": "2025-01-26",
+      "last_updated": "2025-03-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8NRT210W; RT2100W-D65\n\nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

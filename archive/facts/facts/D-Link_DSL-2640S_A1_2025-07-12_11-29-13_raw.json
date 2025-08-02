@@ -1,0 +1,65 @@
+{
+  "id": "d75b7c87-fed8-4d9b-9f46-67e91cfaa54d",
+  "model": "sonar-pro",
+  "created": 1752334153,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640S",
+    "https://deviwiki.com/wiki/D-Link_DSL-2640_series",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2640S - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2640 series - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2640_series",
+      "date": "2016-11-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DSL-2640 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DSL-2640U  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

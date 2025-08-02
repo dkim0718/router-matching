@@ -1,0 +1,65 @@
+{
+  "id": "0e4980b9-4277-44e1-95d9-312787c8b893",
+  "model": "sonar-pro",
+  "created": 1752334009,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/USI",
+    "https://fcc.report/FCC-ID/RE7-AP300",
+    "https://fccid.io/RE7-AP200",
+    "https://esaitech.com/products/meru-networks-ap320-ap300-series-300mbps-ieee-802-11a-b-g-n-omni-directional-external-wireless-access-point-wap",
+    "https://fcc.report/company/Meru-Networks-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "USI",
+      "url": "https://wikidevi.wi-cat.ru/USI",
+      "date": "2019-03-07",
+      "last_updated": null
+    },
+    {
+      "title": "RE7-AP300 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RE7-AP300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID RE7-AP200 802.11 a/b/g Wireless Access Point by ...",
+      "url": "https://fccid.io/RE7-AP200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Meru Networks AP320 AP300-Series 300Mbps IEEE ...",
+      "url": "https://esaitech.com/products/meru-networks-ap320-ap300-series-300mbps-ieee-802-11a-b-g-n-omni-directional-external-wireless-access-point-wap",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Meru Networks Inc. FCC Filings",
+      "url": "https://fcc.report/company/Meru-Networks-Inc",
+      "date": "2015-02-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RE7-AP300  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e792a0cd-5e8e-47e2-802d-cee564042f78",
+  "model": "sonar-pro",
+  "created": 1752328141,
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 37,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Airlink101_AR410W",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/X-Micro_XWL-11GRAG",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://wikidevi.wi-cat.ru/AOpen_AOI-891"
+  ],
+  "search_results": [
+    {
+      "title": "Airlink101 AR410W - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Airlink101_AR410W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "X-Micro XWL-11GRAG - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/X-Micro_XWL-11GRAG",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": null,
+      "last_updated": "2024-07-09"
+    },
+    {
+      "title": "AOpen AOI-891 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AOpen_AOI-891",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7J-WLRT2454-QA0, O7J-GL2454RT-QA0  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "0760d916-91ea-43b9-b30c-8958c9690045",
+  "model": "sonar-pro",
+  "created": 1752339451,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 21,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Paradyne_6218-I2-200-0CC",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_WL-AM604g",
+    "https://techinfodepot.shoutwiki.com/wiki/Paradyne_6218-I2-200-0CC",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://archive.org/stream/pc_engineers_vol3_misc/pc_engineers_vol3_misc_djvu.txt"
+  ],
+  "search_results": [
+    {
+      "title": "Paradyne 6218-I2-200-0CC",
+      "url": "https://wikidevi.wi-cat.ru/Paradyne_6218-I2-200-0CC",
+      "date": "2020-08-21",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS WL-AM604g - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_WL-AM604g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Paradyne 6218-I2-200-0CC - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Paradyne_6218-I2-200-0CC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Full text of \"PC Engineers Volume 3: Miscellaneous\"",
+      "url": "https://archive.org/stream/pc_engineers_vol3_misc/pc_engineers_vol3_misc_djvu.txt",
+      "date": null,
+      "last_updated": "2025-07-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQAAM6KVIB6  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

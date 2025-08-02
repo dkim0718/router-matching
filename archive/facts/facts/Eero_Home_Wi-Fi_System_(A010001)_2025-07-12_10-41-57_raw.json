@@ -1,0 +1,65 @@
+{
+  "id": "86894761-ad3c-4605-a8ca-da01f4dca95f",
+  "model": "sonar-pro",
+  "created": 1752331317,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AEM4-71213573/5769630.pdf",
+    "https://fcc.report/FCC-ID/2AEM4-D010001",
+    "https://fccid.io/2AEM4-A010001",
+    "https://support.eero.com/hc/en-us/articles/115005333406-What-are-the-model-numbers-for-eero-and-eero-Beacon",
+    "https://wikidevi.wi-cat.ru/Eero_Home_(A010001)"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] For the eero Model S010001 Wi-Fi Router/Access Point FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AEM4-71213573/5769630.pdf",
+      "date": "2022-03-18",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "2AEM4-D010001 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AEM4-D010001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "eero . Home Wi-Fi Router A010001 FCC ID 2AEM4-A010001",
+      "url": "https://fccid.io/2AEM4-A010001",
+      "date": null,
+      "last_updated": "2024-02-02"
+    },
+    {
+      "title": "What are the model numbers for eero and eero Beacon?",
+      "url": "https://support.eero.com/hc/en-us/articles/115005333406-What-are-the-model-numbers-for-eero-and-eero-Beacon",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "eero Home (A010001) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Eero_Home_(A010001)",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AEM4-A010001  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

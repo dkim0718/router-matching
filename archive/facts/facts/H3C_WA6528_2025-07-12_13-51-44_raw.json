@@ -1,0 +1,65 @@
+{
+  "id": "6191dbd2-1d1a-4c7e-9897-c26a0ff323e9",
+  "model": "sonar-pro",
+  "created": 1752342704,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.h3c.com/en/Products_and_Solutions/InterConnect/Wireless/Products/AP/Wi-Fi_6/Indoor/WA6528i/",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://device.report/new",
+    "https://www.h3c.com/en/Support/Resource_Center/EN/Wireless/Catalog/802.11ax/WA6528i/Default.htm?category=537432",
+    "https://techinfodepot.shoutwiki.com/wiki/H3C_WA6528"
+  ],
+  "search_results": [
+    {
+      "title": "H3C WA6528i New Generation Access Point",
+      "url": "https://www.h3c.com/en/Products_and_Solutions/InterConnect/Wireless/Products/AP/Wi-Fi_6/Indoor/WA6528i/",
+      "date": "2024-09-18",
+      "last_updated": "2024-12-16"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NEW SNOW Device Database",
+      "url": "https://device.report/new",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Support - WA6528i Access Point - H3C",
+      "url": "https://www.h3c.com/en/Support/Resource_Center/EN/Wireless/Catalog/802.11ax/WA6528i/Default.htm?category=537432",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "H3C WA6528 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/H3C_WA6528",
+      "date": "2017-08-08",
+      "last_updated": "2025-02-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

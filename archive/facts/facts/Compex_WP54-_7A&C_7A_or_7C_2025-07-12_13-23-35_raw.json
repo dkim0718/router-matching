@@ -1,0 +1,65 @@
+{
+  "id": "f563f808-a581-4879-ba36-25bd83f0d712",
+  "model": "sonar-pro",
+  "created": 1752341015,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 70,
+    "total_tokens": 141,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/MK8CPX-04-WPE54G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Compex",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+    "https://www.524wifi.com/index.php/catalogsearch/result/index/?cat=18&dir=asc&limit=30&mode=list&order=relevance&price=-100&q=compex+access+point+controller"
+  ],
+  "search_results": [
+    {
+      "title": "MK8CPX-04-WPE54G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MK8CPX-04-WPE54G",
+      "date": "2004-04-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Compex - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Compex",
+      "date": "2019-12-12",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "Supported Devices - DD-WRT | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Search results for: 'compex access point controller' - 524wifi.com",
+      "url": "https://www.524wifi.com/index.php/catalogsearch/result/index/?cat=18&dir=asc&limit=30&mode=list&order=relevance&price=-100&q=compex+access+point+controller",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unknown (not found in provided sources for \"Compex WP54- 7A&C 7A or 7C\"; related model WP54G FCCID is MK8CPX-05-WLM54G, but no direct match for 7A, 7C variants)\nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

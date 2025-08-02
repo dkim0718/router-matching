@@ -1,0 +1,65 @@
+{
+  "id": "a63eef59-c154-4d4c-9260-f4915450c531",
+  "model": "sonar-pro",
+  "created": 1752334603,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 15,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841n_v12",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR841N_v14.x",
+    "https://patchwork.ozlabs.org/patch/743522/",
+    "https://device.report/tp-link/tl-wr841n",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v14.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-WR841N(D) v12 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841n_v12",
+      "date": "2025-05-16",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "TP-LINK TL-WR841N v14.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR841N_v14.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "[LEDE-DEV,v2] ar71xx: Add TP-LINK TL-WR841N v12 support.",
+      "url": "https://patchwork.ozlabs.org/patch/743522/",
+      "date": "2017-03-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "tp-link TL WR841N - device.report",
+      "url": "https://device.report/tp-link/tl-wr841n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR841N v14.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v14.x",
+      "date": "2023-07-26",
+      "last_updated": "2025-06-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR841N\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

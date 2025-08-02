@@ -1,0 +1,65 @@
+{
+  "id": "a047cf03-6c2f-4942-bde9-77fefe593450",
+  "model": "sonar-pro",
+  "created": 1752340676,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/businesslist.php?map"
+  ],
+  "search_results": [
+    {
+      "title": "Global Sun - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Sitemap - Registered FCC IDs",
+      "url": "https://fccid.io/businesslist.php?map",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QTRWBA10001  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

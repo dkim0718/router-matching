@@ -1,0 +1,65 @@
+{
+  "id": "10d22545-0e7e-4ade-8884-e9fe26e1fa85",
+  "model": "sonar-pro",
+  "created": 1752339849,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/K7SF5D9230-4",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F6D4230-4_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F6D4230-4_v3",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.manualslib.com/manual/1423280/Belkin-F5d7130.html"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID K7SF5D9230-4 Wireless G Plus MIMO Router by Belkin ...",
+      "url": "https://fccid.io/K7SF5D9230-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F6D4230-4 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F6D4230-4_v2",
+      "date": "2011-10-26",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "Belkin F6D4230-4 v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F6D4230-4_v3",
+      "date": "2011-10-26",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "BELKIN F5D7130 QUICK INSTALLATION MANUAL Pdf Download ...",
+      "url": "https://www.manualslib.com/manual/1423280/Belkin-F5d7130.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D9230-4  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "5c010b64-429b-4952-a466-bcc8d23a877e",
+  "model": "sonar-pro",
+  "created": 1752338700,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.rfideas.com/sites/default/files/2020-01/RFIDeas-pcProx_Plus_Enroll_Wiegand-Manual.pdf",
+    "https://fcc.report/company/Alfa-Network-Inc",
+    "https://fcc.report/FCC-ID/UQ2036NH"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Configuration Utility User Manual - pcProx Plus, pcProx ... - rf IDEAS",
+      "url": "https://www.rfideas.com/sites/default/files/2020-01/RFIDeas-pcProx_Plus_Enroll_Wiegand-Manual.pdf",
+      "date": null,
+      "last_updated": "2024-08-06"
+    },
+    {
+      "title": "ALFA NETWORK Inc. FCC Filings",
+      "url": "https://fcc.report/company/Alfa-Network-Inc",
+      "date": "2012-10-18",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "UQ2036NH - FCC ID",
+      "url": "https://fcc.report/FCC-ID/UQ2036NH",
+      "date": "2010-07-19",
+      "last_updated": "2025-01-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

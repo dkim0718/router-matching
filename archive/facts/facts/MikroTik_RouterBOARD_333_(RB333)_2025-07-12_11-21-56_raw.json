@@ -1,0 +1,65 @@
+{
+  "id": "8379f6b6-0bb3-47c9-869d-e2ddd09d6128",
+  "model": "sonar-pro",
+  "created": 1752333716,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 16,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.roc-noc.com/product.php?productid=12",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://forum.mikrotik.com/t/routerboard-333-and-routerboard-1000-a-preview/12930",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.aerial.net/shop/product_info.php?products_id=412"
+  ],
+  "search_results": [
+    {
+      "title": "RB/333 RB333 Mikrotik RouterBOARD 333 with PowerPC E300 266 ...",
+      "url": "https://www.roc-noc.com/product.php?productid=12",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "RouterBOARD 333 AND RouterBOARD 1000 - a preview ?",
+      "url": "https://forum.mikrotik.com/t/routerboard-333-and-routerboard-1000-a-preview/12930",
+      "date": "2007-04-17",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MikroTik Routerboard 333 (Level 4) - Aerial.net",
+      "url": "https://www.aerial.net/shop/product_info.php?products_id=412",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB333  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

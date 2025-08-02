@@ -1,0 +1,65 @@
+{
+  "id": "4378ddf5-474a-4cfe-8269-c1296c742baa",
+  "model": "sonar-pro",
+  "created": 1752337063,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N10P_V2",
+    "https://fcc.report/FCC-ID/MSQRTN10UB",
+    "https://fcc.report/FCC-ID/MSQ-RTN10",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+    "https://deviwiki.com/wiki/ASUS_RT-N10P"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N10P V2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N10P_V2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "msqrtn10ub - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQRTN10UB",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSQ-RTN10 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTN10",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "ASUS RT-N10P - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N10P",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTN10P\nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "fc219044-a59e-4999-9bbc-772f7221f42a",
+  "model": "sonar-pro",
+  "created": 1752331561,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/QMPM505NR31/2508862.pdf",
+    "https://device.report/dq-technology/m505nr3",
+    "https://device.report/dq-technology/m505nr31",
+    "https://wikidevi.wi-cat.ru/Broadcom_BCM6348S",
+    "https://wikidevi.wi-cat.ru/ASUS_DSL-G31"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] M505N Product Manual Product Description: Broadband Gateway",
+      "url": "https://fcc.report/FCC-ID/QMPM505NR31/2508862.pdf",
+      "date": null,
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "DQ Technology, Inc. M505NR3",
+      "url": "https://device.report/dq-technology/m505nr3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "M505NR31 - DQ Technology, Inc. - device.report",
+      "url": "https://device.report/dq-technology/m505nr31",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Broadcom BCM6348S",
+      "url": "https://wikidevi.wi-cat.ru/Broadcom_BCM6348S",
+      "date": "2025-02-04",
+      "last_updated": "2024-10-30"
+    },
+    {
+      "title": "ASUS DSL-G31 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_DSL-G31",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QMPM505NR31  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

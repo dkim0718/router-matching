@@ -1,0 +1,65 @@
+{
+  "id": "c412a71a-b0c4-453a-ad9c-136f0542ad86",
+  "model": "sonar-pro",
+  "created": 1752343644,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TVV-PN-CPP-A-1422/User-Manual/User-Manual-1-of-3-621850",
+    "https://fccid.io/TVV",
+    "https://device.report/fccid/ni3-is20v222",
+    "https://fcc.report/FCC-ID/TVV-PP16",
+    "https://fccid.io/TVV-PN-CPP-A-1422"
+  ],
+  "search_results": [
+    {
+      "title": "PN-CPP-A-1422 802.11 b/g Wireless Router User Manual ...",
+      "url": "https://fccid.io/TVV-PN-CPP-A-1422/User-Manual/User-Manual-1-of-3-621850",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Pronto Networks, Inc FCC ID Applications (TVV)",
+      "url": "https://fccid.io/TVV",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Pronto Hotspot Controller",
+      "url": "https://device.report/fccid/ni3-is20v222",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TVV-PP16 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TVV-PP16",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TVV-PN-CPP-A-1422 - Pronto Networks, Inc",
+      "url": "https://fccid.io/TVV-PN-CPP-A-1422",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-IS20V222\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "25480daa-258e-45ec-8e3f-0367d59e9b93",
+  "model": "sonar-pro",
+  "created": 1752340939,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 117,
+    "total_tokens": 186,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.markertek.com/product/tnet-tpe-1020ws/trendnet-tpe-1020ws-10-port-gigabit-web-smart-poeplus-switch-w-2-shared-mini-gbic-slots-8-poeplus-2-sfp-version-v1-1r",
+    "https://www.trendnet.com/products/product-detail?prod=190_TPE-1020WS",
+    "https://www.trendnet.com/products/8-port-poe-plus-websmart-switch/TPE-1020WS",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://www.surveillance-video.com/media/lanot/attachments/customimport/TPE-1020WS.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TPE-1020WS 10-port Gigabit Web Smart PoEplus Switch w",
+      "url": "https://www.markertek.com/product/tnet-tpe-1020ws/trendnet-tpe-1020ws-10-port-gigabit-web-smart-poeplus-switch-w-2-shared-mini-gbic-slots-8-poeplus-2-sfp-version-v1-1r",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "10-Port Gigabit Web Smart PoE+ Switch - TRENDnet TPE-1020WS",
+      "url": "https://www.trendnet.com/products/product-detail?prod=190_TPE-1020WS",
+      "date": "2013-10-17",
+      "last_updated": "2025-05-04"
+    },
+    {
+      "title": "10-Port Gigabit Web Smart PoE+ Switch - TRENDnet TPE-1020WS",
+      "url": "https://www.trendnet.com/products/8-port-poe-plus-websmart-switch/TPE-1020WS",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "10-Port Gigabit Web Smart PoE+ Switch TPE-1020WS",
+      "url": "https://www.surveillance-video.com/media/lanot/attachments/customimport/TPE-1020WS.pdf",
+      "date": "2015-08-06",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available\n\nsources: [3][4]\n\nNo direct FCC ID listing for the TRENDnet TPE-1020WS v1.1R switch could be found in the provided sources or in my additional knowledge. The referenced sources list device details and some FCC IDs for other TRENDnet models, but not for the TPE-1020WS v1.1R specifically[3][4]. If you require the FCC ID for regulatory or compliance reasons, it may be located on the physical product label or available directly from TRENDnet support."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

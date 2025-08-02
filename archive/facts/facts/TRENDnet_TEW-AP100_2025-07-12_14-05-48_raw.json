@@ -1,0 +1,65 @@
+{
+  "id": "b1119444-0fea-474a-ad4e-d7b433e8b428",
+  "model": "sonar-pro",
+  "created": 1752343548,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Trendnet-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://downloads.trendnet.com/TEW-755AP2KAC/manual/UG_TEW-755AP2KAC_TEW-821DAP2KAC(v1).pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-USB"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDNET, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Trendnet-Inc",
+      "date": "2024-01-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Contents - TRENDnet",
+      "url": "http://downloads.trendnet.com/TEW-755AP2KAC/manual/UG_TEW-755AP2KAC_TEW-821DAP2KAC(v1).pdf",
+      "date": null,
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-USB - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-USB",
+      "date": "2020-12-11",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMRWLPCE24H  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

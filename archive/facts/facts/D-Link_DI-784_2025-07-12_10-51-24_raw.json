@@ -1,0 +1,65 @@
+{
+  "id": "aafaa931-ba63-4e82-b4e9-826d600ffd01",
+  "model": "sonar-pro",
+  "created": 1752331884,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/D-Link-Corp",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://device.report/d-link/di-754",
+    "https://forum.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-774_rev_A2"
+  ],
+  "search_results": [
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "D-Link Corporation DI 754 - device.report",
+      "url": "https://device.report/d-link/di-754",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+      "date": "2025-04-24",
+      "last_updated": "2024-11-05"
+    },
+    {
+      "title": "D-Link DI-774 rev A2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-774_rev_A2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI774VB1  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

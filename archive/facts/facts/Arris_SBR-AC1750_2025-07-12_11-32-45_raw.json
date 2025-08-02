@@ -1,0 +1,65 @@
+{
+  "id": "bd57dd17-c36b-4b65-9f40-cb073a6fc035",
+  "model": "sonar-pro",
+  "created": 1752334365,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/UIDSBR1750/2547150.pdf",
+    "https://fcc.report/FCC-ID/Q87-LAPAC1750",
+    "https://fccid.io/UIDSBR1750/Label/ID-Label-Location-Info-2-2547151",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/arris/tr3300-ac"
+  ],
+  "search_results": [
+    {
+      "title": "\u55ae\u4f4d\u7528\u91cf1",
+      "url": "https://fcc.report/FCC-ID/UIDSBR1750/2547150.pdf",
+      "date": "2015-02-02",
+      "last_updated": null
+    },
+    {
+      "title": "q87-lapac1750 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-LAPAC1750",
+      "date": "2016-06-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SBR1750 802.11ac Wireless Router Label Diagram -2 ARRIS ...",
+      "url": "https://fccid.io/UIDSBR1750/Label/ID-Label-Location-Info-2-2547151",
+      "date": "2015-03-04",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ARRIS Group TR3300 AC - WiFi Router",
+      "url": "https://device.report/arris/tr3300-ac",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDSBR1750  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

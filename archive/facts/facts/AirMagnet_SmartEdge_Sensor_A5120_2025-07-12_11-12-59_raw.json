@@ -1,0 +1,65 @@
+{
+  "id": "1b268625-5da0-4bf8-bfde-77db3385bb4f",
+  "model": "sonar-pro",
+  "created": 1752333178,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://assets.tequipment.net/assets/1/26/AirMagnetEnterpriseSmartEdgeSeries4Sensor_DataSheet.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.techinfodepot.shoutwiki.com/wiki/15a9",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/RD7-A5020/Label/ID-Label-582639"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Datasheet: AirMagnet Enterprise SmartEdge, Series 4 Sensor",
+      "url": "https://assets.tequipment.net/assets/1/26/AirMagnetEnterpriseSmartEdgeSeries4Sensor_DataSheet.pdf",
+      "date": null,
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Gemtek - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/15a9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "A5020 AirMagnet SmartEdge Sensor Label Diagram 01-Back Label ...",
+      "url": "https://fccid.io/RD7-A5020/Label/ID-Label-582639",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RD7-A5020  \nsources: [3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

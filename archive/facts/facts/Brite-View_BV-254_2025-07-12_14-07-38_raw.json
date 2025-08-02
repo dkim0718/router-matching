@@ -1,0 +1,65 @@
+{
+  "id": "6a6dd333-9684-437b-82a9-5ffdd333410c",
+  "model": "sonar-pro",
+  "created": 1752343658,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 64,
+    "total_tokens": 126,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://www.brite-view.com/product.php?P=16",
+    "https://ifu.bausch.com/siteassets/pdf/4135904en_web.pdf",
+    "https://device.report/bridge-systems"
+  ],
+  "search_results": [
+    {
+      "title": "Fix Me/Fix/Embedded System - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "LinkE | BV-210C",
+      "url": "http://www.brite-view.com/product.php?P=16",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Operator's Manual - For use with Stellaris Elite ... - Bausch + Lomb",
+      "url": "https://ifu.bausch.com/siteassets/pdf/4135904en_web.pdf",
+      "date": null,
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "Bridge Systems B.V. Device Database",
+      "url": "https://device.report/bridge-systems",
+      "date": "2025-03-24",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not definitively found; however, available listing suggests there is no specific FCCID publicly attributed to the Brite-View BV-254. The closest association in available technical summaries simply lists the device as a \"powerline adapter\" with no FCCID provided[1].  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

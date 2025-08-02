@@ -1,0 +1,65 @@
+{
+  "id": "4175b1b5-2678-4da6-bd13-b634bf8b8169",
+  "model": "sonar-pro",
+  "created": 1752338312,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_DOCSIS_Cable_Modems",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Intel/Intel_Puma",
+    "https://techinfodepot.shoutwiki.com/wiki/Arris"
+  ],
+  "search_results": [
+    {
+      "title": "List of DOCSIS Cable Modems - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_DOCSIS_Cable_Modems",
+      "date": "2017-11-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Intel/Intel Puma - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intel/Intel_Puma",
+      "date": "2025-02-17",
+      "last_updated": "2025-02-21"
+    },
+    {
+      "title": "Arris - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

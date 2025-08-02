@@ -1,0 +1,65 @@
+{
+  "id": "ce88beeb-4b50-4e74-9c97-55a64b6f7ead",
+  "model": "sonar-pro",
+  "created": 1752332589,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.4gon.co.uk/ruckus-mediaflex-7811-p-1468.html",
+    "https://www.4gon.co.uk/documents/ruckus_mediaflex_7000_user_guide.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_MediaFlex_7811_(VF7811)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless"
+  ],
+  "search_results": [
+    {
+      "title": "Ruckus MediaFlex 7811 Wi-Fi 1-port 802.11n Multimedia ... - 4Gon",
+      "url": "https://www.4gon.co.uk/ruckus-mediaflex-7811-p-1468.html",
+      "date": null,
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "[PDF] Ruckus Wireless MediaFlex 7811 Access Point/7111 Adapter",
+      "url": "https://www.4gon.co.uk/documents/ruckus_mediaflex_7000_user_guide.pdf",
+      "date": null,
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "Ruckus Wireless MediaFlex 7811 (VF7811) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_MediaFlex_7811_(VF7811)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ruckus Wireless - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9GVF7XX1  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

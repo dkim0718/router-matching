@@ -1,0 +1,65 @@
+{
+  "id": "6b9d7865-02c0-44ab-8123-8353557c10f4",
+  "model": "sonar-pro",
+  "created": 1752342804,
+  "usage": {
+    "prompt_tokens": 74,
+    "completion_tokens": 16,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://cybarcode.com/proxim/wireless/access_point/802_11b/8555",
+    "https://fccid.io/HZB",
+    "https://fcc.report/FCC-ID/HZB-NGPLC",
+    "https://fccid.io/HZBLYNX96",
+    "https://fcc.report/company/Proxim-Wireless-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "Proxim 8555 | David E. Spence, Inc., DBA Cybarcode",
+      "url": "https://cybarcode.com/proxim/wireless/access_point/802_11b/8555",
+      "date": null,
+      "last_updated": "2023-11-30"
+    },
+    {
+      "title": "Proxim Wireless Corporation FCC ID Applications (HZB)",
+      "url": "https://fccid.io/HZB",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID HZB-NGPLC",
+      "url": "https://fcc.report/FCC-ID/HZB-NGPLC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID HZBLYNX96 Direct Sequence Spread Spectrum Radio by ...",
+      "url": "https://fccid.io/HZBLYNX96",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Proxim Wireless Corporation FCC Filings",
+      "url": "https://fcc.report/company/Proxim-Wireless-Corp",
+      "date": "2025-02-14",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HZBLYNX96  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

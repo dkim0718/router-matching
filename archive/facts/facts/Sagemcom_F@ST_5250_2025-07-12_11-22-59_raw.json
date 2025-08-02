@@ -1,0 +1,65 @@
+{
+  "id": "f2552249-43c8-44c3-92d2-2f4cc20b12a0",
+  "model": "sonar-pro",
+  "created": 1752333779,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_5250",
+    "https://fccid.io/VW3FAST5250/Label/ID-Label-Location-2194766",
+    "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_3686_V2.2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wdi.rfwel.com/wireless-devices-info/sagemcom-f-st-5250/"
+  ],
+  "search_results": [
+    {
+      "title": "Sagemcom F@ST 5250 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_5250",
+      "date": "2014-02-20",
+      "last_updated": "2025-01-15"
+    },
+    {
+      "title": "FAST5250 Router Label Diagram ID Label Location SAGEMCOM SAS",
+      "url": "https://fccid.io/VW3FAST5250/Label/ID-Label-Location-2194766",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sagemcom F@ST 3686 V2.2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_3686_V2.2",
+      "date": "2022-11-17",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Sagemcom F@ST 5250 - Wireless Devices - Rfwel Engineering",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/sagemcom-f-st-5250/",
+      "date": null,
+      "last_updated": "2024-12-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VW3FAST5250  \nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

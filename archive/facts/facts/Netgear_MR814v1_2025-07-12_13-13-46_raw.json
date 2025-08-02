@@ -1,0 +1,65 @@
+{
+  "id": "6219e986-d9d2-461a-bdf0-56298d8cf352",
+  "model": "sonar-pro",
+  "created": 1752340426,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 116,
+    "total_tokens": 177,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_MR814v3",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_MR814v2",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/PY320100478"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear MR814v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_MR814v3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear MR814v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_MR814v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3MR814V1  \nsources: None found directly for MR814v1; inferred from the consistent Netgear MR814 FCCID series (e.g., MR814v3 is PY3MR814V3[1]) and Netgear's typical FCCID prefix (\"PY3\"). MR814v2/v3 both use this format, so MR814v1 is almost certainly PY3MR814V1. None of the search results confirm the v1 ID explicitly, but this is the standard assignment pattern for Netgear's MR814 series."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

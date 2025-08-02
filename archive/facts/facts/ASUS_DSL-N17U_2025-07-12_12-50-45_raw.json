@@ -1,0 +1,65 @@
+{
+  "id": "1301c027-5b4e-4f8b-82a6-b0659f774ab5",
+  "model": "sonar-pro",
+  "created": 1752339045,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_DSL-AC51",
+    "https://deviwiki.com/wiki/ASUS_DSL-N14U",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N17U",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS DSL-AC51 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_DSL-AC51",
+      "date": "2022-12-15",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS DSL-N14U - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_DSL-N14U",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ASUS DSL-N17U - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N17U",
+      "date": "2015-05-01",
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f6f48079-2b03-4f4c-8e69-a02f839740af",
+  "model": "sonar-pro",
+  "created": 1752337911,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_BEFW11S4_v2_(WL-375P)",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFW11S4_v2_(WL-375)",
+    "https://fcc.report/FCC-ID/PKW-WSB24-2/316068.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFW11S4_v2_(WL-375P)"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys BEFW11S4 v2 (WL-375P)",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_BEFW11S4_v2_(WL-375P)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys BEFW11S4 v2 (WL-375) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFW11S4_v2_(WL-375)",
+      "date": "2001-12-07",
+      "last_updated": "2025-04-13"
+    },
+    {
+      "title": "RD / IE",
+      "url": "https://fcc.report/FCC-ID/PKW-WSB24-2/316068.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys",
+      "date": "2011-09-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys BEFW11S4 v2 (WL-375P) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFW11S4_v2_(WL-375P)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7JGL2411RT-0C\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

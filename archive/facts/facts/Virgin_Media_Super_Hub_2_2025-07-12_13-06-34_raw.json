@@ -1,0 +1,65 @@
+{
+  "id": "9402710b-ccf1-4341-bf9e-23bf298f9d2b",
+  "model": "sonar-pro",
+  "created": 1752339994,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Virgin_Media_Super_Hub_2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Virgin_Media",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/Virgin_Media_Super_Hub_3"
+  ],
+  "search_results": [
+    {
+      "title": "Virgin Media Super Hub 2",
+      "url": "https://wikidevi.wi-cat.ru/Virgin_Media_Super_Hub_2",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Virgin Media - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Virgin_Media",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Virgin Media Super Hub 3",
+      "url": "https://deviwiki.com/wiki/Virgin_Media_Super_Hub_3",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUIUPWL6580  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

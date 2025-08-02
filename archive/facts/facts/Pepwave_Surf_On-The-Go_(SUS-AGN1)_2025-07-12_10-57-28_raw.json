@@ -1,0 +1,65 @@
+{
+  "id": "8b47ad18-8c07-45f9-8159-3d9119fa9bee",
+  "model": "sonar-pro",
+  "created": 1752332248,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.peplinkworks.com/Surf-On-The-Go.asp",
+    "https://www.192-168-0-1login.org/router/peplink/pepwave-surf-on-the-go-sus-agn1/993/",
+    "https://techinfodepot.shoutwiki.com/wiki/Peplink_Pepwave_Surf_On-The-Go_(SUS-AGN1)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://download.peplink.com/manual/Pepwave_Surf_OTG_User_Manual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Peplink Surf On-The-Go The Ultra Flexible Router",
+      "url": "https://www.peplinkworks.com/Surf-On-The-Go.asp",
+      "date": null,
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "PePLink Pepwave Surf On-The-Go (SUS-AGN1) - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/peplink/pepwave-surf-on-the-go-sus-agn1/993/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Peplink Pepwave Surf On-The-Go (SUS-AGN1) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Peplink_Pepwave_Surf_On-The-Go_(SUS-AGN1)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Pepwave Surf On-The-Go User Manual",
+      "url": "https://download.peplink.com/manual/Pepwave_Surf_OTG_User_Manual.pdf",
+      "date": null,
+      "last_updated": "2024-02-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U8G-P1213  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

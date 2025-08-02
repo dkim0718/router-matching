@@ -1,0 +1,65 @@
+{
+  "id": "e9d54a3f-a18e-467f-8a5d-75b986296a56",
+  "model": "sonar-pro",
+  "created": 1752338413,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/RVW2230W/Operational-Description/SQ2403PN36RTNMO-AA-520659",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Nortel",
+    "https://documentation.extremenetworks.com/release_notes/WLAN_Series/MobileAdaptor2200/214949-A_WLANAdp2200__RN_May2003.pdf",
+    "https://modemly.com/Nortel-WLAN-Access-Point-2220-router-setup"
+  ],
+  "search_results": [
+    {
+      "title": "Nortel Networks, . 802.11 Dual Band Access Point - 2230W - FCC ID",
+      "url": "https://fccid.io/RVW2230W/Operational-Description/SQ2403PN36RTNMO-AA-520659",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Nortel - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Nortel",
+      "date": "2020-12-27",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Release Notes for the Nortel Networks Wireless LAN Series 2200",
+      "url": "https://documentation.extremenetworks.com/release_notes/WLAN_Series/MobileAdaptor2200/214949-A_WLANAdp2200__RN_May2003.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Nortel WLAN Access Point 2220 Router Login and Password",
+      "url": "https://modemly.com/Nortel-WLAN-Access-Point-2220-router-setup",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWA6101ACC  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

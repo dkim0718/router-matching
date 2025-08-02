@@ -1,0 +1,65 @@
+{
+  "id": "a1814ef9-0a02-4abd-8679-9c1f05b91fc5",
+  "model": "sonar-pro",
+  "created": 1752335434,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Edimax_BR-6428n_v2_(%3F%3F)",
+    "https://device.report/edimax/br-6428ns",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6428n_v2",
+    "https://fcc.report/FCC-ID/NDD9576080516",
+    "https://fcc.report/FCC-ID/NDD9564281409/2549107.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6428n v2 (??) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6428n_v2_(%3F%3F)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EDIMAX BR-6428NS V5 Wi-Fi router 1 pc(s)",
+      "url": "https://device.report/edimax/br-6428ns",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6428n v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6428n_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NDD9576080516 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9576080516",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax Technology Co., Ltd. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/NDD9564281409/2549107.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564281014  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

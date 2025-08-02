@@ -1,0 +1,65 @@
+{
+  "id": "0e9e4fbc-4b54-4b00-b536-b8500b50010e",
+  "model": "sonar-pro",
+  "created": 1752339480,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 29,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Fiberlogic_Matrix_21",
+    "https://wikidevi.wi-cat.ru/Fiberlogic_Matrix_21",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_WMU-9000VPN",
+    "https://fcc.report/FCC-ID/2AC88-R102FG/4998531.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Fiberlogic Matrix 21 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fiberlogic_Matrix_21",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fiberlogic Matrix 21 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Fiberlogic_Matrix_21",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "OvisLink AirLive WMU-9000VPN - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_WMU-9000VPN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC PART 15.407 TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/2AC88-R102FG/4998531.pdf",
+      "date": null,
+      "last_updated": "2025-04-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SBRFLWR19XX2X01; Q5SWM68  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

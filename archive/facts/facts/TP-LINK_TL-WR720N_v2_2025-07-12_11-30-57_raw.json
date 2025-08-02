@@ -1,0 +1,65 @@
+{
+  "id": "224bd279-b10e-4a23-94fd-65a0d62b5de5",
+  "model": "sonar-pro",
+  "created": 1752334257,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WR720NV2/Label/Label-Sample-2859526.pdf",
+    "https://fccid.io/TE7WR720NV2",
+    "https://fcc.report/FCC-ID/TE7WR720NV2",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR720N"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] \u6599\u53f7",
+      "url": "https://fccid.io/TE7WR720NV2/Label/Label-Sample-2859526.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7WR720NV2 150Mbps Wireless N Router by TP-Link ...",
+      "url": "https://fccid.io/TE7WR720NV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TE7WR720NV2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR720NV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK TL-WR720N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR720N",
+      "date": "2019-10-05",
+      "last_updated": "2025-05-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR720NV2  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

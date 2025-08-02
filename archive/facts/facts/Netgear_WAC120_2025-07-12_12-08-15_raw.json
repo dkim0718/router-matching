@@ -1,0 +1,65 @@
+{
+  "id": "5843ccad-15ea-44c4-a131-0e9b0ba65ef2",
+  "model": "sonar-pro",
+  "created": 1752336495,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://deviwiki.com/wiki/Netgear_WAC120",
+    "https://wikidevi.wi-cat.ru/Netgear_WAC_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PY3"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear WAC120 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WAC120",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WAC series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WAC_series",
+      "date": "2022-08-03",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear Incorporated FCC ID Applications (PY3)",
+      "url": "https://fccid.io/PY3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY313400246  \nsources: [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

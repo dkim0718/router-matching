@@ -1,0 +1,65 @@
+{
+  "id": "e4aecd98-6ce6-48a6-a677-1f4500d7058f",
+  "model": "sonar-pro",
+  "created": 1752333225,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://infodepot.fandom.com/wiki/Buffalo_WHR-HP-G54-DD",
+    "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://infodepot.fandom.com/wiki/Buffalo_WBR2-G54"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WHR-HP-G54-DD | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Buffalo_WHR-HP-G54-DD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo AirStation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+      "date": "2007-12-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "Buffalo WBR2-G54 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Buffalo_WBR2-G54",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-04600142-0  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

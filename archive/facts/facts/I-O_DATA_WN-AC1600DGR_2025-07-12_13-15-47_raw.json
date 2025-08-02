@@ -1,0 +1,65 @@
+{
+  "id": "d1f5fef9-8763-4fc3-afa9-520a9e1d5776",
+  "model": "sonar-pro",
+  "created": 1752340547,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 12,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/I-O_DATA",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/I-O_Data_WN-AC1600DGR2",
+    "https://fccid.io",
+    "https://techinfodepot.shoutwiki.com/wiki/I-O_DATA_WN-AC1600DGR"
+  ],
+  "search_results": [
+    {
+      "title": "I-O DATA - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/I-O_DATA",
+      "date": "2019-05-03",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "I-O DATA WN-AC1600DGR2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/I-O_Data_WN-AC1600DGR2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "I-O DATA WN-AC1600DGR - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/I-O_DATA_WN-AC1600DGR",
+      "date": "2013-06-12",
+      "last_updated": "2025-05-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

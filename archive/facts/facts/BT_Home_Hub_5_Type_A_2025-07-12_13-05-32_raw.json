@@ -1,0 +1,65 @@
+{
+  "id": "29e0ede6-bb40-4127-8f7f-a0688248b9a0",
+  "model": "sonar-pro",
+  "created": 1752339932,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/bt/bt_homehub_5_type_a",
+    "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_A",
+    "https://wikidevi.wi-cat.ru/BT_Home_Hub",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "BT Home Hub 5 Type A - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/bt/bt_homehub_5_type_a",
+      "date": "2025-05-14",
+      "last_updated": "2025-01-24"
+    },
+    {
+      "title": "BT Smart Hub Type A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_A",
+      "date": "2016-08-01",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "BT Home Hub - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/BT_Home_Hub",
+      "date": "2019-11-27",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

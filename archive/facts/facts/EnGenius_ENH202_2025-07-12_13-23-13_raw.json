@@ -1,0 +1,65 @@
+{
+  "id": "89e12093-e256-4eb0-9f6d-0578255b4002",
+  "model": "sonar-pro",
+  "created": 1752340993,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.engeniustech.com/wp-content/uploads/2016/12/ENH202_Manual.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ENH200",
+    "https://www.engeniustech.com/engenius-products/outdoor-wireless-bridge-enh202/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.fccidlookup.com/fcc-id/A8J/-ENH202/2.4GHzbgn-2T2R-CPE"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] WIRELESS ACCESS POINT / CLIENT BRIDGE User Manual",
+      "url": "https://www.engeniustech.com/wp-content/uploads/2016/12/ENH202_Manual.pdf",
+      "date": null,
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "EnGenius ENH200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ENH200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ENH202 Outdoor Wireless Bridge - EnGenius",
+      "url": "https://www.engeniustech.com/engenius-products/outdoor-wireless-bridge-enh202/",
+      "date": "2022-11-01",
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID A8J-ENH202: 2.4GHz/b/g/n 2T2R CPE | FCC ID Lookup",
+      "url": "https://www.fccidlookup.com/fcc-id/A8J/-ENH202/2.4GHzbgn-2T2R-CPE",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ENH202  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

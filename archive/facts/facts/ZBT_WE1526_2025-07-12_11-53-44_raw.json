@@ -1,0 +1,65 @@
+{
+  "id": "2cfa41db-8215-416e-a277-4e00e4cb433e",
+  "model": "sonar-pro",
+  "created": 1752335624,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AC47-WG259/4737492.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/ZBT",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "FCC Part 15C Test Report FCC ID: 2AC47-WG259",
+      "url": "https://fcc.report/FCC-ID/2AC47-WG259/4737492.pdf",
+      "date": null,
+      "last_updated": "2024-05-21"
+    },
+    {
+      "title": "ZBT - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZBT",
+      "date": "2018-06-12",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AC47-WG259  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

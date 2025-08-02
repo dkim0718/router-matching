@@ -1,0 +1,65 @@
+{
+  "id": "eecb23ca-9956-4bab-b89a-d82601ed071a",
+  "model": "sonar-pro",
+  "created": 1752338975,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Monoprice-Inc",
+    "https://fccid.io/2AGJ3R-8070-800MHZ",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Monoprice",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/7888070"
+  ],
+  "search_results": [
+    {
+      "title": "Monoprice, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Monoprice-Inc",
+      "date": "2023-08-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID 2AGJ3R-8070-800MHZ - Rohill Engineering B.V.",
+      "url": "https://fccid.io/2AGJ3R-8070-800MHZ",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Monoprice",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Monoprice",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "7888070 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/7888070",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NZ3WS-WN513N1\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

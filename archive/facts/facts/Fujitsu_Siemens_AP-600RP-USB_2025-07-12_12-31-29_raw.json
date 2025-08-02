@@ -1,0 +1,65 @@
+{
+  "id": "2f162a6e-5330-4f44-83cf-16117a8c42f5",
+  "model": "sonar-pro",
+  "created": 1752337889,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Fujitsu_Siemens_AP-600RP-USB",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.hardreset.info/devices/fujitsu-siemens/fujitsu-siemens-ap-600rp-usb/faq/setup-router/setup-router/",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-122",
+    "https://www.manualslib.com/products/Fujitsu-Siemens-Computers-Connect2air-Wlan-Ap-600rp-Usb-3313239.html"
+  ],
+  "search_results": [
+    {
+      "title": "Fujitsu Siemens AP-600RP-USB - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fujitsu_Siemens_AP-600RP-USB",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to setup FUJITSU-SIEMENS AP-600RP-USB? , How To",
+      "url": "https://www.hardreset.info/devices/fujitsu-siemens/fujitsu-siemens-ap-600rp-usb/faq/setup-router/setup-router/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sitecom WL-122 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-122",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fujitsu Siemens Computers CONNECT2AIR WLAN AP-600RP-USB ...",
+      "url": "https://www.manualslib.com/products/Fujitsu-Siemens-Computers-Connect2air-Wlan-Ap-600rp-Usb-3313239.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-XG2000  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

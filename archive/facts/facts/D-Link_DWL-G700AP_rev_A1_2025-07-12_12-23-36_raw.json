@@ -1,0 +1,65 @@
+{
+  "id": "bf4d2627-139f-4930-a78b-c4091833d00e",
+  "model": "sonar-pro",
+  "created": 1752337416,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-700AP_rev_A1",
+    "https://support.dlink.com/emulators/dwlg700ap/",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G700AP_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-700AP rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-700AP_rev_A1",
+      "date": "2013-11-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DWL-G700AP - D-Link Technical Support",
+      "url": "https://support.dlink.com/emulators/dwlg700ap/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "Realtek RTL8186 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "D-Link DWL-G700AP rev B1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G700AP_rev_B1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWLG700APA1\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

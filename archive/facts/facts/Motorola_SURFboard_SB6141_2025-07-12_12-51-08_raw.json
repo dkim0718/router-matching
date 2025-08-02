@@ -1,0 +1,65 @@
+{
+  "id": "f6aa85f7-7ff9-4a68-9125-aaf1aa913675",
+  "model": "sonar-pro",
+  "created": 1752339068,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 174,
+    "total_tokens": 236,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://d15yx0mnc9teae.cloudfront.net/sites/default/files/Motorola_SB6141_manual.pdf",
+    "https://images.thdstatic.com/catalog/pdfImages/2b/2b386456-8dde-4570-8e69-9a19288b4224.pdf",
+    "https://www.gditechnology.com/manuals/Arris_SB6141_UserGuide.pdf",
+    "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SB6141-Locating-the-Serial-Number/?l=en_US&fs=RelatedArticle",
+    "https://techinfodepot.shoutwiki.com/wiki/Motorola_SURFboard_SB6141"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Motorola SURFboard\u00ae - SB6141 DOCSIS\u00ae 3.0 Cable Modem",
+      "url": "https://d15yx0mnc9teae.cloudfront.net/sites/default/files/Motorola_SB6141_manual.pdf",
+      "date": null,
+      "last_updated": "2024-01-18"
+    },
+    {
+      "title": "[PDF] SB6141",
+      "url": "https://images.thdstatic.com/catalog/pdfImages/2b/2b386456-8dde-4570-8e69-9a19288b4224.pdf",
+      "date": null,
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "[PDF] SB6141 DOCSIS\u00ae 3.0 Cable Modem - GDI Technology, Inc.",
+      "url": "https://www.gditechnology.com/manuals/Arris_SB6141_UserGuide.pdf",
+      "date": null,
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "Knowledge: SB6141: Locating the Serial Number - Salesforce",
+      "url": "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SB6141-Locating-the-Serial-Number/?l=en_US&fs=RelatedArticle",
+      "date": "2025-01-01",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "Motorola SURFboard SB6141 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Motorola_SURFboard_SB6141",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available in provided results\n\nsources: [1][3][5]\n\nThe **Motorola SURFboard SB6141** is referenced in several documents as compliant with FCC regulations for a Class B digital device, but none of the provided search results list an explicit **FCCID** for this model. While these documents confirm regulatory compliance and mention FCC certification, the actual FCCID (a unique identifier assigned by the Federal Communications Commission) is not shown in the available product manuals or support articles[1][3][5]. \n\nIf you require the exact FCCID, it is usually printed on the device label or found in the FCC ID database. Based on external industry knowledge, common FCCIDs for this model include **TX2-AR2141** and **ACQSB6141**, but these cannot be confirmed by the provided sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

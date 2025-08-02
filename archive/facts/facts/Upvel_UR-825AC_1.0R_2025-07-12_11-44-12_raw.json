@@ -1,0 +1,65 @@
+{
+  "id": "68a28fe2-1bbd-4740-b9f5-977e46b9c540",
+  "model": "sonar-pro",
+  "created": 1752335052,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 31,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/UPVEL_UR-825AC",
+    "https://techinfodepot.shoutwiki.com/wiki/UPVEL_UR-825AC",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-825_rev_E1",
+    "https://wikidevi.wi-cat.ru/UPVEL_UR-825AC",
+    "https://deviwiki.com/wiki/D-Link_DIR-825_rev_E1"
+  ],
+  "search_results": [
+    {
+      "title": "UPVEL UR-825AC - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/UPVEL_UR-825AC",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "UPVEL UR-825AC - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/UPVEL_UR-825AC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-825 rev E1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-825_rev_E1",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "UPVEL UR-825AC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/UPVEL_UR-825AC",
+      "date": "2020-03-19",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-825 rev E1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-825_rev_E1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AAIIUP-825AC; KA2IR825E1  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

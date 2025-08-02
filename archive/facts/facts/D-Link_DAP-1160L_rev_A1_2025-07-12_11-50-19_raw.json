@@ -1,0 +1,65 @@
+{
+  "id": "403881ab-8ac5-49a4-aa31-b8ed5b661243",
+  "model": "sonar-pro",
+  "created": 1752335419,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DAP-1160_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DAP-1650_rev_A1",
+    "https://www.dlinkmea.com/upload/downloadable/6504-DAP-1160_B1_Manual_v2.01(DI).pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1160L_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1160 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1160_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP-1650 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1650_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-1160 User Manual",
+      "url": "https://www.dlinkmea.com/upload/downloadable/6504-DAP-1160_B1_Manual_v2.01(DI).pdf",
+      "date": "2014-10-21",
+      "last_updated": "2024-07-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-1160L rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1160L_rev_A1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1160LA1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

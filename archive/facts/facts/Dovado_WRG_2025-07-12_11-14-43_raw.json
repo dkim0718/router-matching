@@ -1,0 +1,65 @@
+{
+  "id": "fc4b87bd-148f-4d56-ba23-7c261e9070bc",
+  "model": "sonar-pro",
+  "created": 1752333283,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dovado",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://fccid.io/X7V",
+    "https://deviwiki.com/wiki/MediaTek_MT7620"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Dovado",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dovado",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Dovado FZ-LLC FCC ID Applications (X7V)",
+      "url": "https://fccid.io/X7V",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MediaTek MT7620 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MediaTek_MT7620",
+      "date": "2021-09-24",
+      "last_updated": "2025-05-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-M940830G  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

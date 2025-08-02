@@ -1,0 +1,65 @@
+{
+  "id": "bb15fa21-827c-411b-ae25-d626a100a9b6",
+  "model": "sonar-pro",
+  "created": 1752338100,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.att.com/ecms/dam/att/consumer/support/landingpage/userguides/pdf/Cisco-VEN401-Wireless-Access-Point.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Cisco Model VEN401 Video Over Wireless Solution Quick ...",
+      "url": "https://www.att.com/ecms/dam/att/consumer/support/landingpage/userguides/pdf/Cisco-VEN401-Wireless-Access-Point.pdf",
+      "date": null,
+      "last_updated": "2024-09-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102039\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

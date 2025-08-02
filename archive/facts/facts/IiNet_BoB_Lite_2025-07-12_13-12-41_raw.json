@@ -1,0 +1,65 @@
+{
+  "id": "090c6da0-0c36-42ea-abea-3e3b4180ce34",
+  "model": "sonar-pro",
+  "created": 1752340361,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/IiNet_BoB_Lite",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=695811",
+    "https://help.iinet.net.au/sites/default/files/2019-12/iiNet_NBNSatellite_bobliteBW%20v2_0.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "iiNet BoB Lite - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/IiNet_BoB_Lite",
+      "date": null,
+      "last_updated": "2024-07-05"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "View topic - Iinet - Bob Lite (router) compatibility",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=695811",
+      "date": "2012-06-29",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] BoB Lite\u2122 NBN\u2122 Satellite setup - iiNet",
+      "url": "https://help.iinet.net.au/sites/default/files/2019-12/iiNet_NBNSatellite_bobliteBW%20v2_0.pdf",
+      "date": null,
+      "last_updated": "2024-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\n\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

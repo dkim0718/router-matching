@@ -1,0 +1,65 @@
+{
+  "id": "6be94a62-3b9e-4a62-a48c-927a252340f8",
+  "model": "sonar-pro",
+  "created": 1752332157,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/SWX-NSM5D/1642312.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_NanoStation_M5_xw",
+    "https://fcc.report/FCC-ID/SWX-NS5",
+    "https://fccid.io/SWX-M5N"
+  ],
+  "search_results": [
+    {
+      "title": "M/N: NanoStationM5 FCC ID: SWX-NSM5D",
+      "url": "https://fcc.report/FCC-ID/SWX-NSM5D/1642312.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+      "date": "2019-05-01",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "Ubiquiti Networks NanoStation M5 xw - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_NanoStation_M5_xw",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SWX-NS5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-NS5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks, . NanoStationM5 M5N FCC ID SWX-M5N",
+      "url": "https://fccid.io/SWX-M5N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-NS5  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

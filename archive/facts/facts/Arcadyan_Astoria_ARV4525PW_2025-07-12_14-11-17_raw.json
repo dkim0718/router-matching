@@ -1,0 +1,65 @@
+{
+  "id": "89b000e0-ce28-4227-ba44-30b12be70552",
+  "model": "sonar-pro",
+  "created": 1752343877,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 12,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv7518pw",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Arcadyan"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan / Astoria ARV7518PW - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv7518pw",
+      "date": "2025-05-14",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arcadyan - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arcadyan",
+      "date": "2025-01-30",
+      "last_updated": "2025-03-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

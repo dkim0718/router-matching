@@ -1,0 +1,65 @@
+{
+  "id": "4dc0732c-ed83-4d7c-8ad4-1e11f9a37d3f",
+  "model": "sonar-pro",
+  "created": 1752333062,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+    "https://www.manual.nz/smc/smcwbr14-3gn-uk/manual",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCWBR14-3GN"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14S-N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "SMC SMCWBR14-3GN UK manual (English - 2 pages)",
+      "url": "https://www.manual.nz/smc/smcwbr14-3gn-uk/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14-GM - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+      "date": "2019-12-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMCWBR14-3GN - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCWBR14-3GN",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWBR143GN  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

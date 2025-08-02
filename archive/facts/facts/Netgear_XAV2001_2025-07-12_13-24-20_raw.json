@@ -1,0 +1,65 @@
+{
+  "id": "21311e55-a93e-4224-85dc-fccbfb1c02d8",
+  "model": "sonar-pro",
+  "created": 1752341060,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.downloads.netgear.com/files/XAV2001_UM_1Mar11.pdf",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.downloads.netgear.com/files/GDC/XAV1301/XAV1301_UM_12Sep11.pdf",
+    "https://fccid.io/PY312200195/User-Manual/user-manual-1762690",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3"
+  ],
+  "search_results": [
+    {
+      "title": "XAV2001 Powerline AV Ethernet Adapter User Manual",
+      "url": "https://www.downloads.netgear.com/files/XAV2001_UM_1Mar11.pdf",
+      "date": null,
+      "last_updated": "2025-02-15"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Powerline AV 200 Mini Adapter XAV1301 - FTP Directory Listing",
+      "url": "https://www.downloads.netgear.com/files/GDC/XAV1301/XAV1301_UM_12Sep11.pdf",
+      "date": null,
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "Netgear orporated Powerline 200 WiFi Range Extender ... - FCC ID",
+      "url": "https://fccid.io/PY312200195/User-Manual/user-manual-1762690",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear/3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3",
+      "date": "2011-11-06",
+      "last_updated": "2025-04-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources.\n\nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

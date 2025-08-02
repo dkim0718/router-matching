@@ -1,0 +1,65 @@
+{
+  "id": "743a35e4-b9d1-4133-b375-2fef578ff623",
+  "model": "sonar-pro",
+  "created": 1752338476,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC1650",
+    "https://fcc.report/company/Engenius-Technologies",
+    "https://fcc.report/FCC-ID/A8J-EAP1750H",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/A8J-EWS660AP"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius EOC1650 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC1650",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Technologies FCC Filings",
+      "url": "https://fcc.report/company/Engenius-Technologies",
+      "date": "2024-05-21",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "A8J-EAP1750H - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-EAP1750H",
+      "date": "2015-08-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID A8J-EWS660AP - EnGenius Technologies",
+      "url": "https://fccid.io/A8J-EWS660AP",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-OC1650\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

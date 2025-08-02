@@ -1,0 +1,65 @@
+{
+  "id": "35317eb2-8054-457d-96c5-25b650e8cb29",
+  "model": "sonar-pro",
+  "created": 1752341208,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 15,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv452cpw",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://router-network.com/arcadyan/arv4518pw2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan_ARV4518PW"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: Arcadyan / Astoria ARV452CPW",
+      "url": "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv452cpw",
+      "date": "2025-05-14",
+      "last_updated": "2025-05-03"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Arcadyan - ARV4518PW2 Default Login and Password",
+      "url": "https://router-network.com/arcadyan/arv4518pw2",
+      "date": null,
+      "last_updated": "2024-10-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arcadyan ARV4518PW - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan_ARV4518PW",
+      "date": "2003-01-01",
+      "last_updated": "2025-03-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified in available sources  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

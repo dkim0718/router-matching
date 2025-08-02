@@ -1,0 +1,65 @@
+{
+  "id": "588074d0-4efd-469f-9eab-e8ac722c9c0d",
+  "model": "sonar-pro",
+  "created": 1752336272,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Zinwell",
+    "https://fcc.report/company/Zinwell-Corp",
+    "https://fccid.io/YG7-PWQ51N00/User-Manual/User-manual-1803050",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Zinwell_PWQ-5121"
+  ],
+  "search_results": [
+    {
+      "title": "Zinwell - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Zinwell",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zinwell Corporation FCC Filings",
+      "url": "https://fcc.report/company/Zinwell-Corp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PWQ51N00 Powerline Wireless N User Manual Zinwell - FCC ID",
+      "url": "https://fccid.io/YG7-PWQ51N00/User-Manual/User-manual-1803050",
+      "date": null,
+      "last_updated": "2024-09-06"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Zinwell PWQ-5121 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zinwell_PWQ-5121",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YG7-PWQ51N00  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

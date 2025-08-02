@@ -1,0 +1,65 @@
+{
+  "id": "eec16c4a-6496-42a3-8759-9f6b2a7fe4e2",
+  "model": "sonar-pro",
+  "created": 1752339412,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 19,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SonicWALL_SonicPoint-Ni_(APL21-083)",
+    "https://wikidevi.wi-cat.ru/SonicWALL",
+    "https://fccid.io/QWU-083/Label/Label-1282948.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.newegg.com/p/0ED-002X-001P8"
+  ],
+  "search_results": [
+    {
+      "title": "SonicWALL SonicPoint-Ni (APL21-083) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SonicWALL_SonicPoint-Ni_(APL21-083)",
+      "date": "2021-02-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SonicWALL - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SonicWALL",
+      "date": "2021-06-22",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "[PDF] 234-000095-00_Rev_00a_36X2_81 ... - FCC ID",
+      "url": "https://fccid.io/QWU-083/Label/Label-1282948.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SonicWALL APL21-083 SonicPoint-Ni Wireless Access Point",
+      "url": "https://www.newegg.com/p/0ED-002X-001P8",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QWU-083  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

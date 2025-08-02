@@ -1,0 +1,65 @@
+{
+  "id": "5fa1756e-9641-433d-a7c5-2cae2b0d6c20",
+  "model": "sonar-pro",
+  "created": 1752334260,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 17,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_D1.2R_/_D1.3R",
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+    "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_C1.1R",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-432BRP_D2.0R_/_D2.1R"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-432BRP D1.2R / D1.3R",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_D1.2R_/_D1.3R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Realtek RTL8186",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP C1.1R",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_C1.1R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP D2.0R / D2.1R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-432BRP_D2.0R_/_D2.1R",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLG2212V\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

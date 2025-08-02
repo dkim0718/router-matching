@@ -1,0 +1,65 @@
+{
+  "id": "1f6d577a-1bcb-4bf8-bd24-7e62511abc3a",
+  "model": "sonar-pro",
+  "created": 1752338734,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 133,
+    "total_tokens": 196,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://fcc.report/FCC-ID/KA2IR842G1",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "KA2IR842G1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2IR842G1",
+      "date": "2020-08-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DSL2320B  \nsources: None provided in search results; inferred from standard D-Link FCCID format and model number\n\nNo direct FCCID for the D-Link DSL-2320B modem was found in the provided search results. However, D-Link typically uses the FCC grantee code \"KA2,\" and the device ID often matches the product model. Thus, the expected FCCID for the D-Link DSL-2320B would be **KA2DSL2320B**. This is an expert inference based on D-Link naming conventions, as the search results do not explicitly confirm this FCCID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

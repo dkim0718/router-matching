@@ -1,0 +1,65 @@
+{
+  "id": "ed8b11dc-47e6-4f04-aaaf-d01734ab3bb8",
+  "model": "sonar-pro",
+  "created": 1752343691,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY320300508",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://openwrt.org/toh/netgear/wnr612v2"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID PY320300508",
+      "url": "https://fcc.report/FCC-ID/PY320300508",
+      "date": "2021-05-19",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "netgear",
+      "url": "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] NETGEAR WNR612 v2",
+      "url": "https://openwrt.org/toh/netgear/wnr612v2",
+      "date": "2014-09-03",
+      "last_updated": "2025-03-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY306100036  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "98ddce72-b697-41a4-b8c5-67bce9ded9a6",
+  "model": "sonar-pro",
+  "created": 1752335028,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DGL-4300_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DGL-4300_rev_A2",
+    "http://files.dlink.com.au/products/DGL-4300/QuickInstallGuide/DGL-4300_QIG_v1.01.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DGL-4300_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DGL-4300 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DGL-4300_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DGL-4300 rev A2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DGL-4300_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] DGL-4300 - D-Link",
+      "url": "http://files.dlink.com.au/products/DGL-4300/QuickInstallGuide/DGL-4300_QIG_v1.01.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DGL-4300 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DGL-4300_rev_A1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK2003060017-2  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

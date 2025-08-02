@@ -1,0 +1,65 @@
+{
+  "id": "3bfdfbcb-3471-46a0-a2d5-16e27287047b",
+  "model": "sonar-pro",
+  "created": 1752339063,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://setuprouter.com/router/hitron-technologies/bvw-3653/135.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Hitron",
+    "https://deviwiki.com/wiki/Hitron",
+    "https://fcc.report/company/Hitron-Technologies"
+  ],
+  "search_results": [
+    {
+      "title": "Hitron BVW-3653 - SetupRouter.com",
+      "url": "https://setuprouter.com/router/hitron-technologies/bvw-3653/135.pdf",
+      "date": null,
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Hitron - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Hitron",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Hitron - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Hitron",
+      "date": "2018-07-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Hitron TECHNOLOGIES FCC Filings",
+      "url": "https://fcc.report/company/Hitron-Technologies",
+      "date": "2025-01-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWN4403A  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

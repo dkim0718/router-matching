@@ -1,0 +1,65 @@
+{
+  "id": "072dd2ae-f4c2-42cd-84e2-73fa47de515e",
+  "model": "sonar-pro",
+  "created": 1752336540,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/XV3AB03B",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/Cideko_Simple_Box_Advanced_(AB03B)",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/XV3AB03B/1611057.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID XV3AB03B - FCC Report",
+      "url": "https://fcc.report/FCC-ID/XV3AB03B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cideko Simple Box Advanced (AB03B) - TechInfoDepot",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/Cideko_Simple_Box_Advanced_(AB03B)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/XV3AB03B/1611057.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XV3AB03B  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

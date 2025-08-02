@@ -1,0 +1,65 @@
+{
+  "id": "6e618d1d-9899-4e54-8926-e7cd6b853583",
+  "model": "sonar-pro",
+  "created": 1752334021,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 32,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/giga-byte-technology/gn-wlma101",
+    "https://services.gigabyte.com/warranty/en-us/",
+    "https://download1.gigabyte.com/Files/Manual/comm_manual_gn-a17gu_e.pdf",
+    "https://www.manualslib.com/manual/1282209/Gigabyte-Aircruiser-G.html",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gigabyte"
+  ],
+  "search_results": [
+    {
+      "title": "GN-WLMA101 - giga-byte technology co., ltd.",
+      "url": "https://device.report/giga-byte-technology/gn-wlma101",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Identify your product - Consumer - GIGABYTE Service",
+      "url": "https://services.gigabyte.com/warranty/en-us/",
+      "date": null,
+      "last_updated": "2024-09-26"
+    },
+    {
+      "title": "Wireless Access Point",
+      "url": "https://download1.gigabyte.com/Files/Manual/comm_manual_gn-a17gu_e.pdf",
+      "date": null,
+      "last_updated": "2024-05-14"
+    },
+    {
+      "title": "Gigabyte AirCruiser G User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/1282209/Gigabyte-Aircruiser-G.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Gigabyte - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gigabyte",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (no FCC ID listed for Gigabyte GN-A17GU in the available sources)\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

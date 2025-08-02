@@ -1,0 +1,65 @@
+{
+  "id": "26a8d162-6d65-4d07-bdf0-6357fd3291a7",
+  "model": "sonar-pro",
+  "created": 1752331819,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://downloads.linksys.com/downloads/userguide/1224689485553/DPC3008_UG_US.pdf",
+    "https://wikidevi.wi-cat.ru/Comcast"
+  ],
+  "search_results": [
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": null,
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Linksys DPC3008 User Guide",
+      "url": "https://downloads.linksys.com/downloads/userguide/1224689485553/DPC3008_UG_US.pdf",
+      "date": null,
+      "last_updated": "2024-07-01"
+    },
+    {
+      "title": "Comcast - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Comcast",
+      "date": "2018-10-23",
+      "last_updated": "2025-04-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102033\n\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7f389715-188e-49fe-9204-d61133e9498a",
+  "model": "sonar-pro",
+  "created": 1752342568,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 17,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/X5T-MURCXX/1400547.pdf",
+    "https://fccid.io/2ACWB-W15M/Test-Report/11904745-E2V3-FCCIC-Report-WPT-RF-Exposure-3569280",
+    "https://fccid.io/2ACWB-W15M/RF-Exposure-Info/11904745-E2V2-FCCIC-Report-WPT-RF-Exposure-3551069",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.volza.com/p/portable-battery-charger/import/"
+  ],
+  "search_results": [
+    {
+      "title": "FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/X5T-MURCXX/1400547.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "11904745-E2V3 FCCIC Report WPT RF Exposure - W15M",
+      "url": "https://fccid.io/2ACWB-W15M/Test-Report/11904745-E2V3-FCCIC-Report-WPT-RF-Exposure-3569280",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "11904745-E2V2 FCCIC Report WPT RF Exposure - FCC ID",
+      "url": "https://fccid.io/2ACWB-W15M/RF-Exposure-Info/11904745-E2V2-FCCIC-Report-WPT-RF-Exposure-3551069",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Portable Battery Charger Imports in World",
+      "url": "https://www.volza.com/p/portable-battery-charger/import/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X5T-MURCXX  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

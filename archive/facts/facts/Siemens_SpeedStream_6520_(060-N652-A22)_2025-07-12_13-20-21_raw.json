@@ -1,0 +1,65 @@
+{
+  "id": "18dfba9a-4e83-4cbc-bcd0-d6beff391615",
+  "model": "sonar-pro",
+  "created": 1752340821,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 14,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Siemens_SpeedStream_6515",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Siemens_SpeedStream_6520EX",
+    "https://techinfodepot.shoutwiki.com/wiki/Siemens_SpeedStream_6520_(060-N652-A22)",
+    "https://router-network.com/siemens/speedstream-6520-060-n651-a20",
+    "https://fcc.report/FCC-ID/SN8N650A01/485054.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Siemens SpeedStream 6515",
+      "url": "https://wikidevi.wi-cat.ru/Siemens_SpeedStream_6515",
+      "date": "2024-08-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Siemens SpeedStream 6520EX - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Siemens_SpeedStream_6520EX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siemens SpeedStream 6520 (060-N652-A22) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Siemens_SpeedStream_6520_(060-N652-A22)",
+      "date": "2005-08-25",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "Siemens - SpeedStream 6520 (060-N651-A20) Router Login",
+      "url": "https://router-network.com/siemens/speedstream-6520-060-n651-a20",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Nemko Test Report: 4L0521RUS1Rev1 Applicant",
+      "url": "https://fcc.report/FCC-ID/SN8N650A01/485054.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SN8N652  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

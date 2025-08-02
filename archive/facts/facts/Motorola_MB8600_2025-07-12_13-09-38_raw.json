@@ -1,0 +1,65 @@
+{
+  "id": "038280d0-6611-49ef-acc2-1d213c147e90",
+  "model": "sonar-pro",
+  "created": 1752340178,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 19,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/AZ489FT7086",
+    "https://help.motorolanetwork.com/kb/general/where-can-i-find-the-cm-mac-and-serial-number-html",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://help.motorolanetwork.com/kb/wifi/where-can-i-find-the-wireless-network-name-ssid-and-wireless-security-key-password-for-the-motorola-gateway"
+  ],
+  "search_results": [
+    {
+      "title": "AZ489FT7086 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/AZ489FT7086",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Where can I find the CM MAC and Serial Number? - Motorola Network",
+      "url": "https://help.motorolanetwork.com/kb/general/where-can-i-find-the-cm-mac-and-serial-number-html",
+      "date": "2024-01-01",
+      "last_updated": "2025-01-19"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Where can I find the Wireless Network Name SSID and Wireless ...",
+      "url": "https://help.motorolanetwork.com/kb/wifi/where-can-i-find-the-wireless-network-name-ssid-and-wireless-security-key-password-for-the-motorola-gateway",
+      "date": "2024-01-01",
+      "last_updated": "2024-12-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AHKZMTRLC006\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

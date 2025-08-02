@@ -1,0 +1,65 @@
+{
+  "id": "b0c73df5-6247-40fd-9886-f4b06770655e",
+  "model": "sonar-pro",
+  "created": 1752342921,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/hiwifi_gee/hiwifi_gee_hc5661a",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/HiWiFi/Gee_HC5661",
+    "https://techinfodepot.shoutwiki.com/wiki/HiWiFi_HC6361",
+    "https://github.com/Einic/HiWiFi-HC5661A-Openwrt"
+  ],
+  "search_results": [
+    {
+      "title": "HiWiFi/Gee HC5661A - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/hiwifi_gee/hiwifi_gee_hc5661a",
+      "date": "2025-05-14",
+      "last_updated": "2024-06-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "HiWiFi HC5661 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HiWiFi/Gee_HC5661",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HiWiFi HC6361 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HiWiFi_HC6361",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Einic/HiWiFi-HC5661A-Openwrt: Current Stable Release - GitHub",
+      "url": "https://github.com/Einic/HiWiFi-HC5661A-Openwrt",
+      "date": "2019-10-13",
+      "last_updated": "2024-10-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

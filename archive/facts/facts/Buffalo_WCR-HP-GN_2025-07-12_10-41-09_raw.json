@@ -1,0 +1,65 @@
+{
+  "id": "bef82f20-fbe0-4565-a922-0817b0c2a385",
+  "model": "sonar-pro",
+  "created": 1752331269,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.scribd.com/doc/179228710/UserManual-EN-pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Buffalo",
+    "https://fcc.report/FCC-ID/FDI-09101676-0/1207104.pdf",
+    "https://fcc.report/FCC-ID/FDI-09101884-0/1382836.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "User Manual WCR-GN / WCR-HP-GN: Airstation N ... - Scribd",
+      "url": "https://www.scribd.com/doc/179228710/UserManual-EN-pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Buffalo - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo",
+      "date": "2022-12-03",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "User Manual WCR-GN - FCC Report",
+      "url": "https://fcc.report/FCC-ID/FDI-09101676-0/1207104.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/FDI-09101884-0/1382836.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101884-0\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

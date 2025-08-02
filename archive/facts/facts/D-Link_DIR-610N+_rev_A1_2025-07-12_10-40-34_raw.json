@@ -1,0 +1,65 @@
+{
+  "id": "2bd56513-f541-466f-8bc8-fea02f10479a",
+  "model": "sonar-pro",
+  "created": 1752331234,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/d-link/d-link_dir-610_a1",
+    "https://www.192-168-0-1login.org/router/d-link/dir-610n-rev-a1/1015/",
+    "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-610N+_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-610 A1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/d-link/d-link_dir-610_a1",
+      "date": "2025-04-12",
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "D-Link DIR-610N+ rev A1 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/d-link/dir-610n-rev-a1/1015/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": "2016-02-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-610N+ rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-610N+_rev_A1",
+      "date": "2013-07-23",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR610NA1  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

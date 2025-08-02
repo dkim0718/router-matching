@@ -1,0 +1,65 @@
+{
+  "id": "a30dbdb8-5902-473c-b68e-de31d8750fbc",
+  "model": "sonar-pro",
+  "created": 1752341049,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 108,
+    "total_tokens": 170,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/shuttle/shuttle_omninas_kd20",
+    "https://faq.shuttle.eu/faq:omninas:kd20",
+    "https://download.shuttle.eu/Datasheets/NAS/KD20_e.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/shuttle/kd20"
+  ],
+  "search_results": [
+    {
+      "title": "Shuttle OMNINAS KD20 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/shuttle/shuttle_omninas_kd20",
+      "date": "2024-11-12",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "KD20 - OMNINAS",
+      "url": "https://faq.shuttle.eu/faq:omninas:kd20",
+      "date": "2020-12-09",
+      "last_updated": "2025-05-18"
+    },
+    {
+      "title": "[PDF] Shuttle OMNINAS KD20 (NAS) - Download",
+      "url": "https://download.shuttle.eu/Datasheets/NAS/KD20_e.pdf",
+      "date": null,
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Shuttle OMNINAS KD20",
+      "url": "https://openwrt.org/toh/shuttle/kd20",
+      "date": "2024-02-12",
+      "last_updated": "2025-02-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources  \nsources: [1][2][3][5]\n\nThere is no FCCID listed for the Shuttle OMNINAS KD20 in the provided search results. This device appears to be a network-attached storage (NAS) without integrated wireless capabilities, which typically means it might not require FCC certification as a radio transmitter. If you need the FCCID for compliance or regulatory reasons, you may need to check the device label or documentation, or consult the FCC ID search database directly[4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

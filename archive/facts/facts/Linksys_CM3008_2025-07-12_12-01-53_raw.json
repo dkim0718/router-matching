@@ -1,0 +1,65 @@
+{
+  "id": "f7197c06-afe5-47ce-b684-68ccb94055ac",
+  "model": "sonar-pro",
+  "created": 1752336113,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_CG6350",
+    "http://cache-www.belkin.com/support/dl/LINKSYS%20CM30XX%20USER%20GUIDE%20LNKPG-00293%20REV%20B00.pdf",
+    "https://files.bbystatic.com/iOd2ix3I9HM4cH%2F6u4W58A==/5712219_qsg_2.pdf",
+    "https://fccid.io/2AYRA-08436"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Linksys CG6350 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_CG6350",
+      "date": "2017-12-01",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "[PDF] Cable Modem - Belkin",
+      "url": "http://cache-www.belkin.com/support/dl/LINKSYS%20CM30XX%20USER%20GUIDE%20LNKPG-00293%20REV%20B00.pdf",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "[PDF] Quick Start Guide - Cable Modems CM3008 | CM3016 | CM3024",
+      "url": "https://files.bbystatic.com/iOd2ix3I9HM4cH%2F6u4W58A==/5712219_qsg_2.pdf",
+      "date": null,
+      "last_updated": "2025-01-20"
+    },
+    {
+      "title": "Linksys USA, . Linksys Velop Pro 6E 08436 FCC ID 2AYRA-08436",
+      "url": "https://fccid.io/2AYRA-08436",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-CM3008  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

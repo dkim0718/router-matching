@@ -1,0 +1,65 @@
+{
+  "id": "541f4694-21db-4c96-9693-b0ebc21577fe",
+  "model": "sonar-pro",
+  "created": 1752334425,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_WBR-1310_rev_B1",
+    "https://fccid.io/KA2WBR1310/User-Manual/Users-Manual-645173",
+    "http://legacyfiles.us.dlink.com/WBR-1310/REVD/WBR-1310_REVD_DATASHEET_1.00_EN.PDF",
+    "https://fcc.report/FCC-ID/ka2wbr1310",
+    "https://router-network.com/d-link/wbr-1310-rev-a1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link WBR-1310 rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_WBR-1310_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WBR1310 IEEE 802.11g Wireless Router User Manual D Link",
+      "url": "https://fccid.io/KA2WBR1310/User-Manual/Users-Manual-645173",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Wireless G Router (WBR-1310) - D-Link",
+      "url": "http://legacyfiles.us.dlink.com/WBR-1310/REVD/WBR-1310_REVD_DATASHEET_1.00_EN.PDF",
+      "date": null,
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "ka2wbr1310 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ka2wbr1310",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link - WBR-1310 rev A1 Default Login and Password",
+      "url": "https://router-network.com/d-link/wbr-1310-rev-a1",
+      "date": null,
+      "last_updated": "2024-10-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WBR1310  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

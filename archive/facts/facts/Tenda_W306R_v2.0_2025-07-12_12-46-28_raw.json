@@ -1,0 +1,65 @@
+{
+  "id": "df889790-c17a-4cff-a2c2-366bfddd0da8",
+  "model": "sonar-pro",
+  "created": 1752338788,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/tenda/w306r",
+    "https://fccid.io/V7TW268R",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Tenda_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Tenda",
+    "https://wikidevi.wi-cat.ru/Tenda_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Tenda W306R",
+      "url": "https://openwrt.org/toh/tenda/w306r",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "FCC ID V7TW268R WIRELESS-N BROADBAND ROUTER by ...",
+      "url": "https://fccid.io/V7TW268R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Tenda Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Tenda_Wireless_Devices",
+      "date": null,
+      "last_updated": "2024-07-03"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Tenda",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Tenda",
+      "date": "2017-12-04",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "Tenda PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Tenda_PCB_ID",
+      "date": "2025-01-26",
+      "last_updated": "2025-02-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TW307R\nsources: [3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

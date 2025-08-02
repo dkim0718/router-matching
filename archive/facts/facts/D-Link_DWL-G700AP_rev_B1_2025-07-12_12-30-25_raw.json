@@ -1,0 +1,65 @@
+{
+  "id": "64ab3ee3-b36d-49d4-ae7f-a88ba2a92a9a",
+  "model": "sonar-pro",
+  "created": 1752337825,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KA2DWL700AP-A1",
+    "https://fccid.io/KA2DWLG700APB1/Label/ID-LABEL-SAMPLE-543550",
+    "https://support.dlink.com/resource/products/DWL-G700AP/REVA/DWL-G700AP_REVA_QIG_1.00_EN.PDF",
+    "https://support.dlink.com/emulators/dwlg700ap/",
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8186"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID KA2DWL700AP-A1 D-Link Air 2.4 GHz Wireless Access ...",
+      "url": "https://fccid.io/KA2DWL700AP-A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link AIR PLUS G 2.4GHz WIRELESS ACCESS POINT - FCC ID",
+      "url": "https://fccid.io/KA2DWLG700APB1/Label/ID-LABEL-SAMPLE-543550",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] DWL-G700AP - D-Link Support",
+      "url": "https://support.dlink.com/resource/products/DWL-G700AP/REVA/DWL-G700AP_REVA_QIG_1.00_EN.PDF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DWL-G700AP - D-Link Technical Support",
+      "url": "https://support.dlink.com/emulators/dwlg700ap/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Realtek RTL8186 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2024-10-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWLG700APB1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

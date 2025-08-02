@@ -1,0 +1,65 @@
+{
+  "id": "9e18f434-6f12-422a-a76a-276df810bee0",
+  "model": "sonar-pro",
+  "created": 1752331658,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/SMC_SMCWGBR14-N2",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWGBR14-N2"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14-GM - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+      "date": "2019-12-14",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMCWGBR14-N2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWGBR14-N2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/SMC - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+      "date": "2020-12-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC SMCWGBR14-N2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWGBR14-N2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SI5WRT390U  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

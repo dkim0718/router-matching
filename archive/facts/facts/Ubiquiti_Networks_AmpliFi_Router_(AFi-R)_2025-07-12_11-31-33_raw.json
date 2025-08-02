@@ -1,0 +1,65 @@
+{
+  "id": "1bf9d59a-0fa6-4eb5-afed-3455e422882b",
+  "model": "sonar-pro",
+  "created": 1752334293,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 20,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Ubiquiti_Networks_AmpliFi_Router_(AFi-R)",
+    "https://fccid.io/SWX-AFRP/Label/ID-Label-Location-Info-AFi-R-G-4760191",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_AmpliFi_Instant_Router_(AFi-INS-R)",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_AmpliFi_Router_(AFi-R)"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks AmpliFi Router (AFi-R) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Ubiquiti_Networks_AmpliFi_Router_(AFi-R)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "Ubiquiti AFi-R-G AFRP AmpliFi Router Label Diagram Ubiquiti .",
+      "url": "https://fccid.io/SWX-AFRP/Label/ID-Label-Location-Info-AFi-R-G-4760191",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks AmpliFi Instant Router (AFi-INS-R) - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_AmpliFi_Instant_Router_(AFi-INS-R)",
+      "date": "2021-01-05",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "Ubiquiti Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks",
+      "date": "2024-04-08",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "Ubiquiti Networks AmpliFi Router (AFi-R) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_AmpliFi_Router_(AFi-R)",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-AFR  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

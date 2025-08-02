@@ -1,0 +1,65 @@
+{
+  "id": "66cf784c-f763-4c1c-a45e-276dfa093c96",
+  "model": "sonar-pro",
+  "created": 1752336123,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://gditechnology.com/manuals/Arris_CM550_User_Manual.pdf",
+    "https://fccid.io/UID",
+    "https://fccid.io",
+    "https://fcc.report/company/Arris-Group-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Touchstone Cable Modem CM550 User Guide - GDI Technology, Inc.",
+      "url": "http://gditechnology.com/manuals/Arris_CM550_User_Manual.pdf",
+      "date": null,
+      "last_updated": "2024-12-24"
+    },
+    {
+      "title": "UID - ARRIS FCC Wireless Applications",
+      "url": "https://fccid.io/UID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "ARRIS Group, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Arris-Group-Inc",
+      "date": "2018-01-25",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDCM550A  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "5d78de1a-3008-4487-b276-3b79c83477fa",
+  "model": "sonar-pro",
+  "created": 1752333359,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PAB2LFS001",
+    "https://fcc.report/FCC-ID/PAB2LFS002/1911545.pdf",
+    "https://fcc.report/FCC-ID/PAB2LFS002/1911542.pdf",
+    "https://wikidevi.wi-cat.ru/ASUS_Internet_Radio_(AIR)",
+    "https://fccid.io/PAB2LFS002/User-Manual/user-manual-1911033"
+  ],
+  "search_results": [
+    {
+      "title": "Logic3 plc Scuderia FS1 2LFS001 FCC ID PAB2LFS001",
+      "url": "https://fccid.io/PAB2LFS001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC/IC Radio Test Report",
+      "url": "https://fcc.report/FCC-ID/PAB2LFS002/1911545.pdf",
+      "date": null,
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "[PDF] logic-3 120W.-FERRARI-KN-1722 SILK SCREEN r(\u7ea2 ... - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PAB2LFS002/1911542.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS Internet Radio (AIR) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_Internet_Radio_(AIR)",
+      "date": "2022-05-13",
+      "last_updated": null
+    },
+    {
+      "title": "2LFS002 Scuderia FS1 Air User Manual iW1 Logic3 plc - FCC ID",
+      "url": "https://fccid.io/PAB2LFS002/User-Manual/user-manual-1911033",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PAB2LFS002  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

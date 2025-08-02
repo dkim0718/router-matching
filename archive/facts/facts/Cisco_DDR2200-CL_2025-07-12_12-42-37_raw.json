@@ -1,0 +1,65 @@
+{
+  "id": "d3fbfe1f-f50d-47d9-8901-4f70779c75ab",
+  "model": "sonar-pro",
+  "created": 1752338557,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/MXF-ADV981119G/RF-Exposure-Info/RF-Exposure-Info-1566538.pdf",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Cisco/802dot11g",
+    "https://www.cisco.com/c/dam/en/us/support/docs/services/sntc/SNTC-PID-Check-final.xlsx",
+    "https://wikidevi.wi-cat.ru/Cisco"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RF EXPOSURE REPORT - FCC ID",
+      "url": "https://fccid.io/MXF-ADV981119G/RF-Exposure-Info/RF-Exposure-Info-1566538.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Cisco/802dot11g",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Cisco/802dot11g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[XLS] Product Family List - Cisco",
+      "url": "https://www.cisco.com/c/dam/en/us/support/docs/services/sntc/SNTC-PID-Check-final.xlsx",
+      "date": null,
+      "last_updated": "2024-10-24"
+    },
+    {
+      "title": "Cisco - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cisco",
+      "date": "2024-11-11",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-ADV981119G  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

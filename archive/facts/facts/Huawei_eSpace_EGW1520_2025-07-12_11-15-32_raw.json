@@ -1,0 +1,65 @@
+{
+  "id": "2832a39f-5cc4-4e51-99fb-fb5e5a9a877a",
+  "model": "sonar-pro",
+  "created": 1752333332,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_eSpace_EGW1500E",
+    "https://wikidevi.wi-cat.ru/Huawei_eSpace_EGW1500E",
+    "https://fccid.io/QISEGW1520A/User-Manual/QuickStartGuide-pdf-1894881",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/QISEGW1520A/User-Manual/UserManual-Part2-pdf-1894872"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei eSpace EGW1500E - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_eSpace_EGW1500E",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Huawei eSpace EGW1500E",
+      "url": "https://wikidevi.wi-cat.ru/Huawei_eSpace_EGW1500E",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "EGW1520A eSpace EGW1520 User Manual QuickStartGuide ...",
+      "url": "https://fccid.io/QISEGW1520A/User-Manual/QuickStartGuide-pdf-1894881",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EGW1520A eSpace EGW1520 User Manual UserManual_Part2 ...",
+      "url": "https://fccid.io/QISEGW1520A/User-Manual/UserManual-Part2-pdf-1894872",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISEGW1520A  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

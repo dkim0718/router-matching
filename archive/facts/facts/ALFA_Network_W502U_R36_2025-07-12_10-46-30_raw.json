@@ -1,0 +1,65 @@
+{
+  "id": "dcdd01c3-0eef-4733-8bef-fd2943c78129",
+  "model": "sonar-pro",
+  "created": 1752331590,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 31,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ALFA_Network_AIP-W502U",
+    "https://wikidevi.wi-cat.ru/List_of_ALFA_Network_Wireless_Devices",
+    "https://store.rokland.com/blogs/news/15888900-alfa-r36-router-model-now-available-for-awus036nhv",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W502U"
+  ],
+  "search_results": [
+    {
+      "title": "ALFA Network AIP-W502U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ALFA_Network_AIP-W502U",
+      "date": "2020-12-16",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "List of ALFA Network Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ALFA_Network_Wireless_Devices",
+      "date": "2020-12-16",
+      "last_updated": "2025-03-06"
+    },
+    {
+      "title": "Alfa R36 router model now available for AWUS036NHV - Rokland",
+      "url": "https://store.rokland.com/blogs/news/15888900-alfa-r36-router-model-now-available-for-awus036nhv",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ALFA Network AIP-W502U - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W502U",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UQ2502; V8YFIU816202T00W  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

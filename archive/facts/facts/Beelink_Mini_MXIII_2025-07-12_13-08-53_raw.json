@@ -1,0 +1,65 @@
+{
+  "id": "83c09231-d68e-459f-92c4-668510ce85bc",
+  "model": "sonar-pro",
+  "created": 1752340133,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_802.11ac_Hardware/Media_Players",
+    "https://locksmithkeyless.answerbase.com/4039736/Where-can-I-find-the-FCC-ID-PART-",
+    "https://techinfodepot.shoutwiki.com/wiki/Beelink_Mini_MXIII",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/QI3BEC-MX220UT5G"
+  ],
+  "search_results": [
+    {
+      "title": "List of 802.11ac Hardware/Media Players",
+      "url": "https://wikidevi.wi-cat.ru/List_of_802.11ac_Hardware/Media_Players",
+      "date": "2018-12-28",
+      "last_updated": null
+    },
+    {
+      "title": "Where can I find the FCC ID & PART # ? () - Locksmith Keyless Q&A",
+      "url": "https://locksmithkeyless.answerbase.com/4039736/Where-can-I-find-the-FCC-ID-PART-",
+      "date": "2022-05-27",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "Beelink Mini MXIII - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Beelink_Mini_MXIII",
+      "date": "2017-10-01",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "QI3BEC-MX220UT5G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/QI3BEC-MX220UT5G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YEW-ME4100CM389\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

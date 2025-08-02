@@ -1,0 +1,65 @@
+{
+  "id": "f6c4504e-fc20-4f1a-bbe4-62faa5dbe97f",
+  "model": "sonar-pro",
+  "created": 1752336397,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/engenius-esr9855g-multimedia-enhanced-wireless-n-gaming-router-with-gigabit-reviewed/",
+    "https://fccid.io/A8J-ESR350",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR9855G",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Engenius ESR9855G Multimedia Enhanced Wireless N Gaming ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/engenius-esr9855g-multimedia-enhanced-wireless-n-gaming-router-with-gigabit-reviewed/",
+      "date": null,
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "EnGenius Technologies Wireless N300 Router ESR350 FCC ID A8J ...",
+      "url": "https://fccid.io/A8J-ESR350",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ESR9855G - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR9855G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR9855G  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

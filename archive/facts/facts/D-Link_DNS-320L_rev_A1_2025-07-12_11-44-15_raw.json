@@ -1,0 +1,65 @@
+{
+  "id": "a73b72ce-7c3b-4ca5-b65a-0b6f6f850a7d",
+  "model": "sonar-pro",
+  "created": 1752335055,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://groups.google.com/g/alt-f/c/pmrr8goptLE",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-320_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DNS-320L_rev_A1",
+    "https://files.dlink.com.au/products/DNS-320/REV_A/Manuals/v1.00/DNS-320_A1_Manual_v1.00(WW).pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link"
+  ],
+  "search_results": [
+    {
+      "title": "Experimental RC4.1 available for the DNS-320L-rev-A1/A2 ...",
+      "url": "https://groups.google.com/g/alt-f/c/pmrr8goptLE",
+      "date": null,
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "D-Link DIR-320 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-320_rev_A1",
+      "date": "2007-09-20",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "D-Link DNS-320L rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DNS-320L_rev_A1",
+      "date": "2015-05-06",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "[PDF] USER MANUAL - ShareCenter\u2122 Pulse DNS-320",
+      "url": "https://files.dlink.com.au/products/DNS-320/REV_A/Manuals/v1.00/DNS-320_A1_Manual_v1.00(WW).pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link",
+      "date": "2020-05-13",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

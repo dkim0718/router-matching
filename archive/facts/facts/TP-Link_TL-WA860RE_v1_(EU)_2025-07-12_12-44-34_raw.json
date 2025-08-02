@@ -1,0 +1,65 @@
+{
+  "id": "833eb34c-ef81-46a3-8a21-a71c8b7af3c2",
+  "model": "sonar-pro",
+  "created": 1752338674,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 19,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WA860RE/User-Manual/TL-WA860RE-User-Manual-2484665",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WA860RE_v1.x",
+    "https://device.report/tp-link/tl-wa860re",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://static.tp-link.com/res/down/doc/TL-WA860RE(EU_V1_UG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "WA860RE 300Mbps WiFi Range Extender Power Outlet Pass ...",
+      "url": "https://fccid.io/TE7WA860RE/User-Manual/TL-WA860RE-User-Manual-2484665",
+      "date": null,
+      "last_updated": "2024-09-13"
+    },
+    {
+      "title": "TP-LINK TL-WA860RE v1.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WA860RE_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-09"
+    },
+    {
+      "title": "TP-LINK TL WA860RE - device.report",
+      "url": "https://device.report/tp-link/tl-wa860re",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TL-WA860RE - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WA860RE(EU_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA860RE\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

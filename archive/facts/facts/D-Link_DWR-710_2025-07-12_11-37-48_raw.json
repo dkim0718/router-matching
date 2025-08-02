@@ -1,0 +1,65 @@
+{
+  "id": "06b75c98-c172-4025-bc0b-6ce140228748",
+  "model": "sonar-pro",
+  "created": 1752334668,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KA2WR710B1/Letter/STC-Request-Letter-2187451",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/KA2IR3060A1",
+    "https://fcc.report/FCC-ID/KA2DIR601A1",
+    "https://www.scribd.com/document/328560476/D-LINK-setup-manual"
+  ],
+  "search_results": [
+    {
+      "title": "WR710B1 HSPA+ Le Petit Router Cover Letter DWR-710 ... - FCC ID",
+      "url": "https://fccid.io/KA2WR710B1/Letter/STC-Request-Letter-2187451",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "KA2IR3060A1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2IR3060A1",
+      "date": "2019-04-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "KA2DIR601A1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DIR601A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-LINK Setup Manual | PDF | Wireless Lan - Scribd",
+      "url": "https://www.scribd.com/document/328560476/D-LINK-setup-manual",
+      "date": "2025-07-02",
+      "last_updated": "2025-07-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WR710B1; KA2WR710A1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

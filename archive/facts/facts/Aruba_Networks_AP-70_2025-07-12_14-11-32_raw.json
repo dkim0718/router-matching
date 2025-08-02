@@ -1,0 +1,65 @@
+{
+  "id": "52031d18-a5a2-4e16-8094-c1c6209b5c95",
+  "model": "sonar-pro",
+  "created": 1752343891,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Aruba_Networks",
+    "https://fccid.io/Q9DWAP3212-001/RF-Exposure-Info/RFx-2581341",
+    "https://fccid.io/ANATEL/01209-06-02472/Manual/B1903562-7BCC-4555-9FE1-3C6972167DF0/PDF",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.pcliquidations.com/p65210-aruba-networks-ap-70"
+  ],
+  "search_results": [
+    {
+      "title": "Aruba Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks",
+      "date": "2024-10-17",
+      "last_updated": "2024-10-30"
+    },
+    {
+      "title": "Aruba Networks, . Inflight Access Point - WAP3212-001 - FCC ID",
+      "url": "https://fccid.io/Q9DWAP3212-001/RF-Exposure-Info/RFx-2581341",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Aruba AP 70 - Access Point - FCC ID",
+      "url": "https://fccid.io/ANATEL/01209-06-02472/Manual/B1903562-7BCC-4555-9FE1-3C6972167DF0/PDF",
+      "date": null,
+      "last_updated": "2024-12-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Aruba Networks AP-70 Wireless 2 Port 10/100 Access Point",
+      "url": "https://www.pcliquidations.com/p65210-aruba-networks-ap-70",
+      "date": "2025-02-20",
+      "last_updated": "2025-02-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DARUBA70  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

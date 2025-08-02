@@ -1,0 +1,65 @@
+{
+  "id": "c1cd1184-9c9e-4760-9c40-629a76bf808a",
+  "model": "sonar-pro",
+  "created": 1752333304,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edimax_WV-C800APN",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/NDD9574381406",
+    "https://wikidevi.wi-cat.ru/Celeno",
+    "https://fccid.io/NDDC800AP1022/Letter/POA-1439547.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax WV-C800APN",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_WV-C800APN",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID NDD9574381406",
+      "url": "https://fcc.report/FCC-ID/NDD9574381406",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Celeno - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Celeno",
+      "date": "2022-11-24",
+      "last_updated": null
+    },
+    {
+      "title": "Untitled - FCC ID",
+      "url": "https://fccid.io/NDDC800AP1022/Letter/POA-1439547.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDDC800AP1022  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

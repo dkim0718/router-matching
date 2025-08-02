@@ -1,0 +1,65 @@
+{
+  "id": "275a9a5d-1a1e-433f-85da-211a8dae8621",
+  "model": "sonar-pro",
+  "created": 1752342118,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 29,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-N12",
+    "https://deviwiki.com/wiki/ASUS_RT-N12_rev_D1",
+    "https://fcc.report/FCC-ID/MSQ-RTN12HP/1864375.pdf",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "Asus RT-N12 - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-N12",
+      "date": "2023-06-03",
+      "last_updated": "2024-04-09"
+    },
+    {
+      "title": "ASUS RT-N12 rev D1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N12_rev_D1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "[PDF] Asus BR-6423AHN (RT-N12HP) - FCC Report",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTN12HP/1864375.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Asus routers - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTN12D; MSQ-RTN12D1  \nsources: [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

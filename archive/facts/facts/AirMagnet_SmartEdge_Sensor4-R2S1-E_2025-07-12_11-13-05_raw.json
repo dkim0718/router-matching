@@ -1,0 +1,65 @@
+{
+  "id": "dcd67a7a-2416-4386-80eb-8986132bd1f0",
+  "model": "sonar-pro",
+  "created": 1752333185,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RD7A5020/582657.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/fccid/RD7A5020",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://assets.tequipment.net/assets/1/26/AirMagnetEnterpriseSmartEdgeSeries4Sensor_DataSheet.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RF940629L08 _AirMagnet SmartEdge Sensor__407 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RD7A5020/582657.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AirMagnet SmartEdge Sensor - device.report",
+      "url": "https://device.report/fccid/RD7A5020",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Datasheet: AirMagnet Enterprise SmartEdge, Series 4 Sensor",
+      "url": "https://assets.tequipment.net/assets/1/26/AirMagnetEnterpriseSmartEdgeSeries4Sensor_DataSheet.pdf",
+      "date": null,
+      "last_updated": "2025-03-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RD7A5020  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

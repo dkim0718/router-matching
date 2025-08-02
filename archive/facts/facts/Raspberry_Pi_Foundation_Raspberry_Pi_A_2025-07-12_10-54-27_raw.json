@@ -1,0 +1,65 @@
+{
+  "id": "776a4249-4a98-4c59-a8b0-6a09eb2efe27",
+  "model": "sonar-pro",
+  "created": 1752332067,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 153,
+    "total_tokens": 214,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/RPF_Raspberry_Pi_4_Model_B_2GB",
+    "https://forums.raspberrypi.com/viewtopic.php?t=161110",
+    "https://techinfodepot.shoutwiki.com/wiki/RPF_Raspberry_Pi_series",
+    "https://techinfodepot.shoutwiki.com/wiki/RPF_Raspberry_Pi_3_Model_B+",
+    "https://forums.raspberrypi.com/viewtopic.php?t=171700"
+  ],
+  "search_results": [
+    {
+      "title": "RPF Raspberry Pi 4 Model B 2GB - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/RPF_Raspberry_Pi_4_Model_B_2GB",
+      "date": "2019-07-03",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "RPI 1 FCC ID - Raspberry Pi Forums",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=161110",
+      "date": "2021-11-26",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "RPF Raspberry Pi series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/RPF_Raspberry_Pi_series",
+      "date": "2023-10-18",
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "RPF Raspberry Pi 3 Model B+ - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/RPF_Raspberry_Pi_3_Model_B+",
+      "date": "2023-05-05",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "FCC Certification for Pi in a Box - Raspberry Pi Forums",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=171700",
+      "date": "2021-10-13",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The original **Raspberry Pi Model A** does **not have an FCC ID**. As per discussions in the Raspberry Pi forums, the Model A, along with the early Model B (up to v2.0), are classified as **Class A devices**, which do not require FCC certification or an assigned FCC ID; only compliance verification is necessary. The FCC logo may be present on the board, but there is no specific FCC ID assigned to the Raspberry Pi Model A. All subsequent Raspberry Pi models that are Class B devices (from Model B v2.1 onward) have FCC IDs, generally using the grantee code 2ABCB, but this does not apply to the original Model A[2].\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

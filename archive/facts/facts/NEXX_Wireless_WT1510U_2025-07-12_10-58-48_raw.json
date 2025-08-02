@@ -1,0 +1,65 @@
+{
+  "id": "8f655b48-8cdc-47c6-afdb-1fd2ace25654",
+  "model": "sonar-pro",
+  "created": 1752332328,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/N28WT1510U",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Nexx_WT1520",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/N28WT1510U/1708329.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID N28WT1510U - FCC Report",
+      "url": "https://fcc.report/FCC-ID/N28WT1510U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Nexx WT1520 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Nexx_WT1520",
+      "date": "2019-10-05",
+      "last_updated": "2025-04-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Nexx Wireless Co.,Ltd - FCC Report",
+      "url": "https://fcc.report/FCC-ID/N28WT1510U/1708329.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N28WT1510U  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

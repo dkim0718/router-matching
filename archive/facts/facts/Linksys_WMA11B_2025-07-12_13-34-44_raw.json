@@ -1,0 +1,65 @@
+{
+  "id": "ead12406-e937-4a5b-9cd0-3a0cec5a6bbe",
+  "model": "sonar-pro",
+  "created": 1752341684,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Linksys_WMA11B",
+    "https://fccid.io/Q87-WML11B/User-Manual/user-manual-part-6-413968",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WMA11B",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/Q87-WML11B"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WMA11B - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_WMA11B",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WML11B Wireless-B Media Link for Music User Manual Book ...",
+      "url": "https://fccid.io/Q87-WML11B/User-Manual/user-manual-part-6-413968",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WMA11B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WMA11B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Q87-WML11B - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WML11B",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-03251  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

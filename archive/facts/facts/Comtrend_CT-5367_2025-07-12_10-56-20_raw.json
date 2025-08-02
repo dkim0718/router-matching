@@ -1,0 +1,65 @@
+{
+  "id": "9109e75a-d12f-4f14-ae74-df66dbc5437b",
+  "model": "sonar-pro",
+  "created": 1752332180,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/L9V-5367/1335976.pdf",
+    "https://www.exploit-db.com/exploits/40372",
+    "https://deviwiki.com/wiki/Comtrend_CT-536+",
+    "https://www.comtrend.com/dbase/upload/CT5367_021908.pdf",
+    "https://wikidevi.wi-cat.ru/Comtrend_CT-536+"
+  ],
+  "search_results": [
+    {
+      "title": "680007-030 Chamis Label Lab",
+      "url": "https://fcc.report/FCC-ID/L9V-5367/1335976.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "COMTREND ADSL Router CT-5367 C01_R12 / CT-5624 ...",
+      "url": "https://www.exploit-db.com/exploits/40372",
+      "date": "2016-09-13",
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend CT-536+",
+      "url": "https://deviwiki.com/wiki/Comtrend_CT-536+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "CT-5367",
+      "url": "https://www.comtrend.com/dbase/upload/CT5367_021908.pdf",
+      "date": null,
+      "last_updated": "2024-01-23"
+    },
+    {
+      "title": "Comtrend CT-536+ - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Comtrend_CT-536+",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: L9V-5367  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "8868e335-52fa-4b9f-aa52-0a0d607a9cc9",
+  "model": "sonar-pro",
+  "created": 1752339810,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D7231C/852570.pdf",
+    "https://www.ifixit.com/Device/Dynex_DX-WEGRTR",
+    "https://fcc.report/FCC-ID/K7SF5D7230D/852530.pdf",
+    "https://setuprouter.com/router/dynex/passwords.htm",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dynex"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] 9RX4 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7231C/852570.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Dynex DX-WEGRTR Repair Help: Learn How to Fix It Yourself. - iFixit",
+      "url": "https://www.ifixit.com/Device/Dynex_DX-WEGRTR",
+      "date": "2007-10-08",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] 9RX4 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7230D/852530.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Dynex Passwords - SetupRouter.com",
+      "url": "https://setuprouter.com/router/dynex/passwords.htm",
+      "date": "2024-11-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Dynex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dynex",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7231C  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

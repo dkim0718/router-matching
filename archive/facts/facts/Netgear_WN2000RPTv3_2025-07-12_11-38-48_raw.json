@@ -1,0 +1,65 @@
+{
+  "id": "df9b01a6-e0bc-441e-a890-e99896436838",
+  "model": "sonar-pro",
+  "created": 1752334728,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=941451",
+    "https://fccid.io/PY320300503",
+    "https://deviwiki.com/wiki/Netgear_WN2000RPTv3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/PY313200233"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - WNR2000v4 flash to an WN2000RPTv3? - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=941451",
+      "date": "2015-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY320300503 LTE Module by Netgear Incorporated",
+      "url": "https://fccid.io/PY320300503",
+      "date": null,
+      "last_updated": "2024-09-05"
+    },
+    {
+      "title": "Netgear WN2000RPTv3 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WN2000RPTv3",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY313200233 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313200233",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312300212  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

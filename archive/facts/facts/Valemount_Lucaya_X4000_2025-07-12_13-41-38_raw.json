@@ -1,0 +1,65 @@
+{
+  "id": "bcdc572d-d70c-4af7-bcce-2cc2b37491cc",
+  "model": "sonar-pro",
+  "created": 1752342098,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_X4000",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_M1208",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation"
+  ],
+  "search_results": [
+    {
+      "title": "Valemount Lucaya X4000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_X4000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Valemount Lucaya M1208 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_M1208",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-06-26",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

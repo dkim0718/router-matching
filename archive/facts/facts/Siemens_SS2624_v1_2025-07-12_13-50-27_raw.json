@@ -1,0 +1,65 @@
+{
+  "id": "6fc1a26c-d97c-4a0a-b917-15186a4be34d",
+  "model": "sonar-pro",
+  "created": 1752342627,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Siemens-Ag",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Siemens_SS2624_v2",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://techinfodepot.shoutwiki.com/wiki/Siemens_SS2524"
+  ],
+  "search_results": [
+    {
+      "title": "Siemens AG FCC Filings",
+      "url": "https://fcc.report/company/Siemens-Ag",
+      "date": "2025-04-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Siemens SS2624 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Siemens_SS2624_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siemens SS2524 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Siemens_SS2524",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-000325  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

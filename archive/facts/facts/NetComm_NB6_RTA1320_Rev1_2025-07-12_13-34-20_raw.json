@@ -1,0 +1,65 @@
+{
+  "id": "6ea935ae-8a46-4fb1-a92c-6e925c423110",
+  "model": "sonar-pro",
+  "created": 1752341660,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 122,
+    "total_tokens": 187,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://wikidevi.wi-cat.ru/User:Omega/PCB_ID",
+    "https://support.netcommwireless.com/legacy-products/NB6%20REV1",
+    "https://fcc.report/company/Netcomm-Wireless-Pty-L-T-D"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "User:Omega/PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/PCB_ID",
+      "date": "2020-09-29",
+      "last_updated": null
+    },
+    {
+      "title": "NB6 REV1 - NetComm Wireless Support",
+      "url": "https://support.netcommwireless.com/legacy-products/NB6%20REV1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NetComm Wireless Pty Ltd FCC Filings",
+      "url": "https://fcc.report/company/Netcomm-Wireless-Pty-L-T-D",
+      "date": "2023-08-06",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no definitive FCCID listed for the NetComm NB6 RTA1320 Rev1 in the provided search results. However, based on technical references, the device (NetComm NB6, Askey RTA1320) is associated with a Broadcom chipset and was produced in 2009[3]. To confirm the FCCID, you may need to inspect the physical label on the device itself or search the FCC database using details like manufacturer (NetComm or Askey) and model (RTA1320)[1][3]. \n\nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "95bdcf0b-3187-45e5-8001-90b5db7e5440",
+  "model": "sonar-pro",
+  "created": 1752339991,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 19,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Apple_Time_Capsule_A1470_(3_TB,_ME182LL/A)",
+    "https://wikidevi.wi-cat.ru/Apple_Time_Capsule_A1470_(2_TB,_ME177LL/A)",
+    "https://deviwiki.com/wiki/Apple_Time_Capsule_A1470_(2_TB,_ME177LL/A)",
+    "https://techinfodepot.shoutwiki.com/wiki/Apple_Time_Capsule_A1470_(2_TB,_ME177LL/A)",
+    "https://deviwiki.com/wiki/Apple_Time_Capsule_A1470_(3_TB,_ME182LL/A)"
+  ],
+  "search_results": [
+    {
+      "title": "Apple Time Capsule A1470 (3 TB, ME182LL/A) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Apple_Time_Capsule_A1470_(3_TB,_ME182LL/A)",
+      "date": "2022-10-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Apple Time Capsule A1470 (2 TB, ME177LL/A) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Apple_Time_Capsule_A1470_(2_TB,_ME177LL/A)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "Apple Time Capsule A1470 (2 TB, ME177LL/A)",
+      "url": "https://deviwiki.com/wiki/Apple_Time_Capsule_A1470_(2_TB,_ME177LL/A)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Apple Time Capsule A1470 (2 TB, ME177LL/A) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Apple_Time_Capsule_A1470_(2_TB,_ME177LL/A)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Apple Time Capsule A1470 (3 TB, ME182LL/A)",
+      "url": "https://deviwiki.com/wiki/Apple_Time_Capsule_A1470_(3_TB,_ME182LL/A)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BCGA1470  \nsources: [2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

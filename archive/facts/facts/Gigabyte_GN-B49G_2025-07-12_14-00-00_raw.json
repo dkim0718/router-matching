@@ -1,0 +1,65 @@
+{
+  "id": "1d2e9474-32bd-4b01-9b4f-42491b93b7ad",
+  "model": "sonar-pro",
+  "created": 1752343200,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Gigabyte_GN-B49G",
+    "https://wikidevi.wi-cat.ru/Gigabyte_GN-WIAG",
+    "https://download1.gigabyte.com/Files/Manual/comm_manual_gn-wpeag_e.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://download1.gigabyte.com/Files/Manual/comm_manual_gn-wb01gs_e.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Gigabyte GN-B49G - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gigabyte_GN-B49G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gigabyte GN-WIAG",
+      "url": "https://wikidevi.wi-cat.ru/Gigabyte_GN-WIAG",
+      "date": "2021-11-29",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Super G Wireless PCI Adapter User's Guide - Gigabyte",
+      "url": "https://download1.gigabyte.com/Files/Manual/comm_manual_gn-wpeag_e.pdf",
+      "date": null,
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] 54Mbps Wireless USB Adapter - GN-WB01GS - Gigabyte",
+      "url": "https://download1.gigabyte.com/Files/Manual/comm_manual_gn-wb01gs_e.pdf",
+      "date": null,
+      "last_updated": "2024-03-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JCK-GN-WIAG  \nsources: [1]; [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

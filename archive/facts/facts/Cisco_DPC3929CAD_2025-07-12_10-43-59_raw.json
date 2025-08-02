@@ -1,0 +1,65 @@
+{
+  "id": "baccbdd8-f5c1-4b7b-8081-dbe101c39ec3",
+  "model": "sonar-pro",
+  "created": 1752331439,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/LDKDPC3939DECT",
+    "https://wikidevi.wi-cat.ru/Pegatron",
+    "https://fccid.io/LDKDPC3939DECT/Label/Label-1975854"
+  ],
+  "search_results": [
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ldkdpc3939dect - FCC ID",
+      "url": "https://fcc.report/FCC-ID/LDKDPC3939DECT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Pegatron - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Pegatron",
+      "date": "2017-09-30",
+      "last_updated": null
+    },
+    {
+      "title": "Cisco Systems DPC3939 DOCSIS 3.0 8x4 WIRELESS - FCC ID",
+      "url": "https://fccid.io/LDKDPC3939DECT/Label/Label-1975854",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUIDPC3929C; VUIDPC3929CA  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

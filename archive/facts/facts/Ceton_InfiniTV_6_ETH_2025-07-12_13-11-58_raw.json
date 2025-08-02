@@ -1,0 +1,65 @@
+{
+  "id": "91b8f0f9-5c95-430c-be13-efbc963a03d7",
+  "model": "sonar-pro",
+  "created": 1752340318,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://cetoncorp.com/products/infinitv-6-ethernet/",
+    "https://tvheadend.org/d/2407-tvheadend-not-finding-ceton-infinitv-6-eth",
+    "https://www.missingremote.com/review/2013/06/ceton-infinitv6-ethernet",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.youtube.com/watch?v=fMQUV0EMg1o"
+  ],
+  "search_results": [
+    {
+      "title": "Ceton InfiniTV 6 ETH - Ethernet CableCARD Network Tuner",
+      "url": "https://cetoncorp.com/products/infinitv-6-ethernet/",
+      "date": "2014-11-26",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "Tvheadend not finding Ceton InfiniTV 6 ETH",
+      "url": "https://tvheadend.org/d/2407-tvheadend-not-finding-ceton-infinitv-6-eth",
+      "date": "2014-12-19",
+      "last_updated": "2025-01-22"
+    },
+    {
+      "title": "Ceton infiniTV6 Ethernet",
+      "url": "https://www.missingremote.com/review/2013/06/ceton-infinitv6-ethernet",
+      "date": "2013-06-05",
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Ceton InfiniTV 6 ETH Hardware Set-Up Walk-Through",
+      "url": "https://www.youtube.com/watch?v=fMQUV0EMg1o",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PDV-ETH6\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

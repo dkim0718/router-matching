@@ -1,0 +1,65 @@
+{
+  "id": "38631906-f951-4887-ae4e-644b82aab2a8",
+  "model": "sonar-pro",
+  "created": 1752333798,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.de/dsl/dsl-2640b/documentation/DSL-2640B_CEDoC_RevB3.pdf",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/KA2DSL-2640U/Label/label-1394717"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DSL-2640B_B3_CE! Doc - DLink FTP",
+      "url": "https://ftp.dlink.de/dsl/dsl-2640b/documentation/DSL-2640B_CEDoC_RevB3.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSL-2640 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DSL-2640U ADSL2+ 4-port Wireless Router Label Diagram 2640B ...",
+      "url": "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2640BB3  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "bcd73cde-6cab-4c2c-a965-b38234ead039",
+  "model": "sonar-pro",
+  "created": 1752342504,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.gateworks.com/products/econa-single-board-computer-gateworks-laguna-family/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://archive.ph/d4zqj",
+    "https://techinfodepot.shoutwiki.com/wiki/Gateworks_Laguna_GW2388-4"
+  ],
+  "search_results": [
+    {
+      "title": "Laguna Single Board Computers - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/econa-single-board-computer-gateworks-laguna-family/",
+      "date": "2021-02-24",
+      "last_updated": "2024-09-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki - Archive.today",
+      "url": "https://archive.ph/d4zqj",
+      "date": "2013-10-15",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "Gateworks Laguna GW2388-4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateworks_Laguna_GW2388-4",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

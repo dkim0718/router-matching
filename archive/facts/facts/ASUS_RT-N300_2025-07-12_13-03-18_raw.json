@@ -1,0 +1,65 @@
+{
+  "id": "2335359e-41a8-4465-9a57-6736774eef9d",
+  "model": "sonar-pro",
+  "created": 1752339798,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 27,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/asus/asus_rt-n12plus_b1",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N300",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-N300_B1",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_devices"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N12+ B1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/asus/asus_rt-n12plus_b1",
+      "date": "2025-05-27",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "ASUS RT-N300 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N300",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "ASUS RT-N300 B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-N300_B1",
+      "date": "2016-07-01",
+      "last_updated": "2024-12-24"
+    },
+    {
+      "title": "List of Asus routers - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_devices",
+      "date": "2025-05-13",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RT1901; MSQ-RT1P00\nsources: [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

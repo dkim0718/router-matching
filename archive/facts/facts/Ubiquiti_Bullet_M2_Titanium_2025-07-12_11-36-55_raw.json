@@ -1,0 +1,65 @@
+{
+  "id": "86074153-b25d-4612-8afa-d26ea8a42b9e",
+  "model": "sonar-pro",
+  "created": 1752334615,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.wireless-stock.com/ubiquiti-bullet-m2-titanium.html",
+    "https://www.4gon.co.uk/documents/Bullet-M-Ti_QSG.pdf",
+    "https://dl.ubnt.com/qsg/BulletM2-HP/BulletM2-HP_EN.html",
+    "https://www.arednmesh.org/content/ubiquiti-bullet-model",
+    "https://fccid.io/SWX-M2BW"
+  ],
+  "search_results": [
+    {
+      "title": "UBIQUITI BULLET M2 Titanium",
+      "url": "https://www.wireless-stock.com/ubiquiti-bullet-m2-titanium.html",
+      "date": null,
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "[PDF] Bullet\u2122 M Titanium Quick Start Guide - 4Gon",
+      "url": "https://www.4gon.co.uk/documents/Bullet-M-Ti_QSG.pdf",
+      "date": null,
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "BulletM2-HP Quick Start Guide",
+      "url": "https://dl.ubnt.com/qsg/BulletM2-HP/BulletM2-HP_EN.html",
+      "date": null,
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "Ubiquiti Bullet Model? | Amateur Radio Emergency Data Network",
+      "url": "https://www.arednmesh.org/content/ubiquiti-bullet-model",
+      "date": "2023-02-21",
+      "last_updated": "2025-01-19"
+    },
+    {
+      "title": "Ubiquiti . BULLET M2 M2BW FCC ID SWX-M2BW",
+      "url": "https://fccid.io/SWX-M2BW",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-M2BW  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

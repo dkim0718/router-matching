@@ -1,0 +1,65 @@
+{
+  "id": "617463f5-43eb-432f-ac5d-0417b572b7c9",
+  "model": "sonar-pro",
+  "created": 1752338987,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Intellinet",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.scribd.com/document/799813600/5430728-1EN-Rev01-Manual-Operator-WiSP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://pcdeacitec.com/archiveros/524445_newmanual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Intellinet - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Intellinet",
+      "date": "2020-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "5430728-1EN Rev01 Manual, Operator, WiSP | PDF | Usb - Scribd",
+      "url": "https://www.scribd.com/document/799813600/5430728-1EN-Rev01-Manual-Operator-WiSP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Wireless 150N 4-Port Router USER MANUAL - PCDeacitec",
+      "url": "http://pcdeacitec.com/archiveros/524445_newmanual.pdf",
+      "date": null,
+      "last_updated": "2025-04-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562281011  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

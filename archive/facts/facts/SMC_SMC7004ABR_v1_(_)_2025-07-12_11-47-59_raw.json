@@ -1,0 +1,65 @@
+{
+  "id": "99761a41-e590-4be5-9b38-5f98e3718b48",
+  "model": "sonar-pro",
+  "created": 1752335279,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 65,
+    "total_tokens": 132,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://hri.sourceforge.net/hw/smc7004abr/",
+    "https://techinfodepot.shoutwiki.com/wiki/User:&Omega/PCB_ID",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/KA2IRX1560A1"
+  ],
+  "search_results": [
+    {
+      "title": "Looking Under Hood: SMC7004ABR(v2)",
+      "url": "https://hri.sourceforge.net/hw/smc7004abr/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User:&Omega/PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/User:&Omega/PCB_ID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/SMC - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+      "date": "2020-12-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link AX1500 Wi-Fi 6 Router IRX1560A1 FCC ID KA2IRX1560A1",
+      "url": "https://fccid.io/KA2IRX1560A1",
+      "date": "2020-11-24",
+      "last_updated": "2024-10-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none  \nsources: [1][2]\n\n- The SMC SMC7004ABR v1 does not have an FCC ID assigned, as it contains no RF (radio frequency) parts and is not a wireless device. Both hardware documentation and enthusiast sources confirm no FCC ID for this specific model."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "75f2fa61-9192-4032-ab91-510222ccd3fe",
+  "model": "sonar-pro",
+  "created": 1752334086,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG4615_v1",
+    "https://fccid.io/I88NBG4615/Letter/Confidential-letter-1406720",
+    "https://fcc.report/FCC-ID/I88NBG4615/",
+    "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+    "https://wikidevi.wi-cat.ru/ZyXEL_NBG4615_v2"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL NBG4615 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG4615_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Communications Wireless N Gigabit NetUSB Router - FCC ID",
+      "url": "https://fccid.io/I88NBG4615/Letter/Confidential-letter-1406720",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID I88NBG4615 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/I88NBG4615/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of ZyXEL Devices - Wireless Routers - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+      "date": "2019-02-10",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "ZyXEL NBG4615 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_NBG4615_v2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NBG4615V2  \nsources: [4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

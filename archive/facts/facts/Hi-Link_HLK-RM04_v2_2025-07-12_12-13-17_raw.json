@@ -1,0 +1,65 @@
+{
+  "id": "f313bbbe-0891-4a20-92e4-def1767a9c64",
+  "model": "sonar-pro",
+  "created": 1752336797,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.prometec.net/wp-content/uploads/2015/01/HLK-RM04-user-manual.pdf",
+    "https://www.rhydolabz.com/documents/32/HLK-RM04User_Manual.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Hi-Link_HLK-RM04_v2",
+    "https://fcc.report/FCC-ID/ZXVHLK-RM04",
+    "https://fccid.io/ZXVHLK-RM04/User-Manual/User-manual-1893163"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] HLK-RM04 User Manual | Prometec",
+      "url": "https://www.prometec.net/wp-content/uploads/2015/01/HLK-RM04-user-manual.pdf",
+      "date": null,
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "[PDF] HLK-RM04 User Manual - rhydoLABZ",
+      "url": "https://www.rhydolabz.com/documents/32/HLK-RM04User_Manual.pdf",
+      "date": null,
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "Hi-Link HLK-RM04 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Hi-Link_HLK-RM04_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "zxvhlk-rm04 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ZXVHLK-RM04",
+      "date": "2013-02-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "HLK-RM04 Wireless Router User Manual HLK-RM04 UserManual ...",
+      "url": "https://fccid.io/ZXVHLK-RM04/User-Manual/User-manual-1893163",
+      "date": null,
+      "last_updated": "2024-06-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZXVHLK-RM04  \nsources: [4][5][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

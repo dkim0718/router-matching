@@ -1,0 +1,65 @@
+{
+  "id": "bf686bfd-1a5c-4dd2-97af-7c52aeb388f5",
+  "model": "sonar-pro",
+  "created": 1752331871,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 25,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://gzhls.at/blob/ldb/e/6/e/2/33813172c25157c16c1ee97faf4ba4c41d0d.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.fcc.report/FCC-ID/2AXPF03218/5120837.pdf",
+    "https://www.devolo.co.uk/fileadmin/Web-Content/DE/products/hnw/dlan-550-plus-wifi-powerline/documents/en/devolo_dLAN_550__WiFi_1019_en_online.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Devolo_dLAN_pro_1200_WiFi_ac"
+  ],
+  "search_results": [
+    {
+      "title": "dLAN\u00ae 1200+",
+      "url": "https://gzhls.at/blob/ldb/e/6/e/2/33813172c25157c16c1ee97faf4ba4c41d0d.pdf",
+      "date": null,
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Manual devolo Magic 2 WiFi next",
+      "url": "https://www.fcc.report/FCC-ID/2AXPF03218/5120837.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] devolo dLAN\u00ae550+ WiFi",
+      "url": "https://www.devolo.co.uk/fileadmin/Web-Content/DE/products/hnw/dlan-550-plus-wifi-powerline/documents/en/devolo_dLAN_550__WiFi_1019_en_online.pdf",
+      "date": null,
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "devolo dLAN pro 1200 WiFi ac - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Devolo_dLAN_pro_1200_WiFi_ac",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the provided search results.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

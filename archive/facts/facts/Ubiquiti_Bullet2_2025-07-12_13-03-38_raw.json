@@ -1,0 +1,65 @@
+{
+  "id": "cccb1fb1-a800-407f-9818-c77cecb22b9f",
+  "model": "sonar-pro",
+  "created": 1752339818,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+    "https://fccid.io/ANATEL/02312-10-05966/Manual-Bullet-M2HP/9621A506-D846-4954-8459-333CF1F308BC",
+    "https://fccid.io/SWX-M2BW",
+    "https://fcc.report/FCC-ID/SWX-M2BW"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ubiquiti Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+      "date": "2019-05-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Bullet M2HP, Ubiquiti Networks, INC. - FCC ID",
+      "url": "https://fccid.io/ANATEL/02312-10-05966/Manual-Bullet-M2HP/9621A506-D846-4954-8459-333CF1F308BC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti . BULLET M2 M2BW FCC ID SWX-M2BW",
+      "url": "https://fccid.io/SWX-M2BW",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SWX-M2BW - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-M2BW",
+      "date": "2018-02-27",
+      "last_updated": "2025-06-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-M2BW; SWX-B2\nsources: [4]; [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

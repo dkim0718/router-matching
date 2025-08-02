@@ -1,0 +1,65 @@
+{
+  "id": "53d9d67e-d6ff-4661-ac2e-eaa3dea29ac9",
+  "model": "sonar-pro",
+  "created": 1752337379,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7634-4_v2",
+    "https://fcc.report/FCC-ID/K7SF6D4630V1",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F6D4630-4_v2",
+    "https://www.belkin.com/vn/support-article/?articleNum=8064",
+    "https://fcc.report/FCC-ID/K7SF5D7634V2/1158796.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D7634-4 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7634-4_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7SF6D4630V1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF6D4630V1",
+      "date": "2009-03-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F6D4630-4 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F6D4630-4_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Finding the model, version, and serial number of your Belkin device",
+      "url": "https://www.belkin.com/vn/support-article/?articleNum=8064",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "\u7533\u8acb\u65e5\u671f",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7634V2/1158796.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7634V2  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

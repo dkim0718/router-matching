@@ -1,0 +1,65 @@
+{
+  "id": "14af164d-854b-4cf7-8f26-2a30347b6111",
+  "model": "sonar-pro",
+  "created": 1752335114,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/FDI000000026/2408800.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/FDI000000026/2408793.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "RF EXPOSURE REPORT - FCC Report",
+      "url": "https://fcc.report/FCC-ID/FDI000000026/2408800.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] UL\u8a8d\u5b9a\u7d20\u6750 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/FDI000000026/2408793.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI000000026  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

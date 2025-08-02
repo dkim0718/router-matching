@@ -1,0 +1,65 @@
+{
+  "id": "164a2599-4daa-48b8-9a1d-5f4230b4a5ab",
+  "model": "sonar-pro",
+  "created": 1752339801,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 29,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/SendFar_SF-300",
+    "https://locksmithkeyless.answerbase.com/4266978/how-do-I-find-the-FCC-ID",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/SendFar_SF-300"
+  ],
+  "search_results": [
+    {
+      "title": "SendFar SF-300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SendFar_SF-300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2018 Chrysler 300 Smart Key 5B Fob FCC# M3N-40821302",
+      "url": "https://locksmithkeyless.answerbase.com/4266978/how-do-I-find-the-FCC-ID",
+      "date": "2022-12-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SendFar SF-300",
+      "url": "https://wikidevi.wi-cat.ru/SendFar_SF-300",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QA5-HAB-03002; NI3-2511CD-PLUS3  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

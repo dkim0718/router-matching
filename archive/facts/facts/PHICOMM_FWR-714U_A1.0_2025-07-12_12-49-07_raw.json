@@ -1,0 +1,65 @@
+{
+  "id": "67c59718-dcf3-4488-a07d-6103c508b8ce",
+  "model": "sonar-pro",
+  "created": 1752338947,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 18,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/PHICOMM_FWR-714U_A1.0",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.192-168-0-1login.org/router/phicomm/fwr-714u-a10/742/",
+    "https://wikidevi.wi-cat.ru/Ralink_RT3352",
+    "https://www.hardreset.info/devices/phicomm/phicomm-fwr-714u-a10/faq/admin-page/admin-page/"
+  ],
+  "search_results": [
+    {
+      "title": "PHICOMM FWR-714U A1.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/PHICOMM_FWR-714U_A1.0",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "PHICOMM FWR-714U A1.0 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/phicomm/fwr-714u-a10/742/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ralink RT3352 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ralink_RT3352",
+      "date": "2017-07-14",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "Open Admin Page to PHICOMM FWR-714U A1.0. - HardReset.info",
+      "url": "https://www.hardreset.info/devices/phicomm/phicomm-fwr-714u-a10/faq/admin-page/admin-page/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YJYWR203OC  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

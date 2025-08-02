@@ -1,0 +1,65 @@
+{
+  "id": "e38d7427-3cea-49be-a4ea-15ff0ff98d6f",
+  "model": "sonar-pro",
+  "created": 1752339095,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/QMPM505NR31/User-Manual/Users-Manual-2508852",
+    "https://device.report/dq-technology/m505nr3",
+    "https://techinfodepot.shoutwiki.com/wiki/DQ_Technology_VisionNet_M505",
+    "https://techinfodepot.shoutwiki.com/wiki/Broadcom_BCM6348S",
+    "https://wikidevi.wi-cat.ru/ASUS_DSL-G31"
+  ],
+  "search_results": [
+    {
+      "title": "M505NR31 ADSL2+ / Ethernet WAN Gateway User Manual DQ ...",
+      "url": "https://fccid.io/QMPM505NR31/User-Manual/Users-Manual-2508852",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DQ Technology, Inc. M505NR3",
+      "url": "https://device.report/dq-technology/m505nr3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DQ Technology VisionNet M505 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/DQ_Technology_VisionNet_M505",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Broadcom BCM6348S - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Broadcom_BCM6348S",
+      "date": null,
+      "last_updated": "2024-07-23"
+    },
+    {
+      "title": "ASUS DSL-G31 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_DSL-G31",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QMPM505  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

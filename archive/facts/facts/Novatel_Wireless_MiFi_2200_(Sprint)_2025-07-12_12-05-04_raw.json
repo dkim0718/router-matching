@@ -1,0 +1,65 @@
+{
+  "id": "b97273a4-8488-417a-a4f8-ff709e43ef89",
+  "model": "sonar-pro",
+  "created": 1752336304,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 26,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.cellcom.com/resources/media/documents/UserGuide_MiFi2200.pdf",
+    "https://fccid.io/PKRNVWMIFI2200",
+    "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Novatel_Wireless_MiFi_2200_-28Verizon-29-23_QUERYc9dd469e08ca94476ce7d27293d09151",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Novatel_Wireless_MiFi_2200_(Sprint)"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] user product guide - Cellcom",
+      "url": "https://www.cellcom.com/resources/media/documents/UserGuide_MiFi2200.pdf",
+      "date": null,
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "FCC ID PKRNVWMIFI2200 Cellular - Novatel Wireless",
+      "url": "https://fccid.io/PKRNVWMIFI2200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Novatel Wireless MiFi 2200 (Verizon) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Novatel_Wireless_MiFi_2200_-28Verizon-29-23_QUERYc9dd469e08ca94476ce7d27293d09151",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Novatel Wireless MiFi 2200 (Sprint) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Novatel_Wireless_MiFi_2200_(Sprint)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PKRNVWMIFI2200; PKRNVWMC550  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

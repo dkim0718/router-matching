@@ -1,0 +1,65 @@
+{
+  "id": "71d8f1a4-dad0-4c7b-90b3-3e6783f329df",
+  "model": "sonar-pro",
+  "created": 1752343420,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 134,
+    "total_tokens": 198,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DNS-325_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.dlink.com/rs/sr/products/dns-325-sharecenter-2-bay-network-storage-enclosure",
+    "https://jamie.lentin.co.uk/devices/dlink-dns325/"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DNS-325 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DNS-325_rev_A1",
+      "date": "2022-06-02",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Sharecenter\u2122 2-Bay Network Storage Enclosure",
+      "url": "https://www.dlink.com/rs/sr/products/dns-325-sharecenter-2-bay-network-storage-enclosure",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Debian Linux on the D-Link DNS-320 & DNS-325 NAS",
+      "url": "https://jamie.lentin.co.uk/devices/dlink-dns325/",
+      "date": "2023-07-30",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\n\nsources: [1][3][4][5]\n\nThe search results do not include a specific FCCID for the D-Link DNS-325 rev A1. Search result [1] details the device\u2019s hardware but does not list regulatory IDs. Search result [3] lists numerous D-Link FCC IDs but none specifically reference the DNS-325; the DNS-325 does not appear among the examples. No other results provide the FCCID. Based on typical D-Link FCCID patterns, it would likely begin with \"KA2,\" but without confirmation in the provided sources, I cannot specify the exact code."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

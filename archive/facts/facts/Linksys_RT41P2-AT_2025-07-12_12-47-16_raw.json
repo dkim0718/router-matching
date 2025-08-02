@@ -1,0 +1,65 @@
+{
+  "id": "5091cbdd-af48-4b7f-9ee5-124297894602",
+  "model": "sonar-pro",
+  "created": 1752338836,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q87-WRT54GV81",
+    "https://fccid.io/Q87-03433",
+    "https://fcc.report/FCC-ID/Q87-08151",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+    "https://downloads.linksys.com/downloads/datasheet/1224638359024/rt41p2_at_ds.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Q87-WRT54GV81 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WRT54GV81",
+      "date": "2007-10-30",
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "FCC ID Q87-03433 LINKSYS MR9000 TRI-BAND WIFI 5 ROUTER ...",
+      "url": "https://fccid.io/Q87-03433",
+      "date": "2019-08-02",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "Q87-08151 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-08151",
+      "date": "2020-12-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys/Linksys Page 3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Broadband Router - Linksys",
+      "url": "https://downloads.linksys.com/downloads/datasheet/1224638359024/rt41p2_at_ds.pdf",
+      "date": null,
+      "last_updated": "2024-07-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRV54GP2M; N89-WM610P  \nsources: ;[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

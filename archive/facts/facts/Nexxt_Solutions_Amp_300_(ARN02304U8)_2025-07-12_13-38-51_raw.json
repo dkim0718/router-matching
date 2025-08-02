@@ -1,0 +1,65 @@
+{
+  "id": "27101fa6-65e1-41c2-a296-7618b67c21cb",
+  "model": "sonar-pro",
+  "created": 1752341931,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 15,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/X4YAMP300/User-Manual/Users-Manual-3598825",
+    "https://router-network.com/nexxt-solutions/amp-300-arn02304u8",
+    "https://www.nexxtsolutions.com/connectivity/internal-products/ARN02304U8/",
+    "https://nexxt-connectivity-frontend.s3.amazonaws.com/media/docs/ARN02304U8_DATA_SHEET_ENG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "User Manual - NEXXT SOLUTIONS Wireless Router - FCC ID",
+      "url": "https://fccid.io/X4YAMP300/User-Manual/Users-Manual-3598825",
+      "date": "2017-10-11",
+      "last_updated": null
+    },
+    {
+      "title": "Nexxt Solutions - Amp 300 (ARN02304U8) Router Login",
+      "url": "https://router-network.com/nexxt-solutions/amp-300-arn02304u8",
+      "date": null,
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "Amp300 | Wireless-N high power 300Mbps router - ARN02304U8",
+      "url": "https://www.nexxtsolutions.com/connectivity/internal-products/ARN02304U8/",
+      "date": null,
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "[PDF] ARN02304U8- Amp300-ENG-07-18-2017",
+      "url": "https://nexxt-connectivity-frontend.s3.amazonaws.com/media/docs/ARN02304U8_DATA_SHEET_ENG.pdf",
+      "date": null,
+      "last_updated": "2025-03-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X4YAMP300  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

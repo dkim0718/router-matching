@@ -1,0 +1,65 @@
+{
+  "id": "58844ba9-14e8-4540-aa93-aeb5722fb8a7",
+  "model": "sonar-pro",
+  "created": 1752339448,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 73,
+    "total_tokens": 135,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.serverblink.com/di-604up-d-link-d-link-express-ethernetwork-4-ports-10-100base-tx-lan-broadband-router/",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-604_rev_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router"
+  ],
+  "search_results": [
+    {
+      "title": "DI-604UP | D Link | Networking | Bridges & Routers - Server Blink",
+      "url": "https://www.serverblink.com/di-604up-d-link-d-link-express-ethernetwork-4-ports-10-100base-tx-lan-broadband-router/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-604 rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-604_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DI-604 IP Router for DSL/Cable Modems with 4-Port 10 ... - D-Link",
+      "url": "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+      "date": null,
+      "last_updated": "2025-05-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][4][5]\n\nNo direct FCC ID for the D-Link DI-604UP was found in the available data. The device is FCC Class B certified, but specific FCCID references were not present in the search results or on known FCC reporting pages for D-Link[1][4][5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

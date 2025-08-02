@@ -1,0 +1,65 @@
+{
+  "id": "02b5a269-e9df-4195-8e30-07765f292337",
+  "model": "sonar-pro",
+  "created": 1752342315,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/ZBXWR-150/1431545.pdf",
+    "https://fcc.report/FCC-ID/ZBXMTO-WN820NM",
+    "https://fcc.report/FCC-ID/ZBXMTO-WN711SND",
+    "https://fccid.io/ZBXWU-150R3/Block-Diagram/Block-Diagram-1462055",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/MTN_Electronics"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Shenzhen CTL Electromagnetic Technology Co., Ltd. - MPE TEST ...",
+      "url": "https://fcc.report/FCC-ID/ZBXWR-150/1431545.pdf",
+      "date": null,
+      "last_updated": "2025-05-27"
+    },
+    {
+      "title": "FCC ID ZBXMTO-WN820NM",
+      "url": "https://fcc.report/FCC-ID/ZBXMTO-WN820NM",
+      "date": "2013-03-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID ZBXMTO-WN711SND",
+      "url": "https://fcc.report/FCC-ID/ZBXMTO-WN711SND",
+      "date": "2012-11-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "shenzhen mtn electronics . usb wireless adapter - WU-150R3",
+      "url": "https://fccid.io/ZBXWU-150R3/Block-Diagram/Block-Diagram-1462055",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/MTN Electronics",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/MTN_Electronics",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZBXWR-150  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

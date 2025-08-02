@@ -1,0 +1,65 @@
+{
+  "id": "c6a6a416-7526-4328-bb43-7ac9f5e196c9",
+  "model": "sonar-pro",
+  "created": 1752332321,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 32,
+    "total_tokens": 98,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-0-1login.org/router/d-link/dap-3860-rev-a1/2006/",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-3860 rev A1 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/d-link/dap-3860-rev-a1/2006/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP3860B1; M4Y-ZC3635-55V02  \nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

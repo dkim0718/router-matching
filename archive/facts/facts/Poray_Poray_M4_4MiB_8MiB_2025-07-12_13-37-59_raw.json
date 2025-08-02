@@ -1,0 +1,65 @@
+{
+  "id": "7ffa2134-b600-4751-99c6-371b320bb72a",
+  "model": "sonar-pro",
+  "created": 1752341879,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 12,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Poray_Poray_M4_4MiB/8MiB",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/P4PRF720",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://apps.dtic.mil/sti/tr/pdf/ADA028339.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Poray M4 4MiB/8MiB - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Poray_Poray_M4_4MiB/8MiB",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "P4PRF720 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/P4PRF720",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Advanced Operational Aviation Medicine Course, (4th), held ... - DTIC",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA028339.pdf",
+      "date": null,
+      "last_updated": "2024-04-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "0df1664e-2352-4869-bd1b-73ac57c40a9e",
+  "model": "sonar-pro",
+  "created": 1752343971,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 16,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V7TAC5",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://fccid.io/V7TA5",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/V7TA5/User-Manual/Users-Manual-1688587"
+  ],
+  "search_results": [
+    {
+      "title": "V7TAC5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TAC5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a Tenda device",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID V7TA5 Wireless N Travel Router by SHENZHEN TENDA ...",
+      "url": "https://fccid.io/V7TA5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "A5 Wireless N Travel Router User Manual A5 4.26 SHENZHEN ...",
+      "url": "https://fccid.io/V7TA5/User-Manual/Users-Manual-1688587",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TA5  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

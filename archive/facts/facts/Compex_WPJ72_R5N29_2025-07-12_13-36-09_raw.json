@@ -1,0 +1,58 @@
+{
+  "id": "0955a6fa-8140-4764-987b-a1526f19fd7f",
+  "model": "sonar-pro",
+  "created": 1752341769,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 81,
+    "total_tokens": 145,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://fcc.report/company/Compex-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Compex-Systems-Pte-L-T-D"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Compex Inc FCC Filings",
+      "url": "https://fcc.report/company/Compex-Inc",
+      "date": "2005-11-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Compex Systems Pte Ltd FCC Filings",
+      "url": "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+      "date": "2025-03-24",
+      "last_updated": "2025-04-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No definitive FCCID for Compex WPJ72 R5N29 was found in the search results. Compex Inc and Compex Systems Pte Ltd have registered various FCCIDs in the past, but none are specifically associated with the WPJ72 R5N29 model in the provided sources[1][2][4].\n\nsources: [1]; [2]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

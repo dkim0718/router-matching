@@ -1,0 +1,65 @@
+{
+  "id": "f42c781c-1fbc-474c-a2c4-376480db4d37",
+  "model": "sonar-pro",
+  "created": 1752341622,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 112,
+    "total_tokens": 176,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-620_rev_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-620_rev_B1",
+    "https://deviwiki.com/wiki/D-Link_DIR-620_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-620_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-620_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-620 rev B1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-620_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D-Link DIR-620 rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-620_rev_B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-620 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-620_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-620 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-620_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-620 series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-620_series",
+      "date": "2021-03-07",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][5]\n\nNone of the provided search results list an FCCID for the D-Link DIR-620 rev F1. Search results do show FCCIDs for other revisions (such as rev A1: KA2DIR620A1E[3][5], and rev B1: KA2DIR615G1[1]), but not for rev F1. The sources confirm that rev F1 exists and describe its components, but do not specify its FCCID[2][5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

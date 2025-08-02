@@ -1,0 +1,65 @@
+{
+  "id": "0cf05937-2562-494f-a7ad-1138aed5b0c1",
+  "model": "sonar-pro",
+  "created": 1752331382,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+    "https://fcc.report/FCC-ID/KA2IR605LB1/1940367.pdf",
+    "https://fccid.io/KA2DIR605A2",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-524",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-605"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-605L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "DIR-605LB1Device Label_FCC_IC \u8a8d\u8b49)_ID2321",
+      "url": "https://fcc.report/FCC-ID/KA2IR605LB1/1940367.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link Wireless N Router DIR605A2 FCC ID KA2DIR605A2",
+      "url": "https://fccid.io/KA2DIR605A2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-524",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-524",
+      "date": "2019-05-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-605 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-605",
+      "date": "2019-05-01",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR605A2  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e4667b63-ff5d-4e3f-9281-57fa328497ef",
+  "model": "sonar-pro",
+  "created": 1752339953,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/JCG_JHR-N926R",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/JCG_JHR-N926R+",
+    "https://fcc.report/FCC-ID/HHOYC002/1739314",
+    "https://fcc.report/FCC-ID/HHOYC002/1739314.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "JCG JHR-N926R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/JCG_JHR-N926R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "JCG JHR-N926R+ - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/JCG_JHR-N926R+",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "JHR-N926R Label HHOYC002 ID Label/Location Info - FCC Report",
+      "url": "https://fcc.report/FCC-ID/HHOYC002/1739314",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Intelligent Wireless Router Power: DC 12V 1A - FCC Report",
+      "url": "https://fcc.report/FCC-ID/HHOYC002/1739314.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HHOYC002  \nsources: [1];[5];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

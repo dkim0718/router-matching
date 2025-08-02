@@ -1,0 +1,65 @@
+{
+  "id": "c909b50c-b34e-4ead-9a0e-a17b18e52024",
+  "model": "sonar-pro",
+  "created": 1752339920,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PY322300575/User-Manual/UM-Notification-of-Compliance-6208493.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://fcc.report/FCC-ID/PY318300421/4018303.pdf",
+    "https://fcc.report/FCC-ID/PY314200281/2748383.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Notification of Compliance - FCC ID",
+      "url": "https://fccid.io/PY322300575/User-Manual/UM-Notification-of-Compliance-6208493.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Notification of Compliance",
+      "url": "https://fcc.report/FCC-ID/PY318300421/4018303.pdf",
+      "date": null,
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "Installation",
+      "url": "https://fcc.report/FCC-ID/PY314200281/2748383.pdf",
+      "date": null,
+      "last_updated": "2025-06-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY314200281  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

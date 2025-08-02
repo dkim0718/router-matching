@@ -1,0 +1,65 @@
+{
+  "id": "1050e4d7-f594-429e-b484-31d13b684d1b",
+  "model": "sonar-pro",
+  "created": 1752341882,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/EnGenius_ESR-9753",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR-9752",
+    "https://fcc.report/FCC-ID/U2M-SR97908005/1145375.pdf",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+    "https://wikidevi.wi-cat.ru/EnGenius_ESR-9752"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ESR-9753",
+      "url": "https://deviwiki.com/wiki/EnGenius_ESR-9753",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EnGenius ESR-9752 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR-9752",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SENAO",
+      "url": "https://fcc.report/FCC-ID/U2M-SR97908005/1145375.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 802.11n - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ESR-9752",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_ESR-9752",
+      "date": "2020-09-13",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR97908005  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

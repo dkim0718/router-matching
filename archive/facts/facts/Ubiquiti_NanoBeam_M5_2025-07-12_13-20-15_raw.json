@@ -1,0 +1,65 @@
+{
+  "id": "63dcda47-25de-4419-83ad-45b1d1b3a726",
+  "model": "sonar-pro",
+  "created": 1752340815,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 44,
+    "total_tokens": 106,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/SWXNBE5AC16/2762094.pdf",
+    "https://community.ui.com/questions/UNII-List/074de334-d66c-4be8-8991-291b073e62a1",
+    "https://community.ui.com/questions/Help-with-FCC-ID-and-frequency/bbc0ce15-8c18-41b9-84e2-db57bb2cd042",
+    "https://fcc.report/FCC-ID/SWX-NBEM5AC/2418256.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_NanoBeam_M5"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Full page photo - FCC Report",
+      "url": "https://fcc.report/FCC-ID/SWXNBE5AC16/2762094.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "UNII List",
+      "url": "https://community.ui.com/questions/UNII-List/074de334-d66c-4be8-8991-291b073e62a1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Help with FCC ID and frequency - Ubiquiti Community",
+      "url": "https://community.ui.com/questions/Help-with-FCC-ID-and-frequency/bbc0ce15-8c18-41b9-84e2-db57bb2cd042",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NanoBeam M5-AC Silkscreen",
+      "url": "https://fcc.report/FCC-ID/SWX-NBEM5AC/2418256.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks NanoBeam M5 XW - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_NanoBeam_M5",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-NBE5AC16; SWX-NBEM5AC; SWX-NBE5M19; SWX-NBEM5\n\nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

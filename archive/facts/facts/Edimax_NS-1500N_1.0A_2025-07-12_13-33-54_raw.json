@@ -1,0 +1,65 @@
+{
+  "id": "4e5f54e4-da84-43ba-8b29-8524f9e9d2a2",
+  "model": "sonar-pro",
+  "created": 1752341634,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/NDD",
+    "https://fcc.report/FCC-ID/NDD9574791704",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+    "https://fcc.report/FCC-ID/NDD9577110812",
+    "https://deviwiki.com/wiki/Edimax_3G-6200nL"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax Technology Co Ltd FCC ID Applications (NDD)",
+      "url": "https://fccid.io/NDD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NDD9574791704 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9574791704",
+      "date": "2017-12-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "NDD9577110812 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9577110812",
+      "date": "2008-11-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax 3G-6200nL - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_3G-6200nL",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9512100913  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

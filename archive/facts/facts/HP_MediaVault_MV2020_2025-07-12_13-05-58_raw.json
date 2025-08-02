@@ -1,0 +1,65 @@
+{
+  "id": "fb000d35-9782-4202-8d87-b09dc91c9a4d",
+  "model": "sonar-pro",
+  "created": 1752339958,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+    "https://k0lee.com/hpmediavault/",
+    "https://h10032.www1.hp.com/ctg/Manual/c01377789.pdf",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "http://www.hp.com/ctg/Manual/c00763627.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/HP",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP Media Vault FAQ/Knowledgebase - Lee Devlin's Website",
+      "url": "https://k0lee.com/hpmediavault/",
+      "date": "2009-04-24",
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "[PDF] HP Media Vault",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c01377789.pdf",
+      "date": null,
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "HP Media Vault User's Guide",
+      "url": "http://www.hp.com/ctg/Manual/c00763627.pdf",
+      "date": null,
+      "last_updated": "2025-03-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed in the available sources.\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9c0b0d6f-511f-42dc-80a3-ed557f9fad8b",
+  "model": "sonar-pro",
+  "created": 1752335689,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2740B_rev_F1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2740B_rev_F1",
+    "https://deviwiki.com/wiki/D-Link_DSL-2740R",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/KA2DSL-2750U"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2740B rev F1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2740B_rev_F1",
+      "date": "2024-01-20",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "D-Link DSL-2740B rev F1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2740B_rev_F1",
+      "date": "2014-04-01",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "D-Link DSL-2740R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2740R",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link ADSL2+ 4-port Wireless Router DSL-2750U FCC ID KA2DSL ...",
+      "url": "https://fccid.io/KA2DSL-2750U",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2740RA1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

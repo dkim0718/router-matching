@@ -1,0 +1,51 @@
+{
+  "id": "adf30f88-3dae-481a-aa6b-0e6509e806ff",
+  "model": "sonar-pro",
+  "created": 1752331943,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/GEZ",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Great Wall Electronics Ltd FCC ID Applications (GEZ)",
+      "url": "https://fccid.io/GEZ",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KXYD8XXXXX  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

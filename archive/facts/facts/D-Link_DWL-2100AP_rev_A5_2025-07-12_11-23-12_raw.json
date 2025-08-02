@@ -1,0 +1,65 @@
+{
+  "id": "6155dedd-9675-425d-a97c-474747ded9c3",
+  "model": "sonar-pro",
+  "created": 1752333792,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 18,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-2100AP_rev_A5",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.dlink.com/en/-/media/business_products/dwl/dwl-2100ap/datasheet/dwl_2100_datasheet_en_us.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DWL-2100AP_rev_A5"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-2100AP rev A5 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-2100AP_rev_A5",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] 802.11g High-Speed Wireless Access Point - D-Link",
+      "url": "https://www.dlink.com/en/-/media/business_products/dwl/dwl-2100ap/datasheet/dwl_2100_datasheet_en_us.pdf",
+      "date": null,
+      "last_updated": "2025-02-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DWL-2100AP rev A5 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-2100AP_rev_A5",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK2004042018-1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

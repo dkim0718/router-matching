@@ -1,0 +1,65 @@
+{
+  "id": "cd89ae1c-629c-4e9c-b379-0ba237b7c1a9",
+  "model": "sonar-pro",
+  "created": 1752343709,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 86,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sagemcom",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Sagem",
+    "https://deviwiki.com/wiki/Sagemcom_F@ST_5310",
+    "https://device.report/sagemcom"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Sagemcom",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sagemcom",
+      "date": "2019-07-04",
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Sagem - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Sagem",
+      "date": "2020-12-24",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "Sagemcom F@ST 5310 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Sagemcom_F@ST_5310",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Sagemcom Broadband SAS Device Database",
+      "url": "https://device.report/sagemcom",
+      "date": null,
+      "last_updated": "2023-11-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][4][5]\n\nNone of the provided search results list an FCC ID for the Sagemcom F@ST 5310. Available databases and device lists mention the model but do not specify an FCC ID for this particular device. Other Sagemcom models have FCC IDs, but none are associated with the F@ST 5310 in the cited sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

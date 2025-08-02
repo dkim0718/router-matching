@@ -1,0 +1,65 @@
+{
+  "id": "89c8ac1a-95d1-4d89-b323-e6ae2a47f921",
+  "model": "sonar-pro",
+  "created": 1752335485,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 28,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/S9GZF7363",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ruckus_Wireless",
+    "https://fccid.io/S9GZF7363",
+    "https://community.ruckuswireless.com/t5/Access-Points-Indoor-and-Outdoor/How-to-get-FCC-report-of-Ruckus-ZF-7300-Series-products-and/m-p/7474",
+    "https://wikidevi.wi-cat.ru/Ruckus_Wireless"
+  ],
+  "search_results": [
+    {
+      "title": "S9GZF7363 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/S9GZF7363",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Ruckus Wireless",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID S9GZF7363 ZoneFlex 7363 Access Point by Ruckus ...",
+      "url": "https://fccid.io/S9GZF7363",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to get FCC report of Ruckus ZF 7300 Series products and ZF7762",
+      "url": "https://community.ruckuswireless.com/t5/Access-Points-Indoor-and-Outdoor/How-to-get-FCC-report-of-Ruckus-ZF-7300-Series-products-and/m-p/7474",
+      "date": "2014-01-30",
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless",
+      "url": "https://wikidevi.wi-cat.ru/Ruckus_Wireless",
+      "date": "2024-11-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9GZF7363  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

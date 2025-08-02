@@ -1,0 +1,65 @@
+{
+  "id": "75a02dc1-9d58-4de8-ac0c-aa718afafa56",
+  "model": "sonar-pro",
+  "created": 1752343397,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 53,
+    "total_tokens": 118,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/3com-Corp",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/O9C-WL605/1032962.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://images-na.ssl-images-amazon.com/images/I/B17nuOUwBlS.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "3Com Corporation FCC Filings",
+      "url": "https://fcc.report/company/3com-Corp",
+      "date": "2002-12-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] 3Com AirConnect 9550/9150 11n AP User Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/O9C-WL605/1032962.pdf",
+      "date": null,
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] SuperStack\u00ae 3 Switch 4900 Series Getting Started Guide",
+      "url": "https://images-na.ssl-images-amazon.com/images/I/B17nuOUwBlS.pdf",
+      "date": null,
+      "last_updated": "2025-03-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: DF6-WL306B; DF6-WL-308; DF6WL308; DF6WL306; DF6-SRWL-306; DF6-WL308; DF6-WL311  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

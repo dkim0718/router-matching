@@ -1,0 +1,65 @@
+{
+  "id": "dbf94f10-25a3-48ce-a6f7-a53cd63883bc",
+  "model": "sonar-pro",
+  "created": 1752343628,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 27,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_AP100",
+    "https://www.watchguard.com/sales/WatchGuard_model_number.pdf",
+    "https://fcc.report/company/Watchguard-Technologies-Inc",
+    "https://fcc.report/FCC-ID/Q6G-AP330",
+    "https://fccid.io/Q6G-AP330"
+  ],
+  "search_results": [
+    {
+      "title": "WatchGuard AP100 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_AP100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] How to identify your WatchGuard device model number",
+      "url": "https://www.watchguard.com/sales/WatchGuard_model_number.pdf",
+      "date": null,
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "WatchGuard Technologies, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Watchguard-Technologies-Inc",
+      "date": "2024-03-13",
+      "last_updated": "2025-02-21"
+    },
+    {
+      "title": "Q6G-AP330 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q6G-AP330",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q6G-AP330 - WatchGuard Technologies, Inc.",
+      "url": "https://fccid.io/Q6G-AP330",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-CAP2100AG; U2M-CAP4200AG\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

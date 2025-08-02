@@ -1,0 +1,65 @@
+{
+  "id": "498b2308-9ade-4f0f-8ab8-518785ec9a86",
+  "model": "sonar-pro",
+  "created": 1752342625,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 18,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dragino.com/news/item/42-news.html",
+    "https://fcc.report/FCC-ID/ZHZLHT65N",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/ZHZDRAGINOMS12/User-Manual/Users-Manual-1481816",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup"
+  ],
+  "search_results": [
+    {
+      "title": "Dragino MS12 passed CE/FCC type approval",
+      "url": "https://www.dragino.com/news/item/42-news.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "zhzlht65n - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ZHZLHT65N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DRAGINOMS12 802.11b/g wireless sensor node User Manual ...",
+      "url": "https://fccid.io/ZHZDRAGINOMS12/User-Manual/Users-Manual-1481816",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZHZDRAGINOMS12  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

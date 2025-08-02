@@ -1,0 +1,65 @@
+{
+  "id": "e30d60aa-d736-4b42-a525-9f5ec7d178f7",
+  "model": "sonar-pro",
+  "created": 1752335372,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 100,
+    "total_tokens": 162,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLBARGMH",
+    "https://wikidevi.wi-cat.ru/Airgo_Networks",
+    "https://device.report/allied-telesis",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.hardreset.info/devices/corega/corega-cg-wlbargmh/faq/default-password/default-password/"
+  ],
+  "search_results": [
+    {
+      "title": "Corega CG-WLBARGMH - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLBARGMH",
+      "date": "2005-01-01",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Airgo Networks",
+      "url": "https://wikidevi.wi-cat.ru/Airgo_Networks",
+      "date": "2017-08-30",
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "Allied Telesis Holdings KK - device.report",
+      "url": "https://device.report/allied-telesis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "corega CG-WLBARGMH Default Password, How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/corega/corega-cg-wlbargmh/faq/default-password/default-password/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3]\n\nNo FCC ID could be located for the Corega CG-WLBARGMH based on the available sources, which include device technical databases and chip documentation. Some related Corega and Airgo models have listed FCC IDs, but none are directly attributed to the CG-WLBARGMH. This suggests that either the device was not FCC-certified for the US market or the specific FCC ID was not documented in publicly accessible databases."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

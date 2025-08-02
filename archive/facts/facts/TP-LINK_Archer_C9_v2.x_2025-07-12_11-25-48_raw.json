@@ -1,0 +1,65 @@
+{
+  "id": "21e73490-5047-4d87-ba02-604b11bd2f2c",
+  "model": "sonar-pro",
+  "created": 1752333948,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C9_v2.x",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://static.tp-link.com/res/down/doc/Archer_C9_V1_QIG.pdf",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C9_v2.x",
+    "https://fcc.report/FCC-ID/TE7C9V5/3606519.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer C9 v2.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C9_v2.x",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-16"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "[PDF] Quick Installation Guide - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/Archer_C9_V1_QIG.pdf",
+      "date": null,
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "TP-LINK Archer C9 v2.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C9_v2.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC Test Report",
+      "url": "https://fcc.report/FCC-ID/TE7C9V5/3606519.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C9V2  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

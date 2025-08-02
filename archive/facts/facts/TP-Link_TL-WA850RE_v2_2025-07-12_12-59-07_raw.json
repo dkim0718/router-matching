@@ -1,0 +1,65 @@
+{
+  "id": "ab5b09c3-0b64-410b-a378-7f5526b5f7ec",
+  "model": "sonar-pro",
+  "created": 1752339547,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WA850RE/Label/Label-Smpl-Label-loc-TE7WA850RE-2013974",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://manuals.plus/m/915011783cd9bf3649128c72614ddf04548c440711782ba4c0dcad1813506b4f",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://fcc.report/FCC-ID/TE7WA850RE"
+  ],
+  "search_results": [
+    {
+      "title": "WA850RE 300Mbps Universal WiFi Range Extender Label ...",
+      "url": "https://fccid.io/TE7WA850RE/Label/Label-Smpl-Label-loc-TE7WA850RE-2013974",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "4. Label and location",
+      "url": "https://manuals.plus/m/915011783cd9bf3649128c72614ddf04548c440711782ba4c0dcad1813506b4f",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TE7WA850RE - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WA850RE",
+      "date": "2013-07-12",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA850RE\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

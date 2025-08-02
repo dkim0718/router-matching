@@ -1,0 +1,65 @@
+{
+  "id": "e916bb5b-039d-48e4-8ef7-468adfbe9b30",
+  "model": "sonar-pro",
+  "created": 1752332086,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://help.getac.com/kb/article/636-finding-fcc-id/",
+    "https://www.seagate.com/docs/pdf/en-US/whitepaper/ug-goflex-home-us.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Finding FCC ID",
+      "url": "https://help.getac.com/kb/article/636-finding-fcc-id/",
+      "date": "2025-03-19",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "FreeAgent\u00ae GoFlex\u2122 Home User Guide",
+      "url": "https://www.seagate.com/docs/pdf/en-US/whitepaper/ug-goflex-home-us.pdf",
+      "date": null,
+      "last_updated": "2024-10-19"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NAH-GOFLEXHOME  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

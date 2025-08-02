@@ -1,0 +1,65 @@
+{
+  "id": "e0392742-7ee6-45a1-85ba-a32d2619ad92",
+  "model": "sonar-pro",
+  "created": 1752338535,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Amazon_Echo_(XC56PY)",
+    "https://deviwiki.com/wiki/Amazon_Echo_(XC56PY)",
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_Dot_(S04WQR)",
+    "https://sellercentral.amazon.com/seller-forums/discussions/t/54b9b7d0b262ab56e8f62fd4118b7de5",
+    "https://deviwiki.com/wiki/Amazon_Echo_(SK705DI)"
+  ],
+  "search_results": [
+    {
+      "title": "Amazon Echo (XC56PY) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Amazon_Echo_(XC56PY)",
+      "date": "2017-09-27",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "Amazon Echo (XC56PY) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Amazon_Echo_(XC56PY)",
+      "date": "2017-10-16",
+      "last_updated": null
+    },
+    {
+      "title": "Amazon Echo Dot (S04WQR)",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_Dot_(S04WQR)",
+      "date": "2024-03-11",
+      "last_updated": "2024-10-15"
+    },
+    {
+      "title": "FCC Certification number - Amazon Seller Central",
+      "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/54b9b7d0b262ab56e8f62fd4118b7de5",
+      "date": "2022-03-29",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "Amazon Echo (SK705DI)",
+      "url": "https://deviwiki.com/wiki/Amazon_Echo_(SK705DI)",
+      "date": "2018-03-05",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ALWB-7232  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

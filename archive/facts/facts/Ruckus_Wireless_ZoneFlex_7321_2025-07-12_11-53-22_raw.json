@@ -1,0 +1,65 @@
+{
+  "id": "6c8f7f2f-24bd-4264-8a11-ddf63169650b",
+  "model": "sonar-pro",
+  "created": 1752335602,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://webresources.ruckuswireless.com/pdf/datasheets/ds-ruckus-7321.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Ruckus_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7321",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] ZoneFlex\u2122 7321 - RUCKUS Networks",
+      "url": "https://webresources.ruckuswireless.com/pdf/datasheets/ds-ruckus-7321.pdf",
+      "date": null,
+      "last_updated": "2024-11-21"
+    },
+    {
+      "title": "List of Ruckus Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Ruckus_Wireless_Devices",
+      "date": "2019-02-04",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "Ruckus Wireless ZoneFlex 7321 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7321",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of Ruckus Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+      "date": "2020-05-04",
+      "last_updated": "2024-11-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9GZF7321  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

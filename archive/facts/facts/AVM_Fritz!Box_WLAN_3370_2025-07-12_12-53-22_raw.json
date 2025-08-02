@@ -1,0 +1,65 @@
+{
+  "id": "294fe6b1-ac92-41a6-8e0c-de9766b09e31",
+  "model": "sonar-pro",
+  "created": 1752339202,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 12,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://media.dustin.eu/media/d200001004267788/fritzbox-wlan-3370-document.pdf",
+    "https://www.trovaprezzi.it/manuali/avm_fritz_box_wlan_3370.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_WLAN_3370",
+    "https://en.ipshu.com/router/10586",
+    "https://openwrt.org/toh/avm/fritz.box.wlan.3370"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] WEB_FRITZ!Box 3370_139512_09-2012-03_EN - Dustin",
+      "url": "https://media.dustin.eu/media/d200001004267788/fritzbox-wlan-3370-document.pdf",
+      "date": null,
+      "last_updated": "2024-07-27"
+    },
+    {
+      "title": "[PDF] FRITZ!Box 3370 - Trovaprezzi",
+      "url": "https://www.trovaprezzi.it/manuali/avm_fritz_box_wlan_3370.pdf",
+      "date": null,
+      "last_updated": "2024-03-19"
+    },
+    {
+      "title": "AVM FRITZ!Box WLAN 3370 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_WLAN_3370",
+      "date": "2011-02-27",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "AVM FRITZBox-WLAN-3370 Login Page Username Password - ipshu",
+      "url": "https://en.ipshu.com/router/10586",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] AVM FRITZ!Box WLAN 3370",
+      "url": "https://openwrt.org/toh/avm/fritz.box.wlan.3370",
+      "date": "2025-03-19",
+      "last_updated": "2025-03-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

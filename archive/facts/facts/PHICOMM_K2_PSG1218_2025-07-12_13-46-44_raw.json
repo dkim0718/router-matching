@@ -1,0 +1,65 @@
+{
+  "id": "654def04-be4d-4ebc-8610-f2c749b25796",
+  "model": "sonar-pro",
+  "created": 1752342404,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 12,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Phicomm_K2_PSG1218_rev_A",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/phicomm/k2",
+    "https://wikidevi.wi-cat.ru/Phicomm_K2P",
+    "https://wikidevi.wi-cat.ru/Phicomm_K2T"
+  ],
+  "search_results": [
+    {
+      "title": "Phicomm K2 PSG1218 rev A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Phicomm_K2_PSG1218_rev_A",
+      "date": "2023-02-18",
+      "last_updated": "2025-06-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] PHICOMM K2",
+      "url": "https://openwrt.org/toh/phicomm/k2",
+      "date": "2025-04-15",
+      "last_updated": null
+    },
+    {
+      "title": "Phicomm K2P - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Phicomm_K2P",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "Phicomm K2T - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Phicomm_K2T",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

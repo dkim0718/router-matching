@@ -1,0 +1,65 @@
+{
+  "id": "4c65ed1b-757c-4266-8ba7-9e9de2887efb",
+  "model": "sonar-pro",
+  "created": 1752332896,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Belkin_F9K1123_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F9K1123_v2",
+    "https://wikidevi.wi-cat.ru/Belkin_F9K1123_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+    "https://wikidevi.wi-cat.ru/Belkin_F9K1123_v1"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F9K1123 v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F9K1123_v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F9K1123 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F9K1123_v2",
+      "date": "2016-07-07",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "Belkin F9K1123 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F9K1123_v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Belkin",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F9K1123 v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F9K1123_v1",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF9K1116V1  \nsources: [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

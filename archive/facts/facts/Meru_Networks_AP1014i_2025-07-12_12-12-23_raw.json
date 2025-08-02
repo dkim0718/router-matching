@@ -1,0 +1,65 @@
+{
+  "id": "3b93ddde-ae2f-4e7f-b691-c5772dcc9c37",
+  "model": "sonar-pro",
+  "created": 1752336743,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 183,
+    "total_tokens": 245,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/RE7-AP1014",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/meru-networks/ap1010",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://fcc.report/company/Meru-Networks-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID RE7-AP1014 - Meru Networks Inc.",
+      "url": "https://fccid.io/RE7-AP1014",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Meru Networks Inc. AP1010 - device.report",
+      "url": "https://device.report/meru-networks/ap1010",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Meru Networks Inc. - FCC Report",
+      "url": "https://fcc.report/company/Meru-Networks-Inc",
+      "date": "2015-02-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RE7-AP1014  \nSources: fccid.io/RE7-AP1014 (Note: There is no official \"AP1014i\" with a distinct FCCID in public records, only \"AP1014\" is listed with FCCID RE7-AP1014; related mentions on device reports only reference \"AP1014i\" as a variant without a separate FCCID.)[1][3]\n\nIf \"AP1014i\" is a variant, it usually shares the same FCCID unless a new filing exists (none found).\nTherefore, only the main FCCID is returned.\n\nIf you require a more exhaustive search for possible unreported variants, please specify.  \nFor now:\n\nFCCID: RE7-AP1014  \nSources: fccid.io/RE7-AP1014; device.report/meru-networks/ap1010"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

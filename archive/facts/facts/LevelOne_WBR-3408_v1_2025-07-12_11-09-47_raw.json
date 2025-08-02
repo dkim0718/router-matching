@@ -1,0 +1,65 @@
+{
+  "id": "41ed4e0a-4dce-4cc4-8336-1cad3789088c",
+  "model": "sonar-pro",
+  "created": 1752332987,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-3408_v2",
+    "https://id.scribd.com/document/57148362/WBR-3408-Datasheet",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "List of LevelOne Wireless Devices - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LevelOne WBR-3408 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-3408_v2",
+      "date": "2003-01-01",
+      "last_updated": "2025-01-06"
+    },
+    {
+      "title": "WBR 3408 Datasheet | PDF | Wi Fi | Ieee 802.11",
+      "url": "https://id.scribd.com/document/57148362/WBR-3408-Datasheet",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+      "date": "2020-08-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ULT540558060901  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

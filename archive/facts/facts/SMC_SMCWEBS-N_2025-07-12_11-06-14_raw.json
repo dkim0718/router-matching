@@ -1,0 +1,65 @@
+{
+  "id": "05d8423e-425b-4f39-a76b-f8998e885d92",
+  "model": "sonar-pro",
+  "created": 1752332774,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 29,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMCWEBS-N",
+    "https://device.report/smc",
+    "https://fcc.report/FCC-ID/HEDSMCWEBN/812390.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.intesiscon.com/ficheros/manuales-tecnicos/49-SMCWEBS-N-01072010.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWEBS-N",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWEBS-N",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "SMC Networks Device Database",
+      "url": "https://device.report/smc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ethernet Client Model No: SMCWEB-N",
+      "url": "https://fcc.report/FCC-ID/HEDSMCWEBN/812390.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "USER GUIDE",
+      "url": "https://www.intesiscon.com/ficheros/manuales-tecnicos/49-SMCWEBS-N-01072010.pdf",
+      "date": null,
+      "last_updated": "2025-05-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDSMCWEBN; V8YSMCWBR14SN3  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

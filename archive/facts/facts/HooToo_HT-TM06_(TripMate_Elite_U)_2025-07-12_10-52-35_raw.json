@@ -1,0 +1,65 @@
+{
+  "id": "10ece0d4-a304-4da9-9b38-198471178d04",
+  "model": "sonar-pro",
+  "created": 1752331955,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 22,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2ACIP-TTBA06",
+    "https://openwrt.org/toh/hwdata/hootoo/start",
+    "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate_Elite_U",
+    "https://fcc.report/FCC-ID/2aciphtwk06/2287631.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate"
+  ],
+  "search_results": [
+    {
+      "title": "2ACIP-TTBA06 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2ACIP-TTBA06",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] HooToo",
+      "url": "https://openwrt.org/toh/hwdata/hootoo/start",
+      "date": "2024-03-06",
+      "last_updated": "2025-02-16"
+    },
+    {
+      "title": "HooToo TripMate Elite U - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate_Elite_U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC ID Label Location",
+      "url": "https://fcc.report/FCC-ID/2aciphtwk06/2287631.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HooToo TripMate - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate",
+      "date": null,
+      "last_updated": "2025-02-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ACIP-TTBA06  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

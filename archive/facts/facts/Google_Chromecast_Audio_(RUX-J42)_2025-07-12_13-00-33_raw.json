@@ -1,0 +1,65 @@
+{
+  "id": "857c62d3-b135-4c38-9889-8564f2d0e2aa",
+  "model": "sonar-pro",
+  "created": 1752339633,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Google_Chromecast_Audio_(RUX-J42)",
+    "https://fccid.io/A4RRUX-J42",
+    "https://support.google.com/product-documentation/answer/4541589",
+    "https://device.report/google",
+    "https://fccid.io/A4RRUX-J42/User-Manual/RUX-J42-Manualdraft-pdf-2756693"
+  ],
+  "search_results": [
+    {
+      "title": "Google Chromecast Audio (RUX-J42) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Google_Chromecast_Audio_(RUX-J42)",
+      "date": "2021-11-16",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "FCC ID A4RRUX-J42 Multimedia Streaming Device with BLE, 2.4 ...",
+      "url": "https://fccid.io/A4RRUX-J42",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Chromecast safety, regulatory and warranty information - Google Help",
+      "url": "https://support.google.com/product-documentation/answer/4541589",
+      "date": "2023-11-16",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "Google LLC Device Database",
+      "url": "https://device.report/google",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RUX-J42 Multimedia Streaming Device with BLE, 2.4Ghz and 5GHz ...",
+      "url": "https://fccid.io/A4RRUX-J42/User-Manual/RUX-J42-Manualdraft-pdf-2756693",
+      "date": "2015-09-22",
+      "last_updated": "2024-09-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A4RRUX-J42  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

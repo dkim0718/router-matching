@@ -1,0 +1,65 @@
+{
+  "id": "c29ca4a8-2b8b-433d-a35f-254e14de266c",
+  "model": "sonar-pro",
+  "created": 1752340533,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Storlink",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://openwrt.org/toh/wiligear/wbd-111",
+    "https://techinfodepot.shoutwiki.com/wiki/WiliGear_WBD-111"
+  ],
+  "search_results": [
+    {
+      "title": "Storlink - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Storlink",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Wilibox WBD-111",
+      "url": "https://openwrt.org/toh/wiligear/wbd-111",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "WiliGear WBD-111 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WiliGear_WBD-111",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-WMPND02A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

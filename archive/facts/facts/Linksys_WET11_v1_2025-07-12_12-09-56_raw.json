@@ -1,0 +1,65 @@
+{
+  "id": "4d63f18d-0e08-4c5b-8a86-0fdc710d416e",
+  "model": "sonar-pro",
+  "created": 1752336596,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_WET11_v1",
+    "https://www.linksysinfo.org/index.php?threads%2Flinksys-wet11-pcmcia-card-firmware-problem.3326%2F",
+    "https://fccid.io/Q87-WET11V2/User-Manual/User-Manual-349717",
+    "https://fcc.report/company/Cisco-Linksys-L-L-C",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WET11 v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WET11_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WET11 PCMCIA card firmware problem",
+      "url": "https://www.linksysinfo.org/index.php?threads%2Flinksys-wet11-pcmcia-card-firmware-problem.3326%2F",
+      "date": "2005-03-18",
+      "last_updated": null
+    },
+    {
+      "title": "WET11V2 Wireless-B Ethernet Bridge User Manual wet11_ug 1102 ...",
+      "url": "https://fccid.io/Q87-WET11V2/User-Manual/User-Manual-349717",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco-Linksys, LLC FCC Filings",
+      "url": "https://fcc.report/company/Cisco-Linksys-L-L-C",
+      "date": "2003-05-30",
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys",
+      "date": "2011-09-22",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PKW-WETAP11  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

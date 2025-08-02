@@ -1,0 +1,65 @@
+{
+  "id": "4bcd6aa1-536f-448d-b80f-04468a5af2ec",
+  "model": "sonar-pro",
+  "created": 1752341609,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 15,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR849N(BR)_v4.0",
+    "https://fccid.io/TE7WR841NXV9/Label/TL-WR841N-Label-Label-Location-2192208",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR849N(BR)_v4.0",
+    "https://www.hardreset.info/devices/tp-link/tp-link-tl-wr849nbrv4/faq/set-wi-fi/setup-wifi/",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR849N(BR)_v6.0"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR849N(BR) v4.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR849N(BR)_v4.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "WR841NXV9 300Mbps Wireless N Router Label Diagram TL ...",
+      "url": "https://fccid.io/TE7WR841NXV9/Label/TL-WR841N-Label-Label-Location-2192208",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR849N(BR) v4.0 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR849N(BR)_v4.0",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Wi-Fi Setup on TP-LINK TL-WR849N(BR)v4 , How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/tp-link/tp-link-tl-wr849nbrv4/faq/set-wi-fi/setup-wifi/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR849N(BR) v6.0 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR849N(BR)_v6.0",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none available\nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

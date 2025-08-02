@@ -1,0 +1,65 @@
+{
+  "id": "827353eb-6079-4c7f-bfe4-dcbfee67ca16",
+  "model": "sonar-pro",
+  "created": 1752343092,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://aparcar.org/openwrt-devices/devices/zte_zxhn_h108n_v1/",
+    "https://fcc.report/FCC-ID/Q78-ZXHNH108NV21",
+    "https://www.exploit-db.com/exploits/38773",
+    "https://www.wind.gr/files/1/Wind_v2/statheri/epipleon_ypiresies/devices/ZXHN_H108N(V2.5)_Home_Gateway_Maintenance_Management_Manual.pdf",
+    "https://device.report/zte/home-gateway"
+  ],
+  "search_results": [
+    {
+      "title": "Info about zte_zxhn_h108n_v1 | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/zte_zxhn_h108n_v1/",
+      "date": "2018-06-02",
+      "last_updated": "2025-02-11"
+    },
+    {
+      "title": "q78-zxhnh108nv21 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q78-ZXHNH108NV21",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZTE ZXHN H108N R1A / ZXV10 W300 Routers",
+      "url": "https://www.exploit-db.com/exploits/38773",
+      "date": "2015-11-20",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] ZXHN H108N",
+      "url": "https://www.wind.gr/files/1/Wind_v2/statheri/epipleon_ypiresies/devices/ZXHN_H108N(V2.5)_Home_Gateway_Maintenance_Management_Manual.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZTE Corporation HOME GATEWAY",
+      "url": "https://device.report/zte/home-gateway",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q78-HNH108NV25  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "0caaf7f1-c1c6-4295-a6ea-c481d2070c9b",
+  "model": "sonar-pro",
+  "created": 1752331991,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/07b2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Motorola_SURFboard",
+    "https://motorola.manymanuals.com/hardware/surfboard-sbg901/user-manual-16070/78",
+    "https://fccid.io/ACQSBG901/User-Manual/Manual-1041420"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/07b2",
+      "date": "2024-08-08",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Motorola SURFboard - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Motorola_SURFboard",
+      "date": "2021-12-22",
+      "last_updated": null
+    },
+    {
+      "title": "Motorola SURFboard SBG901 User Manual download pdf (Page 78)",
+      "url": "https://motorola.manymanuals.com/hardware/surfboard-sbg901/user-manual-16070/78",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SBG901 Wireless Cable Modem Gateway User Manual Motorola ...",
+      "url": "https://fccid.io/ACQSBG901/User-Manual/Manual-1041420",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ACQSBG901  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

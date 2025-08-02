@@ -1,0 +1,65 @@
+{
+  "id": "d341a8b8-33eb-4635-b1b6-9eefdee8b2b8",
+  "model": "sonar-pro",
+  "created": 1752336830,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 29,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/EnGenius_ENH210EXT",
+    "https://fcc.report/FCC-ID/A8J-ENH210/1677016.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ENH210EXT",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/EnGenius",
+    "https://fcc.report/FCC-ID/A8J-ENH210"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ENH210EXT",
+      "url": "https://deviwiki.com/wiki/EnGenius_ENH210EXT",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] 6710A3673030-ENH210EXT LBL-0410.ai - FCC Report",
+      "url": "https://fcc.report/FCC-ID/A8J-ENH210/1677016.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ENH210EXT - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ENH210EXT",
+      "date": null,
+      "last_updated": "2024-05-03"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/EnGenius",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A8J-ENH210 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-ENH210",
+      "date": "2012-04-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ENH210  \nsources: [1]; [2]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

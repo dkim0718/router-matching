@@ -1,0 +1,65 @@
+{
+  "id": "e615fa5f-384c-4723-825b-e23de2966efb",
+  "model": "sonar-pro",
+  "created": 1752339361,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 18,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AEY7-BBG001",
+    "https://fccid.io/FDI-09101561",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://www.worldcubeassociation.org/competitions/BuffaloBeQuiet2024"
+  ],
+  "search_results": [
+    {
+      "title": "2AEY7-BBG001 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AEY7-BBG001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BUFFALO . 802.11b/g/n Wireless Router 09101561 FCC ID FDI ...",
+      "url": "https://fccid.io/FDI-09101561",
+      "date": "2009-03-12",
+      "last_updated": "2024-12-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "Buffalo Be Quiet 2024 | World Cube Association",
+      "url": "https://www.worldcubeassociation.org/competitions/BuffaloBeQuiet2024",
+      "date": "2024-08-03",
+      "last_updated": "2025-02-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101595-0  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2c2bd32b-629a-411f-948d-e95da1af494e",
+  "model": "sonar-pro",
+  "created": 1752332753,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 35,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/observatelecom/vh4032n",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=tHMVotAFKys",
+    "https://wikidevi.wi-cat.ru/Vodafone",
+    "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Observa Telecom VH4032N",
+      "url": "https://openwrt.org/toh/observatelecom/vh4032n",
+      "date": "2024-05-13",
+      "last_updated": "2025-05-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[ OpenWrt & Telecom VH4032N ] DISASSEMBLING ... - YouTube",
+      "url": "https://www.youtube.com/watch?v=tHMVotAFKys",
+      "date": "2017-05-01",
+      "last_updated": null
+    },
+    {
+      "title": "Vodafone - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Vodafone",
+      "date": "2021-02-11",
+      "last_updated": "2024-12-10"
+    },
+    {
+      "title": "openwrt-table-of-hardware.csv - Freifunk",
+      "url": "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (no FCCID is publicly listed for Observa VH4032N in the available search results)\nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

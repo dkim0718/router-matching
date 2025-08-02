@@ -1,0 +1,65 @@
+{
+  "id": "f4433fc6-a1fa-417d-a6c7-c7af7b1c67c2",
+  "model": "sonar-pro",
+  "created": 1752339963,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 29,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/NuCom_R5010UNv2",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://locksmithkeyless.answerbase.com/4039736/Where-can-I-find-the-FCC-ID-PART-",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "NuCom R5010UNv2 - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/NuCom_R5010UNv2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Where can I find the FCC ID & PART # ? () - Locksmith Keyless Q&A",
+      "url": "https://locksmithkeyless.answerbase.com/4039736/Where-can-I-find-the-FCC-ID-PART-",
+      "date": "2022-05-27",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified (no FCC ID found in available sources for NuCom R5010UN v2)\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

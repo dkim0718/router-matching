@@ -1,0 +1,65 @@
+{
+  "id": "cdc8889f-9795-43ac-926b-be6b15035293",
+  "model": "sonar-pro",
+  "created": 1752336608,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY320100478",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/PY318300430",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PY318300430 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY318300430",
+      "date": "2019-03-15",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY320100478\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "cc0a2eff-2a4a-4345-8805-2ecc7913cb62",
+  "model": "sonar-pro",
+  "created": 1752332758,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Allnet_ALL0256N",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.allnet.de/ftp-downloads/allnet/wireless/all0256n/ALL0256N_UM_DE_new.pdf",
+    "https://fccid.io/2AYZ8WP02004527/Label/ID-label-and-location-5521431",
+    "https://openwrt.org/toh/hwdata/allnet/allnet%20all0256n"
+  ],
+  "search_results": [
+    {
+      "title": "Allnet ALL0256N - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Allnet_ALL0256N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ALL0256N",
+      "url": "https://www.allnet.de/ftp-downloads/allnet/wireless/all0256n/ALL0256N_UM_DE_new.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WP02004527 WIFI VIDEO DOORBELL Label Diagram ID label and ...",
+      "url": "https://fccid.io/2AYZ8WP02004527/Label/ID-label-and-location-5521431",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: ALLNET ALL0256N",
+      "url": "https://openwrt.org/toh/hwdata/allnet/allnet%20all0256n",
+      "date": "2025-06-18",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

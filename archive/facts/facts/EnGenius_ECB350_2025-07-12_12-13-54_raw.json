@@ -1,0 +1,65 @@
+{
+  "id": "b5732b5a-e37d-412b-8bff-0f33f632e97c",
+  "model": "sonar-pro",
+  "created": 1752336834,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/EnGenius_ECB3500",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ECB350",
+    "https://fcc.report/company/Engenius-Technologies",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ECB3500 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_ECB3500",
+      "date": "2020-09-14",
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ECB350 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ECB350",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Technologies FCC Filings",
+      "url": "https://fcc.report/company/Engenius-Technologies",
+      "date": "2024-05-21",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ECB350  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

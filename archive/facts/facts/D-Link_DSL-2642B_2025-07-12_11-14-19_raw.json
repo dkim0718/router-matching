@@ -1,0 +1,65 @@
+{
+  "id": "a5258fe5-2281-48fb-b802-813bdb7ea9d1",
+  "model": "sonar-pro",
+  "created": 1752333259,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 95,
+    "total_tokens": 158,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2DSL-2640U",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640_series"
+  ],
+  "search_results": [
+    {
+      "title": "KA2DSL-2640U - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DSL-2640U",
+      "date": "2010-12-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D-Link DSL-2640 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No direct FCCID found for D-Link DSL-2642B in the provided search results. The closest match is for the DSL-2640U, which has FCCID: KA2DSL-2640U[1]. It is possible that the DSL-2642B model shares a similar FCCID format (e.g., KA2DSL-2642B), but this cannot be confirmed from the current sources.\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

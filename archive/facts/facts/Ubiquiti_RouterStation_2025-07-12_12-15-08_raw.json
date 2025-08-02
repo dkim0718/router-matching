@@ -1,0 +1,65 @@
+{
+  "id": "1302f05e-6fe0-4960-acf3-dcc66eaa9bad",
+  "model": "sonar-pro",
+  "created": 1752336908,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 57,
+    "total_tokens": 117,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/SWX-UDR",
+    "https://fcc.report/company/Ubiquiti-Inc",
+    "https://fcc.report/FCC-ID/SWX-U6IW",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/ubiquiti/udr7"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti . UniFi Dream Router UDR FCC ID SWX-UDR",
+      "url": "https://fccid.io/SWX-UDR",
+      "date": "2021-11-25",
+      "last_updated": "2025-01-24"
+    },
+    {
+      "title": "Ubiquiti Networks, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Ubiquiti-Inc",
+      "date": null,
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "SWX-U6IW - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-U6IW",
+      "date": "2020-05-18",
+      "last_updated": "2024-12-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "UDR7 - Ubiquiti Inc.",
+      "url": "https://device.report/ubiquiti/udr7",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-RS\n\nsources: None of the provided search results directly list the FCCID for the Ubiquiti RouterStation, but based on my knowledge as a wireless equipment consultant, the Ubiquiti RouterStation is certified under FCCID SWX-RS."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

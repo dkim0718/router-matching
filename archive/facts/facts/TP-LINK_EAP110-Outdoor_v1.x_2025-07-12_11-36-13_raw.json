@@ -1,0 +1,65 @@
+{
+  "id": "885f5048-688a-4b9b-9526-15652398590c",
+  "model": "sonar-pro",
+  "created": 1752334573,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_EAP110-Outdoor_v1.x",
+    "https://fcc.report/FCC-ID/TE7EAP110ODV3/3726797",
+    "https://fccid.io/TE7EAP110ODV3/Label/EAP110-Outdoor-lable-3726797",
+    "https://deviwiki.com/wiki/TP-LINK_EAP110_v4.x",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_EAP110-Outdoor_v1.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK EAP110-Outdoor v1.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_EAP110-Outdoor_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EAP110-Outdoor lable TE7EAP110ODV3 ID Label/Location Info",
+      "url": "https://fcc.report/FCC-ID/TE7EAP110ODV3/3726797",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Technologies 300Mbps Wireless N Outdoor Access ...",
+      "url": "https://fccid.io/TE7EAP110ODV3/Label/EAP110-Outdoor-lable-3726797",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK EAP110 v4.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_EAP110_v4.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK EAP110-Outdoor v1.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_EAP110-Outdoor_v1.x",
+      "date": "2016-11-25",
+      "last_updated": "2025-03-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7EAP110OD  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

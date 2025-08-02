@@ -1,0 +1,65 @@
+{
+  "id": "3b284edd-e99d-4d2e-a68b-f7bea7e703b6",
+  "model": "sonar-pro",
+  "created": 1752340570,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tenda/tenda_3g300m",
+    "https://fccid.io/V7TD301V2/Label/FCC-ID-Label-3183345",
+    "https://fcc.report/FCC-ID/V7TD301V2",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Tenda",
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda 3G300M - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tenda/tenda_3g300m",
+      "date": "2025-05-16",
+      "last_updated": "2025-04-04"
+    },
+    {
+      "title": "D301V2 300 Mbps Wireless N ADSL2+/3G Modem Router Label ...",
+      "url": "https://fccid.io/V7TD301V2/Label/FCC-ID-Label-3183345",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V7TD301V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TD301V2",
+      "date": "2016-11-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Tenda",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Tenda",
+      "date": "2017-12-04",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "Tenda - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda",
+      "date": "2019-07-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

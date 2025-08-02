@@ -1,0 +1,65 @@
+{
+  "id": "b893a656-b198-4da6-8072-66af48850f58",
+  "model": "sonar-pro",
+  "created": 1752339609,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/W6R-N900UBE",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/company/Rosewill-Inc",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Rosewill"
+  ],
+  "search_results": [
+    {
+      "title": "W6R-N900UBE - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W6R-N900UBE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Rosewill Inc. FCC Filings",
+      "url": "https://fcc.report/company/Rosewill-Inc",
+      "date": "2021-11-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Rosewill - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Rosewill",
+      "date": "2020-12-24",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-WRTB283N  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

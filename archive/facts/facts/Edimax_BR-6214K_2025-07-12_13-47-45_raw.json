@@ -1,0 +1,65 @@
+{
+  "id": "fca0c671-dde1-4645-9a9c-50e848aa6065",
+  "model": "sonar-pro",
+  "created": 1752342465,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9564281204",
+    "https://fcc.report/FCC-ID/NDD9573361403",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+    "https://fcc.report/FCC-ID/NDD9564281024",
+    "https://fcc.report/FCC-ID/NDD9577331111"
+  ],
+  "search_results": [
+    {
+      "title": "NDD9564281204 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564281204",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID NDD9573361403",
+      "url": "https://fcc.report/FCC-ID/NDD9573361403",
+      "date": "2016-05-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "NDD9564281024 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564281024",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NDD9577331111 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9577331111",
+      "date": "2016-05-12",
+      "last_updated": "2025-06-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564281204  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

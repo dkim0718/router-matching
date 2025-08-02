@@ -1,0 +1,65 @@
+{
+  "id": "1244cc77-24ea-4027-8e68-9a957bb93fc5",
+  "model": "sonar-pro",
+  "created": 1752339782,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 34,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Intel/Intel_Puma",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/company/Hitron-Technologies",
+    "https://deviwiki.com/wiki/Hitron",
+    "https://fcc.report/company/Hitron-Technologies-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "Intel/Intel Puma",
+      "url": "https://wikidevi.wi-cat.ru/Intel/Intel_Puma",
+      "date": "2025-02-17",
+      "last_updated": "2025-02-21"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Hitron TECHNOLOGIES FCC Filings",
+      "url": "https://fcc.report/company/Hitron-Technologies",
+      "date": "2025-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Hitron - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Hitron",
+      "date": "2018-07-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Hitron Technologies Inc. FCC Filings",
+      "url": "https://fcc.report/company/Hitron-Technologies-Inc",
+      "date": "2025-01-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (no FCC ID listed in available sources for Hitron CDA-32372)\nsources: [1][4][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

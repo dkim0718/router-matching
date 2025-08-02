@@ -1,0 +1,65 @@
+{
+  "id": "3270416c-9445-4e96-8b33-818ca904c560",
+  "model": "sonar-pro",
+  "created": 1752342784,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Enterasys_RBT-1602",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/extreme-networks",
+    "https://wikidevi.wi-cat.ru/Alpha_Networks",
+    "https://it-planet.com/en/p/enterasys-rbt-1602-240637.html"
+  ],
+  "search_results": [
+    {
+      "title": "Enterasys RBT-1602 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Enterasys_RBT-1602",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Extreme Networks Device Database",
+      "url": "https://device.report/extreme-networks",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Alpha Networks",
+      "url": "https://wikidevi.wi-cat.ru/Alpha_Networks",
+      "date": "2017-09-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Enterasys RBT-1602 | price & datasheet - IT-Planet GmbH",
+      "url": "https://it-planet.com/en/p/enterasys-rbt-1602-240637.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QZE200\nsources: [1];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

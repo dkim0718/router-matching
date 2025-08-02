@@ -1,0 +1,65 @@
+{
+  "id": "a5d3eb02-7ff8-454c-b4bc-b5c3b27f7445",
+  "model": "sonar-pro",
+  "created": 1752341261,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 91,
+    "total_tokens": 157,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://butikk.lastmile.no/media/multicase/documents/product-sheet-dlan-pro-1200pluss-poe-com.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.devolo.co.uk/fileadmin/Web-Content/DE/products/bs/dlan-pro-1200-plus-poe/documents/en/Manual-dLAN-pro-1200_-PoE-com.pdf",
+    "https://www.devolo.co.uk/fileadmin/Web-Content/DE/products/bs/dlan-pro-1200-plus-poe/documents/en/dev_BS_dLANpro1200_PoE_datasheets_DE_en_screen_00.pdf",
+    "https://gzhls.at/blob/ldb/2/1/7/f/03d347ec314b19a96aabfd21c95a21567436.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] dLAN\u00ae pro 1200+ PoE - Last Mile AS",
+      "url": "https://butikk.lastmile.no/media/multicase/documents/product-sheet-dlan-pro-1200pluss-poe-com.pdf",
+      "date": null,
+      "last_updated": "2025-01-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] dLAN pro 1200+ PoE - devolo",
+      "url": "https://www.devolo.co.uk/fileadmin/Web-Content/DE/products/bs/dlan-pro-1200-plus-poe/documents/en/Manual-dLAN-pro-1200_-PoE-com.pdf",
+      "date": null,
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "[PDF] dLAN\u00ae pro 1200+ PoE - devolo",
+      "url": "https://www.devolo.co.uk/fileadmin/Web-Content/DE/products/bs/dlan-pro-1200-plus-poe/documents/en/dev_BS_dLANpro1200_PoE_datasheets_DE_en_screen_00.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] pro 1200+ WiFi ac devolo dLAN - Geizhals Static Content",
+      "url": "https://gzhls.at/blob/ldb/2/1/7/f/03d347ec314b19a96aabfd21c95a21567436.pdf",
+      "date": null,
+      "last_updated": "2025-05-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\n\nsources: [1][3][4]\n\nThe available search results do not list an FCC ID for the **Devolo dLAN pro 1200+ PoE**. The product documentation and datasheets detail technical specifications and features, but do not reference an FCC certification or ID. You may need to consult the FCC's official database directly or check the product label for the exact FCC ID[2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

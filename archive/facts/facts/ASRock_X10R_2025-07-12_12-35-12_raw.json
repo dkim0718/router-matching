@@ -1,0 +1,65 @@
+{
+  "id": "6ccbd4d9-49a5-474e-89a3-1a531a97a06e",
+  "model": "sonar-pro",
+  "created": 1752338112,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASRock_G10",
+    "https://fccid.io/2AFEB-G10",
+    "https://fcc.report/company/Asrock-Inc",
+    "https://wikidevi.wi-cat.ru/ASRock_G10",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "ASRock G10 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASRock_G10",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ASRock orporation AC 2600 Gaming Router G10 FCC ID 2AFEB-G10",
+      "url": "https://fccid.io/2AFEB-G10",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASRock Incorporation FCC Filings",
+      "url": "https://fcc.report/company/Asrock-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASRock G10 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASRock_G10",
+      "date": "2021-01-05",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AFEB-X10  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

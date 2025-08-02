@@ -1,0 +1,65 @@
+{
+  "id": "11a2f0d7-375f-4568-91d7-de4669530691",
+  "model": "sonar-pro",
+  "created": 1752335553,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 26,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR841ND_v9.x",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR841N(D)_v9.2",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR841N_v9.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N",
+    "https://fccid.io/TE7WR841NXV9/Label/TL-WR841N-Label-Label-Location-2192208"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR841ND v9.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR841ND_v9.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR841N(D) v9.2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR841N(D)_v9.2",
+      "date": "2019-07-02",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "TP-LINK TL-WR841N v9.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR841N_v9.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK TL-WR841N",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N",
+      "date": "2019-05-05",
+      "last_updated": null
+    },
+    {
+      "title": "WR841NXV9 300Mbps Wireless N Router Label Diagram TL ...",
+      "url": "https://fccid.io/TE7WR841NXV9/Label/TL-WR841N-Label-Label-Location-2192208",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR841NXV9  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e7d1ddfb-e37e-4950-955c-db84a69557ee",
+  "model": "sonar-pro",
+  "created": 1752343266,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys",
+    "https://deviwiki.com/wiki/Linksys_EA7400",
+    "https://downloads.linksys.com/downloads/userguide/EA7400-MiniUG_EN_20160208_1534PST.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/Q87-03431"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "Linksys EA7400 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_EA7400",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] MAX-STREAM\u2122 AC1750 - Linksys",
+      "url": "https://downloads.linksys.com/downloads/userguide/EA7400-MiniUG_EN_20160208_1534PST.pdf",
+      "date": null,
+      "last_updated": "2024-07-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Q87-03431 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-03431",
+      "date": "2019-08-22",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-EA7500  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

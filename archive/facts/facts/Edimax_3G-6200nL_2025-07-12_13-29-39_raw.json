@@ -1,0 +1,65 @@
+{
+  "id": "ba145b49-9f09-4ca6-9fe0-cd7fd53e62a4",
+  "model": "sonar-pro",
+  "created": 1752341379,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Edimax_3G-6200nL",
+    "https://wikidevi.wi-cat.ru/Edimax_BR-6226n",
+    "https://wikidevi.wi-cat.ru/Edimax_3G-6200n",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=513870&highlight=&sid=8d3f9220c526ac5616130f15c2022b53",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax 3G-6200nL",
+      "url": "https://deviwiki.com/wiki/Edimax_3G-6200nL",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6226n - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_BR-6226n",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax 3G-6200n",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_3G-6200n",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - Edimax 3g-6200n - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=513870&highlight=&sid=8d3f9220c526ac5616130f15c2022b53",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Edimax",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9512100913  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

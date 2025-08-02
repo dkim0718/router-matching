@@ -1,0 +1,65 @@
+{
+  "id": "6b0a96f8-aa3a-4308-ba1e-1810c528c33e",
+  "model": "sonar-pro",
+  "created": 1752331155,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-625_rev_C2",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-625_rev_A2",
+    "https://deviwiki.com/wiki/D-Link_DIR-615_rev_B2",
+    "https://fcc.report/FCC-ID/KA2DIR625C1/770932.pdf",
+    "https://router-network.com/d-link/dir-625-rev-c2"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-625 rev C2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-625_rev_C2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-625 rev A2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-625_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-615 rev B2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-615_rev_B2",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "[PDF] DIR-625 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2DIR625C1/770932.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link - DIR-625 rev C2 Default Login and Password - Router Network",
+      "url": "https://router-network.com/d-link/dir-625-rev-c2",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR615B2  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

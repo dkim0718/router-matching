@@ -1,0 +1,65 @@
+{
+  "id": "562efea7-41a0-4b3b-9c17-2bfc7e8be262",
+  "model": "sonar-pro",
+  "created": 1752331256,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 28,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Wistron_NeWeb_AP-300G",
+    "https://wikidevi.wi-cat.ru/IDT",
+    "https://wikidevi.wi-cat.ru/Wistron_NeWeb_AP-300G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb_AP-300G"
+  ],
+  "search_results": [
+    {
+      "title": "Wistron NeWeb AP-300G - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Wistron_NeWeb_AP-300G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "IDT - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/IDT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wistron NeWeb AP-300G - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Wistron_NeWeb_AP-300G",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Wistron NeWeb AP-300G - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb_AP-300G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NKRAP300G; M4Y-XG-600  \nsources: [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

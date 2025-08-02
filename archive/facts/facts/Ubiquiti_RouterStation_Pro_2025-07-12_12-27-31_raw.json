@@ -1,0 +1,65 @@
+{
+  "id": "d5c60112-e993-4445-b31a-915864ece73a",
+  "model": "sonar-pro",
+  "created": 1752337651,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://dl.ubnt.com/guides/UniFi/UniFi_AP-PRO_AC_UG.pdf",
+    "https://fcc.report/company/Ubiquiti-Inc",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/SWX-UISPRPRO"
+  ],
+  "search_results": [
+    {
+      "title": "UniFi AP-PRO/AP-AC User Guide - UniFi Cloud Gateways",
+      "url": "https://dl.ubnt.com/guides/UniFi/UniFi_AP-PRO_AC_UG.pdf",
+      "date": null,
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "Ubiquiti Networks, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Ubiquiti-Inc",
+      "date": null,
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "Ubiquiti Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks",
+      "date": "2024-04-08",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "swx-uisprpro - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-UISPRPRO",
+      "date": "2022-11-21",
+      "last_updated": "2025-02-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-RSPRO  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "26b29e09-5fa1-43fd-80e1-1d9c404edd37",
+  "model": "sonar-pro",
+  "created": 1752342510,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 26,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/XCNUBC1301/3125891.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/XCNUBC1301/User-Manual/Users-Manual-rev-3125883",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/Ubee_UBC1310-BA00"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] UBC1301 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/XCNUBC1301/3125891.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "UBC1301 Wireless eMTA User Manual_rev Ubee Interactive .",
+      "url": "https://fccid.io/XCNUBC1301/User-Manual/Users-Manual-rev-3125883",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Ubee UBC1310-BA00 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Ubee_UBC1310-BA00",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the provided search results.\n\nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

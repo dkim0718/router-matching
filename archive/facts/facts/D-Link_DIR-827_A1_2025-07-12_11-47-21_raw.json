@@ -1,0 +1,65 @@
+{
+  "id": "012b2fbe-61b2-435b-8031-c6f636d081e0",
+  "model": "sonar-pro",
+  "created": 1752335240,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://dlink-me.com/pdf/DIR-827_.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-857",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-857-hd-media-router-3000-reviewed/",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-827-hd-media-router-2000-reviewed/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DIR-827 Rev.A1 External Specification",
+      "url": "https://dlink-me.com/pdf/DIR-827_.pdf",
+      "date": null,
+      "last_updated": "2025-06-23"
+    },
+    {
+      "title": "D-Link DIR-857 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-857",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-857 HD Media Router 3000 Reviewed - SmallNetBuilder",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-857-hd-media-router-3000-reviewed/",
+      "date": "2022-10-21",
+      "last_updated": "2024-09-21"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-827 HD Media Router 2000 Reviewed - SmallNetBuilder",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-827-hd-media-router-2000-reviewed/",
+      "date": "2022-10-21",
+      "last_updated": "2024-09-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR827A1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "1b30a182-df5a-42f3-adf4-c76fa846b6d6",
+  "model": "sonar-pro",
+  "created": 1752334856,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 23,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-MR3420_v2",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-MR3420_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR3420_v2",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fcc.report/FCC-ID/TE7MR3420V2"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-MR3420 v2",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-MR3420_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TP-LINK TL-MR3420 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-MR3420_v2",
+      "date": "2020-03-31",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "TP-LINK TL-MR3420 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR3420_v2",
+      "date": "2012-10-30",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TE7MR3420V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7MR3420V2",
+      "date": "2012-10-30",
+      "last_updated": "2025-07-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7MR3420V2  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

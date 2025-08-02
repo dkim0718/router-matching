@@ -1,0 +1,65 @@
+{
+  "id": "f9d0aa87-2fa1-4602-af17-760bce6ea391",
+  "model": "sonar-pro",
+  "created": 1752338938,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/EnGenius_ESR9850",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/EnGenius",
+    "https://fccid.io/A8J-ESR350",
+    "https://www.youtube.com/watch?v=f3dUrbJuPaE",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ESR9850 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_ESR9850",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/EnGenius",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Technologies Wireless N300 Router ESR350 FCC ID A8J ...",
+      "url": "https://fccid.io/A8J-ESR350",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Serial Number and Model of Your Engenius Router",
+      "url": "https://www.youtube.com/watch?v=f3dUrbJuPaE",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR9850  \nsources: [1];[2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

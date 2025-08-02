@@ -1,0 +1,65 @@
+{
+  "id": "cdc12e31-a344-4550-bbfa-fb8b04fb6621",
+  "model": "sonar-pro",
+  "created": 1752331433,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 12,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/tp-link/tl-wr741nd",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR745N_v1.0",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR741ND_v1.0"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] TP-Link TL-WR741ND",
+      "url": "https://openwrt.org/toh/tp-link/tl-wr741nd",
+      "date": "2024-02-12",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK TL-WR745N v1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR745N_v1.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR741ND v1.0 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR741ND_v1.0",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

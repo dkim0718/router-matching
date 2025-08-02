@@ -1,0 +1,65 @@
+{
+  "id": "f8427775-ec9d-4326-aa3b-ad53b97492f7",
+  "model": "sonar-pro",
+  "created": 1752332885,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/NDD9530151106/User-Manual/Users-Manual-1526686",
+    "http://www.edimax.us/html/Faq/Setup-Wireless-IC3015Wn.pdf",
+    "https://fcc.report/FCC-ID/NDD9564761215",
+    "https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/home_legacy_ip_cameras_network_cameras/ic-3015wn/",
+    "https://fcc.report/FCC-ID/NDD9578892207"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax Technology Entry Level 802.11n Wireless Internet Camera",
+      "url": "https://fccid.io/NDD9530151106/User-Manual/Users-Manual-1526686",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to setup the wireless function of IC-3015Wn",
+      "url": "http://www.edimax.us/html/Faq/Setup-Wireless-IC3015Wn.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NDD9564761215 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564761215",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "IC-3015Wn - Network Cameras",
+      "url": "https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/home_legacy_ip_cameras_network_cameras/ic-3015wn/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID NDD9578892207",
+      "url": "https://fcc.report/FCC-ID/NDD9578892207",
+      "date": "2023-03-20",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9530151106  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

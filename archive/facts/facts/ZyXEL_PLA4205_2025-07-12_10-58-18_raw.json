@@ -1,0 +1,65 @@
+{
+  "id": "b70da6e3-09c9-4537-b618-b7038e0ebac9",
+  "model": "sonar-pro",
+  "created": 1752332298,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 105,
+    "total_tokens": 166,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AHVHPW5002",
+    "http://prodotti.zyxel.it/USERSGUIDE/ZYXPLA-4205.pdf",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://fcc.report/FCC-ID/I88C4000LZ",
+    "https://fccid.io/I88PLA4231"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2AHVHPW5002 600M Powerline Adapter with WiFi by Shen ...",
+      "url": "https://fccid.io/2AHVHPW5002",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] PLA4205 - Zyxel",
+      "url": "http://prodotti.zyxel.it/USERSGUIDE/ZYXPLA-4205.pdf",
+      "date": null,
+      "last_updated": "2025-01-21"
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "I88C4000LZ - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88C4000LZ",
+      "date": "2021-10-25",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "FCC ID I88PLA4231 500Mbps Powerline Wireless N Extender by ...",
+      "url": "https://fccid.io/I88PLA4231",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no direct FCCID listed for the ZyXEL PLA4205 in the provided search results. The closest matches are for other ZyXEL powerline models (e.g., I88PLA4231 for the PLA4231), but not specifically for the PLA4205 itself[5]. If you require the exact FCCID for PLA4205, it is recommended to check the label on the device or consult ZyXEL's official documentation[2].\n\nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

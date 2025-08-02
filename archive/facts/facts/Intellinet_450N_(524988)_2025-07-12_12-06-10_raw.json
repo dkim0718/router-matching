@@ -1,0 +1,65 @@
+{
+  "id": "fb808a95-d6eb-4724-ade6-097e02c6be65",
+  "model": "sonar-pro",
+  "created": 1752336370,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://images.antonline.com/images/User-Manual/1019447381.pdf",
+    "https://wikidevi.wi-cat.ru/Hawking_HD45R",
+    "https://www.cablesonline.com/wi45dugiro3t.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6675nD",
+    "https://techinfodepot.shoutwiki.com/wiki/Intellinet_450N_(524988)"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] WIRELESS 450N DUAL-BAND GIGABIT ROUTER USER MANUAL",
+      "url": "https://images.antonline.com/images/User-Manual/1019447381.pdf",
+      "date": null,
+      "last_updated": "2024-12-25"
+    },
+    {
+      "title": "Hawking HD45R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Hawking_HD45R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wireless 450N Dual-Band Gigabit Router, 3T3R MIMO, Intellinet ...",
+      "url": "https://www.cablesonline.com/wi45dugiro3t.html",
+      "date": null,
+      "last_updated": "2025-04-22"
+    },
+    {
+      "title": "Edimax BR-6675nD - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6675nD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intellinet 450N (524988) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intellinet_450N_(524988)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9566751028  \nsources: [2]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

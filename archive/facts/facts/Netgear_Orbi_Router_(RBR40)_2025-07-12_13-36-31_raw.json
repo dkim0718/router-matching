@@ -1,0 +1,65 @@
+{
+  "id": "431d68dd-4762-4a79-a5dc-2c697df3e24c",
+  "model": "sonar-pro",
+  "created": 1752341791,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 25,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Router_(RBR40)",
+    "https://fcc.report/FCC-ID/PY316400362",
+    "https://wikidevi.wi-cat.ru/Netgear_Orbi_Router_(RBR40)",
+    "https://fcc.report/FCC-ID/PY317400404/3762179.pdf",
+    "https://deviwiki.com/wiki/Netgear_Orbi_Router_(RBR40)"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear Orbi Router (RBR40) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Router_(RBR40)",
+      "date": "2018-02-27",
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "PY316400362 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY316400362",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Orbi Router (RBR40) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_Orbi_Router_(RBR40)",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "[PDF] Orbi Model RBK40 Quick Start Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PY317400404/3762179.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Orbi Router (RBR40) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_Orbi_Router_(RBR40)",
+      "date": "2019-07-05",
+      "last_updated": "2024-10-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316400362; PY317400404  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "75be1daf-e162-4e39-99de-322d046c213f",
+  "model": "sonar-pro",
+  "created": 1752336337,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Symbol_CB-3000-0010-WWR",
+    "https://www.192-168-1-1-ip.co/router/symbol/cb-3000-0010-wwr/967/",
+    "https://cybarcode.com/sites/cy/files/manuals/symbol/cb-3000_quick_install_guide.pdf",
+    "https://www.barcodesinc.com/symbol/cb3000.htm",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Symbol CB-3000-0010-WWR - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Symbol_CB-3000-0010-WWR",
+      "date": null,
+      "last_updated": "2024-07-04"
+    },
+    {
+      "title": "Symbol CB-3000-0010-WWR Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/symbol/cb-3000-0010-wwr/967/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] CB3000 Client Bridge - Cybarcode",
+      "url": "https://cybarcode.com/sites/cy/files/manuals/symbol/cb-3000_quick_install_guide.pdf",
+      "date": null,
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "Symbol CB3000 Access Point",
+      "url": "https://www.barcodesinc.com/symbol/cb3000.htm",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H9PCB3000  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

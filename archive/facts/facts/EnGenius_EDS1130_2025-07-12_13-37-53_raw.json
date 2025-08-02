@@ -1,0 +1,65 @@
+{
+  "id": "b9ee5425-49ac-4857-8cf0-5d7c6dcb0c67",
+  "model": "sonar-pro",
+  "created": 1752341873,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 29,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/A8JEDS1130/Label/Label-pdf-2394994",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+    "https://fccid.io/A8JEDS1130/User-Manual/Users-Manual-1-of-2-pdf-2394999",
+    "https://fcc.report/FCC-ID/A8JEDS1130"
+  ],
+  "search_results": [
+    {
+      "title": "EDS1130 Intelligent IP-Camera Label Diagram EnGenius ...",
+      "url": "https://fccid.io/A8JEDS1130/Label/Label-pdf-2394994",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "EDS1130 Intelligent IP-Camera User Manual (1 of 2) EnGenius ...",
+      "url": "https://fccid.io/A8JEDS1130/User-Manual/Users-Manual-1-of-2-pdf-2394999",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A8JEDS1130 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8JEDS1130",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8JEDS1130  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

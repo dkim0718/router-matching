@@ -1,0 +1,65 @@
+{
+  "id": "8f885c50-2f37-4b64-8aca-58ea0338e479",
+  "model": "sonar-pro",
+  "created": 1752343936,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/P25H560211A/Label/Label-2194830",
+    "https://fccid.io/P25",
+    "https://fcc.report/FCC-ID/P25GOMC4586B3005R/",
+    "https://device.report/mad-catz-global/mm07mhinbl0000",
+    "https://fccid.io/P25H560211A/Internal-Photos/Internal-Photo-2194754"
+  ],
+  "search_results": [
+    {
+      "title": "H560211A M.O.J.O micro console Label Diagram Print Mad Catz, .",
+      "url": "https://fccid.io/P25H560211A/Label/Label-2194830",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Mad Catz, Inc. FCC ID Applications (P25)",
+      "url": "https://fccid.io/P25",
+      "date": "2015-06-08",
+      "last_updated": null
+    },
+    {
+      "title": "P25GOMC4586B3005R - FCC ID",
+      "url": "https://fcc.report/FCC-ID/P25GOMC4586B3005R/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "mm07mhinbl0000 - mad catz global limited - device.report",
+      "url": "https://device.report/mad-catz-global/mm07mhinbl0000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Internal Photo - Mad Catz, . MOJO micro console",
+      "url": "https://fccid.io/P25H560211A/Internal-Photos/Internal-Photo-2194754",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P25H560211A\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

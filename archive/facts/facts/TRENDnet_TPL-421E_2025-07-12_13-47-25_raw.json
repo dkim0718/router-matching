@@ -1,0 +1,65 @@
+{
+  "id": "075a9f46-40a2-492f-b6d5-751f34fddb91",
+  "model": "sonar-pro",
+  "created": 1752342445,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.ers-online.co.uk/a9807/tpl-421e2k-trendnet-tpl-421e-ethernet-powerline-network-adapter",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TPL-421E",
+    "http://downloads.trendnet.com/TPL-421E/manual/UG_TPL-421E_E2K(v1.0R).pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.officedepot.com/a/products/643346/TRENDnet-TPL-421E-Powerline-Network-Adapter/"
+  ],
+  "search_results": [
+    {
+      "title": "TPL-421E2K ERS TRENDnet TPL-421E Ethernet Powerline ...",
+      "url": "https://www.ers-online.co.uk/a9807/tpl-421e2k-trendnet-tpl-421e-ethernet-powerline-network-adapter",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TPL-421E",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TPL-421E",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] TRENDnet User's Guide TPL-421E/TPL-421E2K - Table of Contents",
+      "url": "http://downloads.trendnet.com/TPL-421E/manual/UG_TPL-421E_E2K(v1.0R).pdf",
+      "date": null,
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TRENDnet TPL 421E Powerline Network Adapter 2 1 x Network RJ ...",
+      "url": "https://www.officedepot.com/a/products/643346/TRENDnet-TPL-421E-Powerline-Network-Adapter/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TPL421E  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

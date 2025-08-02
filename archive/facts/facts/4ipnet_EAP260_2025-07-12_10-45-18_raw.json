@@ -1,0 +1,65 @@
+{
+  "id": "033fa161-8efb-467c-a36b-de9b00f8d4cd",
+  "model": "sonar-pro",
+  "created": 1752331518,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.speedguide.net/routers/4ipnet-eap260-300mbps-enterprise-access-point-3002",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.manualslib.com/manual/1549287/4ipnet-Eap260.html?page=4",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/VZ9130002/User-Manual/Users-Manual-2364955"
+  ],
+  "search_results": [
+    {
+      "title": "SG :: 4ipnet EAP260 Wireless Access Point - SpeedGuide",
+      "url": "https://www.speedguide.net/routers/4ipnet-eap260-300mbps-enterprise-access-point-3002",
+      "date": "2013-05-10",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "4IPNET EAP260 Quick Installation Manual (Page 4 of 15) | ManualsLib",
+      "url": "https://www.manualslib.com/manual/1549287/4ipnet-Eap260.html?page=4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "130002 Enterprise Access Point User Manual 4IPNET, . - FCC ID",
+      "url": "https://fccid.io/VZ9130002/User-Manual/Users-Manual-2364955",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VZ9130002  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

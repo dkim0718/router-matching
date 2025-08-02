@@ -1,0 +1,65 @@
+{
+  "id": "87306ac8-ff99-45a8-9a14-5e5eb79d23f7",
+  "model": "sonar-pro",
+  "created": 1752331216,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 331,
+    "total_tokens": 398,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR642G_v3.6",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fccid.io/ANATEL/00605-06-03177/Manual/CCCE1370-796D-42D0-9496-7BF9F64724A8",
+    "https://www.tp-link.com/us/support/faq/315/",
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/TP-LINK/802dot11g"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR642G v3.6 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR642G_v3.6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "Manual Manual TL-WR542G, TL-WR642G, TL-WR541G ... - FCC ID",
+      "url": "https://fccid.io/ANATEL/00605-06-03177/Manual/CCCE1370-796D-42D0-9496-7BF9F64724A8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware and firmware version of my TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/315/",
+      "date": "2025-07-09",
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "DeviWiki:Network/Hardware Specific/TP-LINK/802dot11g - DeviWiki ...",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/TP-LINK/802dot11g",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed explicitly for v3.6 in main sources; however, available data shows \"TE7WR64XGV2\" for TL-WR642G but only specifies v3.5, not v3.6[5][1]. No official FCCID is listed for v3.6 in current documentation.  \nSources: \"TE7WR64XGV2\" (for v3.5, not v3.6)[5]; WikiDevi lists v3.6, but does not specify an FCCID[1].\n\n**Response format (as per instructions, but note that only v3.5 is available for the given FCCID):**\n\nFCCID: (for v3.6, not found); TE7WR64XGV2 (for v3.5 only)  \nSources: WikiDevi[1]; DeviWiki[5]  \n\n**Clarification:**  \nNo FCCID for TP-LINK TL-WR642G v3.6 is documented in authoritative sources as of now. The listed FCCID \"TE7WR64XGV2\" is for version 3.5, not 3.6[5][1]. If you require only v3.6, there is no FCCID available. If you wish to include v3.5, use the single FCCID above.  \n\n**For exact format as instructed:**\n\nFCCID: (none found for v3.6); TE7WR64XGV2 (for v3.5 only)  \nSources: WikiDevi[1]; DeviWiki[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

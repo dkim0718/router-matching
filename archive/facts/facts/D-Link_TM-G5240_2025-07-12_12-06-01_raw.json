@@ -1,0 +1,65 @@
+{
+  "id": "033444a6-2e52-4214-8d36-69b1800510c9",
+  "model": "sonar-pro",
+  "created": 1752336361,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.dlink.com/productinfo.aspx?m=tm-g5240",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/KA2IR842G1",
+    "https://fccid.io",
+    "https://fcc.report/company/D-Link-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "TM-G5240 - D-Link Technical Support",
+      "url": "https://support.dlink.com/productinfo.aspx?m=tm-g5240",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "KA2IR842G1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2IR842G1",
+      "date": "2020-08-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine (not found in the provided results)\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

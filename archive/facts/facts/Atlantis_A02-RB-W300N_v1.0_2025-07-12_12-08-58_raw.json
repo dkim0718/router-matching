@@ -1,0 +1,65 @@
+{
+  "id": "e3701863-54f8-4d50-9313-057a16398107",
+  "model": "sonar-pro",
+  "created": 1752336538,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 14,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Atlantis_A02-RB-W300N_v1.0",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://aparcar.org/openwrt-devices/devices/atlantis_a02-rb-w300n/",
+    "https://www.atlantis-land.com/download/USERGUIDE/A02-RB-W300N_ME01.pdf",
+    "https://www.atlantis-land.com/download/QUICKSTARTGUIDE/A02-RB-W300N_GX01.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Atlantis A02-RB-W300N v1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Atlantis_A02-RB-W300N_v1.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Info about atlantis_a02-rb-w300n | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/atlantis_a02-rb-w300n/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] WebShare RB300 - Atlantis-Land",
+      "url": "https://www.atlantis-land.com/download/USERGUIDE/A02-RB-W300N_ME01.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] WebShare RB300 Wireless N Broadband Router - Atlantis-Land",
+      "url": "https://www.atlantis-land.com/download/QUICKSTARTGUIDE/A02-RB-W300N_GX01.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "94078b87-8c23-4359-a6e8-49867a41226d",
+  "model": "sonar-pro",
+  "created": 1752340189,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ZyXEL_P-330W_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/I88P330W/",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL",
+    "https://wikidevi.wi-cat.ru/ZyXEL_P-330W_v1"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL P-330W v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_P-330W_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "I88P330W - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88P330W/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZyXEL",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL",
+      "date": "2024-07-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL P-330W v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P-330W_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4WR254  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

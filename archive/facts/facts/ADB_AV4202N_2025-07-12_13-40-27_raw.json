@@ -1,0 +1,65 @@
+{
+  "id": "d6bd906e-0c3b-40f1-84ce-1e453f49d8fd",
+  "model": "sonar-pro",
+  "created": 1752342027,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 120,
+    "total_tokens": 181,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/advanced-digital-broadcast",
+    "https://wikidevi.wi-cat.ru/ADB_P.DG_A4001N",
+    "https://wikidevi.wi-cat.ru/105b",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/List_of_OpenWrt_firmware_supported_devices"
+  ],
+  "search_results": [
+    {
+      "title": "Advanced Digital Broadcast SA - device.report",
+      "url": "https://device.report/advanced-digital-broadcast",
+      "date": null,
+      "last_updated": "2023-11-27"
+    },
+    {
+      "title": "ADB P.DG A4001N",
+      "url": "https://wikidevi.wi-cat.ru/ADB_P.DG_A4001N",
+      "date": "2020-10-08",
+      "last_updated": "2024-11-09"
+    },
+    {
+      "title": "Foxconn - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/105b",
+      "date": "2019-01-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of OpenWrt firmware supported devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_OpenWrt_firmware_supported_devices",
+      "date": "2016-06-17",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the provided search results. However, the ADB AV4202N is closely related to models like the ADB P.DG A4001N, whose FCC ID is RS3A4001N[2]. For the AV4202N, the best approximation based on naming conventions and nearby model numbers would suggest an FCC ID similar to RS3AV4202N, but this cannot be directly confirmed from the current sources. For absolute certainty, a direct FCC search or manufacturer inquiry is recommended.\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

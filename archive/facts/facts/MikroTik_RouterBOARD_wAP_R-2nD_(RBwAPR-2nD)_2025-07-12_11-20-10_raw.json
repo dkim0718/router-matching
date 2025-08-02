@@ -1,0 +1,65 @@
+{
+  "id": "04d8d1c4-d7b3-45b3-baa0-961451114889",
+  "model": "sonar-pro",
+  "created": 1752333610,
+  "usage": {
+    "prompt_tokens": 77,
+    "completion_tokens": 17,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/MikroTik_RouterBOARD_wAP_(RBwAP-2nD)",
+    "https://www.ispsupplies.com/MikroTik-RouterBOARD-RBwAPR-2nD",
+    "https://help.mikrotik.com/docs/spaces/UM/pages/15303207/wAP+kit-series",
+    "https://openwrt.org/toh/mikrotik/rbwapr-2nd_wap_r",
+    "https://gzhls.at/blob/ldb/5/3/0/5/59051252ae3bf53c26f5398947dd82849183.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik RouterBOARD wAP (RBwAP-2nD)",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik_RouterBOARD_wAP_(RBwAP-2nD)",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "MikroTik RBwAPR-2nD wAP R 2dBi 2.4GHz Weatherproof ...",
+      "url": "https://www.ispsupplies.com/MikroTik-RouterBOARD-RBwAPR-2nD",
+      "date": "2010-01-01",
+      "last_updated": "2024-10-20"
+    },
+    {
+      "title": "wAP kit-series - User manuals - MikroTik Documentation",
+      "url": "https://help.mikrotik.com/docs/spaces/UM/pages/15303207/wAP+kit-series",
+      "date": "2024-05-21",
+      "last_updated": "2024-12-20"
+    },
+    {
+      "title": "[OpenWrt Wiki] MikroTik RBwAPR-2nD (wAP R)",
+      "url": "https://openwrt.org/toh/mikrotik/rbwapr-2nd_wap_r",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "wAP R ac",
+      "url": "https://gzhls.at/blob/ldb/5/3/0/5/59051252ae3bf53c26f5398947dd82849183.pdf",
+      "date": null,
+      "last_updated": "2025-01-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7WAPR2ND  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

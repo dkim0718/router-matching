@@ -1,0 +1,65 @@
+{
+  "id": "772314f7-89b2-46f7-b96b-7c47e1c7709e",
+  "model": "sonar-pro",
+  "created": 1752335347,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Encore",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Encore_ENRXWI-G",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/Encore_ENHWI-G3"
+  ],
+  "search_results": [
+    {
+      "title": "Encore - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Encore ENRXWI-G",
+      "url": "https://wikidevi.wi-cat.ru/Encore_ENRXWI-G",
+      "date": "2021-10-11",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Encore ENHWI-G3",
+      "url": "https://wikidevi.wi-cat.ru/Encore_ENHWI-G3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLG2214  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

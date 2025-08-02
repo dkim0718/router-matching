@@ -1,0 +1,65 @@
+{
+  "id": "eee926c1-b87d-4026-ab42-d6a0518df41d",
+  "model": "sonar-pro",
+  "created": 1752335282,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 23,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.exxactcorp.com/D-Link-DAP-2695-E710351",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/D-Link"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-2695 AirPremier IEEE 802.11ac 1.27 Gbit/s ...",
+      "url": "https://www.exxactcorp.com/D-Link-DAP-2695-E710351",
+      "date": "2024-10-03",
+      "last_updated": "2025-01-15"
+    },
+    {
+      "title": "D-Link - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link",
+      "date": "2020-05-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/D-Link - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/D-Link",
+      "date": "2022-04-16",
+      "last_updated": "2025-06-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP2695A1  \nsources: [2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

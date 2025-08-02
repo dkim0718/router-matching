@@ -1,0 +1,65 @@
+{
+  "id": "baf6f865-9266-4735-aae1-46e86c6c2e0b",
+  "model": "sonar-pro",
+  "created": 1752339998,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TOTOLINK_N600R",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TOTOLINK_N600R",
+    "https://wikidevi.wi-cat.ru/TOTOLINK",
+    "https://fccid.io/TE7WDR3600"
+  ],
+  "search_results": [
+    {
+      "title": "TOTOLINK N600R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TOTOLINK_N600R",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TOTOLINK N600R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TOTOLINK_N600R",
+      "date": "2017-09-07",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TOTOLINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TOTOLINK",
+      "date": "2024-12-30",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "FCC ID TE7WDR3600 N600 Wireless Dual Band Gigabit Router by ...",
+      "url": "https://fccid.io/TE7WDR3600",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X7DIP04291  \nsources: [1]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

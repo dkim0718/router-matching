@@ -1,0 +1,65 @@
+{
+  "id": "2213207a-b626-4c49-be03-4eb8dbce97a2",
+  "model": "sonar-pro",
+  "created": 1752339779,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/EDUP",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/EDUP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/EDUP_EP-2655"
+  ],
+  "search_results": [
+    {
+      "title": "EDUP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/EDUP",
+      "date": "2024-11-20",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key]",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/EDUP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/EDUP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EDUP EP-2655 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/EDUP_EP-2655",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AMG8WT-RT8501  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

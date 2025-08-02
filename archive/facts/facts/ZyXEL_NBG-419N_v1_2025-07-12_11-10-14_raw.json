@@ -1,0 +1,65 @@
+{
+  "id": "620b0788-fbfa-4dfa-a064-c1301b208d66",
+  "model": "sonar-pro",
+  "created": 1752333014,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/zyxel/zyxel_nbg-419n_v1",
+    "https://openwrt.org/toh/hwdata/zyxel/zyxel_wap3205_v1",
+    "https://openwrt.org/toh/hwdata/zyxel/zyxel_nbg-419n_v2",
+    "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+    "https://fcc.report/FCC-ID/I88NBG419N"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: ZyXEL NBG-419N v1",
+      "url": "https://openwrt.org/toh/hwdata/zyxel/zyxel_nbg-419n_v1",
+      "date": "2025-05-27",
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "ZyXEL WAP3205 v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zyxel/zyxel_wap3205_v1",
+      "date": "2025-05-14",
+      "last_updated": "2024-10-20"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: ZyXEL NBG-419N v2",
+      "url": "https://openwrt.org/toh/hwdata/zyxel/zyxel_nbg-419n_v2",
+      "date": "2025-02-15",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "List of ZyXEL Devices - Wireless Routers - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I88NBG419N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88NBG419N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NBG419N  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

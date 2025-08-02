@@ -1,0 +1,65 @@
+{
+  "id": "f93da235-68eb-4e3a-a50f-c57ef97250b6",
+  "model": "sonar-pro",
+  "created": 1752339642,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 96,
+    "total_tokens": 161,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/3Com_3CRWDR300A-73",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWER300-73",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWDR300A-73"
+  ],
+  "search_results": [
+    {
+      "title": "3Com 3CRWDR300A-73",
+      "url": "https://deviwiki.com/wiki/3Com_3CRWDR300A-73",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "3Com 3CRWER300-73 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWER300-73",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "3Com 3CRWDR300A-73 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWDR300A-73",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\nsources: [3]\n\nThere is no FCC ID listed in the available sources for the 3Com 3CRWER300-73. While related 3Com models such as the 3CRWDR300A-73 have the FCC ID O9C-WL603[1][5], the specific model you requested (3CRWER300-73) does not appear with an identifiable FCC ID in the retrieved results[3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

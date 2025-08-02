@@ -1,0 +1,65 @@
+{
+  "id": "30563db3-5190-463e-970c-10b5166df435",
+  "model": "sonar-pro",
+  "created": 1752332266,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY3-FVM318",
+    "https://wikidevi.wi-cat.ru/Netgear_FVS318N",
+    "https://fccid.io/PY3-FVM318/Letter/Copy-of-Original-Grant-354414",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://fccid.io/PY3"
+  ],
+  "search_results": [
+    {
+      "title": "PY3-FVM318 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY3-FVM318",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear FVS318N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_FVS318N",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "FVM318 Wireless Router Cover Letter Copy of Original Grant ...",
+      "url": "https://fccid.io/PY3-FVM318/Letter/Copy-of-Original-Grant-354414",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-05-02",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "Netgear Incorporated FCC ID Applications (PY3)",
+      "url": "https://fccid.io/PY3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3-FVM318  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

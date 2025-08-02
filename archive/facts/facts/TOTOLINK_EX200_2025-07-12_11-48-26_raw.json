@@ -1,0 +1,65 @@
+{
+  "id": "a5b3ffbf-7388-4d03-90dc-ee936af088af",
+  "model": "sonar-pro",
+  "created": 1752335306,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7EX220G2V1",
+    "https://fcc.report/FCC-ID/2AXJ4XE200",
+    "https://device.report/fccid/x7dwx029",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/X7DWX005/3518832.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID TE7EX220G2V1 AX1500 Wi-Fi 6 Router by TP-Link ...",
+      "url": "https://fccid.io/TE7EX220G2V1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2AXJ4XE200 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AXJ4XE200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "300Mbps Wireless N Range Extender - device.report",
+      "url": "https://device.report/fccid/x7dwx029",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Product Introduction Method One: Quick Setup by Smart Phone ...",
+      "url": "https://fcc.report/FCC-ID/X7DWX005/3518832.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X7D-WX029  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4f2ecc21-1da7-46f0-a13e-9675601635f2",
+  "model": "sonar-pro",
+  "created": 1752339732,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 12,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR3320_v2",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+    "https://fccid.io/TE7C80",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WDR3320 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR3320_v2",
+      "date": "2025-04-13",
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+      "date": "2017-10-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID TE7C80 AC1900 MU-MIMO Wi-Fi Router by TP-Link ...",
+      "url": "https://fccid.io/TE7C80",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

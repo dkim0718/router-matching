@@ -1,0 +1,65 @@
+{
+  "id": "7ed1eb38-0a32-4f8f-be0d-98171170dcdd",
+  "model": "sonar-pro",
+  "created": 1752343803,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/SBVRM014",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Netcore",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Netcore"
+  ],
+  "search_results": [
+    {
+      "title": "Sonos, . Home Theater Speaker RM014 FCC ID SBVRM014",
+      "url": "https://fccid.io/SBVRM014",
+      "date": "2024-04-19",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netcore - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netcore",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Netcore - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netcore",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T58605GR2006M1\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

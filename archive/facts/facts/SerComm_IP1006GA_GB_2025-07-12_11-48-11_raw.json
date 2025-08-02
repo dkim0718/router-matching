@@ -1,0 +1,65 @@
+{
+  "id": "273270bf-997d-429f-8e10-eeae221095ec",
+  "model": "sonar-pro",
+  "created": 1752335291,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/P27IP1006GA/1031801.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-635BRM_V1.0R",
+    "https://deviwiki.com/wiki/Broadcom_BCM6348S",
+    "https://fcc.report/company/Sercomm-Corp",
+    "https://techinfodepot.shoutwiki.com/wiki/SerComm"
+  ],
+  "search_results": [
+    {
+      "title": "SerComm Corporation \u4e2d\u78ca\u96fb\u5b50\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+      "url": "https://fcc.report/FCC-ID/P27IP1006GA/1031801.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-635BRM V1.0R - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-635BRM_V1.0R",
+      "date": "2008-11-24",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "Broadcom BCM6348S",
+      "url": "https://deviwiki.com/wiki/Broadcom_BCM6348S",
+      "date": "2017-06-28",
+      "last_updated": null
+    },
+    {
+      "title": "Sercomm Corporation - FCC Report",
+      "url": "https://fcc.report/company/Sercomm-Corp",
+      "date": "2025-04-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SerComm - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+      "date": "2009-08-10",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27IP1006GA\nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

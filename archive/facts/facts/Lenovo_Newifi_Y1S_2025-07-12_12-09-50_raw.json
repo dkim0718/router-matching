@@ -1,0 +1,65 @@
+{
+  "id": "1e7edb05-812d-4cd4-8306-67a1bfc10480",
+  "model": "sonar-pro",
+  "created": 1752336590,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/lenovo/lenovo_newifi_y1s",
+    "https://device.report/m/bed4cdd20e95e4f8788f431881579548bc7f74493eb62e19c464826dd891565c.pdf",
+    "https://fccid.io/2AJN7-TP00130A/RF-Exposure-Info/RF-Exp-5258992.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Lenovo_Newifi_1",
+    "https://fcc.report/FCC-ID/PU5-TP00161A/7418950.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: Lenovo Newifi Y1S",
+      "url": "https://openwrt.org/toh/hwdata/lenovo/lenovo_newifi_y1s",
+      "date": "2025-05-13",
+      "last_updated": "2024-11-27"
+    },
+    {
+      "title": "FCC SAR TEST REPORT",
+      "url": "https://device.report/m/bed4cdd20e95e4f8788f431881579548bc7f74493eb62e19c464826dd891565c.pdf",
+      "date": "2021-07-13",
+      "last_updated": null
+    },
+    {
+      "title": "FCC SAR TEST REPORT",
+      "url": "https://fccid.io/2AJN7-TP00130A/RF-Exposure-Info/RF-Exp-5258992.pdf",
+      "date": "2021-05-10",
+      "last_updated": null
+    },
+    {
+      "title": "Lenovo Newifi 1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Lenovo_Newifi_1",
+      "date": "2009-01-01",
+      "last_updated": "2025-05-04"
+    },
+    {
+      "title": "FCC SAR TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/PU5-TP00161A/7418950.pdf",
+      "date": "2024-06-03",
+      "last_updated": "2025-04-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

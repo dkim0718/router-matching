@@ -1,0 +1,65 @@
+{
+  "id": "497be771-73ce-477a-9741-fae3258fbede",
+  "model": "sonar-pro",
+  "created": 1752343749,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 98,
+    "total_tokens": 166,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/List_of_DOCSIS_Cable_Modems",
+    "https://fcc.report/FCC-ID/SVNVTH5341G-W",
+    "https://wikidevi.wi-cat.ru/List_of_DOCSIS_Cable_Modems",
+    "https://fccid.io/BDN"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of DOCSIS Cable Modems - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_DOCSIS_Cable_Modems",
+      "date": "2019-04-08",
+      "last_updated": "2025-02-20"
+    },
+    {
+      "title": "FCC ID SVNVTH5341G-W",
+      "url": "https://fcc.report/FCC-ID/SVNVTH5341G-W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of DOCSIS Cable Modems - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_DOCSIS_Cable_Modems",
+      "date": "2020-10-27",
+      "last_updated": "2025-01-19"
+    },
+    {
+      "title": "Zoom Telephonics, Inc FCC ID Applications (BDN)",
+      "url": "https://fccid.io/BDN",
+      "date": "2010-02-03",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [2]; [4]\n\nNo FCC ID for the Zoom 5341G (5341-02-00G) is listed in the available sources. Both DeviWiki and WikiDevi mention the device in their DOCSIS cable modem lists but do not provide an FCC ID. If you require the FCC ID for regulatory or verification purposes, you may need to search the FCC's official database directly or refer to the device label."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

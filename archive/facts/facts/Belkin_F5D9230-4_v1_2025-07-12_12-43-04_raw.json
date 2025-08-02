@@ -1,0 +1,65 @@
+{
+  "id": "eb2da95b-cdb5-4e60-97b0-58afe2ed242d",
+  "model": "sonar-pro",
+  "created": 1752338584,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D9230-4_v1",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D9230-4_v3",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8230-4_v1",
+    "https://wiki.dd-wrt.com/wiki/index.php/Wrt54g_v7",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D9230-4 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D9230-4_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D9230-4 v3",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D9230-4_v3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D8230-4 v1",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8230-4_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Wrt54g_v7",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": "2025-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SA3-AGN0901AP0100  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

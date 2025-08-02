@@ -1,0 +1,65 @@
+{
+  "id": "cc13f448-0507-436e-ac6c-658fcc1c22a3",
+  "model": "sonar-pro",
+  "created": 1752342055,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 74,
+    "total_tokens": 135,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/LDKESPRC2920",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://www.cisco.com/c/dam/en/us/products/se/loc/data_sheet_c78-501227.pdf",
+    "https://fcc.report/company/Cisco-Linksys-L-L-C",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_RV082_v3"
+  ],
+  "search_results": [
+    {
+      "title": "ldkesprc2920 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/LDKESPRC2920",
+      "date": "2024-05-16",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "[PDF] Cisco RV082 Dual Gigabit WAN VPN Router",
+      "url": "https://www.cisco.com/c/dam/en/us/products/se/loc/data_sheet_c78-501227.pdf",
+      "date": null,
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Cisco-Linksys, LLC - FCC Report",
+      "url": "https://fcc.report/company/Cisco-Linksys-L-L-C",
+      "date": "2003-05-30",
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "Cisco RV082 v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_RV082_v3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The Cisco RV082 (Linksys) does **not have an FCCID**. This is because the device does not include wireless capability and, as such, is not subject to FCC radio equipment certification requirements. FCCIDs are only required for devices with radio transmitters (such as Wi-Fi)[2][3].\n\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c9ad028d-e7b5-47a2-9d1a-8d094a680c59",
+  "model": "sonar-pro",
+  "created": 1752339561,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_MVBR1210C",
+    "https://fcc.report/FCC-ID/PY312400219/",
+    "https://wikidevi.wi-cat.ru/Netgear_MVBR1210C",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Netgear-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear MVBR1210C",
+      "url": "https://deviwiki.com/wiki/Netgear_MVBR1210C",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY312400219 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY312400219/",
+      "date": "2016-05-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear MVBR1210C",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_MVBR1210C",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY311300175; N7NMC8705  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

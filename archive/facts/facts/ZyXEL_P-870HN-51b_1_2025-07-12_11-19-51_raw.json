@@ -1,0 +1,65 @@
+{
+  "id": "41238a51-d361-4ada-8013-ace7d672bf6c",
+  "model": "sonar-pro",
+  "created": 1752333591,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 23,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ZyXEL_P-870HN-51b",
+    "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+    "https://fcc.report/FCC-ID/I88P870HN51B",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-873HNUP-51B"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL P-870HN-51b - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_P-870HN-51b",
+      "date": "2019-07-10",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "List of ZyXEL Devices - Wireless Routers",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+      "date": "2019-02-10",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "FCC ID I88P870HN51B - FCC Report",
+      "url": "https://fcc.report/FCC-ID/I88P870HN51B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZyXEL P-873HNUP-51B - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-873HNUP-51B",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88P870HN51B  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "3261df25-61c6-456c-80e4-1d134168f4de",
+  "model": "sonar-pro",
+  "created": 1752337224,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 23,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+    "https://wikidevi.wi-cat.ru/Zarlink",
+    "https://deviwiki.com/wiki/Billion_BiPAC_7800NEXL",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/QI3BIL-7800NEX"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Billion - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zarlink - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Zarlink",
+      "date": "2020-11-25",
+      "last_updated": null
+    },
+    {
+      "title": "Billion BiPAC 7800NEXL - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Billion_BiPAC_7800NEXL",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID QI3BIL-7800NEX 3G/Wireless-N Dual WAN ADSL2+ ...",
+      "url": "https://fccid.io/QI3BIL-7800NEX",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3BIL-7800VNOX  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

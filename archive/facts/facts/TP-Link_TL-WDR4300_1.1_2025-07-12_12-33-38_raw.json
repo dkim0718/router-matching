@@ -1,0 +1,65 @@
+{
+  "id": "500cfbdc-f5bb-4a08-a508-1ada30932402",
+  "model": "sonar-pro",
+  "created": 1752338018,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 20,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-WDR4300",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fccid.io/TE7WDR4300/Label/Label-Drawing-1704057",
+    "https://device.report/tp-link/tl-wdr4300",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr4300"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WDR4300 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WDR4300",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-Link Technologies N750 Wireless Dual Band Gigabit Router",
+      "url": "https://fccid.io/TE7WDR4300/Label/Label-Drawing-1704057",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "tp-link TL WDR4300",
+      "url": "https://device.report/tp-link/tl-wdr4300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TL-WDR4300 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7 - OpenWRT",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr4300",
+      "date": "2025-04-12",
+      "last_updated": "2025-04-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WDR4300  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

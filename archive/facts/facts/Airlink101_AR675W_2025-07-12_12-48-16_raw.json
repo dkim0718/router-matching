@@ -1,0 +1,65 @@
+{
+  "id": "dc83299c-429f-45e8-a03d-c70d81406f92",
+  "model": "sonar-pro",
+  "created": 1752338896,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 52,
+    "total_tokens": 113,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11n",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=247327",
+    "http://up1.wi-cat.ru/Airlink101_AR675W",
+    "https://fcc.report/FCC-ID/RRK-WRGN16/925489.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Airlink101/802dot11n ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "View topic - Airlink 101 AR670W - Chip & Flash Details",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=247327",
+      "date": "2008-11-30",
+      "last_updated": null
+    },
+    {
+      "title": "Airlink101 AR675W - WikiDevi.Wi-Cat.RU",
+      "url": "http://up1.wi-cat.ru/Airlink101_AR675W",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "\u5236\u4f5c\u65e5\u671f",
+      "url": "https://fcc.report/FCC-ID/RRK-WRGN16/925489.pdf",
+      "date": "2008-02-20",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed for AR675W; possible related FCCID is NDD9564280906 (based on label similarity to Edimax BR-6428n, not direct confirmation for AR675W)[4].\n\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

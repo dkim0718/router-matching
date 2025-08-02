@@ -1,0 +1,65 @@
+{
+  "id": "92b77bba-14c6-4de2-bfca-d9cc49d6356a",
+  "model": "sonar-pro",
+  "created": 1752340264,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8235-4_v3",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8233-4_v3",
+    "https://fcc.report/FCC-ID/K7SF5D8235-4B",
+    "https://www.snbforums.com/threads/difference-in-belkin-f5d8233-4-v3-and-v4.2014/",
+    "https://deviwiki.com/wiki/Belkin_F5D8235-4_v2_(v20xx)"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D8235-4 v3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8235-4_v3",
+      "date": "2022-11-09",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "Belkin F5D8233-4 v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8233-4_v3",
+      "date": "2011-09-13",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "K7SF5D8235-4B - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8235-4B",
+      "date": "2009-04-20",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Difference in Belkin F5d8233-4 V3 and V4 | SNBForums",
+      "url": "https://www.snbforums.com/threads/difference-in-belkin-f5d8233-4-v3-and-v4.2014/",
+      "date": "2009-08-07",
+      "last_updated": "2024-10-25"
+    },
+    {
+      "title": "Belkin F5D8235-4 v2 (v20xx) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D8235-4_v2_(v20xx)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8235V3  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

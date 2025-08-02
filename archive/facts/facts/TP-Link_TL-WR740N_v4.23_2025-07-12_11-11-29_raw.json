@@ -1,0 +1,65 @@
+{
+  "id": "f6c886f7-bb23-4eeb-a9ba-d798ed20b5d4",
+  "model": "sonar-pro",
+  "created": 1752333089,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 19,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr740n_v4.20",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1076058&sid=98321f1a555d594e52ce605f952bb2fb",
+    "https://fcc.report/FCC-ID/TE7WR741NXV5/2483655.pdf",
+    "https://fcc.report/FCC-ID/TE7WR741NXV5",
+    "https://device.report/tp-link/tl-wr740n"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-WR740N v4.20, v4.21, v4.22 ... - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr740n_v4.20",
+      "date": "2025-05-17",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "View topic - Is TL-WR740N v7 supported?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1076058&sid=98321f1a555d594e52ce605f952bb2fb",
+      "date": "2017-04-20",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] AUDIX Technology (Shenzhen) Co., Ltd. FCC PART 15C TEST ...",
+      "url": "https://fcc.report/FCC-ID/TE7WR741NXV5/2483655.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TE7WR741NXV5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR741NXV5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "tp-link TL WR740N - device.report",
+      "url": "https://device.report/tp-link/tl-wr740n",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR741NDV4  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

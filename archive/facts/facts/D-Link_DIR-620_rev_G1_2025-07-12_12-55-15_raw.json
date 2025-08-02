@@ -1,0 +1,65 @@
+{
+  "id": "0ac04277-9b05-4bd7-95ee-c17007c04e99",
+  "model": "sonar-pro",
+  "created": 1752339315,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 163,
+    "total_tokens": 227,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-620_rev_B1",
+    "https://deviwiki.com/wiki/D-Link_DIR-620_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-620_series",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-620_rev_B1",
+    "https://deviwiki.com/wiki/D-Link_DIR-615_rev_G1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-620 rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-620_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D-Link DIR-620 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-620_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-620 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-620_series",
+      "date": "2021-03-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-620 rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-620_rev_B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-615 rev G1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-615_rev_G1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No explicit FCCID found for D-Link DIR-620 rev G1. However, related models such as the DIR-620 rev B1 and DIR-615 rev G1 use FCCID: KA2DIR615G1, and DIR-620 rev A1 uses FCCID: KA2DIR620A1E. The hardware for DIR-620 rev G1 is based on Broadcom BCM5358U, which is different from earlier Ralink-based revisions, suggesting its FCCID may differ. There is no direct evidence that DIR-620 rev G1 uses the same FCCID as DIR-615 rev G1 or earlier DIR-620 revisions[1][2][3][4][5].\n\nsources: [1]; [2]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

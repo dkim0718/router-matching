@@ -1,0 +1,65 @@
+{
+  "id": "6d3457bd-a624-4f47-a4cd-1aab359646c7",
+  "model": "sonar-pro",
+  "created": 1752343129,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://fccid.io/KA2IR618B1/User-Manual/User-Manual-1608242",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-618_rev_A1",
+    "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "IR618B1 Wireless N Router User Manual DIR-618_A1_Manual_v1 ...",
+      "url": "https://fccid.io/KA2IR618B1/User-Manual/User-Manual-1608242",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-618 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-618_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": "2016-02-27",
+      "last_updated": "2025-05-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR618B1\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

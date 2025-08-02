@@ -1,0 +1,65 @@
+{
+  "id": "950f1e41-f221-42c7-8b73-fbdbbe02ee8b",
+  "model": "sonar-pro",
+  "created": 1752341705,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Single-board_computers",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/tp-link/tl-wr741nd",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Category:Evaluation_boards_/_unbranded_boards",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1110515&sid=34b3773a3622a935e9b354cc8f8b8550"
+  ],
+  "search_results": [
+    {
+      "title": "List of Single-board computers - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Single-board_computers",
+      "date": "2023-11-01",
+      "last_updated": "2025-06-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] TP-Link TL-WR741ND",
+      "url": "https://openwrt.org/toh/tp-link/tl-wr741nd",
+      "date": "2024-02-12",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "Category:Evaluation boards / unbranded boards - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Category:Evaluation_boards_/_unbranded_boards",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - AeroHive 120 (no version shown) - New Model Support",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1110515&sid=34b3773a3622a935e9b354cc8f8b8550",
+      "date": "2017-11-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found\n\nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ddf0f294-c828-4d8e-abc6-680fa41cd055",
+  "model": "sonar-pro",
+  "created": 1752332385,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Silicon_Data",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.192-168-1-1-ip.co/router/advantek-networks/abr-241h/5275/",
+    "https://www.hardreset.info/devices/advantek-networks/advantek-networks-abr-241/faq/setup-router/setup-router/",
+    "https://www.hardreset.info/devices/advantek-networks/advantek-networks-abr-241h/faq/default-ip/default-ip/"
+  ],
+  "search_results": [
+    {
+      "title": "Silicon Data - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Silicon_Data",
+      "date": "2020-03-20",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Advantek Networks ABR-241H Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/advantek-networks/abr-241h/5275/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to setup Advantek Networks ABR-241? , How To",
+      "url": "https://www.hardreset.info/devices/advantek-networks/advantek-networks-abr-241/faq/setup-router/setup-router/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Advantek Networks ABR-241H Default IP, How To",
+      "url": "https://www.hardreset.info/devices/advantek-networks/advantek-networks-abr-241h/faq/default-ip/default-ip/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QDWAB015WR2000  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "fccdf75f-3041-4d74-92d7-e972df83926c",
+  "model": "sonar-pro",
+  "created": 1752341080,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 30,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=hMvzTpdY60k",
+    "https://device.report/fccid/oxm000159",
+    "https://business.bt.com/help/article/broadband-and-internet/bt-business-hubs/bt-business-hub-3/",
+    "https://fccid.io/?date=03%2F09%2F2025",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "BT Business Smart Hub 3 (Shipped 2024) device and admin screens.",
+      "url": "https://www.youtube.com/watch?v=hMvzTpdY60k",
+      "date": "2024-06-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Hyper BT Locator - device.report",
+      "url": "https://device.report/fccid/oxm000159",
+      "date": "2025-06-30",
+      "last_updated": null
+    },
+    {
+      "title": "BT Business Hub 3",
+      "url": "https://business.bt.com/help/article/broadband-and-internet/bt-business-hubs/bt-business-hub-3/",
+      "date": null,
+      "last_updated": "2024-10-03"
+    },
+    {
+      "title": "FCC ID Filings 2025-03-09",
+      "url": "https://fccid.io/?date=03%2F09%2F2025",
+      "date": "2025-03-09",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the provided sources for BT Business Hub 3.0.\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e46a347d-8e29-4e66-9858-c3f45c16e90b",
+  "model": "sonar-pro",
+  "created": 1752335746,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_EA9400_v2",
+    "https://fccid.io/Q87-EA9500/Internal-Photos/Internal-Photos-2975598",
+    "https://paykobo.com/linksys-ea9400-tri-band-wireless-ac5000-gigabit-router.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/Q87-EA6400"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys EA9400 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_EA9400_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EA9500 Linksys Tri-Band Wireless-AC Router Teardown Internal ...",
+      "url": "https://fccid.io/Q87-EA9500/Internal-Photos/Internal-Photos-2975598",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buy Linksys EA9400 Tri-Band Wireless-AC5000 MAX-STREAM MU ...",
+      "url": "https://paykobo.com/linksys-ea9400-tri-band-wireless-ac5000-gigabit-router.html",
+      "date": "2025-01-01",
+      "last_updated": "2025-01-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Q87-EA6400 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-EA6400",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-EA9500V2  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

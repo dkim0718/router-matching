@@ -1,0 +1,65 @@
+{
+  "id": "553ae718-3cbf-4f00-9d07-1cc2d900062f",
+  "model": "sonar-pro",
+  "created": 1752334722,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netis_DL4311_(v1%3F)",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis_DL4311_(v2%3F)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/T58DL4311R/User-Manual/User-Manual-2005551"
+  ],
+  "search_results": [
+    {
+      "title": "Netis DL4311 (v1?)",
+      "url": "https://deviwiki.com/wiki/Netis_DL4311_(v1%3F)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "Netis - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netis DL4311 (v2?) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis_DL4311_(v2%3F)",
+      "date": "2014-03-27",
+      "last_updated": "2025-06-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "netis systems . 150mbps wireless n adsl2+ modem router",
+      "url": "https://fccid.io/T58DL4311R/User-Manual/User-Manual-2005551",
+      "date": null,
+      "last_updated": "2024-05-31"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T58DL4311R  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

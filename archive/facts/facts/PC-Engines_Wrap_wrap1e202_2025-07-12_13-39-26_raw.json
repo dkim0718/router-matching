@@ -1,0 +1,65 @@
+{
+  "id": "538fd629-7b9a-4761-aa40-9b685016c8eb",
+  "model": "sonar-pro",
+  "created": 1752341966,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pcengines.ch/wrap2e1.htm",
+    "https://www.ibm.com/docs/POWER6/arecs/arecs.pdf",
+    "https://wikidevi.wi-cat.ru/AMD",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.pcengines.ch/wrap1e203.htm"
+  ],
+  "search_results": [
+    {
+      "title": "PC Engines wrap2e1 product file",
+      "url": "https://www.pcengines.ch/wrap2e1.htm",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Power Systems - Finding parts, locations, and addresses - IBM",
+      "url": "https://www.ibm.com/docs/POWER6/arecs/arecs.pdf",
+      "date": null,
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "AMD - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AMD",
+      "date": "2025-02-07",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PC Engines wrap1e103 product file",
+      "url": "https://www.pcengines.ch/wrap1e203.htm",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2762108f-5a04-4005-8ad2-a669f26e47b7",
+  "model": "sonar-pro",
+  "created": 1752343021,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 27,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan_VRV7006AW22",
+    "https://wikidevi.wi-cat.ru/Arcadyan_VRV9518SWAC24",
+    "https://fccid.io/ANATEL/02163-15-02386/Manual/1967E12B-6D68-462B-9AFD-7CB7C8EAAC53",
+    "https://wikidevi.wi-cat.ru/Askey_RTF3505VW-GV",
+    "https://deviwiki.com/wiki/Arcadyan_VRV7006AW22-A-GR"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan VRV7006AW22 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan_VRV7006AW22",
+      "date": "2016-09-16",
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "Arcadyan VRV9518SWAC24 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arcadyan_VRV9518SWAC24",
+      "date": "2020-10-09",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "VRV7006AW22-A-GRT, Arcadyan Technology Corporation - FCC ID",
+      "url": "https://fccid.io/ANATEL/02163-15-02386/Manual/1967E12B-6D68-462B-9AFD-7CB7C8EAAC53",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Askey RTF3505VW-GV - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Askey_RTF3505VW-GV",
+      "date": "2021-01-09",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "Arcadyan VRV7006AW22-A-GR - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Arcadyan_VRV7006AW22-A-GR",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ANATEL/02163-15-02386\nsources: [1];[5];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

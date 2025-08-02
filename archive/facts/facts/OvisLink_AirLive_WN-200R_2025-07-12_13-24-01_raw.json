@@ -1,0 +1,65 @@
+{
+  "id": "16fedb22-b11d-4b0e-9614-21c49208d484",
+  "model": "sonar-pro",
+  "created": 1752341041,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ODMWN220R/User-Manual/User-Manual-1486833",
+    "https://wikidevi.wi-cat.ru/OvisLink_AirLive_WN-200R",
+    "https://fcc.report/FCC-ID/ODMWN220R/1486833.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/1b75"
+  ],
+  "search_results": [
+    {
+      "title": "WN220R 150Mbps SOHO Wireless Router User Manual AirLive WN ...",
+      "url": "https://fccid.io/ODMWN220R/User-Manual/User-Manual-1486833",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OvisLink AirLive WN-200R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/OvisLink_AirLive_WN-200R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] AirLive WN-220R Manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/ODMWN220R/1486833.pdf",
+      "date": null,
+      "last_updated": "2025-06-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "OvisLink - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/1b75",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27IP1006SR  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "0bc16cd3-e196-4031-b580-39a74d971e08",
+  "model": "sonar-pro",
+  "created": 1752334056,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.downloads.netgear.com/files/GDC/WNDAP350/WNDAP350_RM_18Apr2013.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://deviwiki.com/wiki/Netgear_WNDAP350",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.downloads.netgear.com/files/GDC/WNDAP350/WNDAP350_RM_28Oct2015.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] ProSafe Dual Band Wireless N Access Point WNDAP350 Reference ...",
+      "url": "https://www.downloads.netgear.com/files/GDC/WNDAP350/WNDAP350_RM_18Apr2013.pdf",
+      "date": "2013-04-02",
+      "last_updated": "2023-10-26"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNDAP350 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WNDAP350",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-05-02",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "[PDF] ProSAFE Dual Band Wireless N Access Point WNDAP350",
+      "url": "https://www.downloads.netgear.com/files/GDC/WNDAP350/WNDAP350_RM_28Oct2015.pdf",
+      "date": "2015-10-03",
+      "last_updated": "2025-02-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY309200110  \nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

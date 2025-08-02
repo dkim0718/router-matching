@@ -1,0 +1,65 @@
+{
+  "id": "37e1ee76-c295-4b3e-81ee-24260f2f2cf7",
+  "model": "sonar-pro",
+  "created": 1752335556,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 17,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_B1.0R",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-432BRP_D2.0R_/_D2.1R",
+    "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_D1.2R_/_D1.3R",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-432BRP_C1.0R",
+    "https://www.trendnet.com/products/TEW-432BRP"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-432BRP B1.0R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_B1.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP D2.0R / D2.1R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-432BRP_D2.0R_/_D2.1R",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP D1.2R / D1.3R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_D1.2R_/_D1.3R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP C1.0R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-432BRP_C1.0R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "54Mbps Wireless G Broadband Router - TRENDnet TEW-432BRP",
+      "url": "https://www.trendnet.com/products/TEW-432BRP",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLG2212V  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

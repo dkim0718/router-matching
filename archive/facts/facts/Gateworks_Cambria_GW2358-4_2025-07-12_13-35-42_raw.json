@@ -1,0 +1,65 @@
+{
+  "id": "c40ea914-6f6c-40f1-9a96-78a5a3eeaeba",
+  "model": "sonar-pro",
+  "created": 1752341742,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 97,
+    "total_tokens": 161,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Gateworks_Cambria_GW2358-4",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.df.lth.se/~triad/krad/ixp4xx/gw2358-4.pdf",
+    "https://openwrt.org/toh/hwdata/gateworks/gateworks_cambriagw2350",
+    "https://deviwiki.com/wiki/Gateworks_Cambria_GW2358-4"
+  ],
+  "search_results": [
+    {
+      "title": "Gateworks Cambria GW2358-4 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Gateworks_Cambria_GW2358-4",
+      "date": "2020-11-13",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Cambria GW2358-4 Network Computer",
+      "url": "https://www.df.lth.se/~triad/krad/ixp4xx/gw2358-4.pdf",
+      "date": null,
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: Gateworks Cambria GW2350",
+      "url": "https://openwrt.org/toh/hwdata/gateworks/gateworks_cambriagw2350",
+      "date": "2025-04-12",
+      "last_updated": null
+    },
+    {
+      "title": "Gateworks Cambria GW2358-4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Gateworks_Cambria_GW2358-4",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no FCC ID directly listed for the Gateworks Cambria GW2358-4 in the provided search results. The sources only provide technical specifications and general product details, not the FCC certification number. The device is a single-board computer without a built-in radio; FCC IDs may instead be present on radio modules used in its Mini PCI slots, not the main board itself[1][3][5].\n\nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

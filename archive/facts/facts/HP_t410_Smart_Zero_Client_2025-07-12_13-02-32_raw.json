@@ -1,0 +1,65 @@
+{
+  "id": "39c4359f-d5a5-41c8-b2d3-1fd3c19c4d87",
+  "model": "sonar-pro",
+  "created": 1752339752,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+    "https://support.hp.com/us-en/product/setup-user-guides/hp-t410-smart-zero-client/model/5234228",
+    "https://techinfodepot.shoutwiki.com/wiki/HP",
+    "https://fcc.report/company/Hp-Inc",
+    "https://fccid.io/KCC-REM-HPQ-TPC-W003-TC"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/HP",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP t410 Base Model Smart Zero Client - Setup and User Guides",
+      "url": "https://support.hp.com/us-en/product/setup-user-guides/hp-t410-smart-zero-client/model/5234228",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP Inc. FCC Filings",
+      "url": "https://fcc.report/company/Hp-Inc",
+      "date": "2025-05-26",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "KCC-REM-HPQ-TPC-W003-TC Thin Client PC - FCC ID",
+      "url": "https://fccid.io/KCC-REM-HPQ-TPC-W003-TC",
+      "date": "2012-06-26",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KCC-REM-HPQ-TPC-W003-TC  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

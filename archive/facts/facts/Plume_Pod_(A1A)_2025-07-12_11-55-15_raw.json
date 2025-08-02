@@ -1,0 +1,65 @@
+{
+  "id": "428961cd-0018-4549-87ab-902514825a5f",
+  "model": "sonar-pro",
+  "created": 1752335715,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Plume_Pod_(A1A)",
+    "https://support.plume.com/s/article/How-can-I-find-my-pod-s-serial-number?language=en_GB",
+    "https://fccid.io/2AG7G-A1A",
+    "https://fccid.io/2AG7G-A1A/Label/ID-Label-Location-Info-20161104-v1-2AG7G-A1A-Label-Info-pdf-3199125",
+    "https://manuals.plus/m/082725570cbc2c74428457d6d84515bdd558021c4c13540a01e5fd2922613ed9"
+  ],
+  "search_results": [
+    {
+      "title": "Plume Pod (A1A) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Plume_Pod_(A1A)",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-25"
+    },
+    {
+      "title": "How can I find my pod's serial number? - Plume Home support",
+      "url": "https://support.plume.com/s/article/How-can-I-find-my-pod-s-serial-number?language=en_GB",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AG7G-A1A - Plume Design Inc",
+      "url": "https://fccid.io/2AG7G-A1A",
+      "date": null,
+      "last_updated": "2023-11-23"
+    },
+    {
+      "title": "Plume Design Plume Pod - A1A - FCC ID",
+      "url": "https://fccid.io/2AG7G-A1A/Label/ID-Label-Location-Info-20161104-v1-2AG7G-A1A-Label-Info-pdf-3199125",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Plume Label location A1A US CA ID Label & Location Info ...",
+      "url": "https://manuals.plus/m/082725570cbc2c74428457d6d84515bdd558021c4c13540a01e5fd2922613ed9",
+      "date": "2016-11-04",
+      "last_updated": "2025-03-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AG7G-A1A  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

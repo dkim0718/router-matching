@@ -1,0 +1,65 @@
+{
+  "id": "f36a4bea-2f7c-432f-b8b9-2400449f3532",
+  "model": "sonar-pro",
+  "created": 1752335246,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/V7TW311M2",
+    "https://fccid.io/V7T3G150M",
+    "https://fcc.report/FCC-ID/V7TW150D",
+    "https://fcc.report/FCC-ID/V7TAC23",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Tenda"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID V7TW311M2 150Mbps Wireless N USB Adapter by ...",
+      "url": "https://fccid.io/V7TW311M2",
+      "date": null,
+      "last_updated": "2024-07-07"
+    },
+    {
+      "title": "FCC ID V7T3G150M 150Mbps Portable Wireless AP/Router by ...",
+      "url": "https://fccid.io/V7T3G150M",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V7TW150D - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TW150D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V7TAC23 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TAC23",
+      "date": "2020-03-10",
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Tenda",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Tenda",
+      "date": "2017-12-04",
+      "last_updated": "2025-04-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

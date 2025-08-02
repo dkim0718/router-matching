@@ -1,0 +1,65 @@
+{
+  "id": "da2208ce-14c9-441d-a7f3-e63e3e47efa9",
+  "model": "sonar-pro",
+  "created": 1752336986,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 25,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG460N",
+    "https://fccid.io/I88NBG4615/User-Manual/User-manual-1-1406734",
+    "https://wikidevi.wi-cat.ru/MitraStar",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://fccid.io/I88NBG416N"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL NBG460N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG460N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NBG4615 Wireless N Gigabit NetUSB Router User Manual - FCC ID",
+      "url": "https://fccid.io/I88NBG4615/User-Manual/User-manual-1-1406734",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MitraStar - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MitraStar",
+      "date": "2022-01-05",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "FCC ID I88NBG416N Wireless N-lite Home Router by ZyXEL ...",
+      "url": "https://fccid.io/I88NBG416N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88X550NH; I88X550NHV2  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

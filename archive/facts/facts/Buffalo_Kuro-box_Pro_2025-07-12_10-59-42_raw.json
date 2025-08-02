@@ -1,0 +1,65 @@
+{
+  "id": "f17aa1b6-f264-45ca-a294-2bf0d62e57d2",
+  "model": "sonar-pro",
+  "created": 1752332382,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://archive.org/stream/pennsylvaniafarm37mead/pennsylvaniafarm37mead_djvu.txt",
+    "https://techinfodepot.shoutwiki.com/wiki/Category:Buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Full text of \"Pennsylvania farmer, vol. 37\" - Internet Archive",
+      "url": "https://archive.org/stream/pennsylvaniafarm37mead/pennsylvaniafarm37mead_djvu.txt",
+      "date": "2016-10-23",
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "Category:Buffalo - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Category:Buffalo",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

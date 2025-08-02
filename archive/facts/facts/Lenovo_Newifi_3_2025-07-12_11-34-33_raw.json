@@ -1,0 +1,65 @@
+{
+  "id": "d21971e5-ffcf-4eb8-96c3-b4837165e689",
+  "model": "sonar-pro",
+  "created": 1752334473,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 85,
+    "total_tokens": 145,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Lenovo",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/O57TB330FU",
+    "https://fcc.report/FCC-ID/O57AX210NGW/5450967.pdf",
+    "https://www.lenovo.com/us/en/glossary/fcc-id/"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Lenovo",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Lenovo",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID O57TB330FU Portable Tablet Computer by Lenovo ...",
+      "url": "https://fccid.io/O57TB330FU",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Regulatory Notice for Wireless LAN/WAN modules",
+      "url": "https://fcc.report/FCC-ID/O57AX210NGW/5450967.pdf",
+      "date": null,
+      "last_updated": "2025-05-29"
+    },
+    {
+      "title": "Why is FCC ID important?",
+      "url": "https://www.lenovo.com/us/en/glossary/fcc-id/",
+      "date": "2025-02-10",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly found in the provided search results for Lenovo Newifi 3. The sources reviewed do not list an FCC ID for this specific model, and while other Lenovo devices' FCC IDs are provided, there is no matching entry or clear identifier for the Newifi 3 wireless router itself[1][5]. Additional verification from the device label or packaging may be required.\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d5d7239e-e41c-4f0b-930c-6db3b97be481",
+  "model": "sonar-pro",
+  "created": 1752340664,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 83,
+    "total_tokens": 145,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://pcengines.ch/apu2c2.htm",
+    "https://techinfodepot.shoutwiki.com/wiki/PC-Engines_APU2E2",
+    "https://forum.netgate.com/topic/95148/pc-engines-apu2-experiences",
+    "https://pcengines.ch/schema/apu2c.pdf",
+    "https://pcengines.ch/pdf/apu2.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "PC Engines apu2c2 product file",
+      "url": "https://pcengines.ch/apu2c2.htm",
+      "date": "2016-11-03",
+      "last_updated": "2024-12-09"
+    },
+    {
+      "title": "PC-Engines APU2E2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/PC-Engines_APU2E2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PC Engines apu2 experiences - Netgate Forum",
+      "url": "https://forum.netgate.com/topic/95148/pc-engines-apu2-experiences",
+      "date": "2016-02-05",
+      "last_updated": "2025-01-05"
+    },
+    {
+      "title": "[PDF] apu2c.pdf - PC Engines",
+      "url": "https://pcengines.ch/schema/apu2c.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] PC Engines apu2 series system board",
+      "url": "https://pcengines.ch/pdf/apu2.pdf",
+      "date": null,
+      "last_updated": "2025-07-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (PC Engines APU2C2 is a system board and does not have its own FCCID. FCC compliance is based on installation in an enclosure and use of FCC-tested modular components; the responsible party for FCC is the importer, and the board is designed for use in shielded enclosures. No specific FCCID is assigned to the bare board.)  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

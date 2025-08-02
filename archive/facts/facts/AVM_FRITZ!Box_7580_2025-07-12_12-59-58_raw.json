@@ -1,0 +1,65 @@
+{
+  "id": "b832b5eb-d3d0-4d57-abca-4288b86d2644",
+  "model": "sonar-pro",
+  "created": 1752339598,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 12,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.wikipedia.org/wiki/Comparison_of_Fritz!Box_devices",
+    "https://en.ipshu.com/router/1692",
+    "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_7580",
+    "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_7490",
+    "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_7590"
+  ],
+  "search_results": [
+    {
+      "title": "Comparison of Fritz!Box devices - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Comparison_of_Fritz!Box_devices",
+      "date": "2017-05-01",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "AVM FRITZ!Box 7580 Login Page Username Password - IPshu",
+      "url": "https://en.ipshu.com/router/1692",
+      "date": "2022-08-17",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "AVM FRITZ!Box 7580 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_7580",
+      "date": "2016-08-17",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "AVM FRITZ!Box 7490 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_7490",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AVM FRITZ!Box 7590 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_7590",
+      "date": "2018-11-12",
+      "last_updated": "2025-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

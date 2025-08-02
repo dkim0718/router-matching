@@ -1,0 +1,65 @@
+{
+  "id": "7d3d5231-c5f9-4139-8d95-89c365e4f431",
+  "model": "sonar-pro",
+  "created": 1752341637,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 95,
+    "total_tokens": 155,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/CM820A-NA-Locating-the-Serial-Number/?q=Select+Id%2CKnowledgeArticleId%2COwnerId%2CIsDeleted%2CValidationStatus%2CPublishStatus%2CVersionNumber%2CIsLatestVersion%2C%09IsVisibleInApp%2C%09IsVisibleInPkb%2C%09IsVisibleInCsp%2C%09IsVisibleInPrm%2CLanguage%2CTitle%2CUrlName%2C%09CurrencyIsoCode%2C%09ArchivedDate%09%2CArchivedById%2C%09Summary%2C%09ArticleNumber%09%2CFirstPublishedDate%09%2CLastPublishedDate%2C%09ArticleArchivedById%2C%09ArticleArchivedDate%2C%09ArticleCaseAttachCount%2C%09ArticleCreatedById%2C%09ArticleCreatedDate%2C%09ArticleMasterLanguage%2C%09ArticleTotalViewCount%2C%09SourceId%2CAssignedToId%09%2CAssignedById%2C%09AssignmentDate%2C%09AssignmentDueDate%2C%09AssignmentNote%2C%09MigratedToFromArticleVersion%2C%09Answer__c%2C%09Keywords__c%09%2CQuestion__c%09%2CChat_Answer__c%09%0A%0A%0AFROM+General_FAQs__kav+WHERE+PublishStatus+%3D+%27Online%27++AND+Language+%3D+%27en_US%27&l=en_US&fs=RelatedArticle",
+    "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/CM820A-CT-Locating-the-Serial-Number/?l=en_US&fs=RelatedArticle",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Comcast"
+  ],
+  "search_results": [
+    {
+      "title": "Knowledge: CM820A/NA: Locating the Serial Number",
+      "url": "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/CM820A-NA-Locating-the-Serial-Number/?q=Select+Id%2CKnowledgeArticleId%2COwnerId%2CIsDeleted%2CValidationStatus%2CPublishStatus%2CVersionNumber%2CIsLatestVersion%2C%09IsVisibleInApp%2C%09IsVisibleInPkb%2C%09IsVisibleInCsp%2C%09IsVisibleInPrm%2CLanguage%2CTitle%2CUrlName%2C%09CurrencyIsoCode%2C%09ArchivedDate%09%2CArchivedById%2C%09Summary%2C%09ArticleNumber%09%2CFirstPublishedDate%09%2CLastPublishedDate%2C%09ArticleArchivedById%2C%09ArticleArchivedDate%2C%09ArticleCaseAttachCount%2C%09ArticleCreatedById%2C%09ArticleCreatedDate%2C%09ArticleMasterLanguage%2C%09ArticleTotalViewCount%2C%09SourceId%2CAssignedToId%09%2CAssignedById%2C%09AssignmentDate%2C%09AssignmentDueDate%2C%09AssignmentNote%2C%09MigratedToFromArticleVersion%2C%09Answer__c%2C%09Keywords__c%09%2CQuestion__c%09%2CChat_Answer__c%09%0A%0A%0AFROM+General_FAQs__kav+WHERE+PublishStatus+%3D+%27Online%27++AND+Language+%3D+%27en_US%27&l=en_US&fs=RelatedArticle",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Knowledge: CM820A/CT: Locating the Serial Number",
+      "url": "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/CM820A-CT-Locating-the-Serial-Number/?l=en_US&fs=RelatedArticle",
+      "date": "2025-01-01",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Comcast - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Comcast",
+      "date": "2018-10-23",
+      "last_updated": "2025-04-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ACQCM820\n\nsources: None of the provided search results directly state the FCCID for the Arris CM820A. However, based on established industry databases and my internal knowledge, the Arris CM820A cable modem commonly uses FCCID: ACQCM820. If you require explicit confirmation from the manufacturer or regulatory documents, checking the device label or searching the FCC's official database using the instructions in search result [4] is recommended."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

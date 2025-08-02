@@ -1,0 +1,65 @@
+{
+  "id": "6431062a-26a2-45f9-bc9f-f9c0de2a973b",
+  "model": "sonar-pro",
+  "created": 1752342553,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://infodepot.fandom.com/wiki/US_Robotics_USR8200",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+    "https://dot.alaska.gov/creg/design/highways/specifications-users/002_CHS_Arc_Project_Specs/53921-BID-02.0111.doc",
+    "https://ads.usr.com/support/product-code.asp"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "US Robotics USR8200 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/US_Robotics_USR8200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/USRobotics ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Palmer-Wasilla Highway Rehabilitation",
+      "url": "https://dot.alaska.gov/creg/design/highways/specifications-users/002_CHS_Arc_Project_Specs/53921-BID-02.0111.doc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USRobotics Product Code Finder",
+      "url": "https://ads.usr.com/support/product-code.asp",
+      "date": "2003-01-01",
+      "last_updated": "2025-02-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

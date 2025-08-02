@@ -1,0 +1,65 @@
+{
+  "id": "2cb062ee-41db-4c56-b95f-98de99ca26e7",
+  "model": "sonar-pro",
+  "created": 1752339356,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/netgear/netgear_ex6120",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX6120",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://device.report/netgear",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "NETGEAR EX6120 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/netgear/netgear_ex6120",
+      "date": "2025-02-15",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "Netgear EX6120 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX6120",
+      "date": "2009-01-31",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NETGEAR Device Database",
+      "url": "https://device.report/netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY315200308  \nsources: [1]; [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

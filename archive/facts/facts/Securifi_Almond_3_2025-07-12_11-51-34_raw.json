@@ -1,0 +1,65 @@
+{
+  "id": "d9bbb03f-994e-41d9-b473-bae668014436",
+  "model": "sonar-pro",
+  "created": 1752335494,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fccidlookup.com/fcc-id/AHL/AL3/Almond-3",
+    "https://fccid.io/AHLAL3/Test-Report/NII-without-DFS-part-2-3154462",
+    "https://fccid.io/AHLAL3",
+    "https://techinfodepot.shoutwiki.com/wiki/Securifi_Almond_(2014)",
+    "https://fccid.io/AHLAL3/User-Manual/Users-Manual-revised-3156473"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID AHLAL3: Almond 3",
+      "url": "https://www.fccidlookup.com/fcc-id/AHL/AL3/Almond-3",
+      "date": "2016-10-06",
+      "last_updated": null
+    },
+    {
+      "title": "AL3 Almond 3 Test Report NII without DFS (part 2) Securifi .",
+      "url": "https://fccid.io/AHLAL3/Test-Report/NII-without-DFS-part-2-3154462",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Securifi . Almond 3 AL3 FCC ID AHLAL3",
+      "url": "https://fccid.io/AHLAL3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Securifi Almond (2014) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Securifi_Almond_(2014)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AL3 Almond 3 User Manual revised Securifi . - FCC ID",
+      "url": "https://fccid.io/AHLAL3/User-Manual/Users-Manual-revised-3156473",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: AHLAL3  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

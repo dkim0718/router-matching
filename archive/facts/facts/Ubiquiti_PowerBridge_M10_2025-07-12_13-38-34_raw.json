@@ -1,0 +1,65 @@
+{
+  "id": "0021077c-3910-420d-b065-33ad4ce33923",
+  "model": "sonar-pro",
+  "created": 1752341914,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.microcom.us/pbm10.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://fcc.report/FCC-ID/SWX-U6LR",
+    "https://dl.ui.com/guides/PowerBridge_M/PowerBridge_M10_QSG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti PBM10 US$699.00 - Microcom Technologies",
+      "url": "https://www.microcom.us/pbm10.html",
+      "date": "2024-01-01",
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "SWX-U6LR - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-U6LR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] PowerBridgeM10 Quick Start Guide - Ubiquiti",
+      "url": "https://dl.ui.com/guides/PowerBridge_M/PowerBridge_M10_QSG.pdf",
+      "date": null,
+      "last_updated": "2025-04-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-PBM10  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

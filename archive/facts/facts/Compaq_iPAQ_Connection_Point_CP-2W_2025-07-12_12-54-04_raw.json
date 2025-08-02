@@ -1,0 +1,65 @@
+{
+  "id": "8a2fb5b6-c85d-4df0-b994-ec8a4cfb0c0d",
+  "model": "sonar-pro",
+  "created": 1752339244,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 23,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://h10032.www1.hp.com/ctg/Manual/bpe55013.pdf",
+    "https://wikidevi.wi-cat.ru/Proxim_Harmony_8430",
+    "https://techinfodepot.shoutwiki.com/wiki/Best_Data_WL400-RAP",
+    "https://deviwiki.com/wiki/Planex_GW-NS110",
+    "https://h10032.www1.hp.com/ctg/Manual/bpe55010.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Compaq iPAQ",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/bpe55013.pdf",
+      "date": null,
+      "last_updated": "2025-05-18"
+    },
+    {
+      "title": "Proxim Harmony 8430 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Proxim_Harmony_8430",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Best Data WL400-RAP - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Best_Data_WL400-RAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Planex GW-NS110 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Planex_GW-NS110",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Compaq iPAQ Connection Point CP-2W Wireless Broadband Gateway",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/bpe55010.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-XI-300  \nsources: [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

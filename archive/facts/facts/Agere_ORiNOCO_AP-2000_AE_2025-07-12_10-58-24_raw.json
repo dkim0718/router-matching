@@ -1,0 +1,65 @@
+{
+  "id": "3691c1eb-89e7-4f91-9e9f-75c4a5e45cf0",
+  "model": "sonar-pro",
+  "created": 1752332304,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 18,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RM7AE-2000/1042002",
+    "https://wikidevi.wi-cat.ru/Intel/Intel_CPU",
+    "https://device.report/fccid/imrwlpce508a",
+    "https://wikidevi.wi-cat.ru/Proxim_ORiNOCO_AP-2000",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "ID Label AE2000 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RM7AE-2000/1042002",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intel/Intel CPU - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intel/Intel_CPU",
+      "date": "2024-02-26",
+      "last_updated": null
+    },
+    {
+      "title": "AP-2000 5GHz ORiNOCO CardBus NIC - device.report",
+      "url": "https://device.report/fccid/imrwlpce508a",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Proxim ORiNOCO AP-2000 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Proxim_ORiNOCO_AP-2000",
+      "date": "2020-11-22",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMRWLPCE508A\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

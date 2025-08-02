@@ -1,0 +1,65 @@
+{
+  "id": "73becdad-741c-464d-9214-fed16bd21fdd",
+  "model": "sonar-pro",
+  "created": 1752332980,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/CradlePoint_MBR1400_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/UXX-MBR1400",
+    "https://www.cleancss.com/user-manuals/UXX/-MBR1400",
+    "https://fcc.report/FCC-ID/UXX-MBR1400V2/1853196.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "CradlePoint MBR1400 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/CradlePoint_MBR1400_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "UXX-MBR1400 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/UXX-MBR1400",
+      "date": "2011-01-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "MBR1400 User Manual (Mobile Broadband Router) by Cradlepoint",
+      "url": "https://www.cleancss.com/user-manuals/UXX/-MBR1400",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MBR1400 Series Setup Guide",
+      "url": "https://fcc.report/FCC-ID/UXX-MBR1400V2/1853196.pdf",
+      "date": null,
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UXX-MBR1400  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

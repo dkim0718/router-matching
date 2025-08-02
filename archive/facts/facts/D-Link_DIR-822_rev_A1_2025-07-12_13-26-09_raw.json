@@ -1,0 +1,65 @@
+{
+  "id": "7e49cd73-5cb1-46fd-9701-470281cdb6bd",
+  "model": "sonar-pro",
+  "created": 1752341169,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 25,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-822_rev_A1",
+    "https://fccid.io/KA2IR822A1/User-Manual/User-Manual-rev-pdf-2624308",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-822_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-822"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-822 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-822_rev_A1",
+      "date": "2015-05-26",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "IR822A1 AC1200 Wi-Fi Router User Manual rev D Link - FCC ID",
+      "url": "https://fccid.io/KA2IR822A1/User-Manual/User-Manual-rev-pdf-2624308",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-822 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-822_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-822 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-822",
+      "date": "2022-12-06",
+      "last_updated": "2024-10-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR822A1  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c68f639d-da14-4e2a-b957-ee4586cab986",
+  "model": "sonar-pro",
+  "created": 1752340221,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/W5HSBG6782HH/1867930.pdf",
+    "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SBG6782-v8-4-x-Locating-the-Serial-Number/?l=en_US&fs=RelatedArticle",
+    "https://techinfodepot.shoutwiki.com/wiki/Motorola_SURFboard_SBG6782-AC",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Arris"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Model: SBG6782-HH - FCC Report",
+      "url": "https://fcc.report/FCC-ID/W5HSBG6782HH/1867930.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Knowledge: SBG6782 (v8.4.x): Locating the Serial Number",
+      "url": "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SBG6782-v8-4-x-Locating-the-Serial-Number/?l=en_US&fs=RelatedArticle",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Motorola SURFboard SBG6782-AC - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Motorola_SURFboard_SBG6782-AC",
+      "date": "2013-09-03",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arris - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: W5HSBG6782ACH\n\nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

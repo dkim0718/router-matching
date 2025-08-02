@@ -1,0 +1,65 @@
+{
+  "id": "ccacdd6a-4f74-456e-933f-6abcd2df8052",
+  "model": "sonar-pro",
+  "created": 1752331299,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Edimax_AR-7266WnA",
+    "https://www.edimax.com/edimax/merchandise/merchandise_list/data/edimax/latin/home_legacy_adsl_modem_routers/",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+    "https://www.edimax.com/edimax/mw/cufiles/files/download/edimaxDE/transfer/products/AR-7266WnB/AR-7266WnA&WnB_Datasheet.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax AR-7266WnA - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_AR-7266WnA",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ADSL Modem Routers - EDIMAX",
+      "url": "https://www.edimax.com/edimax/merchandise/merchandise_list/data/edimax/latin/home_legacy_adsl_modem_routers/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Edimax Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "Edimax - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] reless IEEE802.11 b/g/n DSL2/2+ Modem Router - EDIMAX",
+      "url": "https://www.edimax.com/edimax/mw/cufiles/files/download/edimaxDE/transfer/products/AR-7266WnB/AR-7266WnA&WnB_Datasheet.pdf",
+      "date": null,
+      "last_updated": "2025-02-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9572661001  \nsources: [1]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

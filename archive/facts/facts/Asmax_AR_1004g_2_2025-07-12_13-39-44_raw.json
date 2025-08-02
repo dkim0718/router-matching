@@ -1,0 +1,65 @@
+{
+  "id": "f6d6c12a-3a58-42bf-b068-dbb72857f663",
+  "model": "sonar-pro",
+  "created": 1752341984,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Asmax_AR_1004g_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/asmax/ar_1004g",
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "Asmax AR 1004g v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Asmax_AR_1004g_v1",
+      "date": "2025-04-20",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] Asmax AR 1004g",
+      "url": "https://openwrt.org/toh/asmax/ar_1004g",
+      "date": "2019-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

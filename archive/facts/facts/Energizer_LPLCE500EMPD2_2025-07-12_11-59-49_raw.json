@@ -1,0 +1,65 @@
+{
+  "id": "3b52c699-c6ce-4708-ad61-98bf78de33a7",
+  "model": "sonar-pro",
+  "created": 1752335989,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Energizer_LPLCE500EMPD2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/List_of_PowerLine_Devices",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Energizer LPLCE500EMPD2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Energizer_LPLCE500EMPD2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of PowerLine Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_PowerLine_Devices",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of PowerLine Devices - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

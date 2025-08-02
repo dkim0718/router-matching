@@ -1,0 +1,65 @@
+{
+  "id": "6c829936-8b04-4758-9316-7243fd705143",
+  "model": "sonar-pro",
+  "created": 1752339729,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 21,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/P27NA930ZW2G",
+    "https://fcc.report/FCC-ID/P27NA930ZW2G",
+    "https://deviwiki.com/wiki/Telefonica_Smart_Home_Gateway_(Picasso)",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Telefonica_Smart_Home_Gateway_(Picasso)"
+  ],
+  "search_results": [
+    {
+      "title": "Sercomm Corporation Smart Home Gateway NA930ZW2G - FCC ID",
+      "url": "https://fccid.io/P27NA930ZW2G",
+      "date": "2013-09-17",
+      "last_updated": "2024-11-17"
+    },
+    {
+      "title": "P27NA930ZW2G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/P27NA930ZW2G",
+      "date": "2013-09-17",
+      "last_updated": "2024-11-17"
+    },
+    {
+      "title": "Telefonica Smart Home Gateway (Picasso) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Telefonica_Smart_Home_Gateway_(Picasso)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Telefonica Smart Home Gateway (Picasso) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Telefonica_Smart_Home_Gateway_(Picasso)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27NA930ZW2G\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

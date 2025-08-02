@@ -1,0 +1,58 @@
+{
+  "id": "df1e95a4-4ae8-4f73-b5c3-03f534af33a0",
+  "model": "sonar-pro",
+  "created": 1752343210,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 18,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/SOHOware_CableFREE_NetBlaster_(NCF600)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Intel",
+    "https://wikidevi.wi-cat.ru/National_Datacomm"
+  ],
+  "search_results": [
+    {
+      "title": "SOHOware CableFREE NetBlaster (NCF600) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SOHOware_CableFREE_NetBlaster_(NCF600)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Intel - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intel",
+      "date": null,
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "National Datacomm - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/National_Datacomm",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IOUNCF600S01  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

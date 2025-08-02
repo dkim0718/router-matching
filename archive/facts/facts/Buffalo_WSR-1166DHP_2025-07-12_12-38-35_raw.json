@@ -1,0 +1,65 @@
+{
+  "id": "fc09b0f4-ef38-42a5-a1f5-85bcb2042dba",
+  "model": "sonar-pro",
+  "created": 1752338315,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Buffalo_WSR-600DHP",
+    "https://wikidevi.wi-cat.ru/Buffalo_WSR-1166DHP",
+    "https://deviwiki.com/wiki/Buffalo_WSR-600DHP",
+    "https://fccid.io/FDI000000028",
+    "https://wdi.rfwel.com/wireless-devices-info/buffalo-airstation-wsr-1166dhp/"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WSR-600DHP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WSR-600DHP",
+      "date": "2024-09-12",
+      "last_updated": "2024-12-06"
+    },
+    {
+      "title": "Buffalo WSR-1166DHP",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WSR-1166DHP",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "Buffalo WSR-600DHP - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Buffalo_WSR-600DHP",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "BUFFALO . AirStation 000000028 FCC ID FDI000000028",
+      "url": "https://fccid.io/FDI000000028",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo AirStation WSR-1166DHP - Wireless Devices",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/buffalo-airstation-wsr-1166dhp/",
+      "date": null,
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI000000028\n\nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

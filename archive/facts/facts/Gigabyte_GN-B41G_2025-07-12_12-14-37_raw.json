@@ -1,0 +1,65 @@
+{
+  "id": "a6b348a2-4edc-4111-9602-f1529c9257b4",
+  "model": "sonar-pro",
+  "created": 1752336877,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 43,
+    "total_tokens": 104,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://gigabyte.manymanuals.com/hardware/aircruiser-g-gn-br01g/user-manual-12014/64",
+    "https://services.gigabyte.com/warranty/en-us/",
+    "https://wikidevi.wi-cat.ru/Gigabyte",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Gigabyte_GN-B41G"
+  ],
+  "search_results": [
+    {
+      "title": "Gigabyte AirCruiser G GN-BR01G User Manual Page 64",
+      "url": "https://gigabyte.manymanuals.com/hardware/aircruiser-g-gn-br01g/user-manual-12014/64",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Identify your product - Consumer - GIGABYTE Service",
+      "url": "https://services.gigabyte.com/warranty/en-us/",
+      "date": null,
+      "last_updated": "2024-09-26"
+    },
+    {
+      "title": "Gigabyte - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Gigabyte",
+      "date": "2024-07-26",
+      "last_updated": "2024-10-30"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Gigabyte GN-B41G - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gigabyte_GN-B41G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JCK-GN-WIKG\n\nsources: Gigabyte GN-B41G - TechInfoDepot[5]; Gigabyte - WikiDevi.Wi-Cat.RU[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

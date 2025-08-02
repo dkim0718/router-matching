@@ -1,0 +1,65 @@
+{
+  "id": "c9f2ca5c-a8e5-4b76-ab6f-c752a2dfeefc",
+  "model": "sonar-pro",
+  "created": 1752341092,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 100,
+    "total_tokens": 165,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/AppNeta_PathView_microAppliance_m35",
+    "https://www.eweek.com/networking/the-easy-to-install-m20-microappliance/",
+    "https://wikidevi.wi-cat.ru/AppNeta_PathView_microAppliance_PS310",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/AppNeta_PathView_microAppliance_m35"
+  ],
+  "search_results": [
+    {
+      "title": "AppNeta PathView microAppliance m35 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AppNeta_PathView_microAppliance_m35",
+      "date": "2023-07-27",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "The Easy-to-Install m20 microAppliance - eWEEK",
+      "url": "https://www.eweek.com/networking/the-easy-to-install-m20-microappliance/",
+      "date": "2021-02-02",
+      "last_updated": "2025-06-04"
+    },
+    {
+      "title": "AppNeta PathView microAppliance PS310 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AppNeta_PathView_microAppliance_PS310",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AppNeta PathView microAppliance m35 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AppNeta_PathView_microAppliance_m35",
+      "date": null,
+      "last_updated": "2025-01-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][4]\n\nNo FCCID information for the AppNeta PathView microAppliance m20 is present in the provided search results. The closest match is for the m35 model (FCC ID: PD97260H)[1], but no direct evidence links this FCCID to the m20. It is possible that the m20 shares similar hardware or OEM lineage with the m35, but without explicit documentation, this cannot be confirmed."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

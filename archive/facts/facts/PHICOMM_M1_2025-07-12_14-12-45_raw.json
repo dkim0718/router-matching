@@ -1,0 +1,65 @@
+{
+  "id": "a300a9f0-24bb-48dd-8a6c-ac663d057392",
+  "model": "sonar-pro",
+  "created": 1752343965,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/YJYFIR151B",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/YJYWR401NA/1664516.pdf",
+    "https://fcc.report/FCC-ID/2A3C6-MS/5500525.pdf",
+    "https://fcc.report/FCC-ID/YJYK3"
+  ],
+  "search_results": [
+    {
+      "title": "Phicomm (Shanghai) , Wireless router FIR151B FCC ID YJYFIR151B",
+      "url": "https://fccid.io/YJYFIR151B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/YJYWR401NA/1664516.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Manual Model: M1 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2A3C6-MS/5500525.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "YJYK3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/YJYK3",
+      "date": "2018-01-12",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YJYWR401NA  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

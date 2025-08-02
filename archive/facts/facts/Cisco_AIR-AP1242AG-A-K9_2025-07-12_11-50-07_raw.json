@@ -1,0 +1,65 @@
+{
+  "id": "043eb73e-eb56-47b3-85af-30f852b62556",
+  "model": "sonar-pro",
+  "created": 1752335407,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Cisco_AIR-AP1242AG-A-K9",
+    "https://fcc.report/FCC-ID/AJK8222210/734734.pdf",
+    "https://www.plchardware.com/Products/CS-AIR-AP1242AG-A-K9.aspx",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.plchardware.com/Products/CS-AIR-AP1242AG-A-K9-UPP.aspx"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco AIR-AP1242AG-A-K9 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Cisco_AIR-AP1242AG-A-K9",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Cisco Aironet 1240AG Series Access Point Hardware ...",
+      "url": "https://fcc.report/FCC-ID/AJK8222210/734734.pdf",
+      "date": null,
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "AIR-AP1242AG-A-K9 - Cisco - PLC Hardware",
+      "url": "https://www.plchardware.com/Products/CS-AIR-AP1242AG-A-K9.aspx",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cisco AIR-AP1242AG-A-K9, Used PLCH Packaging - PLC Hardware",
+      "url": "https://www.plchardware.com/Products/CS-AIR-AP1242AG-A-K9-UPP.aspx",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102056; LDK102055  \nsources: [1]; [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

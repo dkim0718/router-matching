@@ -1,0 +1,65 @@
+{
+  "id": "67a79cbf-5f3e-41aa-a4cb-bc10f901474c",
+  "model": "sonar-pro",
+  "created": 1752339311,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/zbtlink/wr8305rt",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/WP3ZBT",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.techinfodepot.shoutwiki.com/wiki/ZBT_WR8305RT"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] ZBT WR8305RT",
+      "url": "https://openwrt.org/toh/zbtlink/wr8305rt",
+      "date": "2024-02-12",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "WP3ZBT - FCC ID",
+      "url": "https://fcc.report/FCC-ID/WP3ZBT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZBT WR8305RT - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/ZBT_WR8305RT",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified\n\nsources: [5][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

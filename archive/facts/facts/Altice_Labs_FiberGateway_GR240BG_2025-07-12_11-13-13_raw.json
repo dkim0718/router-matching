@@ -1,0 +1,65 @@
+{
+  "id": "6c28262d-5e9f-47f5-9061-db52b62c9ae5",
+  "model": "sonar-pro",
+  "created": 1752333193,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 33,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Altice_Labs_FiberGateway_GR240BG",
+    "https://fccid.io/2ACJF-FGW-GR240BG/Test-Report/Test-Report-2-4GHz-Part-1-3621275",
+    "https://www.manualslib.com/manual/1338695/Altice-Labs-Gr240bg.html",
+    "https://deviwiki.com/wiki/Altice_Labs_FiberGateway_GR240BG",
+    "https://fccid.io/2ACJF-FGW-GR240BG"
+  ],
+  "search_results": [
+    {
+      "title": "Altice Labs FiberGateway GR240BG - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Altice_Labs_FiberGateway_GR240BG",
+      "date": "2019-07-05",
+      "last_updated": "2024-10-18"
+    },
+    {
+      "title": "Altice Labs, SA Fiber Gateway 4x4 - FGW-GR240BG - FCC ID",
+      "url": "https://fccid.io/2ACJF-FGW-GR240BG/Test-Report/Test-Report-2-4GHz-Part-1-3621275",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ALTICE LABS GR240BG USER MANUAL Pdf Download - ManualsLib",
+      "url": "https://www.manualslib.com/manual/1338695/Altice-Labs-Gr240bg.html",
+      "date": "2018-01-09",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "Altice Labs FiberGateway GR240BG - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Altice_Labs_FiberGateway_GR240BG",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2ACJF-FGW-GR240BG - Altice Labs, S.A.",
+      "url": "https://fccid.io/2ACJF-FGW-GR240BG",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ACJF-FGW-GR240BG  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

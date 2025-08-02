@@ -1,0 +1,65 @@
+{
+  "id": "9fe08996-9a8f-4464-b458-a93f58c01be8",
+  "model": "sonar-pro",
+  "created": 1752338695,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 22,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Buffalo_WZR-HP-G300NH_(r2,_RTL8366RB)",
+    "https://wikidevi.wi-cat.ru/List_of_Buffalo_Devices_-_Wireless_Routers",
+    "https://wikidevi.wi-cat.ru/Buffalo_WZR-HP-G300NH_(r1,_RTL8366SR)",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-HP-G300NH_(r1,_RTL8366SR)",
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g300nh_v1"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WZR-HP-G300NH (r2, RTL8366RB)",
+      "url": "https://deviwiki.com/wiki/Buffalo_WZR-HP-G300NH_(r2,_RTL8366RB)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Buffalo Devices - Wireless Routers",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Buffalo_Devices_-_Wireless_Routers",
+      "date": "2021-03-01",
+      "last_updated": "2025-01-16"
+    },
+    {
+      "title": "Buffalo WZR-HP-G300NH (r1, RTL8366SR)",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WZR-HP-G300NH_(r1,_RTL8366SR)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Buffalo WZR-HP-G300NH (r1, RTL8366SR) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-HP-G300NH_(r1,_RTL8366SR)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: Buffalo WZR-HP-G300NH v1",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g300nh_v1",
+      "date": "2025-07-04",
+      "last_updated": "2025-02-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101560-0  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

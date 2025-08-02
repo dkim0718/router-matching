@@ -1,0 +1,65 @@
+{
+  "id": "27f75e3b-011d-4608-91b7-9bee9f1d5f0e",
+  "model": "sonar-pro",
+  "created": 1752341573,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://dl.ubnt.com/guides/edgemax/EdgeRouter_ER-X-SFP_QSG.pdf",
+    "https://community.ui.com/questions/Unofficially-support-3rd-party-EDGE-ROUTER-X-SFP-Serial-Number-Configuration-Serial-Changing/298e273f-0ab9-4ebe-9cdf-aed48e436648",
+    "https://store.ui.com/us/en/products/er-x-sfp",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] EdgeRouter X SFP ER-X-SFP Quick Start Guide - Ubiquiti",
+      "url": "https://dl.ubnt.com/guides/edgemax/EdgeRouter_ER-X-SFP_QSG.pdf",
+      "date": null,
+      "last_updated": "2025-04-02"
+    },
+    {
+      "title": "Unofficially support 3rd party EDGE ROUTER X SFP Serial Number ...",
+      "url": "https://community.ui.com/questions/Unofficially-support-3rd-party-EDGE-ROUTER-X-SFP-Serial-Number-Configuration-Serial-Changing/298e273f-0ab9-4ebe-9cdf-aed48e436648",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EdgeRouter X SFP - Ubiquiti Store United States",
+      "url": "https://store.ui.com/us/en/products/er-x-sfp",
+      "date": null,
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Ubiquiti Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+      "date": "2019-05-01",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-ERX; sources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

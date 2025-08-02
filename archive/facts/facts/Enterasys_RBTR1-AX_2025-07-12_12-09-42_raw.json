@@ -1,0 +1,65 @@
+{
+  "id": "25e8384d-b4c9-4c46-aaf2-c1d434ed0999",
+  "model": "sonar-pro",
+  "created": 1752336581,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D6230-3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.router-reset.com/info/Enterasys/RBTR1-AX/user-manuals",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://fccid.io/QXO-AP505I"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D6230-3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D6230-3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "User Manuals for the Enterasys RBTR1-AX - RouterReset",
+      "url": "https://www.router-reset.com/info/Enterasys/RBTR1-AX/user-manuals",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Extreme Networks, . 802.11ax Access Point AP505I FCC ID QXO ...",
+      "url": "https://fccid.io/QXO-AP505I",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWG3004A-17  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

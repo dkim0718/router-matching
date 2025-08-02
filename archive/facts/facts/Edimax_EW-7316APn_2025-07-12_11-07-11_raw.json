@@ -1,0 +1,65 @@
+{
+  "id": "629ff00a-5ed2-4431-9355-c8e520056991",
+  "model": "sonar-pro",
+  "created": 1752332831,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/NDD9578221026",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+    "https://fcc.report/FCC-ID/NDD9578111901",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7316APn"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID NDD9578221026 300N Wireless LAN USB Adapter by ...",
+      "url": "https://fccid.io/NDD9578221026",
+      "date": "2011-02-25",
+      "last_updated": "2025-01-31"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Edimax",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "FCC ID NDD9578111901",
+      "url": "https://fcc.report/FCC-ID/NDD9578111901",
+      "date": "2019-09-12",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax EW-7316APn - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7316APn",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9573160805  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

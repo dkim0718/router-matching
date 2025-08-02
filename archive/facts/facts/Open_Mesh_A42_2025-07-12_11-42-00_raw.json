@@ -1,0 +1,65 @@
+{
+  "id": "4e7c9aca-54ac-4c76-a43e-0201438f01bd",
+  "model": "sonar-pro",
+  "created": 1752334920,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 15,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Open-Mesh_A42",
+    "https://techinfodepot.shoutwiki.com/wiki/Open-Mesh",
+    "https://www.hardreset.info/devices/open-mesh/open-mesh-a42/faq/default-login/default-login/",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/open-mesh-om5p-ac-dual-band-1-17-gbps-access-point-reviewed/",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Open-Mesh A42 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Open-Mesh_A42",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Open-Mesh - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Open-Mesh",
+      "date": "2024-07-15",
+      "last_updated": null
+    },
+    {
+      "title": "Open Mesh A42 Default Login, How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/open-mesh/open-mesh-a42/faq/default-login/default-login/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Open Mesh OM5P-AC Dual Band 1.17 Gbps Access Point Reviewed",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/open-mesh-om5p-ac-dual-band-1-17-gbps-access-point-reviewed/",
+      "date": null,
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WT8OMA42  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

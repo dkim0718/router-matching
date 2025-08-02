@@ -1,0 +1,65 @@
+{
+  "id": "956db7b3-0a27-4845-bb2f-08c8b4f5216b",
+  "model": "sonar-pro",
+  "created": 1752335100,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ZBT_APE522II",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://openwrt.org/toh/zbtlink/ape522ii",
+    "http://lists.infradead.org/pipermail/openwrt-devel/2020-May/029308.html",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "ZBT APE522II - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZBT_APE522II",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[OpenWrt Wiki] ZBT APE522ii",
+      "url": "https://openwrt.org/toh/zbtlink/ape522ii",
+      "date": "2024-02-12",
+      "last_updated": "2024-08-11"
+    },
+    {
+      "title": "[OpenWrt-Devel] [PATCH v4] ramips: add support for TRENDnet ...",
+      "url": "http://lists.infradead.org/pipermail/openwrt-devel/2020-May/029308.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

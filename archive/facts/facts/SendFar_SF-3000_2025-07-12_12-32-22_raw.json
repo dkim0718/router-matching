@@ -1,0 +1,65 @@
+{
+  "id": "b1f01790-31ec-4c07-885e-f7bb3b8eb6ee",
+  "model": "sonar-pro",
+  "created": 1752337942,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SendFar_SF-3000",
+    "https://fcc.report/FCC-ID/QA5-OAB-03001/374385.pdf",
+    "https://device.report/sendfar-technology/oab-03001",
+    "https://techinfodepot.shoutwiki.com/wiki/SendFar_SF-300",
+    "https://device.report/sendfar-technology"
+  ],
+  "search_results": [
+    {
+      "title": "SendFar SF-3000 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SendFar_SF-3000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/QA5-OAB-03001/374385.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SendFar Technology Co., Ltd. OAB 03001 - device.report",
+      "url": "https://device.report/sendfar-technology/oab-03001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SendFar SF-300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SendFar_SF-300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SendFar Technology Co., Ltd. Device Database - device.report",
+      "url": "https://device.report/sendfar-technology",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QA5-OAB-03001\n\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

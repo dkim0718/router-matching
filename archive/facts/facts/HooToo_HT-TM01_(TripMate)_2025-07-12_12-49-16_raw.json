@@ -1,0 +1,65 @@
+{
+  "id": "d9f2bae5-ff57-4e1d-9524-f5312a71150c",
+  "model": "sonar-pro",
+  "created": 1752338956,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/hootoo/ht-tm01_tripmate",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.youtube.com/watch?v=dmEIxSiz6-o"
+  ],
+  "search_results": [
+    {
+      "title": "HooToo TripMate - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate",
+      "date": null,
+      "last_updated": "2025-02-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] HooToo HT-TM01 (TripMate)",
+      "url": "https://openwrt.org/toh/hootoo/ht-tm01_tripmate",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": null
+    },
+    {
+      "title": "HooToo TripMate HT-TM01 Hands On Demo & Review - YouTube",
+      "url": "https://www.youtube.com/watch?v=dmEIxSiz6-o",
+      "date": "2013-09-17",
+      "last_updated": "2024-11-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

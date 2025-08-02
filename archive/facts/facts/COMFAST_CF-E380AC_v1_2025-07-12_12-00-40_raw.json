@@ -1,0 +1,65 @@
+{
+  "id": "2b6b8c95-7c16-4e1e-b8c5-57db8b90a2f7",
+  "model": "sonar-pro",
+  "created": 1752336040,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://aparcar.org/openwrt-devices/devices/comfast_cf-e380ac_v1/",
+    "https://techinfodepot.shoutwiki.com/wiki/COMFAST",
+    "https://wikidevi.wi-cat.ru/COMFAST",
+    "https://techinfodepot.shoutwiki.com/wiki/COMFAST_CF-E380AC",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Info about comfast_cf-e380ac_v1 | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/comfast_cf-e380ac_v1/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "COMFAST - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/COMFAST",
+      "date": null,
+      "last_updated": "2024-09-01"
+    },
+    {
+      "title": "COMFAST - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/COMFAST",
+      "date": "2024-12-07",
+      "last_updated": "2024-12-29"
+    },
+    {
+      "title": "COMFAST CF-E380AC - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/COMFAST_CF-E380AC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: OYRE380AC  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

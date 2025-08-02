@@ -1,0 +1,65 @@
+{
+  "id": "61f59310-c391-4f63-a2fe-ae406fa7cd2e",
+  "model": "sonar-pro",
+  "created": 1752341083,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/ZTE_AC30_(Verizon)",
+    "https://techinfodepot.shoutwiki.com/wiki/ZTE_AC30_(Verizon)",
+    "https://fccid.io/Q78-ZTEAC30/User-Manual/Manual-1343418"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZTE",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZTE AC30 (Verizon) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZTE_AC30_(Verizon)",
+      "date": "2014-03-05",
+      "last_updated": null
+    },
+    {
+      "title": "ZTE AC30 (Verizon) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZTE_AC30_(Verizon)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZTEAC30 Global Mobile Hotspot User Manual Manual ZTE - FCC ID",
+      "url": "https://fccid.io/Q78-ZTEAC30/User-Manual/Manual-1343418",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q78-ZTEAC30  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "149ef922-db5e-47a0-b451-2915a49e8a4d",
+  "model": "sonar-pro",
+  "created": 1752339621,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/2Wire_2701HG-B",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/2Wire_2701HG-B",
+    "https://fccid.io",
+    "https://wikidevi.wi-cat.ru/Property:FCC_ID"
+  ],
+  "search_results": [
+    {
+      "title": "2Wire 2701HG-B",
+      "url": "https://deviwiki.com/wiki/2Wire_2701HG-B",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "2Wire 2701HG-B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/2Wire_2701HG-B",
+      "date": "2006-10-05",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Property:FCC ID",
+      "url": "https://wikidevi.wi-cat.ru/Property:FCC_ID",
+      "date": "2010-03-29",
+      "last_updated": "2024-12-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PGR2W2701\nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

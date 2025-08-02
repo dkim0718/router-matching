@@ -1,0 +1,65 @@
+{
+  "id": "0f77e1e9-aad4-45c5-ac36-6b96cdc7b84b",
+  "model": "sonar-pro",
+  "created": 1752335678,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Buffalo_WZR-D1800H",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices?creative=&matchtype=b&network=o&device=m&cq_src=google_ads&cq_cmp=603387971&cq_con=1167683188799948&cq_term=hexnode&cq_med=&cq_plac=&cq_net=o&cq_pos=&cq_plt=gp&wtime=seek_to_second_number&wtime=seek_to_second_number",
+    "https://wikidevi.wi-cat.ru/Buffalo",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WZR-D1800H - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Buffalo_WZR-D1800H",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices?creative=&matchtype=b&network=o&device=m&cq_src=google_ads&cq_cmp=603387971&cq_con=1167683188799948&cq_term=hexnode&cq_med=&cq_plac=&cq_net=o&cq_pos=&cq_plt=gp&wtime=seek_to_second_number&wtime=seek_to_second_number",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo",
+      "date": "2022-12-03",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101695-0  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

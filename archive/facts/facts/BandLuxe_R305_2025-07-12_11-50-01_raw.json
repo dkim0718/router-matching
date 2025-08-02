@@ -1,0 +1,65 @@
+{
+  "id": "8bdcfef5-4508-44aa-986a-94cd490b9e36",
+  "model": "sonar-pro",
+  "created": 1752335401,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://fccid.io/UZI-R305/User-Manual/Users-Manual-1124325",
+    "https://www.techinfodepot.shoutwiki.com/wiki/15a9",
+    "https://www.hardreset.info/devices/bandluxe/bandluxe-r305/faq/admin-page/admin-page/",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "R305 HSPA+ WIFI ROUTER User Manual BandRich . - FCC ID",
+      "url": "https://fccid.io/UZI-R305/User-Manual/Users-Manual-1124325",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/15a9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to open up admin on BANDLUXE R305? - HardReset.info",
+      "url": "https://www.hardreset.info/devices/bandluxe/bandluxe-r305/faq/admin-page/admin-page/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UZI-R305  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7046b286-43c9-4813-90e5-4429eeffc489",
+  "model": "sonar-pro",
+  "created": 1752331314,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Tenda_W268R_(later)",
+    "https://fccid.io/V7TW268R/User-Manual/Users-Manual-1153147",
+    "https://fccid.io/V7TW268R",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://fcc.report/FCC-ID/V7TW268R"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda W268R (later) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Tenda_W268R_(later)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "W268R WIRELESS-N BROADBAND ROUTER User Manual ...",
+      "url": "https://fccid.io/V7TW268R/User-Manual/Users-Manual-1153147",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID V7TW268R WIRELESS-N BROADBAND ROUTER by ...",
+      "url": "https://fccid.io/V7TW268R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a ...",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "V7TW268R - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TW268R",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TW268R  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

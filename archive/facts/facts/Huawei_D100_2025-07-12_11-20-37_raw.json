@@ -1,0 +1,65 @@
+{
+  "id": "ec366f13-5ac5-4e2a-9250-edcdcf714dc7",
+  "model": "sonar-pro",
+  "created": 1752333637,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 20,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/QISD100",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=73504",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/QISD100"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Huawei Technologies , Wi-Fi / LAN Adapter D100 FCC ID QISD100",
+      "url": "https://fccid.io/QISD100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - [Supported Request] for D100 Huawei - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=73504",
+      "date": "2010-06-07",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "QISD100 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/QISD100",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISD100  \nsources: [2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

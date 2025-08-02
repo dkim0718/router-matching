@@ -1,0 +1,65 @@
+{
+  "id": "9ae7fb95-a075-4425-883d-060816317734",
+  "model": "sonar-pro",
+  "created": 1752336395,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR1200",
+    "https://router-network.com/engenius/esr1221n",
+    "https://wikidevi.wi-cat.ru/Senao"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EnGenius ESR1200 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR1200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius - ESR1221N Default Login and Password",
+      "url": "https://router-network.com/engenius/esr1221n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao",
+      "url": "https://wikidevi.wi-cat.ru/Senao",
+      "date": "2024-07-17",
+      "last_updated": "2025-03-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR1221N10  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

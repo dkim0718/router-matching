@@ -1,0 +1,65 @@
+{
+  "id": "cf6d5d1c-29fd-4521-a73e-2a7b1f5fdf42",
+  "model": "sonar-pro",
+  "created": 1752340868,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP55AG_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/PKW-WAP55AG",
+    "https://deviwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/Linksys_WAP55AG_v1"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WAP55AG v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP55AG_v2",
+      "date": "2004-12-30",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PKW-WAP55AG - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PKW-WAP55AG",
+      "date": "2003-03-12",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Linksys Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WAP55AG v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WAP55AG_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PKW-WAP55AG  \nsources: [3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f473507f-4ca4-42d0-b85b-27e652d059b3",
+  "model": "sonar-pro",
+  "created": 1752337812,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 36,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/N74-OMNI100",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io",
+    "https://cdn4.sharperimage.com/si/pdf/manuals/204026.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "N74-OMNI100 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/N74-OMNI100",
+      "date": "2016-12-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "LK-170 LK-175 LK-260",
+      "url": "https://cdn4.sharperimage.com/si/pdf/manuals/204026.pdf",
+      "date": null,
+      "last_updated": "2023-11-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no direct evidence in the provided search results specifying the FCCID for the Omnima MiniPlug.\n\nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "eb9dfd6e-5231-4815-9386-dae36b7ef799",
+  "model": "sonar-pro",
+  "created": 1752337536,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://forum.archive.openwrt.org/viewtopic.php?id=47458"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Topic: Pirelli Alice Gate 2 Plus Wi-Fi @ Client WIFI (sta)",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=47458",
+      "date": "2013-11-21",
+      "last_updated": "2025-01-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in search results.\n\nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

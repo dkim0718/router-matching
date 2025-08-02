@@ -1,0 +1,65 @@
+{
+  "id": "52d47a78-6f7f-40b1-8555-ec57b87866a5",
+  "model": "sonar-pro",
+  "created": 1752333229,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Compex/802dot11ac",
+    "https://wikidevi.wi-cat.ru/Atheros_AR9344",
+    "https://device.report/compex-systems-pte",
+    "https://device.report/compex-systems",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Compex"
+  ],
+  "search_results": [
+    {
+      "title": "DeviWiki:Network/Hardware Specific/Compex/802dot11ac ...",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Compex/802dot11ac",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Atheros AR9344",
+      "url": "https://wikidevi.wi-cat.ru/Atheros_AR9344",
+      "date": "2021-03-19",
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "Compex Systems Pte Ltd Device Database",
+      "url": "https://device.report/compex-systems-pte",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Compex Systems Pte Ltd Device Database",
+      "url": "https://device.report/compex-systems",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Compex - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Compex",
+      "date": "2019-12-12",
+      "last_updated": "2025-03-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TK4MMN344VX  \nsources: [1];[2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

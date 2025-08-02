@@ -1,0 +1,65 @@
+{
+  "id": "f416e7ec-808e-41e8-8b26-4d8a296e998f",
+  "model": "sonar-pro",
+  "created": 1752337109,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 85,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.shi.ca/product/29421577/ZyXEL-VSG1432-Wireless-router",
+    "https://fccid.io/I88VSG1435B101",
+    "https://fcc.report/FCC-ID/I88VSG1435B101",
+    "https://motorola.manymanuals.cz/hardware/wr850/user-manual-14464/26",
+    "https://www.zyxelguard.com/VSG1432.asp"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL VSG1432 - Wireless router | Overview, Specs, Details | SHI",
+      "url": "https://www.shi.ca/product/29421577/ZyXEL-VSG1432-Wireless-router",
+      "date": "2020-01-01",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "FCC ID I88VSG1435B101 802.11n Wireless VDSL2 4-Port Gateway ...",
+      "url": "https://fccid.io/I88VSG1435B101",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID I88VSG1435B101",
+      "url": "https://fcc.report/FCC-ID/I88VSG1435B101",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Motorola WR850 U\u017eivatelsk\u00fd manu\u00e1l st\u00e1hnout pdf (Strana 26)",
+      "url": "https://motorola.manymanuals.cz/hardware/wr850/user-manual-14464/26",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zyxel VSG1432 802.11n Wireless VDSL2 4-port Gateway",
+      "url": "https://www.zyxelguard.com/VSG1432.asp",
+      "date": null,
+      "last_updated": "2025-03-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][5]\n\nNo FCCID specific to the ZyXEL VSG1432 A0B appears in the provided sources or matching FCC databases. Similar models like the ZyXEL VSG1435 have FCCID I88VSG1435B101, but there is no direct evidence this applies to the VSG1432 A0B[2][3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

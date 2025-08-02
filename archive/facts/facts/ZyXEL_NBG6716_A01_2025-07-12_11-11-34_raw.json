@@ -1,0 +1,65 @@
+{
+  "id": "cafcbec1-9f87-46a8-8d84-1deabf23305c",
+  "model": "sonar-pro",
+  "created": 1752333094,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 27,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/zyxel/nbg6716",
+    "https://fccid.io/I88NBG6716/Internal-Photos/Internal-Photos-pdf-2200131",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/zyxel-nbg6716-simultaneous-dual-band-wireless-ac1750-hd-media-router-reviewed/",
+    "http://prodotti.zyxel.it/USERSGUIDE/ZYXNBG-6716.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG6716"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] ZyXEL NBG6716",
+      "url": "https://openwrt.org/toh/zyxel/nbg6716",
+      "date": "2025-01-21",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "NBG6716 Simultaneous Dual-Band Wireless AC1750 HD ...",
+      "url": "https://fccid.io/I88NBG6716/Internal-Photos/Internal-Photos-pdf-2200131",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL NBG6716 Simultaneous Dual-Band Wireless ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/zyxel-nbg6716-simultaneous-dual-band-wireless-ac1750-hd-media-router-reviewed/",
+      "date": null,
+      "last_updated": "2025-06-06"
+    },
+    {
+      "title": "NBG6716 User's Guide - Zyxel",
+      "url": "http://prodotti.zyxel.it/USERSGUIDE/ZYXNBG-6716.pdf",
+      "date": null,
+      "last_updated": "2024-06-02"
+    },
+    {
+      "title": "ZyXEL NBG6716 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG6716",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NBG6716; U2M-PCE4550AH  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

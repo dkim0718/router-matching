@@ -1,0 +1,65 @@
+{
+  "id": "158ad9b9-106e-4e85-ba6b-5eb6437b4d15",
+  "model": "sonar-pro",
+  "created": 1752334528,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt-users.openwrt.narkive.com/QNnCtceZ/pirelli-drg-a125g",
+    "https://en.techinfodepot.shoutwiki.com/wiki/Pirelli_DRG_A226M",
+    "https://techinfodepot.shoutwiki.com/wiki/Pirelli_DRG_A125G",
+    "https://setuprouter.com/router/pirelli/drg-a125g/login.htm",
+    "https://fccid.io/2ANX7CFSN1"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt-Users] Pirelli DRG A125G",
+      "url": "https://openwrt-users.openwrt.narkive.com/QNnCtceZ/pirelli-drg-a125g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Pirelli DRG A226M - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Pirelli_DRG_A226M",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Pirelli DRG A125G - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Pirelli_DRG_A125G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Pirelli DRG-A125G Login Instructions - SetupRouter.com",
+      "url": "https://setuprouter.com/router/pirelli/drg-a125g/login.htm",
+      "date": "2022-09-23",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2ANX7CFSN1 TPMS (Tire Pressure Monitoring System) by ...",
+      "url": "https://fccid.io/2ANX7CFSN1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

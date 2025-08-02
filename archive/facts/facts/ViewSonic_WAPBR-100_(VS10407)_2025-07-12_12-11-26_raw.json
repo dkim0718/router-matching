@@ -1,0 +1,65 @@
+{
+  "id": "d6118e6d-3c54-4c1c-a602-275b57836c71",
+  "model": "sonar-pro",
+  "created": 1752336686,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 25,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/ViewSonic",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+    "https://fccid.io/GSS-VS10407/User-Manual/User-Manual-474861",
+    "https://www.manualslib.com/manual/1338010/Viewsonic-Wapbr-100.html?page=4",
+    "https://wikidevi.wi-cat.ru/ViewSonic_WAPBR-100_(VS10407)"
+  ],
+  "search_results": [
+    {
+      "title": "ViewSonic - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/ViewSonic",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices - DD-WRT | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "VS10407 Wireless 802.11g Access Point User Manual WAPBR-100 ...",
+      "url": "https://fccid.io/GSS-VS10407/User-Manual/User-Manual-474861",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Regulatory Information - ViewSonic WAPBR-100 User Manual ...",
+      "url": "https://www.manualslib.com/manual/1338010/Viewsonic-Wapbr-100.html?page=4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ViewSonic WAPBR-100 (VS10407) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ViewSonic_WAPBR-100_(VS10407)",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: GSS-VS10407  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

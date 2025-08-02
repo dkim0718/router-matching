@@ -1,0 +1,65 @@
+{
+  "id": "9635a390-7d46-4d5d-9a25-4e275caab612",
+  "model": "sonar-pro",
+  "created": 1752340367,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 32,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-1-1-ip.co/router/sparklan/wrtr-508n/7875/",
+    "https://device.report/fccid/ryk-wubr508n",
+    "https://fccid.io/RYK-WUBR508N",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/RYK-WRTR501/User-Manual/Users-Manual-828442"
+  ],
+  "search_results": [
+    {
+      "title": "SparkLAN WRTR-508N Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/sparklan/wrtr-508n/7875/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "802.11abgn, USB module",
+      "url": "https://device.report/fccid/ryk-wubr508n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID RYK-WUBR508N - SparkLAN Communications, Inc.",
+      "url": "https://fccid.io/RYK-WUBR508N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WRTR501 Wireless-N Broadband AP/Router User Manual ... - FCC ID",
+      "url": "https://fccid.io/RYK-WRTR501/User-Manual/Users-Manual-828442",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly found in the search results for SparkLAN WRTR-508N(P).\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

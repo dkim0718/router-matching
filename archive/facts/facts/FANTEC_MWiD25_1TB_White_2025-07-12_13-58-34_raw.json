@@ -1,0 +1,65 @@
+{
+  "id": "e69bfd83-7a44-4a6e-b4c5-5bf339e1797d",
+  "model": "sonar-pro",
+  "created": 1752343114,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 16,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fantecshop.de/en/p/fantec-mwid25-ds-white",
+    "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+    "https://www.fantec.de/fileadmin/downloads/products/festplattengehaeuse_festplatten/MWiD25/datasheet/FANTEC_MWiD25_datasheet_en.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/FANTEC_MWiD25_1TB_Black"
+  ],
+  "search_results": [
+    {
+      "title": "FANTEC MWiD25-DS (white)",
+      "url": "https://fantecshop.de/en/p/fantec-mwid25-ds-white",
+      "date": "2021-08-30",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "Help me compile all the Fanatec Wheelbase windows device names ...",
+      "url": "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FANTEC MWiD25 (black)",
+      "url": "https://www.fantec.de/fileadmin/downloads/products/festplattengehaeuse_festplatten/MWiD25/datasheet/FANTEC_MWiD25_datasheet_en.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FANTEC MWiD25 1TB Black - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/FANTEC_MWiD25_1TB_Black",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

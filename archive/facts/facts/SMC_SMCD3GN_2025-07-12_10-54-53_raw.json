@@ -1,0 +1,65 @@
+{
+  "id": "98ee31ba-8378-4c60-ab0c-7d265596b589",
+  "model": "sonar-pro",
+  "created": 1752332093,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 32,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMCD3GNV3",
+    "https://fccid.io/JI5D3GN301/User-Manual/User-Manual-1661517",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCD3GNV3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/JI5D3GN301"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCD3GNV3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCD3GNV3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC Networks DOCSIS 3.0 Wireless Cable Modem Gateway",
+      "url": "https://fccid.io/JI5D3GN301/User-Manual/User-Manual-1661517",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCD3GNV3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCD3GNV3",
+      "date": "2012-11-26",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID JI5D3GN301 DOCSIS 3.0 Wireless Cable Modem Gateway ...",
+      "url": "https://fccid.io/JI5D3GN301",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JI5-D3GNV3; JI5D3GN301  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

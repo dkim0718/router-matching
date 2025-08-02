@@ -1,0 +1,65 @@
+{
+  "id": "6eaad209-a9bc-4cad-b11a-02be33c12f4e",
+  "model": "sonar-pro",
+  "created": 1752340242,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 23,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q87-WRT1900ACV2",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT1900ACS_v1_(shelby)",
+    "https://openwrt.org/toh/hwdata/linksys/linksys_wrt1900ac_v2",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT1900AC_v2",
+    "https://deviwiki.com/wiki/Linksys_WRT1900AC_v2"
+  ],
+  "search_results": [
+    {
+      "title": "LINKSYS 802.11ac Router WRT1900ACV2 FCC ID Q87 ...",
+      "url": "https://fccid.io/Q87-WRT1900ACV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT1900ACS v1 (shelby) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT1900ACS_v1_(shelby)",
+      "date": "2024-10-02",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "Linksys WRT1900AC v2 (cobra) - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/linksys/linksys_wrt1900ac_v2",
+      "date": "2025-06-05",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "Linksys WRT1900AC v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT1900AC_v2",
+      "date": "2019-07-05",
+      "last_updated": "2024-09-22"
+    },
+    {
+      "title": "Linksys WRT1900AC v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_WRT1900AC_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRT1900ACV2  \nsources: [2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

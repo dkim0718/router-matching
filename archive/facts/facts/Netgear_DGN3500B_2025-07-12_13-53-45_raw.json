@@ -1,0 +1,65 @@
+{
+  "id": "87eacd63-7c0f-49e9-be98-709b6c9ab994",
+  "model": "sonar-pro",
+  "created": 1752342825,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/Netgear_DGN3500B",
+    "https://fcc.report/FCC-ID/PY308300092",
+    "https://deviwiki.com/wiki/Netgear_DGN3500",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://wikidevi.wi-cat.ru/Netgear_DGN3500"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear DGN3500B - TechInfoDepot",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/Netgear_DGN3500B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY308300092 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY308300092",
+      "date": "2011-05-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear DGN3500 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_DGN3500",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear DGN3500 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_DGN3500",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for Netgear DGN3500B[1].  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

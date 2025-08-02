@@ -1,0 +1,65 @@
+{
+  "id": "6908713b-f2a8-4e7d-bfe5-f3b0839f5206",
+  "model": "sonar-pro",
+  "created": 1752331708,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 108,
+    "total_tokens": 177,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR710N_v1.0",
+    "https://static.tp-link.com/res/down/doc/TL-WR710N(UK)_V2_UG.pdf",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr710n_v2.1",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR710N_v2.0_(EU)",
+    "https://fccid.io/TE7WR710N/User-Manual/TL-WR710N-US-User-Guide-2075265"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR710N v1.0",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR710N_v1.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "TL-WR710N WiFi Pocket Router/AP/TV Adapter/Repeater",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WR710N(UK)_V2_UG.pdf",
+      "date": null,
+      "last_updated": "2024-03-07"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link TL-WR710N v2.1 (EU)",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr710n_v2.1",
+      "date": "2025-05-17",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "TP-LINK TL-WR710N v2.0 (EU) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR710N_v2.0_(EU)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Technologies 150Mbps Wireless N Mini Pocket Router",
+      "url": "https://fccid.io/TE7WR710N/User-Manual/TL-WR710N-US-User-Guide-2075265",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR710N  \nsources: [1][5]\n\nNote: The above FCCID is for the US version. For the EU version (TL-WR710N 1.2 (EU)), there is no specific FCCID listed in the provided sources, and typically EU models comply with CE regulations rather than FCC. However, hardware is often similar across regions. If you require the exact FCCID for the EU version, it may not exist as EU devices do not require FCC certification[4][2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7fb51930-2168-4394-933b-ab7cb503b218",
+  "model": "sonar-pro",
+  "created": 1752335588,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 117,
+    "total_tokens": 185,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.olimex.com/Products/OLinuXino/iMX233/iMX233-OLinuXino-NANO/resources/iMX233-OLINUXINO-NANO.pdf",
+    "https://www.digikey.lt/en/products/detail/olimex-ltd/IMX233-OLINUXINO-NANO/4696324",
+    "https://www.olimex.com/Products/OLinuXino/iMX233/iMX233-OLinuXino-MAXI/resources/iMX233-OLINUXINO-MAXI.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.olimex.com/Products/OLinuXino/iMX233/iMX233-OLinuXino-MINI/open-source-hardware"
+  ],
+  "search_results": [
+    {
+      "title": "iMX233-OLinuXino-NANO Open-source single-board ...",
+      "url": "https://www.olimex.com/Products/OLinuXino/iMX233/iMX233-OLinuXino-NANO/resources/iMX233-OLINUXINO-NANO.pdf",
+      "date": "2013-09-30",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "IMX233-OLINUXINO-NANO Olimex LTD - DigiKey Lithuania",
+      "url": "https://www.digikey.lt/en/products/detail/olimex-ltd/IMX233-OLINUXINO-NANO/4696324",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "IMX233-OLinuXino-MAXI an open-source embedded Linux ...",
+      "url": "https://www.olimex.com/Products/OLinuXino/iMX233/iMX233-OLinuXino-MAXI/resources/iMX233-OLINUXINO-MAXI.pdf",
+      "date": "2012-10-29",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "iMX233-OLinuXino-MINI - Open Source Hardware Board",
+      "url": "https://www.olimex.com/Products/OLinuXino/iMX233/iMX233-OLinuXino-MINI/open-source-hardware",
+      "date": null,
+      "last_updated": "2023-10-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable\n\nsources: [1][2][3][5]\n\nThe **Olimex iMX233-OLinuXino-NANO** is an open-source single-board computer designed for development and evaluation purposes. The documentation and product listings indicate it does not contain any built-in wireless functionality (such as Wi-Fi, Bluetooth, or cellular radios), and therefore does not require or possess an FCC ID[1][2][3][5]. If the board is paired with or embedded in a wireless module, that module would have its own separate FCC ID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

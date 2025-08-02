@@ -1,0 +1,65 @@
+{
+  "id": "679f5733-b7a2-4ef3-ba72-092e6605133e",
+  "model": "sonar-pro",
+  "created": 1752331584,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 24,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+    "https://fccid.io/S9GZF7343/User-Manual/User-Manual-1250998",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+    "https://fccid.io/S9GZF7025/User-Manual/User-Manual-1385535",
+    "https://wikidevi.wi-cat.ru/Ruckus_Wireless"
+  ],
+  "search_results": [
+    {
+      "title": "List of Ruckus Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+      "date": "2020-05-04",
+      "last_updated": "2024-11-24"
+    },
+    {
+      "title": "ZF7343 ZoneFlex 7343 Access Point User Manual Ruckus Wireless ...",
+      "url": "https://fccid.io/S9GZF7343/User-Manual/User-Manual-1250998",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZF7025 ZoneFlex 7025 Access Point User Manual Ruckus Wireless ...",
+      "url": "https://fccid.io/S9GZF7025/User-Manual/User-Manual-1385535",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ruckus_Wireless",
+      "date": "2024-11-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9G2XX2-XXX  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "83cf9add-0092-4fb9-8369-d044ec62ed01",
+  "model": "sonar-pro",
+  "created": 1752338186,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 28,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DI-614+_rev_B1",
+    "https://deviwiki.com/wiki/D-Link_DI-614+_rev_A1_/_A2",
+    "https://deviwiki.com/wiki/D-Link_DI-614+_rev_B2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-614+_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-614+ rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-614+_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DI-614+ rev A1 / A2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-614+_rev_A1_/_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DI-614+ rev B2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-614+_rev_B2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-614+ rev B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-614+_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2ACX100; O7J-GL2422MP-MT  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

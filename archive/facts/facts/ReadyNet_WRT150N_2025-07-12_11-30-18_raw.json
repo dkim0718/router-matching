@@ -1,0 +1,65 @@
+{
+  "id": "07ee016e-c18e-42e1-a354-3bb310e9e195",
+  "model": "sonar-pro",
+  "created": 1752334218,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT150N_v1.0",
+    "https://fccid.io",
+    "https://wikidevi.wi-cat.ru/Shenzhen_MTN_Electronics",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_MTN_Electronics"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRT150N v1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT150N_v1.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Shenzhen MTN Electronics",
+      "url": "https://wikidevi.wi-cat.ru/Shenzhen_MTN_Electronics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Shenzhen MTN Electronics - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_MTN_Electronics",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Y2PWRT150N  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

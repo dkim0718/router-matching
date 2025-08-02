@@ -1,0 +1,65 @@
+{
+  "id": "289d81fb-3d4b-4de2-a00a-e144804c5b1c",
+  "model": "sonar-pro",
+  "created": 1752339652,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/company/Engenius-Technologies",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://wikidevi.wi-cat.ru/Senao"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EnGenius Technologies FCC Filings",
+      "url": "https://fcc.report/company/Engenius-Technologies",
+      "date": "2024-05-21",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao",
+      "date": "2024-07-17",
+      "last_updated": "2025-03-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-TR9350\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a1663adb-4a5d-446f-8134-3a9d903b3ec5",
+  "model": "sonar-pro",
+  "created": 1752334648,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/I88PRESTIGE641/",
+    "https://fcc.report/FCC-ID/I88PK5001Z",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "i88prestige641 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88PRESTIGE641/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I88PK5001Z - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88PK5001Z",
+      "date": "2012-02-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZyXEL/ZyXEL Page 2",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

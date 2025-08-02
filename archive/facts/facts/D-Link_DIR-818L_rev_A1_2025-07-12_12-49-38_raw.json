@@ -1,0 +1,65 @@
+{
+  "id": "86da6ab7-8979-4036-a062-6885db973a24",
+  "model": "sonar-pro",
+  "created": 1752338978,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-818L_rev_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-818L_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://router-network.com/d-link/dir-818l-rev-a1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-818L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-818L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-818L rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-818L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link - DIR-818L rev A1 Default Login and Password",
+      "url": "https://router-network.com/d-link/dir-818l-rev-a1",
+      "date": null,
+      "last_updated": "2025-07-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR818LA1  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

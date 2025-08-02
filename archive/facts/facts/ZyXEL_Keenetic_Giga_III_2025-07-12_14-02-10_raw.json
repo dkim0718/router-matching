@@ -1,0 +1,65 @@
+{
+  "id": "548c2124-04f2-4c81-aa38-0a235d8d1d9e",
+  "model": "sonar-pro",
+  "created": 1752343330,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 15,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ZyXEL_Keenetic_Giga_III",
+    "https://wikidevi.wi-cat.ru/ZyXEL/Keenetic_series",
+    "https://fcc.report/FCC-ID/I8803935",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL",
+    "https://wikidevi.wi-cat.ru/ZyXEL_Keenetic_Giga_III"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL Keenetic Giga III",
+      "url": "https://deviwiki.com/wiki/ZyXEL_Keenetic_Giga_III",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-17"
+    },
+    {
+      "title": "ZyXEL/Keenetic series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL/Keenetic_series",
+      "date": "2025-05-07",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID I8803935",
+      "url": "https://fcc.report/FCC-ID/I8803935",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZyXEL",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Keenetic Giga III",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_Keenetic_Giga_III",
+      "date": "2021-06-03",
+      "last_updated": "2025-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none available\nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

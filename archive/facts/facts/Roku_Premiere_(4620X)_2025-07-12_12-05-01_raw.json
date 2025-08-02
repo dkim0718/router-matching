@@ -1,0 +1,65 @@
+{
+  "id": "4f0b8b6a-3917-4e4e-9831-10f3639484ed",
+  "model": "sonar-pro",
+  "created": 1752336301,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TC2-R1013",
+    "https://fccid.io/TC2-R1013/Label/Label-and-Location-3084441",
+    "https://techinfodepot.shoutwiki.com/wiki/Roku",
+    "https://support.roku.com/article/360010968833",
+    "https://wikidevi.wi-cat.ru/Roku"
+  ],
+  "search_results": [
+    {
+      "title": "Roku, . 4640X, 4630X, 4620X R1013 FCC ID TC2-R1013",
+      "url": "https://fccid.io/TC2-R1013",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "R1013 4640X, 4630X, 4620X Label Diagram Label ... - FCC ID",
+      "url": "https://fccid.io/TC2-R1013/Label/Label-and-Location-3084441",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Roku - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku",
+      "date": "2016-11-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku ...",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "Roku - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku",
+      "date": "2024-08-06",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC2-R1013  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

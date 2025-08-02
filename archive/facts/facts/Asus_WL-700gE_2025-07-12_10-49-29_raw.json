@@ -1,0 +1,65 @@
+{
+  "id": "a26211bb-3721-4b21-ab1a-9ecaca9afd7b",
+  "model": "sonar-pro",
+  "created": 1752331769,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_WL-700gE",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://wikidevi.wi-cat.ru/ASUS_WL-700gE",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+    "https://fccid.io/blog/category/fcc-id-approvals/"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS WL-700gE - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_WL-700gE",
+      "date": "2019-08-18",
+      "last_updated": null
+    },
+    {
+      "title": "List of Asus routers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS WL-700gE - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_WL-700gE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "FCC ID Approvals Archives - FCC News",
+      "url": "https://fccid.io/blog/category/fcc-id-approvals/",
+      "date": "2016-06-17",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQWL700GE  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

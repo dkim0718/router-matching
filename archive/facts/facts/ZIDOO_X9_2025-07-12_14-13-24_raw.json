@@ -1,0 +1,65 @@
+{
+  "id": "cd879b4a-fb95-496f-b518-9c43511efd5e",
+  "model": "sonar-pro",
+  "created": 1752344004,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 21,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Shenzhen-Zidoo-Technology-Co-L-T-D",
+    "https://fccid.report/eas/shenzhen-zidoo-technology-co-ltd/",
+    "https://fccid.io/2AGN7-X10/User-Manual/User-Manual-3434157",
+    "https://techinfodepot.shoutwiki.com/wiki/Zidoo_X9",
+    "https://fccid.io/2AGN7-X9/User-Manual/User-Manual-2959609"
+  ],
+  "search_results": [
+    {
+      "title": "Shenzhen Zidoo Technology Co., Ltd. - FCC Report",
+      "url": "https://fcc.report/company/Shenzhen-Zidoo-Technology-Co-L-T-D",
+      "date": null,
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "Shenzhen Zidoo Technology Co., Ltd. - FCC ID Lookup",
+      "url": "https://fccid.report/eas/shenzhen-zidoo-technology-co-ltd/",
+      "date": "2021-12-19",
+      "last_updated": null
+    },
+    {
+      "title": "X10 ZIDOO X10 Android TV Box User Manual ZIDOO X9S ... - FCC ID",
+      "url": "https://fccid.io/2AGN7-X10/User-Manual/User-Manual-3434157",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zidoo X9 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zidoo_X9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "X9 SMART TV BOX User Manual Shenzhen Zidoo Technology",
+      "url": "https://fccid.io/2AGN7-X9/User-Manual/User-Manual-2959609",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AGN7-X9  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "8ae15b31-cf49-485c-85f9-5a4eb3403fe6",
+  "model": "sonar-pro",
+  "created": 1752340553,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 21,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Zcomax_ZCN-1523H-5-16",
+    "https://fccid.io/M4Y-ZCN1523H516V2/User-Manual/Users-Manual-1326396",
+    "https://www.zcomax.com/zcn-1523h-5-16",
+    "https://fcc.report/FCC-ID/RWQ-325H4",
+    "https://www.manualslib.com/products/Z-Com-Zcn-1523h-5-16-8731719.html"
+  ],
+  "search_results": [
+    {
+      "title": "Zcomax ZCN-1523H-5-16 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zcomax_ZCN-1523H-5-16",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZCN1523H516V2 IEEE 802.11a/n WIRELESS OUTDOOR ...",
+      "url": "https://fccid.io/M4Y-ZCN1523H516V2/User-Manual/Users-Manual-1326396",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZCN-1523H-5-16 - Zcomax",
+      "url": "https://www.zcomax.com/zcn-1523h-5-16",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RWQ-325H4 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RWQ-325H4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Z-com ZCN-1523H-5-16 Manuals - ManualsLib",
+      "url": "https://www.manualslib.com/products/Z-Com-Zcn-1523h-5-16-8731719.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-ZCN1523H516V2\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

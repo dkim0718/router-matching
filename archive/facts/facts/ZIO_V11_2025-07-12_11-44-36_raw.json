@@ -1,0 +1,65 @@
+{
+  "id": "55f03a2f-8df0-4fb8-a85c-0de4021c398e",
+  "model": "sonar-pro",
+  "created": 1752335076,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 17,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.racom.eu/eng/products/cellular-router-midge.html",
+    "https://fccid.io/2BN4U-V11",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Industrial Cellular router | SCADA - Racom",
+      "url": "https://www.racom.eu/eng/products/cellular-router-midge.html",
+      "date": "2025-06-04",
+      "last_updated": "2025-06-10"
+    },
+    {
+      "title": "FCC ID 2BN4U-V11 - Viewedge,LLC",
+      "url": "https://fccid.io/2BN4U-V11",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2BN4U-V11  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

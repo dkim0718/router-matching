@@ -1,0 +1,65 @@
+{
+  "id": "48775436-ab59-4c3d-8f5a-0836b9734338",
+  "model": "sonar-pro",
+  "created": 1752340002,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 32,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Smc-Networks-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/SMC-E8",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7908ISP-A"
+  ],
+  "search_results": [
+    {
+      "title": "SMC Networks Inc FCC Filings",
+      "url": "https://fcc.report/company/Smc-Networks-Inc",
+      "date": "2015-04-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC-E8 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SMC-E8",
+      "date": "2017-10-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMC7908ISP-A - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7908ISP-A",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the provided search results for the SMC SMC7908ISP-A.  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

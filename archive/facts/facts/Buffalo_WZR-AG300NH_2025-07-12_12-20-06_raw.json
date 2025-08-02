@@ -1,0 +1,65 @@
+{
+  "id": "14d13270-38b3-4bb1-8bb4-9dbcb7289d44",
+  "model": "sonar-pro",
+  "created": 1752337206,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-AG300NH",
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g300nh_v1",
+    "https://wikidevi.wi-cat.ru/Buffalo_WZR-HP-AG300H",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/FDI-09101889-0/1436525.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WZR-AG300NH - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-AG300NH",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WZR-HP-G300NH v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g300nh_v1",
+      "date": "2025-07-04",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "Buffalo WZR-HP-AG300H - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WZR-HP-AG300H",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] WZR-HP-AG300H - \u4ea7\u54c1\u540d\u79f0:\u5bbd\u5e26\u65e0\u7ebf\u8def\u7531\u5668- \u8f93\u5165 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/FDI-09101889-0/1436525.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101479-0  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

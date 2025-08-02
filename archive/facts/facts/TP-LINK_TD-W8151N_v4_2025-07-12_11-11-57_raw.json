@@ -1,0 +1,65 @@
+{
+  "id": "7f27c1bc-6dc9-46d3-9bd0-1a924364690f",
+  "model": "sonar-pro",
+  "created": 1752333116,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 24,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TD-W8151N_v4",
+    "https://device.report/m/e70873c433425fc239b838e9bc092396718d21aa57647d9e865799c144adf8d3.pdf",
+    "https://fccid.io/TE7TDW8151NV4/Label/TD-W8151N-Label-Location-2238052",
+    "https://fcc.report/FCC-ID/TE7TDW8151N",
+    "https://static.tp-link.com/res/down/doc/TD-W8151N_V4_UG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TD-W8151N v4",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TD-W8151N_v4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AUDIX Technology (Shenzhen) Co., Ltd. FCC PART 15C TEST ...",
+      "url": "https://device.report/m/e70873c433425fc239b838e9bc092396718d21aa57647d9e865799c144adf8d3.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TDW8151NV4 150Mbps Wireless N ADSL2+ Modem Router ...",
+      "url": "https://fccid.io/TE7TDW8151NV4/Label/TD-W8151N-Label-Location-2238052",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7TDW8151N",
+      "url": "https://fcc.report/FCC-ID/TE7TDW8151N",
+      "date": "2011-04-20",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TD-W8151N - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TD-W8151N_V4_UG.pdf",
+      "date": null,
+      "last_updated": "2024-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW8151NV4  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

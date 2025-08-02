@@ -1,0 +1,65 @@
+{
+  "id": "76ed1f51-dfed-4610-9597-485bfdfdfa00",
+  "model": "sonar-pro",
+  "created": 1752340530,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 16,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-G624T_rev_A1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://ftp.dlink.de/dsl/dsl-584t/documentation/DSL-584T_man_en_Manual.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-G624T_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-G624T rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-G624T_rev_A1",
+      "date": "2024-12-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] DSL-584T ADSL2+ Router User Guide - DLink FTP",
+      "url": "https://ftp.dlink.de/dsl/dsl-584t/documentation/DSL-584T_man_en_Manual.pdf",
+      "date": null,
+      "last_updated": "2025-01-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DSL-G624T rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-G624T_rev_A1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK20031200281  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

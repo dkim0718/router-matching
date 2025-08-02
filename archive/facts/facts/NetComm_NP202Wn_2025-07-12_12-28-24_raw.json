@@ -1,0 +1,65 @@
+{
+  "id": "feeec823-8db3-4554-9b1c-d58e1c7cb807",
+  "model": "sonar-pro",
+  "created": 1752337704,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/XIA-3G22WV",
+    "https://fcc.report/FCC-ID/XIA-NRB51",
+    "https://fccid.io/2AA52MK7",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://support.netcommwireless.com/legacy-products/NP202WN"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID XIA-3G22WV - NetComm Wireless Limited",
+      "url": "https://fccid.io/XIA-3G22WV",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "XIA-NRB51 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/XIA-NRB51",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Lab42 WiFi Pineapple Mark VII MK7 FCC ID 2AA52MK7",
+      "url": "https://fccid.io/2AA52MK7",
+      "date": null,
+      "last_updated": "2023-12-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "NP202WN - NetComm Wireless Support",
+      "url": "https://support.netcommwireless.com/legacy-products/NP202WN",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

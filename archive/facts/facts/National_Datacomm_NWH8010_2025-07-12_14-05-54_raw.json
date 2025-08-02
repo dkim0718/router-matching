@@ -1,0 +1,65 @@
+{
+  "id": "b35e9bf5-9828-4707-946d-718ac7858890",
+  "model": "sonar-pro",
+  "created": 1752343554,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/National_Datacomm",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://apps.fcc.gov/edocs_public/attachmatch/FCC-12-90A1_Rcd.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "National Datacomm - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/National_Datacomm",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Federal Communications Commission FCC 12-90 Before the ...",
+      "url": "https://apps.fcc.gov/edocs_public/attachmatch/FCC-12-90A1_Rcd.pdf",
+      "date": "2012-08-21",
+      "last_updated": "2024-12-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IOUNWH8010  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

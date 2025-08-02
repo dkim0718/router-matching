@@ -1,0 +1,65 @@
+{
+  "id": "54639c7f-0269-4458-bef8-fc69044a51a7",
+  "model": "sonar-pro",
+  "created": 1752334403,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 120,
+    "total_tokens": 183,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KA2",
+    "https://fccid.io/KA2IR868LC1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "FCC ID KA2IR868LC1 Wireless AC1750 Dual Band Gigabit ...",
+      "url": "https://fccid.io/KA2IR868LC1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to conclusively identify an exact FCCID for the D-Link DWL-1750 based on the provided sources. No source directly lists the DWL-1750; most results reference similar AC1750 models (for example, DIR-1750 with FCCID KA2IR1750A1[5] or a Wireless AC1750 device with FCCID KA2IR868LC1[2]), but not the DWL-1750 itself. Please check the device label or manual for the most accurate FCCID.\n\nsources: [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

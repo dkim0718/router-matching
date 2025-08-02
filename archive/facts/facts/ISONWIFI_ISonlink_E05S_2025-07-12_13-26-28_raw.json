@@ -1,0 +1,65 @@
+{
+  "id": "b98f02fa-86df-4d57-b26b-8d68d81b45f6",
+  "model": "sonar-pro",
+  "created": 1752341188,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 90,
+    "total_tokens": 155,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://router-network.com/isonwifi/isonlink-e05s",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.router-reset.com/info/ISONWIFI/ISonlink-E05S",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.192-168-0-1login.org/router/isonwifi/isonlink-e05s/2921/"
+  ],
+  "search_results": [
+    {
+      "title": "ISONWIFI - ISonlink E05S Default Login and Password",
+      "url": "https://router-network.com/isonwifi/isonlink-e05s",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ISONWIFI ISonlink E05S Default Password & Login, and ...",
+      "url": "https://www.router-reset.com/info/ISONWIFI/ISonlink-E05S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ISONWIFI ISonlink E05S Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/isonwifi/isonlink-e05s/2921/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][3][5]\n\nThe search results do not provide an FCCID for the ISONWIFI ISonlink E05S. None of the pages referencing this model contain FCC certification or an FCC ID listing. If you require an FCCID, check the physical device label or the documentation provided with the product, or search the FCC's official database as instructed in the provided guidelines[2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

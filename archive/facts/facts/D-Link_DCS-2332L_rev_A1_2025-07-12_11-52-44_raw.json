@@ -1,0 +1,65 @@
+{
+  "id": "fce75270-096f-4797-9c2c-acfd4b110cf9",
+  "model": "sonar-pro",
+  "created": 1752335564,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DCS-2332L_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DCS-942L",
+    "https://fcc.report/FCC-ID/KA2CS2332LA1/1880565.pdf",
+    "https://deviwiki.com/wiki/D-Link_DCS-933L_rev_A2",
+    "https://fcc.report/company/D-Link-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DCS-2332L rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DCS-2332L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DCS-942L - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCS-942L",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "1. \u7522\u54c1\u6a19\u7c64",
+      "url": "https://fcc.report/FCC-ID/KA2CS2332LA1/1880565.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DCS-933L rev A2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DCS-933L_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CS2332LA1  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "841a5972-1fe2-4d50-8a57-d7ba2045b6e8",
+  "model": "sonar-pro",
+  "created": 1752341870,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Zoom_ADSL_Modem,_Series_0226",
+    "https://www.hardreset.info/devices/zoom/zoom-adsl-modem-series-0226/faq/default-wi-fi-name/default-wifi-name/",
+    "https://techinfodepot.shoutwiki.com/wiki/Zoom_ADSL_Modem,_Series_0226",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.router-reset.com/info/Zoom/ADSL-Modem-Series-0226"
+  ],
+  "search_results": [
+    {
+      "title": "Zoom ADSL Modem, Series 0226 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Zoom_ADSL_Modem,_Series_0226",
+      "date": "2013-11-02",
+      "last_updated": null
+    },
+    {
+      "title": "ZOOM ADSL Modem, Series 0226 Default Wi-Fi Name, How To",
+      "url": "https://www.hardreset.info/devices/zoom/zoom-adsl-modem-series-0226/faq/default-wi-fi-name/default-wifi-name/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom ADSL Modem, Series 0226 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zoom_ADSL_Modem,_Series_0226",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ADSL Modem, Series 0226 - RouterReset",
+      "url": "https://www.router-reset.com/info/Zoom/ADSL-Modem-Series-0226",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none available\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

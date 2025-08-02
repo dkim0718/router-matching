@@ -1,0 +1,65 @@
+{
+  "id": "ec5faccd-7bb6-42f4-85d2-7664670d80cb",
+  "model": "sonar-pro",
+  "created": 1752335235,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DGL-4300_rev_A2",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://deviwiki.com/wiki/D-Link_DGL-4300_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/reviewdgl4300/"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DGL-4300 rev A2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DGL-4300_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DGL-4300 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DGL-4300_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DGL-4300 Wireless 108G Gaming Router - SmallNetBuilder",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/reviewdgl4300/",
+      "date": null,
+      "last_updated": "2025-06-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK2005030148-1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

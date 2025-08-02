@@ -1,0 +1,65 @@
+{
+  "id": "bccc34d2-b85f-4bc5-b533-6b54ac98018b",
+  "model": "sonar-pro",
+  "created": 1752340255,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ALFA_Network_AP51",
+    "https://fccid.io/UQ251AP/Label/ID-label-1211424",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/ALFA_Network_AC1200R",
+    "https://fccid.io/UQ251AP/User-Manual/user-manual-1211430"
+  ],
+  "search_results": [
+    {
+      "title": "ALFA Network AP51",
+      "url": "https://deviwiki.com/wiki/ALFA_Network_AP51",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "51AP 802.11b/g AP Label Diagram ALFA NETWORK . - FCC ID",
+      "url": "https://fccid.io/UQ251AP/Label/ID-label-1211424",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ALFA Network AC1200R",
+      "url": "https://wikidevi.wi-cat.ru/ALFA_Network_AC1200R",
+      "date": "2021-03-03",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "51AP 802.11b/g AP User Manual AP51 User Guide ALFA ...",
+      "url": "https://fccid.io/UQ251AP/User-Manual/user-manual-1211430",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UQ251AP  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

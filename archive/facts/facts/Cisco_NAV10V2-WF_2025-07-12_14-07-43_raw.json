@@ -1,0 +1,65 @@
+{
+  "id": "749d4fad-3a16-498f-9454-db3774ce6be4",
+  "model": "sonar-pro",
+  "created": 1752343663,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 122,
+    "total_tokens": 184,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/UDX-600200010",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/UDX-60083010",
+    "https://fcc.report/FCC-ID/UDX-600215010"
+  ],
+  "search_results": [
+    {
+      "title": "UDX-600200010 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/UDX-600200010",
+      "date": "2024-09-30",
+      "last_updated": "2025-05-09"
+    },
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID UDX-60083010 - Cisco Systems, Inc.",
+      "url": "https://fccid.io/UDX-60083010",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "UDX-600215010 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/UDX-600215010",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]\n\nNo search result directly confirms the FCCID for Cisco NAV10V2-WF. None of the provided FCC IDs (such as UDX-600200010, UDX-60083010, or UDX-600215010) are explicitly linked to the NAV10V2-WF model. If the device has wireless capabilities, the FCCID should be printed on its label or you may need to perform a direct search using official FCC search tools or the device's specific documentation[2][3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

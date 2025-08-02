@@ -1,0 +1,65 @@
+{
+  "id": "108a2609-0dd8-49e2-88d5-3ca1d25270fa",
+  "model": "sonar-pro",
+  "created": 1752332143,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-432BRP_D2.0R_/_D2.1R",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-432BRP_C1.0R",
+    "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_C1.0R",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-432BRP"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-432BRP D2.0R / D2.1R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-432BRP_D2.0R_/_D2.1R",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP C1.0R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-432BRP_C1.0R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-432BRP C1.0R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_C1.0R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-432BRP",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLG2206  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

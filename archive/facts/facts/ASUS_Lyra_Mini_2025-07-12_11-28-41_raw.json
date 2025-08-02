@@ -1,0 +1,65 @@
+{
+  "id": "8c860df3-7d60-4ce1-b8f9-92654a563410",
+  "model": "sonar-pro",
+  "created": 1752334121,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 17,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_Lyra_Mini",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://forum.openwrt.org/t/asus-lyra-mini-map-ac1300-vs-map-ac2200/151849"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS Lyra Mini - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_Lyra_Mini",
+      "date": "2017-06-12",
+      "last_updated": "2025-06-20"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Asus Lyra Mini MAP-AC1300 (vs MAP-AC2200)",
+      "url": "https://forum.openwrt.org/t/asus-lyra-mini-map-ac1300-vs-map-ac2200/151849",
+      "date": "2023-02-16",
+      "last_updated": "2025-04-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTACBV00  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

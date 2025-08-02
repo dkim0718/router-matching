@@ -1,0 +1,65 @@
+{
+  "id": "5a59ed67-66cc-452f-8bef-2c179059e2eb",
+  "model": "sonar-pro",
+  "created": 1752339445,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 12,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/MQmaker_WiTi_Board",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/MQMaker_WiTi_Board_v2.0_/_256MB",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/List_of_OpenWrt_firmware_supported_devices"
+  ],
+  "search_results": [
+    {
+      "title": "MQmaker WiTi Board",
+      "url": "https://deviwiki.com/wiki/MQmaker_WiTi_Board",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "MQmaker WiTi Board v2.0 256MB - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MQMaker_WiTi_Board_v2.0_/_256MB",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "List of OpenWrt firmware supported devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_OpenWrt_firmware_supported_devices",
+      "date": "2021-03-08",
+      "last_updated": "2025-03-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

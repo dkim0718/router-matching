@@ -1,0 +1,65 @@
+{
+  "id": "5d1c973d-d33c-4557-8a4a-1eda0de7a98b",
+  "model": "sonar-pro",
+  "created": 1752334133,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Dell_TrueMobile_1184_(WX-6215D)",
+    "https://www.192-168-0-1login.org/router/dell/truemobile-1184-wx-6215d/56/",
+    "https://wikidevi.wi-cat.ru/Dell_TrueMobile_1184_(WX-6215D)",
+    "https://fcc.report/FCC-ID/MXFR910604/263246.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dell"
+  ],
+  "search_results": [
+    {
+      "title": "Dell TrueMobile 1184 (WX-6215D) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Dell_TrueMobile_1184_(WX-6215D)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Dell TrueMobile 1184 (WX-6215D) Router Login Information",
+      "url": "https://www.192-168-0-1login.org/router/dell/truemobile-1184-wx-6215d/56/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Dell TrueMobile 1184 (WX-6215D) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Dell_TrueMobile_1184_(WX-6215D)",
+      "date": "2020-12-16",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "Page 3",
+      "url": "https://fcc.report/FCC-ID/MXFR910604/263246.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Dell - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dell",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-R910604  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

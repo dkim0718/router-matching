@@ -1,0 +1,65 @@
+{
+  "id": "a9cf0ea4-6a87-4eb0-9242-8eb70033a9c1",
+  "model": "sonar-pro",
+  "created": 1752333547,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 20,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.trendnet.com/store/products/indoor-access-point/ac1750-dual-band-poe-access-point-TEW-825DAP-v1.5",
+    "https://www.trendnet.com/support/supportdetail.asp?prod=110_RB-TEW-825DAP",
+    "https://www.trendnet.com/support/support-detail.asp?prod=115_TEW-825DAP",
+    "https://fccid.io/XU8TEW825DAP/User-Manual/Users-Manual-3259432",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet"
+  ],
+  "search_results": [
+    {
+      "title": "AC1750 Dual Band PoE Access Point - TRENDnet TEW-825DAP",
+      "url": "https://www.trendnet.com/store/products/indoor-access-point/ac1750-dual-band-poe-access-point-TEW-825DAP-v1.5",
+      "date": null,
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "AC1750 Dual Band PoE Access Point (Certified Refurbished)",
+      "url": "https://www.trendnet.com/support/supportdetail.asp?prod=110_RB-TEW-825DAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AC1750 Dual Band PoE Access Point - TRENDnet TEW-825DAP",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=115_TEW-825DAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TEW825DAP AC1750 Dual Band PoE Access Point ... - FCC ID",
+      "url": "https://fccid.io/XU8TEW825DAP/User-Manual/Users-Manual-3259432",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW825DAP  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

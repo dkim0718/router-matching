@@ -1,0 +1,65 @@
+{
+  "id": "4f908840-7d07-4962-ab13-775d60948623",
+  "model": "sonar-pro",
+  "created": 1752336972,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 24,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-309",
+    "https://deviwiki.com/wiki/List_of_Sitecom_Wireless_Devices",
+    "https://lxr.missinglinkelectronics.com/linux+v3.1/drivers/net/wireless/at76c50x-usb.c"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Sitecom - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom",
+      "date": "2013-06-01",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "Sitecom WL-309 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-309",
+      "date": "2013-11-29",
+      "last_updated": "2025-06-26"
+    },
+    {
+      "title": "List of Sitecom Wireless Devices",
+      "url": "https://deviwiki.com/wiki/List_of_Sitecom_Wireless_Devices",
+      "date": "2016-06-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LXR linux/drivers/net/wireless/at76c50x-usb.c",
+      "url": "https://lxr.missinglinkelectronics.com/linux+v3.1/drivers/net/wireless/at76c50x-usb.c",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR9855G  \nsources: [2];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

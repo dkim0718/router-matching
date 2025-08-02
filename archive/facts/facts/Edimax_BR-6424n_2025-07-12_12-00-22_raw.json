@@ -1,0 +1,65 @@
+{
+  "id": "3e613a23-3759-4b16-b4ad-1d28098001d5",
+  "model": "sonar-pro",
+  "created": 1752336022,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/Edimax_BR-6324n",
+    "https://fcc.report/FCC-ID/NDD9564281409/2549107.pdf",
+    "https://fcc.report/FCC-ID/NDD9564281024",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6324n - TechInfoDepot",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/Edimax_BR-6324n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax Technology Co., Ltd.",
+      "url": "https://fcc.report/FCC-ID/NDD9564281409/2549107.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NDD9564281024 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564281024",
+      "date": "2010-11-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "List of Edimax Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564240809\nsources: [4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

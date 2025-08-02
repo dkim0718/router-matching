@@ -1,0 +1,65 @@
+{
+  "id": "6db13ef1-2fae-4d83-901f-3b04a53f27e1",
+  "model": "sonar-pro",
+  "created": 1752343791,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 151,
+    "total_tokens": 212,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/texasinstruments/texasinstruments_beagleboneblack",
+    "https://cdn-shop.adafruit.com/datasheets/BBB_SRM.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/BeagleBone_Black_Wireless",
+    "https://docs.beagleboard.org/boards/beaglebone/black/ch04.html",
+    "https://forum.beagleboard.org/t/beaglebone-black-available-with-texas-instruments-dra618x-series-processor/29855"
+  ],
+  "search_results": [
+    {
+      "title": "Texas Instruments BeagleBone Black - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/texasinstruments/texasinstruments_beagleboneblack",
+      "date": "2025-07-01",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "[PDF] BeagleBone Black System Reference Manual - Adafruit",
+      "url": "https://cdn-shop.adafruit.com/datasheets/BBB_SRM.pdf",
+      "date": "2013-04-11",
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "BeagleBone Black Wireless - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BeagleBone_Black_Wireless",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "BeagleBone Black Overview - BeagleBoard Documentation",
+      "url": "https://docs.beagleboard.org/boards/beaglebone/black/ch04.html",
+      "date": "2024-09-26",
+      "last_updated": "2024-09-30"
+    },
+    {
+      "title": "BeagleBone Black available with Texas Instruments DRA618X ...",
+      "url": "https://forum.beagleboard.org/t/beaglebone-black-available-with-texas-instruments-dra618x-series-processor/29855",
+      "date": "2021-05-20",
+      "last_updated": "2025-02-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID assigned\n\nsources: [1][2][4]\n\nThe Texas Instruments BeagleBone Black **does not have a dedicated FCC ID** because it is a single-board computer without integrated wireless functionality (Wi-Fi or Bluetooth) and is typically sold as a development platform or evaluation board. None of the official specifications or technical resources list an FCC ID for the BeagleBone Black itself[1][2][4]. \n\nIf you require wireless functionality, consider the BeagleBone Black Wireless or similar variants. These models, which include integrated wireless modules, utilize certified modules such as those with FCC ID Z64-WL18SBMOD[3]. However, the standard BeagleBone Black does not itself carry an FCC ID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

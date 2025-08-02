@@ -1,0 +1,65 @@
+{
+  "id": "9a6ca93b-ca30-41e4-8858-f7b4cfbbde01",
+  "model": "sonar-pro",
+  "created": 1752339738,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Amped_Wireless_ALLY-R2100K",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/ZTT-R20000G-2",
+    "https://wikidevi.wi-cat.ru/List_of_Wireless_Systems",
+    "https://ampedwireless.com/pub/media/docs/usersguide/ALLY-R1900_UsersGuide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Amped Wireless ALLY-R2100K - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Amped_Wireless_ALLY-R2100K",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID ZTT-R20000G-2",
+      "url": "https://fcc.report/FCC-ID/ZTT-R20000G-2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Wireless Systems - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Wireless_Systems",
+      "date": "2024-02-09",
+      "last_updated": "2025-04-11"
+    },
+    {
+      "title": "User's Guide",
+      "url": "https://ampedwireless.com/pub/media/docs/usersguide/ALLY-R1900_UsersGuide.pdf",
+      "date": null,
+      "last_updated": "2025-06-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZTT-ALLYR1900  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

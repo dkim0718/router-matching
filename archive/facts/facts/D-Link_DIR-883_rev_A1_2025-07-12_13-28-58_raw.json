@@ -1,0 +1,65 @@
+{
+  "id": "dad797f9-ba00-460f-9789-e7e41dc865de",
+  "model": "sonar-pro",
+  "created": 1752341337,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_COVR-2600R",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_COVR_series",
+    "https://deviwiki.com/wiki/D-Link_DAP-1655_rev_A1",
+    "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link COVR-2600R",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_COVR-2600R",
+      "date": "2024-01-21",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link COVR series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_COVR_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-1655 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1655_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": "2016-02-27",
+      "last_updated": "2025-05-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR883A1  \nsources: ; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

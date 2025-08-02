@@ -1,0 +1,65 @@
+{
+  "id": "77b09bf6-cce1-41bb-8d3a-cbe526aff9c0",
+  "model": "sonar-pro",
+  "created": 1752339804,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/XU8TEW921DAP",
+    "http://downloads.trendnet.com/TPL-407E2K/manuals/UG_TPL-407E_E2K(v1.0R).pdf",
+    "https://fcc.report/FCC-ID/XU8TEW814DAP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet"
+  ],
+  "search_results": [
+    {
+      "title": "XU8TEW921DAP - FCC ID",
+      "url": "https://fcc.report/FCC-ID/XU8TEW921DAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "UG_TPL-407E_E2K(v1.0R).pdf",
+      "url": "http://downloads.trendnet.com/TPL-407E2K/manuals/UG_TPL-407E_E2K(v1.0R).pdf",
+      "date": "2012-09-21",
+      "last_updated": "2023-09-27"
+    },
+    {
+      "title": "XU8TEW814DAP - FCC ID",
+      "url": "https://fcc.report/FCC-ID/XU8TEW814DAP",
+      "date": "2014-08-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TPL406E\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

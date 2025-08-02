@@ -1,0 +1,65 @@
+{
+  "id": "d380b230-306c-445c-b616-1a338b47b153",
+  "model": "sonar-pro",
+  "created": 1752340567,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 116,
+    "total_tokens": 176,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://discussions.apple.com/thread/8618850"
+  ],
+  "search_results": [
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "How can I find my fcc id number on iPhone 8",
+      "url": "https://discussions.apple.com/thread/8618850",
+      "date": "2018-11-06",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found for Itus Networks Shield Pro in the provided sources or public FCC ID databases.\n\nsources: [1][2][4]\n\n*Note: If you have access to the physical device, check the device label (usually underside or in documentation) or consult the user manual, as FCC IDs are sometimes only listed directly on the hardware[4]. If you need further assistance, searching the model number on alternative FCC ID databases like fccid.io may yield results if the device is registered under a different manufacturer or branding[1][4].*"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

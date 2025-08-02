@@ -1,0 +1,65 @@
+{
+  "id": "7d7df528-c481-4ac5-a3e9-78bf00250f3a",
+  "model": "sonar-pro",
+  "created": 1752334495,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_411_(RB411)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_411UAHR_(RB411UAHR)"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik/FCC ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "MikroTik RouterBOARD 411 (RB411) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_411_(RB411)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MikroTik RouterBOARD 411UAHR (RB411UAHR) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_411UAHR_(RB411UAHR)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB411UAHR; TV7RB411AR  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

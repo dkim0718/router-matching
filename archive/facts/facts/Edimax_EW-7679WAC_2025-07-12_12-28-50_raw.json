@@ -1,0 +1,65 @@
+{
+  "id": "351da10b-23a7-4635-80c6-c3df8c5160bd",
+  "model": "sonar-pro",
+  "created": 1752337730,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/m/d2be42edd499fa1b2229a46dc32e0f2869391aa4e128becffdbfd6e46fe376c4.pdf",
+    "https://fccid.io/ZQANC21/Test-Report/ZQANC21-Test-Rpt-DFS-Slave-0705-rev-3058220.pdf",
+    "https://fccid.io/NDD9576791401/Letter/PoA-3010174.pdf",
+    "https://wikidevi.wi-cat.ru/Acelink",
+    "https://wikidevi.wi-cat.ru/Edimax_EW-7679WAC"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Untitled - device.report",
+      "url": "https://device.report/m/d2be42edd499fa1b2229a46dc32e0f2869391aa4e128becffdbfd6e46fe376c4.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC DFS Test Report",
+      "url": "https://fccid.io/ZQANC21/Test-Report/ZQANC21-Test-Rpt-DFS-Slave-0705-rev-3058220.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] edimax - FCC ID",
+      "url": "https://fccid.io/NDD9576791401/Letter/PoA-3010174.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Acelink",
+      "url": "https://wikidevi.wi-cat.ru/Acelink",
+      "date": "2024-01-18",
+      "last_updated": "2024-11-17"
+    },
+    {
+      "title": "Edimax EW-7679WAC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_EW-7679WAC",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9576791401  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

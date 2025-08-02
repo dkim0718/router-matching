@@ -1,0 +1,65 @@
+{
+  "id": "48710ae0-a15b-4efc-b3a9-3dccfd308821",
+  "model": "sonar-pro",
+  "created": 1752339615,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC66U_B1",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC66U",
+    "https://deviwiki.com/wiki/ASUS_RT-AC66U_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+    "https://openwrt.org/toh/hwdata/asus/asus_rt-ac66u"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC66U B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC66U_B1",
+      "date": "2022-09-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS RT-AC66U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC66U",
+      "date": "2022-09-19",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC66U B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC66U_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "ASUS PCB ID - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC66U - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/asus/asus_rt-ac66u",
+      "date": "2025-05-13",
+      "last_updated": "2025-05-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTACHC00  \nsources: [1];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

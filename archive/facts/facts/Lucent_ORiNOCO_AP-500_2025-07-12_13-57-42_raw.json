@@ -1,0 +1,65 @@
+{
+  "id": "22daab97-b0fe-4886-9cda-c22eee8f0140",
+  "model": "sonar-pro",
+  "created": 1752343062,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Lucent_ORiNOCO_AP-500",
+    "https://fccid.io/Q9DAPIN0344345",
+    "https://www.oppermann-telekom.de/pdf/ap_500.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Lucent_ORiNOCO_AP-500"
+  ],
+  "search_results": [
+    {
+      "title": "Lucent ORiNOCO AP-500 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Lucent_ORiNOCO_AP-500",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Q9DAPIN0344345 802.11 a/b/g/n/ac Wireless Access Point ...",
+      "url": "https://fccid.io/Q9DAPIN0344345",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] ORiNOCOTM AP-500 Access Point - Oppermann-Telekom",
+      "url": "https://www.oppermann-telekom.de/pdf/ap_500.pdf",
+      "date": null,
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Lucent ORiNOCO AP-500 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Lucent_ORiNOCO_AP-500",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMRWLPCE24H  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

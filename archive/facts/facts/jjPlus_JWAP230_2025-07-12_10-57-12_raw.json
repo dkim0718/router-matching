@@ -1,0 +1,65 @@
+{
+  "id": "628b7acf-da87-4d18-9b13-9a5e98b8232b",
+  "model": "sonar-pro",
+  "created": 1752332232,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/W23-WCTC401",
+    "https://fcc.report/FCC-ID/W23-JWW6051",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID W23-WCTC401 - JJPlus Corporation",
+      "url": "https://fcc.report/FCC-ID/W23-WCTC401",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "W23-JWW6051 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W23-JWW6051",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources.\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

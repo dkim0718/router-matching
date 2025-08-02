@@ -1,0 +1,65 @@
+{
+  "id": "aad07895-1be2-42cd-9f3f-9d4bc8ee16b1",
+  "model": "sonar-pro",
+  "created": 1752335375,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 95,
+    "total_tokens": 156,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Uniden-Corp",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://m.media-amazon.com/images/I/91kcrqwHyJL.pdf",
+    "https://fccid.io/AMWUA1901",
+    "https://fccid.io/AMWUT343C"
+  ],
+  "search_results": [
+    {
+      "title": "Uniden Corporation FCC Filings",
+      "url": "https://fcc.report/company/Uniden-Corp",
+      "date": "2025-02-27",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] 1 2 TABLE OF CONTENTS Welcome ...",
+      "url": "https://m.media-amazon.com/images/I/91kcrqwHyJL.pdf",
+      "date": null,
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "Uniden America RADAR DETECTOR UA1901 FCC ID AMWUA1901",
+      "url": "https://fccid.io/AMWUA1901",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Uniden America UT343C FCC ID AMWUT343C",
+      "url": "https://fccid.io/AMWUT343C",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to conclusively identify the FCCID for the Uniden WNP1000 from the provided search results. The user manual confirms that the WNP1000 is FCC Part 15 certified and references Uniden as the manufacturer, but does not list the actual FCCID[3]. Recent Uniden FCCIDs begin with \"AMW\" but none in the provided list explicitly match WNP1000[1].  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

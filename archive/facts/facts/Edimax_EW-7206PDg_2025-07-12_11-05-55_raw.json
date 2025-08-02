@@ -1,0 +1,65 @@
+{
+  "id": "cfabdfdb-cc7c-4b5e-b2de-046c257879b6",
+  "model": "sonar-pro",
+  "created": 1752332755,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9564751027",
+    "https://fcc.report/FCC-ID/NDD9578892207",
+    "https://manuals.plus/edimax/ew-7206apg-wireless-access-point-manual",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "NDD9564751027 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564751027",
+      "date": "2011-06-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID NDD9578892207",
+      "url": "https://fcc.report/FCC-ID/NDD9578892207",
+      "date": "2023-03-20",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EDiMAX-EW-7206APg-Wireless-Access-Point-product",
+      "url": "https://manuals.plus/edimax/ew-7206apg-wireless-access-point-manual",
+      "date": "2024-02-06",
+      "last_updated": "2025-02-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of Edimax Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564751027  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

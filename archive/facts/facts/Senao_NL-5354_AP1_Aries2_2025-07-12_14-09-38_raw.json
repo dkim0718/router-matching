@@ -1,0 +1,65 @@
+{
+  "id": "70e3f67f-c463-4ce1-bfd9-db4f9c24929b",
+  "model": "sonar-pro",
+  "created": 1752343778,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Senao_NL-5354_AP1_Aries2",
+    "https://techinfodepot.shoutwiki.com/wiki/Senao_NL-5354MP+_Aries2",
+    "https://fccid.io/NI3-AT53V321/Letter/DoC-358498.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/fccid/ni3-at53v121"
+  ],
+  "search_results": [
+    {
+      "title": "Senao NL-5354 AP1 Aries2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Senao_NL-5354_AP1_Aries2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao NL-5354MP+ Aries2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Senao_NL-5354MP+_Aries2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] federal communications commission - FCC ID",
+      "url": "https://fccid.io/NI3-AT53V321/Letter/DoC-358498.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "802.11 a/g Dual Band Wireless Access Point - device.report",
+      "url": "https://device.report/fccid/ni3-at53v121",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-AT53V321  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

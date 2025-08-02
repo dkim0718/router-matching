@@ -1,0 +1,65 @@
+{
+  "id": "4eead59d-aadd-4f57-a303-a16f34fa1186",
+  "model": "sonar-pro",
+  "created": 1752338246,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP55AG_v2",
+    "https://device.report/cisco-linksys/wap54g",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=366002",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PKW-WAP55AG/User-Manual/Users-Manual-Part-1-310967"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WAP55AG v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP55AG_v2",
+      "date": "2004-12-30",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "WAP54G - Cisco-Linksys, LLC - device.report",
+      "url": "https://device.report/cisco-linksys/wap54g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WAP55AG v1 as Repeater or Bridge with DD-WRT?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=366002",
+      "date": "2009-10-28",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WAP55AG Dual-Band Wireless A+G Access Point User ...",
+      "url": "https://fccid.io/PKW-WAP55AG/User-Manual/Users-Manual-Part-1-310967",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WAP55AGV2  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

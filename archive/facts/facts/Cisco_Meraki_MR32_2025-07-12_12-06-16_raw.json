@@ -1,0 +1,65 @@
+{
+  "id": "f7e685aa-c11c-4e6a-8101-8aaa6046269f",
+  "model": "sonar-pro",
+  "created": 1752336376,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/UDX-60099010/Label/Label-Info-4580892",
+    "https://device.report/manual/7112149",
+    "https://fcc.report/FCC-ID/UDX-60099010/4580955.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Toll for check FCC ID",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Meraki MR36 60099010 Wi-Fi 6 Access Point Label Diagram ...",
+      "url": "https://fccid.io/UDX-60099010/Label/Label-Info-4580892",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CISCO MR28-HW WiFi 6 Indoor Access Point",
+      "url": "https://device.report/manual/7112149",
+      "date": null,
+      "last_updated": "2023-11-30"
+    },
+    {
+      "title": "Meraki MR36-HW",
+      "url": "https://fcc.report/FCC-ID/UDX-60099010/4580955.pdf",
+      "date": null,
+      "last_updated": "2025-04-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UDX-60030812  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

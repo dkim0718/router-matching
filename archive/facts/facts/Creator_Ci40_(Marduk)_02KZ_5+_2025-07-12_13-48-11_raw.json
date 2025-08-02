@@ -1,0 +1,65 @@
+{
+  "id": "b19fa561-1af6-4359-82a7-ab2baa723540",
+  "model": "sonar-pro",
+  "created": 1752342491,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 13,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Creator_Ci40",
+    "https://docs.rs-online.com/822b/0900766b815516a4.pdf",
+    "https://www.scribd.com/document/466801139/r1"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Creator Ci40 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Creator_Ci40",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Creator Ci40 product brief - RS Components",
+      "url": "https://docs.rs-online.com/822b/0900766b815516a4.pdf",
+      "date": "2016-03-01",
+      "last_updated": null
+    },
+    {
+      "title": "Device Type Brand Model Version FCCID Availability Supported ...",
+      "url": "https://www.scribd.com/document/466801139/r1",
+      "date": "2025-06-06",
+      "last_updated": "2025-06-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X280075  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

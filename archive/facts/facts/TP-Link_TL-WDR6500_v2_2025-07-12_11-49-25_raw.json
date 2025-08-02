@@ -1,0 +1,65 @@
+{
+  "id": "17bfb9b9-0ce2-411a-ad3d-c1f752d1f62c",
+  "model": "sonar-pro",
+  "created": 1752335365,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr6500_v2",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK",
+    "https://deviwiki.com/wiki/TP-LINK",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-WDR6500 v2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr6500_v2",
+      "date": "2025-05-15",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK",
+      "date": "2023-01-23",
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "TP-LINK - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK",
+      "date": "2018-03-12",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

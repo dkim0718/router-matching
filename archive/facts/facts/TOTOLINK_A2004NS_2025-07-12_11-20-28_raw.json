@@ -1,0 +1,65 @@
+{
+  "id": "846b8afc-eb12-4275-9200-51a286506bcb",
+  "model": "sonar-pro",
+  "created": 1752333628,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/X7D-IP04227/Letter/DoC-2476083",
+    "https://device.report/totolink/a7000r",
+    "https://fccid.io/X7D-IP04227/Label/Label-Info-2476108.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/zioncom-electronics-shenzhen/ip04227"
+  ],
+  "search_results": [
+    {
+      "title": "IP04227 AC1200 Wireless Dual Band Gigabit Router Cover Letter ...",
+      "url": "https://fccid.io/X7D-IP04227/Letter/DoC-2476083",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "totolink A7000R",
+      "url": "https://device.report/totolink/a7000r",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "\u8d34\u7eb8\u5c3a\u5bf8\uff1a40x20mm - FCC ID",
+      "url": "https://fccid.io/X7D-IP04227/Label/Label-Info-2476108.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZIONCOM ELECTRONICS (SHENZHEN) LTD. IP04227 - device.report",
+      "url": "https://device.report/zioncom-electronics-shenzhen/ip04227",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X7D-IP04227  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "af94b9c3-8c70-4b92-bc2c-be63488ef40c",
+  "model": "sonar-pro",
+  "created": 1752342361,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=152431&sid=9bf1531c5f1f306747f6f699ed2ef783",
+    "https://fccid.io/PY313300241",
+    "https://device.report/netgear/06200049",
+    "https://fcc.report/FCC-ID/PY316200351",
+    "https://www.downloads.netgear.com/files/wnr834m_ref_manual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - Can Netgear WNR834M flash DD-WRT?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=152431&sid=9bf1531c5f1f306747f6f699ed2ef783",
+      "date": "2008-02-24",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated WiFi Cable Modem Router 13300241 - FCC ID",
+      "url": "https://fccid.io/PY313300241",
+      "date": "2016-05-31",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "06200049 - Netgear Incorporated",
+      "url": "https://device.report/netgear/06200049",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY316200351 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY316200351",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NETGEAR RangeMax\u2122 NEXT Wireless Router WNR834M ...",
+      "url": "https://www.downloads.netgear.com/files/wnr834m_ref_manual.pdf",
+      "date": "2006-05-01",
+      "last_updated": "2025-03-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY306100038; PY306200049\nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c783cecd-c9f8-4e54-a1d5-ee8cc5b73ad8",
+  "model": "sonar-pro",
+  "created": 1752342575,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 77,
+    "total_tokens": 141,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/AMD",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/AMD_Alchemy_DBAu1000_Development_Board",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Single-board_computers",
+    "https://wikidevi.wi-cat.ru/AMD"
+  ],
+  "search_results": [
+    {
+      "title": "AMD - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AMD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AMD Alchemy DBAu1000 Development Board - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AMD_Alchemy_DBAu1000_Development_Board",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Single-board computers - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Single-board_computers",
+      "date": "2023-11-01",
+      "last_updated": "2025-06-04"
+    },
+    {
+      "title": "AMD - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AMD",
+      "date": "2025-02-07",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [1][3][4][5]\n\nNo FCC ID is listed or associated with the AMD Alchemy DBAu1000 Development Board in the available sources. The board appears to be a wired embedded development platform and not a wireless product, so it likely does not require FCC certification for radio emissions[1][3][4][5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

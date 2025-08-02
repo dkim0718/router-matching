@@ -1,0 +1,65 @@
+{
+  "id": "26c8c945-8acf-449d-8057-65f5badc740d",
+  "model": "sonar-pro",
+  "created": 1752336840,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 25,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/Hitachi",
+    "https://wikidevi.wi-cat.ru/Avaya_World_Card_Silver/Gold",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WLAR-L11-L",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://wikidevi.wi-cat.ru/Buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "Hitachi - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Hitachi",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Avaya World Card Silver/Gold",
+      "url": "https://wikidevi.wi-cat.ru/Avaya_World_Card_Silver/Gold",
+      "date": "2019-06-30",
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WLAR-L11-L - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WLAR-L11-L",
+      "date": "1999-07-20",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "Buffalo - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo",
+      "date": "2022-12-03",
+      "last_updated": "2025-03-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMRWLPCE24H  \nsources: [1];[2];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

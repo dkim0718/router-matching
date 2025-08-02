@@ -1,0 +1,65 @@
+{
+  "id": "fc7bdb4f-e105-4c7f-9bb7-9af7a4c9809b",
+  "model": "sonar-pro",
+  "created": 1752331932,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 30,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/GlobalScale_Devices",
+    "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+    "https://wikidevi.wi-cat.ru/GlobalScale",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/GlobalScale",
+    "https://techinfodepot.shoutwiki.com/wiki/GlobalScale_GuruPlug_Server_Standard"
+  ],
+  "search_results": [
+    {
+      "title": "GlobalScale Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/GlobalScale_Devices",
+      "date": "2016-09-22",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "User:Omega/List of Wireless Modules Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GlobalScale - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/GlobalScale",
+      "date": "2023-01-30",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/GlobalScale",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/GlobalScale",
+      "date": null,
+      "last_updated": "2024-03-26"
+    },
+    {
+      "title": "GlobalScale GuruPlug Server Standard - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/GlobalScale_GuruPlug_Server_Standard",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YCJ003-XXXXXXX (potential, not definitively confirmed); none specified  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

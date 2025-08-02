@@ -1,0 +1,65 @@
+{
+  "id": "bf6ce3f7-27e3-4f0a-a225-c9be7008def2",
+  "model": "sonar-pro",
+  "created": 1752343743,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Comtrend_CT-536+",
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+    "https://deviwiki.com/wiki/Comtrend_CT-536+",
+    "https://fccid.io/L9V",
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend_CT-5365"
+  ],
+  "search_results": [
+    {
+      "title": "Comtrend CT-536+ - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Comtrend_CT-536+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Comtrend - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend CT-536+",
+      "url": "https://deviwiki.com/wiki/Comtrend_CT-536+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "Comtrend Corporation FCC ID Applications (L9V)",
+      "url": "https://fccid.io/L9V",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend CT-5365 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend_CT-5365",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

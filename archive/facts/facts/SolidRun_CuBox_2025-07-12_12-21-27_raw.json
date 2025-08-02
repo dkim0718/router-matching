@@ -1,0 +1,65 @@
+{
+  "id": "2d2432de-4790-43df-8a36-36b425fd7a0a",
+  "model": "sonar-pro",
+  "created": 1752337287,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 138,
+    "total_tokens": 197,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/solidrun",
+    "https://fcc.report/company/Solidrun-L-T-D",
+    "https://solidrun.atlassian.net/wiki/spaces/developer/pages/197493654",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SolidRun_CuBoxTV"
+  ],
+  "search_results": [
+    {
+      "title": "SolidRun Ltd Device Database",
+      "url": "https://device.report/solidrun",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SolidRun Ltd FCC Filings",
+      "url": "https://fcc.report/company/Solidrun-L-T-D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CuBox-i Quick Start Guide - Developer Center - SolidRun",
+      "url": "https://solidrun.atlassian.net/wiki/spaces/developer/pages/197493654",
+      "date": "2024-07-09",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SolidRun CuBoxTV - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SolidRun_CuBoxTV",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found\n\nsources: [1][2][3][5]\n\nThe available search results do not list an FCCID for the SolidRun CuBox series, including the CuBox-i or CuBoxTV. There is no direct reference to an FCC filing or ID in the official SolidRun device database, FCC filings list, or technical documentation provided in the results. This suggests that the device may not have an individual FCCID\u2014possibly because it does not include integrated wireless radios requiring certification, or it uses certified modules from other manufacturers. If you need the FCCID for regulatory purposes, it is recommended to check the physical device label or contact SolidRun directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

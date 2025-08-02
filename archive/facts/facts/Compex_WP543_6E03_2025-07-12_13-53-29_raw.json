@@ -1,0 +1,65 @@
+{
+  "id": "8b60ab73-4f35-4ad8-b984-42d94a367c1d",
+  "model": "sonar-pro",
+  "created": 1752342809,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Compex-Inc",
+    "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+    "https://fcc.report/FCC-ID/MK8CPX-04-WPE54G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Compex_WP543_6E03"
+  ],
+  "search_results": [
+    {
+      "title": "Compex Inc FCC Filings",
+      "url": "https://fcc.report/company/Compex-Inc",
+      "date": "2005-11-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Compex Systems Pte Ltd - FCC Report",
+      "url": "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+      "date": "2025-03-24",
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "MK8CPX-04-WPE54G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MK8CPX-04-WPE54G",
+      "date": "2004-04-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Compex WP543 6E03 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Compex_WP543_6E03",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

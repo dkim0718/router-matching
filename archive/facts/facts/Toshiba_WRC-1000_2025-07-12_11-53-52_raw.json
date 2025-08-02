@@ -1,0 +1,65 @@
+{
+  "id": "98132ee6-419a-45ea-a310-e5abd2fc7c3e",
+  "model": "sonar-pro",
+  "created": 1752335632,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Toshiba_WRC-1000",
+    "https://fccid.io/FS-1000",
+    "https://fcc.report/company/Toshiba-Corp",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Toshiba_WRC-1000"
+  ],
+  "search_results": [
+    {
+      "title": "Toshiba WRC-1000 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Toshiba_WRC-1000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID FS-1000 [results]",
+      "url": "https://fccid.io/FS-1000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Toshiba TEC Corporation - FCC Report",
+      "url": "https://fcc.report/company/Toshiba-Corp",
+      "date": "2024-12-09",
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Toshiba WRC-1000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Toshiba_WRC-1000",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8NWLL030M  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

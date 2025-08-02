@@ -1,0 +1,65 @@
+{
+  "id": "9289c332-22a4-4188-a678-34a997f0d50e",
+  "model": "sonar-pro",
+  "created": 1752343245,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54GS_v1.1",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54G2_v1.0",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54G_series",
+    "https://www.linksysinfo.org/index.php?threads%2Fwhich-version-is-my-wrt54g-router.5811%2Flatest",
+    "https://fccid.io/Q87-WRT54GX2"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRT54GS v1.1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54GS_v1.1",
+      "date": "2024-12-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys WRT54G2 v1.0",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54G2_v1.0",
+      "date": "2019-10-05",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "Linksys WRT54G series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54G_series",
+      "date": "2022-09-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Which version is my WRT54G Router",
+      "url": "https://www.linksysinfo.org/index.php?threads%2Fwhich-version-is-my-wrt54g-router.5811%2Flatest",
+      "date": "2005-06-21",
+      "last_updated": null
+    },
+    {
+      "title": "LINKSYS 802.11b/g 2x2 APx MIMO Module WRT54GX2 ... - FCC ID",
+      "url": "https://fccid.io/Q87-WRT54GX2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRT54GX2  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "63651ba6-b25d-457d-8f26-2a4004a7e5c2",
+  "model": "sonar-pro",
+  "created": 1752332290,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WLR-9500",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://router-network.com/sitecom/wlr-9500v1-001",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+    "https://wikidevi.wi-cat.ru/Sitecom"
+  ],
+  "search_results": [
+    {
+      "title": "Sitecom WLR-9500 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WLR-9500",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "Sitecom - WLR-9500v1 001 Default Login and Password",
+      "url": "https://router-network.com/sitecom/wlr-9500v1-001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Sitecom",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sitecom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Sitecom",
+      "date": "2024-12-19",
+      "last_updated": "2025-03-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

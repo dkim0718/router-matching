@@ -1,0 +1,65 @@
+{
+  "id": "77176357-7207-49cc-a91b-e1eb7fc3358a",
+  "model": "sonar-pro",
+  "created": 1752337757,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_N.Plug",
+    "https://fccid.io/ODMAIRMAX5N",
+    "https://fccid.io/ODMNPOWER/User-Manual/user-manual-1877386",
+    "https://fcc.report/FCC-ID/ODMCW720IR",
+    "https://techinfodepot.shoutwiki.com/wiki/1b75"
+  ],
+  "search_results": [
+    {
+      "title": "OvisLink AirLive N.Plug - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_N.Plug",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OvisLink . 802.11a/n 1T1R Wireless Outdoor CPE ... - FCC ID",
+      "url": "https://fccid.io/ODMAIRMAX5N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NPOWER Hi-Power Wireless-N PoE AP Router User Manual ...",
+      "url": "https://fccid.io/ODMNPOWER/User-Manual/user-manual-1877386",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "odmcw720ir - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ODMCW720IR",
+      "date": "2014-12-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "OvisLink - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/1b75",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ODMNPLUG\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

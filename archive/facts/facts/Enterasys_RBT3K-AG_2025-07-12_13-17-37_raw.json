@@ -1,0 +1,65 @@
+{
+  "id": "832d32c8-9234-4030-a390-ac4493f340b7",
+  "model": "sonar-pro",
+  "created": 1752340657,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Enterasys_RBT3K-AG",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/ANATEL/00783-05-02286/Certificado-de-Conformidade-Tecnica/00F2F9B2-6BE9-4E72-B4B1-5C68B16C21EE/PDF",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/ANATEL/00783-05-02286/FOTOS-EXTERNAS/E6D5FCC2-B04D-4D30-9CB9-4B97960B3810/PDF"
+  ],
+  "search_results": [
+    {
+      "title": "Enterasys RBT3K-AG - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Enterasys_RBT3K-AG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Untitled - FCC ID",
+      "url": "https://fccid.io/ANATEL/00783-05-02286/Certificado-de-Conformidade-Tecnica/00F2F9B2-6BE9-4E72-B4B1-5C68B16C21EE/PDF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Fotos externas \u2013 Enterasys - RBT3K-AG - FCC ID",
+      "url": "https://fccid.io/ANATEL/00783-05-02286/FOTOS-EXTERNAS/E6D5FCC2-B04D-4D30-9CB9-4B97960B3810/PDF",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 3857A-RBT3KAG  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

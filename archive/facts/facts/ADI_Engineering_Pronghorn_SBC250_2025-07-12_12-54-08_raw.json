@@ -1,0 +1,65 @@
+{
+  "id": "43434acc-b49c-4ddf-88d2-c1fddd738d87",
+  "model": "sonar-pro",
+  "created": 1752339248,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/adi_engineering/pronghorn_sbc250",
+    "https://techinfodepot.shoutwiki.com/wiki/Bandspeed_3100AG_Access_Point_(BSP-AMAP3100AG)",
+    "https://wikidevi.wi-cat.ru/VeloCloud_EDGE_510-AC",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] ADI Engineering Pronghorn SBC250",
+      "url": "https://openwrt.org/toh/adi_engineering/pronghorn_sbc250",
+      "date": "2024-02-12",
+      "last_updated": "2024-12-25"
+    },
+    {
+      "title": "Bandspeed 3100AG Access Point (BSP-AMAP3100AG)",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Bandspeed_3100AG_Access_Point_(BSP-AMAP3100AG)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VeloCloud EDGE 510-AC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/VeloCloud_EDGE_510-AC",
+      "date": "2022-10-16",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VE53100AG; VE53100AGV2  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

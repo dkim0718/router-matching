@@ -1,0 +1,65 @@
+{
+  "id": "3fc144fe-8698-4790-8e2e-772a50d29d24",
+  "model": "sonar-pro",
+  "created": 1752342778,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR8600",
+    "https://fccid.io/TE7WR841NXV9",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WDR8600 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR8600",
+      "date": "2016-01-01",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "FCC ID TE7WR841NXV9 - TP-Link Technologies Co., Ltd.",
+      "url": "https://fccid.io/TE7WR841NXV9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: not found  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

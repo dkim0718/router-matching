@@ -1,0 +1,65 @@
+{
+  "id": "2c29010b-e744-4050-abeb-912812597f1d",
+  "model": "sonar-pro",
+  "created": 1752342806,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Inteno_DG301B",
+    "https://www.homenetworkenabled.com/content.php?131-Using-the-FCC-ID-of-your-device-to-find-out-useful-information-about-it",
+    "https://terminalsmurf.wordpress.com/2015/03/24/nextgentel-norway-router-passwords/"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Inteno DG301B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Inteno_DG301B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Using the FCC ID of your device to find out useful information about it",
+      "url": "https://www.homenetworkenabled.com/content.php?131-Using-the-FCC-ID-of-your-device-to-find-out-useful-information-about-it",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NextGenTel Ruter Passord (Norway) \u2013 DG301, DG301b, DG301r2 ...",
+      "url": "https://terminalsmurf.wordpress.com/2015/03/24/nextgentel-norway-router-passwords/",
+      "date": "2015-03-24",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

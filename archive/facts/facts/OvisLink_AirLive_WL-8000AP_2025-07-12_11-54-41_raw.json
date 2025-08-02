@@ -1,0 +1,65 @@
+{
+  "id": "75441e2e-44d8-47ff-87a6-c4b670ba307d",
+  "model": "sonar-pro",
+  "created": 1752335681,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.ipshu.com/router/12620",
+    "https://techinfodepot.shoutwiki.com/wiki/AboCom",
+    "https://techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_WL-8000AP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/ODMCW720IR"
+  ],
+  "search_results": [
+    {
+      "title": "OvisLink AirLive-WL-8000AP Login Page Username Password",
+      "url": "https://en.ipshu.com/router/12620",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AboCom - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AboCom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OvisLink AirLive WL-8000AP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_WL-8000AP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "odmcw720ir - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ODMCW720IR",
+      "date": "2014-12-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4WAP404  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b7b6fab8-aaf0-4cd7-8d5d-89afd4be842b",
+  "model": "sonar-pro",
+  "created": 1752343018,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_Bullet5",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_Bullet_M5_(AR7241)",
+    "https://fcc.report/FCC-ID/SWX-BDBAC",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_Bullet5"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks Bullet5 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_Bullet5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ubiquiti Networks Bullet M5 (AR7241) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_Bullet_M5_(AR7241)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "swx-bdbac - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-BDBAC",
+      "date": "2018-08-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Ubiquiti Networks Bullet5",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_Bullet5",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-B5  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "340ea753-8217-41ca-839e-d730938e8220",
+  "model": "sonar-pro",
+  "created": 1752338069,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 90,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/SRQ-MF286C",
+    "https://fcc.report/FCC-ID/SRQ-MF286C",
+    "https://deviwiki.com/wiki/ZTE_MF28B",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dc-unlocker.com/zte-mf28g-detect-and-unlock-guide"
+  ],
+  "search_results": [
+    {
+      "title": "ZTE 4G Wireless Router MF286C FCC ID SRQ-MF286C",
+      "url": "https://fccid.io/SRQ-MF286C",
+      "date": null,
+      "last_updated": "2024-03-14"
+    },
+    {
+      "title": "SRQ-MF286C - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SRQ-MF286C",
+      "date": "2019-09-10",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "ZTE MF28B",
+      "url": "https://deviwiki.com/wiki/ZTE_MF28B",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZTE MF28G detect and unlock guide",
+      "url": "https://www.dc-unlocker.com/zte-mf28g-detect-and-unlock-guide",
+      "date": "2023-01-09",
+      "last_updated": "2025-05-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found\n\nsources: [3][5]\n\nThere is no FCCID listed for the ZTE MF28G in the search results provided. The only FCCIDs found are for related models (e.g., MF28B: Q78-MF28B; MF286C: SRQ-MF286C)[3][1]. No direct FCCID is listed for the MF28G model in these sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

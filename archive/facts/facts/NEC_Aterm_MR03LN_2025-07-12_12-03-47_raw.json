@@ -1,0 +1,65 @@
+{
+  "id": "09f06dd7-6fea-47d9-ae51-ed4e538bed3a",
+  "model": "sonar-pro",
+  "created": 1752336227,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AA5WKMP7R2BC",
+    "https://www.manualslib.com/manual/1283239/Nec-Aterm-Mr03ln.html",
+    "https://www.manualslib.com/manual/2220666/Nec-Pa-Mr10ln.html",
+    "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/NEC_Aterm_MR03LN-23_QUERYb852238e5b4611be0db3fe47750b3f51",
+    "https://www.manualslib.com/manual/2348135/Nec-Nar01.html?page=26"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2AA5WKMP7R2BC Aterm MR10LN by NEC Platforms, Ltd.",
+      "url": "https://fccid.io/2AA5WKMP7R2BC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NEC Aterm MR03LN Instruction Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/1283239/Nec-Aterm-Mr03ln.html",
+      "date": "2017-09-12",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "NEC PA-MR10LN Instruction Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/2220666/Nec-Pa-Mr10ln.html",
+      "date": "2021-11-25",
+      "last_updated": "2024-11-09"
+    },
+    {
+      "title": "NEC Aterm MR03LN - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/NEC_Aterm_MR03LN-23_QUERYb852238e5b4611be0db3fe47750b3f51",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NEC NAR01 Instruction Manual (Page 26 of 26) | ManualsLib",
+      "url": "https://www.manualslib.com/manual/2348135/Nec-Nar01.html?page=26",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AA5WPAMR03LN  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

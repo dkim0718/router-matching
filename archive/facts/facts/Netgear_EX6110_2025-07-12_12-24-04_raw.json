@@ -1,0 +1,65 @@
+{
+  "id": "ba2d2c9e-b17d-41fa-be60-874993290127",
+  "model": "sonar-pro",
+  "created": 1752337444,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX6110",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PY317100369/User-Manual/User-Manual-pdf-3482908",
+    "https://community.netgear.com/discussions/home-wifi-range-extenders/netgear-ex6110-wifi-range-extender-now-requires-manual-allocation-of-ip-addresse/2337779"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear EX6110 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX6110",
+      "date": "2017-09-14",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear orporated AC1200 WiFi Range Extender - 17100369",
+      "url": "https://fccid.io/PY317100369/User-Manual/User-Manual-pdf-3482908",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear EX6110 wifi range extender now requires manual ...",
+      "url": "https://community.netgear.com/discussions/home-wifi-range-extenders/netgear-ex6110-wifi-range-extender-now-requires-manual-allocation-of-ip-addresse/2337779",
+      "date": "2023-09-30",
+      "last_updated": "2025-05-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY317100369  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

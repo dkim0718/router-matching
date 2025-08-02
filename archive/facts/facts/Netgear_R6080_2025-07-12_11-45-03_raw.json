@@ -1,0 +1,65 @@
+{
+  "id": "ccafc09e-206e-45cb-a670-67d7eae097f2",
+  "model": "sonar-pro",
+  "created": 1752335103,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/netgear/netgear_r6080",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_R6080",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://wikidevi.wi-cat.ru/List_of_Netgear_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "NETGEAR R6080 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/netgear/netgear_r6080",
+      "date": "2025-05-14",
+      "last_updated": "2025-02-17"
+    },
+    {
+      "title": "Netgear R6080 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_R6080",
+      "date": "2017-03-10",
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Netgear Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Netgear_Wireless_Devices",
+      "date": "2025-01-28",
+      "last_updated": "2025-04-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316400359  \nsources: [1][2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

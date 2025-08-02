@@ -1,0 +1,65 @@
+{
+  "id": "464b39d8-299a-4af9-bc8d-cfda305d0de4",
+  "model": "sonar-pro",
+  "created": 1752343124,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 26,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Motorola_WR850GP",
+    "https://archive.org/download/manualsbase-id-236832/236832.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Motorola WR850GP - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Motorola_WR850GP",
+      "date": "2010-11-05",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "User Guide WR850 Wireless Broadband Routers",
+      "url": "https://archive.org/download/manualsbase-id-236832/236832.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Motorola - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+      "date": "2020-12-26",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ACQWR850GV2; ACQ-WR850GV2  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "602cd484-066f-48c2-ab2e-0490386fda6a",
+  "model": "sonar-pro",
+  "created": 1752341894,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://gditechnology.com/manuals/Scientific_Atlanta_DPC2100_Specs.pdf",
+    "https://www.buffalocomputerparts.com/products/scientific-atlanta-webstar-dpc2100-series-cable-modem-4010995",
+    "https://www.elisa.ee/0000/0000/0001/files/WEBSTAR_EPC2100_ENG.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Scientific_Atlanta_WebSTAR_DPC2100"
+  ],
+  "search_results": [
+    {
+      "title": "Model DPC2100\u2122 WebSTAR\u2122 Cable Modem",
+      "url": "http://gditechnology.com/manuals/Scientific_Atlanta_DPC2100_Specs.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Scientific Atlanta WebStar DPC2100 Series Cable Modem",
+      "url": "https://www.buffalocomputerparts.com/products/scientific-atlanta-webstar-dpc2100-series-cable-modem-4010995",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WebSTAR Model DPC2100 and EPC2100 Cable Modem",
+      "url": "https://www.elisa.ee/0000/0000/0001/files/WEBSTAR_EPC2100_ENG.pdf",
+      "date": null,
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Scientific Atlanta WebSTAR DPC2100 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Scientific_Atlanta_WebSTAR_DPC2100",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDKDPC2100  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

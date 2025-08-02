@@ -1,0 +1,65 @@
+{
+  "id": "0d71197f-555d-44f5-9db8-df10136f8308",
+  "model": "sonar-pro",
+  "created": 1752336765,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_WNR612v3",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+    "https://fccid.io/ANATEL/01349-12-03593/ManualUsuario_WNR612v3/7EB915DF-8613-46D3-9869-AAE471043F61",
+    "https://fcc.report/FCC-ID/PY310400153"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNR612v3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WNR612v3",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-02"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "[PDF] netgear - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ManualUsuario_WNR612v3 Manual WNR612v3, NETGEAR ...",
+      "url": "https://fccid.io/ANATEL/01349-12-03593/ManualUsuario_WNR612v3/7EB915DF-8613-46D3-9869-AAE471043F61",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY310400153",
+      "url": "https://fcc.report/FCC-ID/PY310400153",
+      "date": "2011-07-13",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312100183  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

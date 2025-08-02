@@ -1,0 +1,65 @@
+{
+  "id": "2cd9fa16-9e65-47dd-b98d-63b418a46fe0",
+  "model": "sonar-pro",
+  "created": 1752341292,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 42,
+    "total_tokens": 103,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://techinfodepot.shoutwiki.com/wiki/MediaTek_MT7620",
+    "https://en.ipshu.com/router/1664",
+    "https://wikidevi.wi-cat.ru/MediaTek_MT7620"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "MediaTek MT7620 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MediaTek_MT7620",
+      "date": "2016-08-07",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "ATEL ALR-U270 Login Page Username Password - IPshu",
+      "url": "https://en.ipshu.com/router/1664",
+      "date": "2022-08-17",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "MediaTek MT7620 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MediaTek_MT7620",
+      "date": "2019-05-05",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found in provided sources; based on available data, the FCC ID for the ATEL ALR-U270 is not explicitly listed.\n\nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

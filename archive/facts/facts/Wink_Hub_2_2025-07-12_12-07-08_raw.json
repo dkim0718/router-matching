@@ -1,0 +1,65 @@
+{
+  "id": "bb30c27a-4c24-4633-b2af-cc5cf7d1cbdf",
+  "model": "sonar-pro",
+  "created": 1752336428,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.home-assistant.io/t/sengled-led-bulbs-and-hub-with-ha/37805",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.wink.com/products/wink-hub-2",
+    "https://www.wink.com/help/products/wink-hub-2/",
+    "https://fccid.io/2ACAJ-WINK22"
+  ],
+  "search_results": [
+    {
+      "title": "Sengled LED bulbs and hub with HA - Configuration",
+      "url": "https://community.home-assistant.io/t/sengled-led-bulbs-and-hub-with-ha/37805",
+      "date": "2018-01-04",
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Wink Hub 2",
+      "url": "https://www.wink.com/products/wink-hub-2",
+      "date": "2015-06-01",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Help | Wink Hub 2 - Wink",
+      "url": "https://www.wink.com/help/products/wink-hub-2/",
+      "date": null,
+      "last_updated": "2025-03-30"
+    },
+    {
+      "title": "FCC ID 2ACAJ-WINK22 home automation gateway by Wink ...",
+      "url": "https://fccid.io/2ACAJ-WINK22",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ACAJ-WINK22\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

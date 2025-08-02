@@ -1,0 +1,65 @@
+{
+  "id": "92735c49-f193-4924-86fe-b2e62aa78244",
+  "model": "sonar-pro",
+  "created": 1752337008,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSP-W215_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://legacyfiles.us.dlink.com/DSP-W215/REVA/DSP-W215_REVA_DATASHEET_1.00_EN_US.PDF",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://openwrt.org/toh/d-link/dsp-w215"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSP-W215 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSP-W215_rev_A1",
+      "date": "2013-11-28",
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Wi-Fi SMART PLUG (DSP-W215) - D-Link",
+      "url": "http://legacyfiles.us.dlink.com/DSP-W215/REVA/DSP-W215_REVA_DATASHEET_1.00_EN_US.PDF",
+      "date": null,
+      "last_updated": "2023-11-27"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DSP-W215",
+      "url": "https://openwrt.org/toh/d-link/dsp-w215",
+      "date": "2023-02-09",
+      "last_updated": "2025-01-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SPW215A1\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

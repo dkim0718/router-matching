@@ -1,0 +1,65 @@
+{
+  "id": "9ae42151-cdd3-4e09-a0eb-d00f1f5b5022",
+  "model": "sonar-pro",
+  "created": 1752334519,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 39,
+    "total_tokens": 99,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/T58WF2419ER",
+    "https://fccid.io/T58WF2419ER/Label/FCC-ID-Label-and-Location-2555484",
+    "https://deviwiki.com/wiki/Netis_WF2419",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis",
+    "https://fcc.report/FCC-ID/T58WF2419D"
+  ],
+  "search_results": [
+    {
+      "title": "T58WF2419ER - FCC ID",
+      "url": "https://fcc.report/FCC-ID/T58WF2419ER",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WF2419ER 300Mbps Wireless N Router Label Diagram \u00e6\u0153\u00aa\u00e5'\u00bd\u00e5",
+      "url": "https://fccid.io/T58WF2419ER/Label/FCC-ID-Label-and-Location-2555484",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netis WF2419 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netis_WF2419",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netis - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T58WF2419D - FCC ID",
+      "url": "https://fcc.report/FCC-ID/T58WF2419D",
+      "date": "2020-01-08",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T58WF2419R; T58WF2419D; T58WF2419ER  \nsources: [3]; [4]; [5]; [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

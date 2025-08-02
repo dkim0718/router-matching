@@ -1,0 +1,65 @@
+{
+  "id": "f84975cc-2a72-4d33-a50e-d49c6a82e461",
+  "model": "sonar-pro",
+  "created": 1752338211,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 29,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_P-2602HWN-D7A",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-2602HWN-D7A",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://setuprouter.com/router/zyxel/p-2602hw/1306.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL P-2602HWN-D7A - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P-2602HWN-D7A",
+      "date": "2022-11-25",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZyXEL P-2602HWN-D7A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-2602HWN-D7A",
+      "date": "2007-01-01",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] P-2602HW(L) Series - SetupRouter.com",
+      "url": "https://setuprouter.com/router/zyxel/p-2602hw/1306.pdf",
+      "date": null,
+      "last_updated": "2025-02-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88-P2602H; I88P2612HNUF1F  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

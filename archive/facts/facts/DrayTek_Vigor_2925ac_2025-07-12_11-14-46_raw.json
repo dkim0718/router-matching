@@ -1,0 +1,65 @@
+{
+  "id": "6399fece-aa01-4fd0-98c2-090270427bc0",
+  "model": "sonar-pro",
+  "created": 1752333286,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/VGY2915",
+    "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2925ac",
+    "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2860ac",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/DrayTek_Vigor_2925ac"
+  ],
+  "search_results": [
+    {
+      "title": "Draytek Gigabit Broadband Router 2915 FCC ID VGY2915",
+      "url": "https://fccid.io/VGY2915",
+      "date": "2020-03-20",
+      "last_updated": "2024-10-09"
+    },
+    {
+      "title": "DrayTek Vigor 2925ac - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2925ac",
+      "date": "2022-10-29",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "DrayTek Vigor 2860ac",
+      "url": "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2860ac",
+      "date": "2022-10-29",
+      "last_updated": "2025-03-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DrayTek Vigor 2925ac - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/DrayTek_Vigor_2925ac",
+      "date": "2017-01-21",
+      "last_updated": "2025-06-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VGYV2860AC  \nsources: [2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

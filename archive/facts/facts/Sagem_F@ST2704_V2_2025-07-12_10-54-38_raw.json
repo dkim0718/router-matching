@@ -1,0 +1,65 @@
+{
+  "id": "a681bb4b-d20b-4f4e-8b12-7be380fadfb4",
+  "model": "sonar-pro",
+  "created": 1752332078,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_2804_V7",
+    "https://fccid.io/VW3FAST2704R",
+    "https://deviwiki.com/wiki/Sagemcom_F@ST_2704R",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/hwdata/sagem/sagem_fast2704_v2"
+  ],
+  "search_results": [
+    {
+      "title": "Sagemcom F@ST 2804 V7 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_2804_V7",
+      "date": "2022-05-15",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "FCC ID VW3FAST2704R Wireless ADSL Router by ...",
+      "url": "https://fccid.io/VW3FAST2704R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sagemcom F@ST 2704R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Sagemcom_F@ST_2704R",
+      "date": "2019-07-06",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sagem F@ST2704 V2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/sagem/sagem_fast2704_v2",
+      "date": "2025-05-27",
+      "last_updated": "2024-11-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VW3FAST2704R  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

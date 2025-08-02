@@ -1,0 +1,65 @@
+{
+  "id": "4dfb9e40-35f4-4000-88f2-2261d3013690",
+  "model": "sonar-pro",
+  "created": 1752332334,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-N10E",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N10E",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N10_series",
+    "https://fcc.report/FCC-ID/MSQ-RTBE7L00",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-N10E_B1"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N10E",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N10E",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ASUS RT-N10E",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N10E",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "ASUS RT-N10 series",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N10_series",
+      "date": "2016-11-17",
+      "last_updated": null
+    },
+    {
+      "title": "MSQ-RTBE7L00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTBE7L00",
+      "date": "2024-07-26",
+      "last_updated": "2025-01-10"
+    },
+    {
+      "title": "ASUS RT-N10E B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-N10E_B1",
+      "date": "2009-01-01",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQRTN10E  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

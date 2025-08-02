@@ -1,0 +1,65 @@
+{
+  "id": "34c9c6d7-0088-458e-97a0-0bbf71ed428d",
+  "model": "sonar-pro",
+  "created": 1752331553,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/Netgear_WGX102v1",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.downloads.netgear.com/files/WGX102_RM_21Mar2007.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear WGX102v1",
+      "url": "https://deviwiki.com/wiki/Netgear_WGX102v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Reference Manual for the 54 Mbps Wall-Plugged Wireless ...",
+      "url": "https://www.downloads.netgear.com/files/WGX102_RM_21Mar2007.pdf",
+      "date": null,
+      "last_updated": "2024-01-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY306100030  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

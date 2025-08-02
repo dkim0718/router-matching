@@ -1,0 +1,65 @@
+{
+  "id": "2212f20a-0be6-4561-8bc7-9b8131684507",
+  "model": "sonar-pro",
+  "created": 1752331867,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 92,
+    "total_tokens": 156,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://compex.com.sg/wp-content/uploads/2019/05/wpj558-hardware-guide-sl-v1.3.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.alldatasheet.com/datasheet-pdf/pdf/1255755/COMPEX/WPJ558.html",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techship.com/product/compex-wpj558-embedded-board/?variant=001"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] hardware guide - wpj558 | Compex Systems",
+      "url": "https://compex.com.sg/wp-content/uploads/2019/05/wpj558-hardware-guide-sl-v1.3.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WPJ558 Datasheet(PDF) - Compex Systems Pte. Lte.",
+      "url": "https://www.alldatasheet.com/datasheet-pdf/pdf/1255755/COMPEX/WPJ558.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Compex WPJ558 Embedded board | Wi-Fi boards - Techship",
+      "url": "https://techship.com/product/compex-wpj558-embedded-board/?variant=001",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found\n\nsources: [1];[3];[5]\n\nNone of the provided search results list an FCCID for the Compex WPJ558 6A06. The official hardware guide and datasheets do not mention an FCCID, and retailers do not provide certification details[1][3][5]. If FCC certification is required, consult the FCC ID Search tool directly or contact Compex Systems for further information[2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

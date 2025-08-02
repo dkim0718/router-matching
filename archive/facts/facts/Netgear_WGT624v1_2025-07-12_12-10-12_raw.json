@@ -1,0 +1,65 @@
+{
+  "id": "4ebd494b-6e1b-4a28-a021-54666bdcbc9d",
+  "model": "sonar-pro",
+  "created": 1752336612,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY3WGU624",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/PY3WGT624V3",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/List_of_Netgear_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID PY3WGU624",
+      "url": "https://fcc.report/FCC-ID/PY3WGU624",
+      "date": "2004-09-15",
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "PY3WGT624V3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY3WGT624V3",
+      "date": "2006-05-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Netgear Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Netgear_Wireless_Devices",
+      "date": "2025-01-28",
+      "last_updated": "2025-04-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3WGR614V2  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

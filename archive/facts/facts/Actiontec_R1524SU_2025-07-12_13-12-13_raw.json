@@ -1,0 +1,65 @@
+{
+  "id": "d4c98ec1-4f0d-486b-917d-e016a8ab1c79",
+  "model": "sonar-pro",
+  "created": 1752340333,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/Actiontec_R1524SU",
+    "https://wikidevi.wi-cat.ru/Broadxent_8112U",
+    "https://techinfodepot.shoutwiki.com/wiki/GlobespanVirata",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec R1524SU - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Actiontec_R1524SU",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Broadxent 8112U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Broadxent_8112U",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "GlobespanVirata - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/GlobespanVirata",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQR3010SUW  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

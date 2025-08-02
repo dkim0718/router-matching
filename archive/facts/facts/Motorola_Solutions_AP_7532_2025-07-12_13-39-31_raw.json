@@ -1,0 +1,65 @@
+{
+  "id": "25c20033-e080-4d2b-8ec6-13f9281256bf",
+  "model": "sonar-pro",
+  "created": 1752341971,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 28,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/zebra-technologies/ap-7532",
+    "https://fccid.io/ABZ89FT3712",
+    "https://fcc.report/FCC-ID/UZ7AP7532I/2325970.pdf",
+    "https://fccid.io/UZ7AP7532I/Label/Label-Location-2325953.pdf",
+    "https://www.eprin.cz/files/soubory_ke_stazeni/motorola-ap7532-datasheet.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Zebra Technologies AP 7532 - device.report",
+      "url": "https://device.report/zebra-technologies/ap-7532",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Motorola Solutions, . 89FT3712 FCC ID ABZ89FT3712",
+      "url": "https://fccid.io/ABZ89FT3712",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] AP-7532 Access Point Installation Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/UZ7AP7532I/2325970.pdf",
+      "date": "2014-07-10",
+      "last_updated": "2025-04-04"
+    },
+    {
+      "title": "30 20 10 200 90 80 70 60 50 40 30 20 10 100 90 80 70 60 - FCC ID",
+      "url": "https://fccid.io/UZ7AP7532I/Label/Label-Location-2325953.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] AP 7532 802.11ac Access Point Data Sheet - Eprin.cz",
+      "url": "https://www.eprin.cz/files/soubory_ke_stazeni/motorola-ap7532-datasheet.pdf",
+      "date": null,
+      "last_updated": "2024-04-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UZ7AP7532; UZ7AP7532I  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

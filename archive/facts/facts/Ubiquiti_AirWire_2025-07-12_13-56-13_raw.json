@@ -1,0 +1,65 @@
+{
+  "id": "264331c1-d132-418f-b764-be2772a1b066",
+  "model": "sonar-pro",
+  "created": 1752342973,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/SWX-ACBAC",
+    "https://fcc.report/company/Ubiquiti-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_airWire",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti . airCube AC ACBAC FCC ID SWX-ACBAC",
+      "url": "https://fccid.io/SWX-ACBAC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Ubiquiti-Inc",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ubiquiti Networks airWire - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_airWire",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks",
+      "date": "2024-04-08",
+      "last_updated": "2025-01-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-M5  \nsources: [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

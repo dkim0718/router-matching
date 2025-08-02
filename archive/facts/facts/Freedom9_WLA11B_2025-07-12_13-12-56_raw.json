@@ -1,0 +1,65 @@
+{
+  "id": "c9891c42-64cd-4013-b5cc-2698b9a79b36",
+  "model": "sonar-pro",
+  "created": 1752340376,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Freedom9_WLA11B",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/LW9-WFA1"
+  ],
+  "search_results": [
+    {
+      "title": "Freedom9 WLA11B - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Freedom9_WLA11B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LW9-WFA1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/LW9-WFA1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLB2000  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

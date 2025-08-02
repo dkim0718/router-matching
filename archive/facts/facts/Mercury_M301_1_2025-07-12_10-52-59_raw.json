@@ -1,0 +1,65 @@
+{
+  "id": "0b5753c3-52d8-449e-86e7-9c87d59216b8",
+  "model": "sonar-pro",
+  "created": 1752331979,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://api.grundfos.com/literature/Grundfosliterature-5564662.pdf",
+    "https://www.lovibond.com/en/content-download/14969/file/938020_general%20catalogue_0221_gb.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.riso.com/download/manual/cc/CC_SafetyGuide_ENG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Grundfos MI 301",
+      "url": "https://api.grundfos.com/literature/Grundfosliterature-5564662.pdf",
+      "date": "2020-09-09",
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "[PDF] General Catalogue | Lovibond\u00ae Water Testing",
+      "url": "https://www.lovibond.com/en/content-download/14969/file/938020_general%20catalogue_0221_gb.pdf",
+      "date": null,
+      "last_updated": "2024-02-02"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Safety Information",
+      "url": "https://www.riso.com/download/manual/cc/CC_SafetyGuide_ENG.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: OG3-MI301M02  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

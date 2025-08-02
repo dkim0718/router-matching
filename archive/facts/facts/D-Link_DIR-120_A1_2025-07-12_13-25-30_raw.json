@@ -1,0 +1,65 @@
+{
+  "id": "936e20f4-96de-4994-8530-1ab277acda34",
+  "model": "sonar-pro",
+  "created": 1752341130,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://global.dlink.com.sg/site_support/DIR-120/Manual/DIR-120Manual_v1.00.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DWA_series",
+    "https://www.dlinkmea.com/upload/downloadable/DIR_1210_A1_Manual_v1_00_WW__5c778b42db0ea.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Manual for DIR-120 - D-Link - Singapore",
+      "url": "https://global.dlink.com.sg/site_support/DIR-120/Manual/DIR-120Manual_v1.00.pdf",
+      "date": null,
+      "last_updated": "2024-08-11"
+    },
+    {
+      "title": "D-Link DWA series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWA_series",
+      "date": "2022-08-10",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "[PDF] User Manual - D-Link",
+      "url": "https://www.dlinkmea.com/upload/downloadable/DIR_1210_A1_Manual_v1_00_WW__5c778b42db0ea.pdf",
+      "date": "2018-11-22",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in search results.\n\nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

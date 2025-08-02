@@ -1,0 +1,65 @@
+{
+  "id": "7e8ea6e4-3fd8-4b31-8ff0-be5a7f13cc05",
+  "model": "sonar-pro",
+  "created": 1752335550,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WPA8630P/Letter/Declaration-Letter-3188496",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WPA8630P_v2",
+    "https://fcc.report/FCC-ID/TE7WPA8630P",
+    "https://www.tp-link.com/us/home-networking/powerline/tl-wpa8630p-kit/"
+  ],
+  "search_results": [
+    {
+      "title": "WPA8630P AC1200 Wi-Fi Range Extender,AV1200 Passthrough ...",
+      "url": "https://fccid.io/TE7WPA8630P/Letter/Declaration-Letter-3188496",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TP-LINK TL-WPA8630P v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WPA8630P_v2",
+      "date": "2020-07-16",
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "TE7WPA8630P - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WPA8630P",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AV1200 Gigabit Passthrough Powerline ac Wi-Fi Kit - TP-Link",
+      "url": "https://www.tp-link.com/us/home-networking/powerline/tl-wpa8630p-kit/",
+      "date": "2025-06-09",
+      "last_updated": "2025-06-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WPA8630P  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

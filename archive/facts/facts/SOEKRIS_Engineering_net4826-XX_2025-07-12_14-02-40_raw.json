@@ -1,0 +1,65 @@
+{
+  "id": "482cf3bf-1b13-4b99-acfe-12f06cc74fd0",
+  "model": "sonar-pro",
+  "created": 1752343360,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Soekris_Engineering_net4826-XX",
+    "https://infodepot.fandom.com/wiki/Soekris_Engineering_net4801-XX",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Soekris Engineering net4826-XX - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Soekris_Engineering_net4826-XX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Soekris Engineering net4801-XX - InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Soekris_Engineering_net4801-XX",
+      "date": "2008-01-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

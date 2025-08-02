@@ -1,0 +1,51 @@
+{
+  "id": "e87caeee-3dc6-48c7-90d6-947a753f24df",
+  "model": "sonar-pro",
+  "created": 1752342581,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 87,
+    "total_tokens": 151,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+    "https://lists.berlin.freifunk.net/pipermail/berlin/2023-December/042840.html"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "openwrt-table-of-hardware.csv - Freifunk",
+      "url": "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[Berlin-wireless] Type the name or model of your device - Freifunk",
+      "url": "https://lists.berlin.freifunk.net/pipermail/berlin/2023-December/042840.html",
+      "date": "2023-12-06",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\nsources: [2]; [3]\n\nThe search results do not provide an FCCID for the STORYLiNK SAP-G3200U3. Available sources, including OpenWrt hardware tables and community forums, list the product but indicate \"NULL\" or \"unknown\" for the FCCID field, suggesting that this device may not have a registered FCCID in publicly available databases[2][3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

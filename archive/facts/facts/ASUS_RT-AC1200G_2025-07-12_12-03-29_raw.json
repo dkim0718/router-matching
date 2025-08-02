@@ -1,0 +1,65 @@
+{
+  "id": "3c53be82-7d23-4dcd-8565-8562a4aef475",
+  "model": "sonar-pro",
+  "created": 1752336209,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC1200",
+    "https://fccid.io/MSQ-RT1E00/Internal-Photos/Internal-Photos-pdf-2825596",
+    "https://fccid.io/MSQ-RT1E00/Label/Label-Location-pdf-2825675.pdf",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC1200_series",
+    "https://fcc.report/FCC-ID/msqrt1e00/2825679.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC1200 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC1200",
+      "date": "2020-04-30",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "RT1E00 RT-AC1200G Dual Band 2x2 Wireless-AC1200 Gigabit ...",
+      "url": "https://fccid.io/MSQ-RT1E00/Internal-Photos/Internal-Photos-pdf-2825596",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] RT-AC1200G - FCC ID",
+      "url": "https://fccid.io/MSQ-RT1E00/Label/Label-Location-pdf-2825675.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC1200 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC1200_series",
+      "date": "2019-11-24",
+      "last_updated": "2025-01-18"
+    },
+    {
+      "title": "[PDF] RF Exposure Report - FCC Report",
+      "url": "https://fcc.report/FCC-ID/msqrt1e00/2825679.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RT1E00  \nsources: [2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

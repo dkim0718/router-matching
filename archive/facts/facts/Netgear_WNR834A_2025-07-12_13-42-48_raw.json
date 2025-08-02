@@ -1,0 +1,65 @@
+{
+  "id": "de4b7977-8948-4d82-af35-dd23cc2149e2",
+  "model": "sonar-pro",
+  "created": 1752342168,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_WNR834Bv1",
+    "https://fccid.io/PY320100490",
+    "https://fcc.report/FCC-ID/PY320100478",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR834M"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNR834Bv1",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WNR834Bv1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY320100490 Nighthawk AX4 AX3000 4-Stream WiFi ...",
+      "url": "https://fccid.io/PY320100490",
+      "date": "2020-07-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear WNR834M - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR834M",
+      "date": "2006-05-08",
+      "last_updated": "2025-03-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY306100032  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

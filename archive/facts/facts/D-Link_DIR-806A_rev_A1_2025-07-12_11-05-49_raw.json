@@ -1,0 +1,65 @@
+{
+  "id": "f54d2155-f4c5-4569-aa9e-6651e5ace9f7",
+  "model": "sonar-pro",
+  "created": 1752332749,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-806A_rev_A1",
+    "https://deviwiki.com/wiki/Edimax_BR-6208AC",
+    "https://www.dlink.com/middle-east/en/products/dir-806a-ac750-wifi-router",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://openwrt.org/toh/hwdata/d-link/d-link_dir-806a_b1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-806A rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-806A_rev_A1",
+      "date": "2014-11-18",
+      "last_updated": "2025-04-20"
+    },
+    {
+      "title": "Edimax BR-6208AC - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6208AC",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "DIR-806A/ENA AC750 Wi-Fi Router - D-Link",
+      "url": "https://www.dlink.com/middle-east/en/products/dir-806a-ac750-wifi-router",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-806A B1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/d-link/d-link_dir-806a_b1",
+      "date": "2025-05-09",
+      "last_updated": "2025-05-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR806A1  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

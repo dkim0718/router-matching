@@ -1,0 +1,65 @@
+{
+  "id": "624d0d95-8a32-4d69-9143-d8e6e37d6d4b",
+  "model": "sonar-pro",
+  "created": 1752336892,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/A8J-ECB1750",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://www.scribd.com/document/466801139/r1",
+    "http://lists.infradead.org/pipermail/lede-commits/2024-May/021119.html"
+  ],
+  "search_results": [
+    {
+      "title": "A8J-ECB1750 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-ECB1750",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Device Type Brand Model Version FCCID Availability Supported ...",
+      "url": "https://www.scribd.com/document/466801139/r1",
+      "date": "2025-06-06",
+      "last_updated": "2025-06-06"
+    },
+    {
+      "title": "add support for Senao Engenius ENS1750",
+      "url": "http://lists.infradead.org/pipermail/lede-commits/2024-May/021119.html",
+      "date": "2024-05-11",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ECB1750  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

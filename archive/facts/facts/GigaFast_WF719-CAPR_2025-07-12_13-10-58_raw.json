@@ -1,0 +1,65 @@
+{
+  "id": "27a89b85-7466-4424-8967-b16e0855a986",
+  "model": "sonar-pro",
+  "created": 1752340258,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.newegg.com/gigafast-wf719-capr-ieee802-11g-ieee802-11b-ieee802-3-ieee802-3u-ieee802-3x-ieee802-1x/p/N82E16833253004",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/GigaFast_WF719-CAPR",
+    "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+    "https://techinfodepot.shoutwiki.com/wiki/Blanc_BW-54R11"
+  ],
+  "search_results": [
+    {
+      "title": "GIGAFAST WF719-CAPR 54Mbps Wireless-G Broadband Router",
+      "url": "https://www.newegg.com/gigafast-wf719-capr-ieee802-11g-ieee802-11b-ieee802-3-ieee802-3u-ieee802-3x-ieee802-1x/p/N82E16833253004",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "GigaFast WF719-CAPR - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/GigaFast_WF719-CAPR",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Realtek RTL8186 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Blanc BW-54R11 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Blanc_BW-54R11",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PANWA2204A  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7f4eb149-6238-4e3c-a41d-8ee2638e5f91",
+  "model": "sonar-pro",
+  "created": 1752342383,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 122,
+    "total_tokens": 183,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Ubee_U10C019",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/XCNDXW3WB/1972060.pdf",
+    "https://wikidevi.wi-cat.ru/Ubee",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubee_U10C019"
+  ],
+  "search_results": [
+    {
+      "title": "Ubee U10C019 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Ubee_U10C019",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] U10C082.80 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/XCNDXW3WB/1972060.pdf",
+      "date": "2013-02-27",
+      "last_updated": null
+    },
+    {
+      "title": "Ubee - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubee",
+      "date": "2019-05-10",
+      "last_updated": "2024-09-27"
+    },
+    {
+      "title": "Ubee U10C019 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubee_U10C019",
+      "date": "2012-05-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in search results for Ubee U10C020. The available sources mention internal images for U10C020 and note that the manual for U10C019 (FCCID: QDS-BRCM1016) also applies to the non-wireless U10C020, but do not directly provide an FCCID specific to U10C020. Based on manufacturer documentation, non-wireless variants sometimes lack separate FCCID assignments or share them with their wireless counterparts, but this cannot be confirmed solely from the sources given.\n\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

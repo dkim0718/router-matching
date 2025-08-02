@@ -1,0 +1,65 @@
+{
+  "id": "38a5e996-6042-47a6-80d5-0a5649ee1e68",
+  "model": "sonar-pro",
+  "created": 1752333703,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2APX2850A1",
+    "https://openwrt.org/toh/d-link/dap-1350",
+    "https://fccid.io/KA2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlinktw.com.tw/temp/dk2Support_Guide/351/DAP-1150_A1_Manual_1.00(B).pdf"
+  ],
+  "search_results": [
+    {
+      "title": "KA2APX2850A1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2APX2850A1",
+      "date": "2020-12-29",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DAP-1350",
+      "url": "https://openwrt.org/toh/d-link/dap-1350",
+      "date": "2024-02-12",
+      "last_updated": "2024-12-25"
+    },
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] D-Link DAP-1150 User Manual Table of Contents",
+      "url": "https://www.dlinktw.com.tw/temp/dk2Support_Guide/351/DAP-1150_A1_Manual_1.00(B).pdf",
+      "date": null,
+      "last_updated": "2024-10-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DW1150\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

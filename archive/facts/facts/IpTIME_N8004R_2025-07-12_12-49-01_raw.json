@@ -1,0 +1,65 @@
+{
+  "id": "32b9b90d-8877-48e7-a2cb-a59b742d6e0c",
+  "model": "sonar-pro",
+  "created": 1752338941,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 81,
+    "total_tokens": 142,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/IpTIME_N8004R",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/Zioncom",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Zioncom"
+  ],
+  "search_results": [
+    {
+      "title": "ipTIME N8004R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/IpTIME_N8004R",
+      "date": "2012-12-03",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Zioncom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Zioncom",
+      "date": "2021-12-29",
+      "last_updated": "2024-11-17"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zioncom - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Zioncom",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no specific FCC ID assigned to the ipTIME N8004R. Multiple sources indicate that while the device is associated with Zioncom, and other similar Zioncom devices use FCC ID: X7D, the ipTIME N8004R itself is not listed under any specific FCC ID[1][3][5].\n\nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

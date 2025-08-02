@@ -1,0 +1,65 @@
+{
+  "id": "6a7d7e8d-20e4-4e84-8546-cdbcc92bffcb",
+  "model": "sonar-pro",
+  "created": 1752342622,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 26,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/EnGenius_EOC-3220_EXT",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC-3220_EXT",
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+    "https://fcc.report/FCC-ID/MG3-3220"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius EOC-3220 EXT - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_EOC-3220_EXT",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "EnGenius EOC-3220 EXT - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC-3220_EXT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Realtek RTL8186 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "MG3-3220 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MG3-3220",
+      "date": "2014-09-03",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-OC32106001  \nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

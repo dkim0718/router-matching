@@ -1,0 +1,65 @@
+{
+  "id": "23aa0422-c490-4f66-8978-cf0bfcc3d88d",
+  "model": "sonar-pro",
+  "created": 1752337129,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+    "https://fccid.io/L9V",
+    "https://www.scribd.com/document/290004740/Comtren-WAP-5813n-Gigabit-Wireless-Router-User-Manual",
+    "https://fcc.report/FCC-ID/L9V-COMTREND5834",
+    "https://device.report/comtrend"
+  ],
+  "search_results": [
+    {
+      "title": "Comtrend - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend Corporation FCC ID Applications (L9V)",
+      "url": "https://fccid.io/L9V",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtren WAP-5813n Gigabit Wireless Router - User Manual - Scribd",
+      "url": "https://www.scribd.com/document/290004740/Comtren-WAP-5813n-Gigabit-Wireless-Router-User-Manual",
+      "date": "2025-05-23",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "FCC ID L9V-COMTREND5834",
+      "url": "https://fcc.report/FCC-ID/L9V-COMTREND5834",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend Corporation Device Database",
+      "url": "https://device.report/comtrend",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: L9VWAP5813N\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

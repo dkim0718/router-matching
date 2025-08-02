@@ -1,0 +1,65 @@
+{
+  "id": "3c2ae642-6654-40ec-8de7-ce6d5b2a179e",
+  "model": "sonar-pro",
+  "created": 1752342976,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WN2000RPTv1",
+    "https://fcc.report/FCC-ID/PY323200598",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+    "https://www.downloads.netgear.com/files/GDC/WN2000RPT/WN2000RPT_UM_8Dec10.pdf",
+    "https://fcc.report/FCC-ID/PY313200233"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WN2000RPTv1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WN2000RPTv1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY323200598 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY323200598",
+      "date": "2024-05-08",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "Netgear - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+      "date": "2017-10-22",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "[PDF] NETGEAR Universal WiFi Range Extender WN2000RPT User Manual",
+      "url": "https://www.downloads.netgear.com/files/GDC/WN2000RPT/WN2000RPT_UM_8Dec10.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY313200233 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313200233",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY308200083  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

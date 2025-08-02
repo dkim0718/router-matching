@@ -1,0 +1,65 @@
+{
+  "id": "d7d87074-fe2d-4ad4-8743-14386b3f55e6",
+  "model": "sonar-pro",
+  "created": 1752343052,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/A8J-ESR300",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ERB300H",
+    "https://fcc.report/FCC-ID/A8J-EWS377AP",
+    "https://sysnetcenter.com/documents/engenius-erb300h-usermanual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius Technologies Wireless N300 Router ESR300 FCC ID A8J ...",
+      "url": "https://fccid.io/A8J-ESR300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EnGenius ERB300H - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ERB300H",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A8J-EWS377AP - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-EWS377AP",
+      "date": "2019-04-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] ERB300H UM - Sysnet Center",
+      "url": "https://sysnetcenter.com/documents/engenius-erb300h-usermanual.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided results.\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

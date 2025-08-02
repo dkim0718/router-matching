@@ -1,0 +1,65 @@
+{
+  "id": "602ff13a-4958-4304-aafe-707d4a19fe56",
+  "model": "sonar-pro",
+  "created": 1752333588,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_NBG-419N_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG-419N_v1",
+    "https://fccid.io/I88NBG-419NV2",
+    "https://router-network.com/zyxel/nbg-419n-v2",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG-419N_v2"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL NBG-419N v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_NBG-419N_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL NBG-419N v1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG-419N_v1",
+      "date": "2003-02-03",
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "FCC ID I88NBG-419NV2 Wireless N NetUSB Router by ZyXEL ...",
+      "url": "https://fccid.io/I88NBG-419NV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL - NBG-419N v2 Default Login and Password - Router Network",
+      "url": "https://router-network.com/zyxel/nbg-419n-v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL NBG-419N v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG-419N_v2",
+      "date": "2012-05-15",
+      "last_updated": "2025-05-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NBG-419NV2  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

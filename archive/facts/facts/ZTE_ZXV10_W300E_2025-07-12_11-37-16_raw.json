@@ -1,0 +1,65 @@
+{
+  "id": "9a7ed3f7-b316-4599-ad00-7f36e68fa60f",
+  "model": "sonar-pro",
+  "created": 1752334636,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q78-ZXV10W300",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+    "https://techinfodepot.shoutwiki.com/wiki/ZTE_ZXV10_W300E",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/Q78-ZXV10W300/User-Manual/Users-Manual-576308"
+  ],
+  "search_results": [
+    {
+      "title": "Q78-ZXV10W300 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q78-ZXV10W300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZTE",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZTE ZXV10 W300E - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZTE_ZXV10_W300E",
+      "date": null,
+      "last_updated": "2024-10-21"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZXV10W300 Wireless ADSL Router User Manual ZXV10 ...",
+      "url": "https://fccid.io/Q78-ZXV10W300/User-Manual/Users-Manual-576308",
+      "date": null,
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q78-ZXV10W300\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

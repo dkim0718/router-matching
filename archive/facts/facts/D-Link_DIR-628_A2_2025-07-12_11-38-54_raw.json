@@ -1,0 +1,65 @@
+{
+  "id": "36296932-9b07-49c5-8dcd-7ab95c3f26de",
+  "model": "sonar-pro",
+  "created": 1752334734,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.ru/pub/Router/DIR-628/Description/DIR-628_A2_manual_1.00(I).pdf",
+    "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+    "https://fccid.io/KA2DIR628A2/User-Manual/User-manual-1-1222400",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DIR-628_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DIR-628_A2_manual_1.00(I).pdf - D-Link",
+      "url": "https://ftp.dlink.ru/pub/Router/DIR-628/Description/DIR-628_A2_manual_1.00(I).pdf",
+      "date": null,
+      "last_updated": "2024-10-04"
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "DIR628A2 RangeBooster N Dual Band Router User Manual 1 D Link",
+      "url": "https://fccid.io/KA2DIR628A2/User-Manual/User-manual-1-1222400",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-628 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-628_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR628A2  \nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e481d84d-8019-487c-8385-1811f1b1950c",
+  "model": "sonar-pro",
+  "created": 1752338322,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.4gon.co.uk/handlink-wap001-in-wall-white-access-point-p-6091.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Handlink_WAP-001_rev._2",
+    "https://sm.att.com/e1b96247",
+    "https://fcc.report/FCC-ID/TWS-WAP-001"
+  ],
+  "search_results": [
+    {
+      "title": "Handlink WAP-001 In Wall White Access Point - 4Gon",
+      "url": "https://www.4gon.co.uk/handlink-wap001-in-wall-white-access-point-p-6091.html",
+      "date": "2025-07-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Handlink WAP-001 rev. 2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Handlink_WAP-001_rev._2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USER MANUAL",
+      "url": "https://sm.att.com/e1b96247",
+      "date": null,
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "FCC ID TWS-WAP-001 - Handlink Technologies Inc. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TWS-WAP-001",
+      "date": "2010-05-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TWS-WAP-001R2\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

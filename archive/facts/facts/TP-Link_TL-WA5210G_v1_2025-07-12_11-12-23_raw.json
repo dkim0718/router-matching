@@ -1,0 +1,65 @@
+{
+  "id": "0cbc8482-7fd6-4ee1-8b4d-b67d7823f7c5",
+  "model": "sonar-pro",
+  "created": 1752333143,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.cyberteam.pl/en/produkt/1006_tp-link-tl-wa5210g-high-power-wireless-outdoor-cpe",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fccid.io/TE7WA5210G/User-Manual/TL-WA5210G-User-Guide-rev5-part1-1374623",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WA5210G",
+    "https://fcc.report/FCC-ID/TE7WA5210G"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WA5210G High Power Wireless Outdoor CPE",
+      "url": "https://www.cyberteam.pl/en/produkt/1006_tp-link-tl-wa5210g-high-power-wireless-outdoor-cpe",
+      "date": "2007-01-01",
+      "last_updated": "2024-11-23"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "WA5210G 2.4GHz High Power Wireless Outdoor CPE User Manual ...",
+      "url": "https://fccid.io/TE7WA5210G/User-Manual/TL-WA5210G-User-Guide-rev5-part1-1374623",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WA5210G - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WA5210G",
+      "date": "2010-11-11",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "FCC ID TE7WA5210G - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TE7WA5210G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA5210G  \nsources: [3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

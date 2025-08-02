@@ -1,0 +1,65 @@
+{
+  "id": "ff0c522c-106c-4455-9d1b-d3b30e9db281",
+  "model": "sonar-pro",
+  "created": 1752336049,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMCD3GNV3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCD3GNV3",
+    "https://device.report/smc",
+    "http://media2.comcast.net/anon.comcastonline2/support/userguides/SMCD3GNV_User_Guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCD3GNV3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCD3GNV3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMCD3GNV3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCD3GNV3",
+      "date": "2012-11-26",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "SMC Networks Device Database",
+      "url": "https://device.report/smc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] SMC D3GNV/D3GNV3 Wireless Gateway - Comcast.net",
+      "url": "http://media2.comcast.net/anon.comcastonline2/support/userguides/SMCD3GNV_User_Guide.pdf",
+      "date": "2013-04-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JI5-D3GNV3  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

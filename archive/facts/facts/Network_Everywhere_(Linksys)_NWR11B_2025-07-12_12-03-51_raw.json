@@ -1,0 +1,65 @@
+{
+  "id": "503bffc9-888e-48cd-89c1-eeff0bfd554e",
+  "model": "sonar-pro",
+  "created": 1752336231,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Lexra_LX5280",
+    "https://techinfodepot.shoutwiki.com/wiki/Network_Everywhere_(Linksys)_NWR04B",
+    "https://fccid.io/Q87-NWR11B/User-Manual/User-Manual-Part-2-374360",
+    "https://wikidevi.wi-cat.ru/Lexra_LX5280",
+    "https://www.hardreset.info/devices/network-everywhere/network-everywhere-linksys-nwr11b/faq/connect-router-computer/connect-router-computer-cable/"
+  ],
+  "search_results": [
+    {
+      "title": "Lexra LX5280 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Lexra_LX5280",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Network Everywhere (Linksys) NWR04B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Network_Everywhere_(Linksys)_NWR04B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NWR11B Wireless-B Broadband Router User Manual ...",
+      "url": "https://fccid.io/Q87-NWR11B/User-Manual/User-Manual-Part-2-374360",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Lexra LX5280 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Lexra_LX5280",
+      "date": "2022-11-05",
+      "last_updated": "2025-03-05"
+    },
+    {
+      "title": "How to Connect Network Everywhere (Linksys) NWR11B ...",
+      "url": "https://www.hardreset.info/devices/network-everywhere/network-everywhere-linksys-nwr11b/faq/connect-router-computer/connect-router-computer-cable/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-NWR11B  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

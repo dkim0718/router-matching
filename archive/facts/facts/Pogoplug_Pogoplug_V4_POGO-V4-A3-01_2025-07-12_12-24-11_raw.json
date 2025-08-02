@@ -1,0 +1,65 @@
+{
+  "id": "754a85d1-1b0b-4198-9570-bc5526723007",
+  "model": "sonar-pro",
+  "created": 1752337451,
+  "usage": {
+    "prompt_tokens": 74,
+    "completion_tokens": 16,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/cloud_engines/pogoplug_pogoplug_v4",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+    "https://wikidevi.wi-cat.ru/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+    "https://deviwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)"
+  ],
+  "search_results": [
+    {
+      "title": "Cloud Engines Pogoplug V4 POGO-V4-A3 ... - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/cloud_engines/pogoplug_pogoplug_v4",
+      "date": "2025-02-15",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "Cloud Engines Pogoplug V3 (POGO-P21) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2023-05-05",
+      "last_updated": "2025-04-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

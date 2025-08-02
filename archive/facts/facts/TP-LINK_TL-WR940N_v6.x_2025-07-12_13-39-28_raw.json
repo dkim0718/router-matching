@@ -1,0 +1,65 @@
+{
+  "id": "d6debf0c-58fb-48c2-84a6-0ac24afd275b",
+  "model": "sonar-pro",
+  "created": 1752341968,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr940n_v6",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR940N_v2.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR940N_v1.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR940N_v4.x",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR940N_v6.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-WR940N v6 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr940n_v6",
+      "date": "2025-06-06",
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "TP-LINK TL-WR940N v2.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR940N_v2.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR940N v1.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR940N_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-03"
+    },
+    {
+      "title": "TP-LINK TL-WR940N v4.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR940N_v4.x",
+      "date": "2021-03-14",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "TP-LINK TL-WR940N v6.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR940N_v6.x",
+      "date": "2017-07-07",
+      "last_updated": "2025-03-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR940NV6\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d2fa60f7-2872-45b4-bcfa-171de49c2269",
+  "model": "sonar-pro",
+  "created": 1752340881,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 63,
+    "total_tokens": 125,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://trac.gateworks.com/wiki/faq",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5530-single-board-computer/",
+    "https://trac.gateworks.com/wiki/fcc",
+    "https://techinfodepot.shoutwiki.com/wiki/Gateworks"
+  ],
+  "search_results": [
+    {
+      "title": "faq - Gateworks Wiki",
+      "url": "https://trac.gateworks.com/wiki/faq",
+      "date": "2025-06-19",
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ventana GW5530 Single Board Computer - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5530-single-board-computer/",
+      "date": null,
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "fcc - Gateworks Wiki",
+      "url": "https://trac.gateworks.com/wiki/fcc",
+      "date": "2021-06-18",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "Gateworks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateworks",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No dedicated FCC ID for the Gateworks Ventana GW5530; the board itself does not have an FCC ID and is intended for use with user-installed wireless modules, which carry their own FCC IDs[3][4][1].\nsources: [3]; [4]; [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

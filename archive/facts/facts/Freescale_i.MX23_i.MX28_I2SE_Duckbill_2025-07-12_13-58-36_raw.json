@@ -1,0 +1,65 @@
+{
+  "id": "3a687256-ebe2-43cc-b851-3ad8279eadbd",
+  "model": "sonar-pro",
+  "created": 1752343116,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 17,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.slideshare.net/slideshow/introducing-imx233-application-processors/7227804",
+    "https://deviwiki.com/wiki/Freescale",
+    "https://www.nxp.com/docs/en/reference-manual/IMX23RM.pdf",
+    "https://wikidevi.wi-cat.ru/Freescale",
+    "https://www.mouser.com/datasheet/2/302/IMX23EC-3138222.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Introducing i.MX233 Application Processors | PPT - SlideShare",
+      "url": "https://www.slideshare.net/slideshow/introducing-imx233-application-processors/7227804",
+      "date": "2011-03-10",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "Freescale - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Freescale",
+      "date": "2019-10-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] i.MX23 Applications Processor Reference Manual",
+      "url": "https://www.nxp.com/docs/en/reference-manual/IMX23RM.pdf",
+      "date": "2010-02-17",
+      "last_updated": "2023-12-05"
+    },
+    {
+      "title": "Freescale - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Freescale",
+      "date": "2021-10-28",
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "[PDF] i.MX23 Applications Processor Data Sheet - Mouser Electronics",
+      "url": "https://www.mouser.com/datasheet/2/302/IMX23EC-3138222.pdf",
+      "date": null,
+      "last_updated": "2025-04-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SBVRM012  \nsources: [2]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

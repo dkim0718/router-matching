@@ -1,0 +1,65 @@
+{
+  "id": "31e93893-63de-4702-b820-eee626878fe3",
+  "model": "sonar-pro",
+  "created": 1752339442,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 17,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.helptechco.com/content/ESR6670",
+    "https://www.usermanuals.au/engenius/esr6670/manual",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Senao"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ESR6670 3G Mobile N-Router | Help Tech Co. Ltd",
+      "url": "https://www.helptechco.com/content/ESR6670",
+      "date": "2000-01-01",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "User manual EnGenius ESR6670 (English - 94 pages)",
+      "url": "https://www.usermanuals.au/engenius/esr6670/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Senao - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao",
+      "date": "2024-07-17",
+      "last_updated": "2025-03-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8JESR6670  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

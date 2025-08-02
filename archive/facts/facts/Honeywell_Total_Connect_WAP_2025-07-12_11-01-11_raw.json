@@ -1,0 +1,65 @@
+{
+  "id": "13fd1f33-9dfa-4039-bb10-fdac0f324b9d",
+  "model": "sonar-pro",
+  "created": 1752332471,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Honeywell_Total_Connect_WAP",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/S5751307990/5131651.pdf",
+    "https://wdi.rfwel.com/fcc-id/?page=7",
+    "https://fcc.report/FCC-ID/S5751308987/5951742.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Honeywell Total Connect WAP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Honeywell_Total_Connect_WAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Field Device Access Point Gen3 User's Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/S5751307990/5131651.pdf",
+      "date": null,
+      "last_updated": "2025-06-01"
+    },
+    {
+      "title": "FCC IDs | Rfwel Wireless Engineering & Technology Research",
+      "url": "https://wdi.rfwel.com/fcc-id/?page=7",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] ONEWIRELESS Field Device Access Point User's Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/S5751308987/5951742.pdf",
+      "date": null,
+      "last_updated": "2024-08-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27IP1006RRV2  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

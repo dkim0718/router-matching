@@ -1,0 +1,65 @@
+{
+  "id": "e1ecd73c-cef1-41b1-9957-d0fe3a260fd5",
+  "model": "sonar-pro",
+  "created": 1752336056,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Gateway_WGR-250",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=385100&highlight=",
+    "https://wikidevi.wi-cat.ru/SparkLAN_WX-6615",
+    "https://wikidevi.wi-cat.ru/List_of_SparkLAN_Wireless_Devices",
+    "https://fcc.report/FCC-ID/RYK-WPET236ACNBT"
+  ],
+  "search_results": [
+    {
+      "title": "Gateway WGR-250 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateway_WGR-250",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Zonet ZSR2104WE? - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=385100&highlight=",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SparkLAN WX-6615 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SparkLAN_WX-6615",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "List of SparkLAN Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_SparkLAN_Wireless_Devices",
+      "date": "2022-05-17",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "ryk-wpet236acnbt - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RYK-WPET236ACNBT",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-R930116G  \nsources: [1];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

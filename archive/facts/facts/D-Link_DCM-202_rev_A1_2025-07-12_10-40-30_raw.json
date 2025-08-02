@@ -1,0 +1,65 @@
+{
+  "id": "996e397d-5213-4bac-a627-0f879ea09009",
+  "model": "sonar-pro",
+  "created": 1752331230,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.csicable.com/attachments/File/ModemPDF/dcm202_manual.pdf",
+    "ftp://dlink.ru/pub/Modem/DCM-202_RU_C/Description/DCM-202_C1_Manual_v2.00.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/Wired",
+    "https://fcc.report/company/D-Link-Corp",
+    "http://legacyfiles.us.dlink.com/DCM-202/REVA/DCM-202_QIG_1.00_EN.PDF"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Manual D-Link DCM-202 - CSI Cable Services",
+      "url": "https://www.csicable.com/attachments/File/ModemPDF/dcm202_manual.pdf",
+      "date": null,
+      "last_updated": "2024-01-16"
+    },
+    {
+      "title": "[PDF] Table of Contents - D-Link",
+      "url": "ftp://dlink.ru/pub/Modem/DCM-202_RU_C/Description/DCM-202_C1_Manual_v2.00.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/D-Link/Wired",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/Wired",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] DCM-202 - D-Link",
+      "url": "http://legacyfiles.us.dlink.com/DCM-202/REVA/DCM-202_QIG_1.00_EN.PDF",
+      "date": null,
+      "last_updated": "2024-09-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL6300VA1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

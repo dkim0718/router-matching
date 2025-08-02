@@ -1,0 +1,65 @@
+{
+  "id": "fe2a72ff-78af-4077-8af2-5d8fdcaca3c4",
+  "model": "sonar-pro",
+  "created": 1752338997,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 58,
+    "total_tokens": 119,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manual.nz/intellinet/wireless-gigabit-router-524315/manual",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Intellinet_524490_Wireless_300N_4-Port_Router",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Intellinet_524780"
+  ],
+  "search_results": [
+    {
+      "title": "Intellinet Wireless Gigabit Router 524315 - Manual.nz",
+      "url": "https://www.manual.nz/intellinet/wireless-gigabit-router-524315/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Intellinet 524490 Wireless 300N 4-Port Router - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intellinet_524490_Wireless_300N_4-Port_Router",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Intellinet 524780 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intellinet_524780",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][5]\n\nThere is no publicly listed FCCID for the Intellinet 524315 in the available search results. Documentation confirms FCC Class B certification for this model, but does not provide a specific FCCID[1][5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

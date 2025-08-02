@@ -1,0 +1,65 @@
+{
+  "id": "a7f7a48b-0641-4b98-8c76-256df76efade",
+  "model": "sonar-pro",
+  "created": 1752341308,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://m.media-amazon.com/images/I/C1W5A2dKRaS.pdf",
+    "https://www.192-168-0-1login.org/router/asante/friendlynet-fr1004/1171/",
+    "https://portforward.com/asante/friendlynet-fr1004/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://modem.tools/router/asante/friendlynet-fr1004"
+  ],
+  "search_results": [
+    {
+      "title": "Asante FriendlyNET FR1000 Series",
+      "url": "https://m.media-amazon.com/images/I/C1W5A2dKRaS.pdf",
+      "date": null,
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "Asante FriendlyNET FR1004 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/asante/friendlynet-fr1004/1171/",
+      "date": "2020-08-01",
+      "last_updated": "2024-12-09"
+    },
+    {
+      "title": "How to Open Ports in a Asante FriendlyNet FR1004 Router",
+      "url": "https://portforward.com/asante/friendlynet-fr1004/",
+      "date": "2024-05-24",
+      "last_updated": "2024-12-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FriendlyNet FR1004 Asante Default Router Login and Password",
+      "url": "https://modem.tools/router/asante/friendlynet-fr1004",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

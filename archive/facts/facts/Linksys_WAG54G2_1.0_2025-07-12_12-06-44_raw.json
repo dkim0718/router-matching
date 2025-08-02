@@ -1,0 +1,65 @@
+{
+  "id": "4ad108c0-5268-42c2-a46d-979f70cc7769",
+  "model": "sonar-pro",
+  "created": 1752336404,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://icecat.biz/en/p/linksys/wag54g2-uk/wireless+routers-wag54g2+wireless-g+adsl2+-gateway-1713625.html",
+    "https://www.linksysinfo.org/index.php?resources%2Fautopsy-linksys-wrt54g-and-wrt54gs-hardware-versions-under-the-knife.39%2F",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAG54G2",
+    "https://support.linksys.com/kb/article/117-en/",
+    "https://fcc.report/company/Linksys-L-L-C"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WAG54G2 Wireless-G ADSL2+-gateway wireless router Black",
+      "url": "https://icecat.biz/en/p/linksys/wag54g2-uk/wireless+routers-wag54g2+wireless-g+adsl2+-gateway-1713625.html",
+      "date": "2024-03-07",
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT54G and WRT54GS Hardware Versions Under the Knife",
+      "url": "https://www.linksysinfo.org/index.php?resources%2Fautopsy-linksys-wrt54g-and-wrt54gs-hardware-versions-under-the-knife.39%2F",
+      "date": "2019-07-07",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "Linksys WAG54G2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAG54G2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How do I find the model, MAC address, and serial number of my ...",
+      "url": "https://support.linksys.com/kb/article/117-en/",
+      "date": "2025-01-01",
+      "last_updated": "2025-06-06"
+    },
+    {
+      "title": "LINKSYS LLC FCC Filings",
+      "url": "https://fcc.report/company/Linksys-L-L-C",
+      "date": "2020-08-12",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WAG54G2  \nsources: [5][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

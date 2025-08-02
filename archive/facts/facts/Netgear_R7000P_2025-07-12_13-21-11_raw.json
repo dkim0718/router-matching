@@ -1,0 +1,65 @@
+{
+  "id": "f30edc12-d974-4632-91ba-3f3923649567",
+  "model": "sonar-pro",
+  "created": 1752340871,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1313901&sid=146238db8a17d3af13285e0b31b6ad0b",
+    "https://deviwiki.com/wiki/Netgear_R7000",
+    "https://manuals.plus/netgear/r7000p-nighthawk-smart-wifi-router-manual",
+    "https://wiki.dd-wrt.com/wiki/index.php/Netgear_R7000P",
+    "https://fccid.io/PY316200351"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - Netgear Nighthawk AC2300 R7000P",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1313901&sid=146238db8a17d3af13285e0b31b6ad0b",
+      "date": "2025-03-26",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear R7000",
+      "url": "https://deviwiki.com/wiki/Netgear_R7000",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "R7000P Nighthawk Smart WiFi Router Installation Guide",
+      "url": "https://manuals.plus/netgear/r7000p-nighthawk-smart-wifi-router-manual",
+      "date": "2023-05-05",
+      "last_updated": "2024-12-26"
+    },
+    {
+      "title": "Netgear R7000P - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Netgear_R7000P",
+      "date": "2024-08-08",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY316200351 AC2300 Smart WiFi Router by Netgear ...",
+      "url": "https://fccid.io/PY316200351",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316200351\nsources: [3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

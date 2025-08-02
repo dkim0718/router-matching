@@ -1,0 +1,65 @@
+{
+  "id": "767e5a75-b76a-42fb-94b2-f9c927accd56",
+  "model": "sonar-pro",
+  "created": 1752339823,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 26,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/MSQAX200NG",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640U_rev_B2"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUSTeK Computer Inc Intel WiFi 6 AX200 AX200NG - FCC ID",
+      "url": "https://fccid.io/MSQAX200NG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D-Link DSL-2640U rev B2",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640U_rev_B2",
+      "date": "2020-08-21",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQAAM6KTPB2; MSQAAM6KVIB6  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

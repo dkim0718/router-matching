@@ -1,0 +1,65 @@
+{
+  "id": "4e2efd1b-c917-4954-8c92-1470db434ae1",
+  "model": "sonar-pro",
+  "created": 1752336189,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://router-network.com/d-link/dir-513-rev-a2",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.192-168-0-1login.org/router/d-link/dir-513-rev-a2/140/",
+    "https://router-network.com/d-link/dir-513a2"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link - DIR-513 rev A2 Default Login and Password - Router Network",
+      "url": "https://router-network.com/d-link/dir-513-rev-a2",
+      "date": null,
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-513 rev A2 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/d-link/dir-513-rev-a2/140/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link - DIR-513A2 Default Login and Password - Router Network",
+      "url": "https://router-network.com/d-link/dir-513a2",
+      "date": null,
+      "last_updated": "2025-06-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR513A1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

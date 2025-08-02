@@ -1,0 +1,65 @@
+{
+  "id": "ebbd64eb-aadf-4c77-a158-098442881073",
+  "model": "sonar-pro",
+  "created": 1752336213,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-AC1200G",
+    "https://deviwiki.com/wiki/ASUS_RT-AC1200",
+    "https://fcc.report/FCC-ID/MSQ-RTAC4A00",
+    "https://fccid.io/MSQ-RT1D00",
+    "https://fccid.io/MSQ-RT1E00"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC1200G - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC1200G",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-20"
+    },
+    {
+      "title": "ASUS RT-AC1200",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC1200",
+      "date": "2021-10-07",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "MSQ-RTAC4A00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAC4A00",
+      "date": "2019-09-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID MSQ-RT1D00 Wireless-AC1200 Dual Band USB ...",
+      "url": "https://fccid.io/MSQ-RT1D00",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID MSQ-RT1E00 RT-AC1200G Dual Band 2x2 Wireless ...",
+      "url": "https://fccid.io/MSQ-RT1E00",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RT1E00  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

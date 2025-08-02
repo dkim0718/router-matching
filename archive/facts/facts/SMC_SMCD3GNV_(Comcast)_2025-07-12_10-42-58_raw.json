@@ -1,0 +1,65 @@
+{
+  "id": "b42af20b-ff23-4fb5-a9e5-a0ce1ea5b9ff",
+  "model": "sonar-pro",
+  "created": 1752331378,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMCD3GNV3",
+    "https://deviwiki.com/wiki/Alpha_Networks_WMP-N14",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCD3GNV_(Comcast)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCD3GNV3"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCD3GNV3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCD3GNV3",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Alpha Networks WMP-N14",
+      "url": "https://deviwiki.com/wiki/Alpha_Networks_WMP-N14",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCD3GNV (Comcast) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCD3GNV_(Comcast)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMCD3GNV3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCD3GNV3",
+      "date": "2012-11-26",
+      "last_updated": "2025-04-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-WMPN13A1\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

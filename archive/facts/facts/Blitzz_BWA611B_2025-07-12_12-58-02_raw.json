@@ -1,0 +1,65 @@
+{
+  "id": "acdbc4a3-9924-4c4f-a981-a7cbb8172e78",
+  "model": "sonar-pro",
+  "created": 1752339482,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Blitzz",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://techinfodepot.shoutwiki.com/wiki/AboCom",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Blitzz - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Blitzz",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "AboCom - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AboCom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4ARM804  \nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

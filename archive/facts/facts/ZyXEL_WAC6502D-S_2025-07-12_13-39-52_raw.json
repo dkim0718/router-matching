@@ -1,0 +1,65 @@
+{
+  "id": "631e423a-3669-48df-8ab7-3c1bb1b74ebd",
+  "model": "sonar-pro",
+  "created": 1752341992,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 30,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.shi.com/product/29953830/Zyxel-WAC6502D-S-Wireless-access-point",
+    "https://deviwiki.com/wiki/ZyXEL_WAC6502D-S",
+    "https://www.zyxel.com/us/en-us/products/wireless/802-11ac-dual-radio-unified-pro-access-point-wac6500-series/specifications",
+    "https://fccid.io/i88wac6552ds",
+    "https://wikidevi.wi-cat.ru/ZyXEL"
+  ],
+  "search_results": [
+    {
+      "title": "Zyxel WAC6502D-S - Wireless access point | Overview, Specs, Details",
+      "url": "https://www.shi.com/product/29953830/Zyxel-WAC6502D-S-Wireless-access-point",
+      "date": "2020-01-01",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "ZyXEL WAC6502D-S - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_WAC6502D-S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "802.11ac Dual Radio Unified Pro Access Point - Specifications - Zyxel",
+      "url": "https://www.zyxel.com/us/en-us/products/wireless/802-11ac-dual-radio-unified-pro-access-point-wac6500-series/specifications",
+      "date": null,
+      "last_updated": "2025-03-27"
+    },
+    {
+      "title": "FCC ID I88WAC6552D-S",
+      "url": "https://fccid.io/i88wac6552ds",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL",
+      "date": "2025-01-16",
+      "last_updated": "2025-06-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88WAC6502D-E; I88WAC6503D-S  \nsources: [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

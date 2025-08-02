@@ -1,0 +1,65 @@
+{
+  "id": "6e3c1a04-c87c-49b4-9a0d-cf41f2d32cd8",
+  "model": "sonar-pro",
+  "created": 1752338769,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 22,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/mxfa930909g/478162.pdf",
+    "https://www.192-168-0-1login.org/router/dell/wireless-4350-small-network-access-point-wapa-118gd/2652/",
+    "https://techinfodepot.shoutwiki.com/wiki/Dell_Wireless_4350_Small_Network_Access_Point_(WAPA-118GD)",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Dell",
+    "https://device.report/fccid/MXFA930909G"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FCC ID: MXF-A930909G",
+      "url": "https://fcc.report/FCC-ID/mxfa930909g/478162.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Dell Wireless 4350 Small Network Access Point (WAPA-118GD)",
+      "url": "https://www.192-168-0-1login.org/router/dell/wireless-4350-small-network-access-point-wapa-118gd/2652/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Dell Wireless 4350 Small Network Access Point (WAPA-118GD)",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Dell_Wireless_4350_Small_Network_Access_Point_(WAPA-118GD)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Dell - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Dell",
+      "date": "2020-12-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Dell Wireless 4350 Small Network Access Point - device.report",
+      "url": "https://device.report/fccid/MXFA930909G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-A930909G  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d1a8d619-4eb0-41df-9e94-ce408dfa61a2",
+  "model": "sonar-pro",
+  "created": 1752336708,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 21,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fratec.net/pdf/rb750g.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_750G_(RB750G)",
+    "https://wikidevi.wi-cat.ru/MikroTik",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RouterBOARD 750G",
+      "url": "https://www.fratec.net/pdf/rb750g.pdf",
+      "date": null,
+      "last_updated": "2024-03-15"
+    },
+    {
+      "title": "MikroTik RouterBOARD 750G (RB750G) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_750G_(RB750G)",
+      "date": null,
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "MikroTik - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik",
+      "date": "2024-07-27",
+      "last_updated": "2025-05-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik/FCC ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

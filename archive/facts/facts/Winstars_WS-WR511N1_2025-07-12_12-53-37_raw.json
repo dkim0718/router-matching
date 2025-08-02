@@ -1,0 +1,65 @@
+{
+  "id": "ecfaf191-4a2b-48d2-9351-7167059773bd",
+  "model": "sonar-pro",
+  "created": 1752339217,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 12,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NZ3WS-WN518/1795014.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Winstars",
+    "https://techinfodepot.shoutwiki.com/wiki/Winstars_WS-WR511N1",
+    "https://techinfodepot.shoutwiki.com/wiki/Winstars_WS-WN575A2",
+    "https://router-network.com/winstars/ws-wr511n1"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Label Information",
+      "url": "https://fcc.report/FCC-ID/NZ3WS-WN518/1795014.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Winstars - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Winstars",
+      "date": "2018-07-25",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "Winstars WS-WR511N1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Winstars_WS-WR511N1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Winstars WS-WN575A2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Winstars_WS-WN575A2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Winstars - WS-WR511N1 Default Login and Password",
+      "url": "https://router-network.com/winstars/ws-wr511n1",
+      "date": null,
+      "last_updated": "2024-11-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

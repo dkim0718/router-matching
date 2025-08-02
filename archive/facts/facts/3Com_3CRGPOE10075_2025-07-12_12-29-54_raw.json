@@ -1,0 +1,65 @@
+{
+  "id": "e77c840d-699e-4f47-b9e9-bddf9fafc824",
+  "model": "sonar-pro",
+  "created": 1752337794,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 15,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.mcac.com/3crgpoe10075.html",
+    "https://www.manualowl.com/p/3Com/3CRGPOE10075-US/Manual/36201",
+    "https://techinfodepot.shoutwiki.com/wiki/AMD",
+    "https://www.manualslib.com/products/3com-Officeconnect-3crgpoe10075-39986.html",
+    "https://wikidevi.wi-cat.ru/SerComm"
+  ],
+  "search_results": [
+    {
+      "title": "3CRGPOE10075 3Com OfficeConnect Wireless 108Mbps 11g PoE ...",
+      "url": "https://www.mcac.com/3crgpoe10075.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OfficeConnect Wireless 108Mbps 11g PoE Access Point - Manual Owl",
+      "url": "https://www.manualowl.com/p/3Com/3CRGPOE10075-US/Manual/36201",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AMD - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AMD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3com OfficeConnect 3CRGPOE10075 Manuals - ManualsLib",
+      "url": "https://www.manualslib.com/products/3com-Officeconnect-3crgpoe10075-39986.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SerComm - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SerComm",
+      "date": "2020-08-27",
+      "last_updated": "2025-05-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27AP51GA  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

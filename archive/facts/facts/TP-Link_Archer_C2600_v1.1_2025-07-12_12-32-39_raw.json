@@ -1,0 +1,65 @@
+{
+  "id": "26b28c82-bf6e-4d96-808c-cdeacc7c3d2c",
+  "model": "sonar-pro",
+  "created": 1752337959,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C2600_v1.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C2600_v1.x",
+    "https://www.tp-link.com/us/support/download/archer-c2600/",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c2600?do="
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer C2600 v1.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C2600_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "TP-LINK PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TP-LINK Archer C2600 v1.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C2600_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "Download for Archer C2600 V1 - TP-Link",
+      "url": "https://www.tp-link.com/us/support/download/archer-c2600/",
+      "date": "2022-02-21",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link Archer C2600 v1.0, v1.1",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c2600?do=",
+      "date": "2025-06-04",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C2600  \nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

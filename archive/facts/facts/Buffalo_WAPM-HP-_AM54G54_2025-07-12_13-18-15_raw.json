@@ -1,0 +1,65 @@
+{
+  "id": "9af25e58-22f5-4364-a37c-8740958a2d57",
+  "model": "sonar-pro",
+  "created": 1752340695,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://fccid.io/FDI-09101577-0/User-Manual/Manual-4-569043",
+    "https://device.report/buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "Default SSID (2.4GHz) - FC MODEL: WHR-HP-G54",
+      "url": "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "BUFFALO . Air Station (High Power Wireless Router) - FCC ID",
+      "url": "https://fccid.io/FDI-09101577-0/User-Manual/Manual-4-569043",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BUFFALO Device Database",
+      "url": "https://device.report/buffalo",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID listed (Japan model, not FCC certified)\n\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "74ea6d25-0f7d-4fbb-9bdc-99d12ca82502",
+  "model": "sonar-pro",
+  "created": 1752337277,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_AIR-LAP1252AG-A-K9",
+    "https://fcc.report/FCC-ID/LDK102100/2949472.pdf",
+    "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/2600/quick/guide/ap2600getstart.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_AIR-CAP2602E-A-K9"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco AIR-LAP1252AG-A-K9 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_AIR-LAP1252AG-A-K9",
+      "date": "2019-12-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AIR-AP3802I-B-K9 AIR-AP3802I-UXK9 AIR-AP2802I-B- ...",
+      "url": "https://fcc.report/FCC-ID/LDK102100/2949472.pdf",
+      "date": null,
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "Getting Started Guide for Cisco 2600 Series Access Points",
+      "url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/2600/quick/guide/ap2600getstart.html",
+      "date": "2019-07-11",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cisco AIR-CAP2602E-A-K9 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_AIR-CAP2602E-A-K9",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102089  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

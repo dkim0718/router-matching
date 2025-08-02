@@ -1,0 +1,65 @@
+{
+  "id": "66d9ec09-5ebb-49fb-b5ee-a33ab2627922",
+  "model": "sonar-pro",
+  "created": 1752337527,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20506L/Manual/DIR_506L_A2_Manual_v1_30_EU.pdf",
+    "https://wikidevi.wi-cat.ru/AMIT",
+    "https://www.youtube.com/watch?v=E3GdpySIWhg",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DIR-506L_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] D-Link DIR-506L User Manual",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20506L/Manual/DIR_506L_A2_Manual_v1_30_EU.pdf",
+      "date": "2013-03-28",
+      "last_updated": "2024-11-25"
+    },
+    {
+      "title": "AMIT",
+      "url": "https://wikidevi.wi-cat.ru/AMIT",
+      "date": "2017-09-21",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "How to Set Up DIR-506L - YouTube",
+      "url": "https://www.youtube.com/watch?v=E3GdpySIWhg",
+      "date": "2013-02-26",
+      "last_updated": "2024-11-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-506L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-506L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR506LA1  \nsources: [2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

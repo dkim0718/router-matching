@@ -1,0 +1,65 @@
+{
+  "id": "ac76b6ec-9898-4f6e-a657-a19a4b3b4e82",
+  "model": "sonar-pro",
+  "created": 1752337542,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.4gltemall.com/huawei-ws860s-honor-cube-wireless-router.html",
+    "https://modemly.com/Huawei-WS860s-Honor-Cube-router-setup",
+    "https://www.huawei.com/en/psirt/security-advisories/hw-396206",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Huawei_Honor_Pro2_(Honor_Cube)"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei WS860S Honor Cube Wireless Router",
+      "url": "https://www.4gltemall.com/huawei-ws860s-honor-cube-wireless-router.html",
+      "date": "2010-01-01",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "Huawei WS860s Honor Cube Router Login and Password",
+      "url": "https://modemly.com/Huawei-WS860s-Honor-Cube-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Security Advisory-File Upload Vulnerability on ...",
+      "url": "https://www.huawei.com/en/psirt/security-advisories/hw-396206",
+      "date": "2014-11-14",
+      "last_updated": "2024-12-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Huawei Honor Pro2 (Honor Cube)",
+      "url": "https://deviwiki.com/wiki/Huawei_Honor_Pro2_(Honor_Cube)",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QIS-WS860  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

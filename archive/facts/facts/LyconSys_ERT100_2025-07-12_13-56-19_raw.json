@@ -1,0 +1,65 @@
+{
+  "id": "5586c38d-f401-4e6f-8043-f1a995ae9482",
+  "model": "sonar-pro",
+  "created": 1752342979,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Infineon",
+    "https://deviwiki.com/wiki/Infineon",
+    "https://fcc.report/FCC-ID/Q87-WRT100"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Infineon - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Infineon",
+      "date": "2024-07-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Infineon - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Infineon",
+      "date": "2018-02-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Q87-WRT100 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WRT100",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

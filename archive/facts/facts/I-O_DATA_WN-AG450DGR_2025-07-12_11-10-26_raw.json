@@ -1,0 +1,65 @@
+{
+  "id": "b9284140-2499-4944-ba27-9fcd4108df33",
+  "model": "sonar-pro",
+  "created": 1752333026,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/04bb",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/I-O_DATA_WN-AC1600DGR",
+    "https://help.getac.com/kb/article/636-finding-fcc-id/",
+    "https://wikidevi.wi-cat.ru/Senao"
+  ],
+  "search_results": [
+    {
+      "title": "I-O DATA - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/04bb",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "I-O DATA WN-AC1600DGR - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/I-O_DATA_WN-AC1600DGR",
+      "date": "2013-06-12",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "Finding FCC ID - GVS Support Help Desk",
+      "url": "https://help.getac.com/kb/article/636-finding-fcc-id/",
+      "date": "2025-03-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Senao",
+      "url": "https://wikidevi.wi-cat.ru/Senao",
+      "date": "2024-07-17",
+      "last_updated": "2025-03-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SCD03003  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

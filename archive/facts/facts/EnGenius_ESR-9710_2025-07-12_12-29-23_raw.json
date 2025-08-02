@@ -1,0 +1,65 @@
+{
+  "id": "58aff974-00af-4e95-aae0-bf244aaa485f",
+  "model": "sonar-pro",
+  "created": 1752337763,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Rosewill_RNX-N4",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://www.newegg.com/engenius-esr-9710-ieee-802-11b-g-ieee-802-11n-draft/p/N82E16833168034",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius"
+  ],
+  "search_results": [
+    {
+      "title": "Rosewill RNX-N4",
+      "url": "https://deviwiki.com/wiki/Rosewill_RNX-N4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ESR-9710 300Mbps 10/100 WAN 4 ...",
+      "url": "https://www.newegg.com/engenius-esr-9710-ieee-802-11b-g-ieee-802-11n-draft/p/N82E16833168034",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR97107001\n\nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

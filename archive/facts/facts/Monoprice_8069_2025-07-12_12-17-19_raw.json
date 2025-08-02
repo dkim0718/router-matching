@@ -1,0 +1,65 @@
+{
+  "id": "fa36b75f-f9c7-49ba-9291-407ad851bbbe",
+  "model": "sonar-pro",
+  "created": 1752337039,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Monoprice_8069",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/2ADDH-139262",
+    "https://fcc.report/FCC-ID/2ADDH43452",
+    "https://fcc.report/company/Monoprice-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "Monoprice 8069 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Monoprice_8069",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Monoprice, . Wifi stream Music Receiver 139262 FCC ID 2ADDH ...",
+      "url": "https://fccid.io/2ADDH-139262",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2ADDH43452 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2ADDH43452",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Monoprice, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Monoprice-Inc",
+      "date": "2023-08-26",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

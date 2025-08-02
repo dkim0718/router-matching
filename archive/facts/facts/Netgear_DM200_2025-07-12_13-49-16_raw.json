@@ -1,0 +1,65 @@
+{
+  "id": "cb018b04-b4d2-4534-adc6-68dbf6a42efc",
+  "model": "sonar-pro",
+  "created": 1752342556,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.downloads.netgear.com/files/GDC/DM200/DM200_UM_EN.pdf",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://fccid.io/PY3"
+  ],
+  "search_results": [
+    {
+      "title": "Broadband High-Speed DSL Modem - User Manual",
+      "url": "https://www.downloads.netgear.com/files/GDC/DM200/DM200_UM_EN.pdf",
+      "date": null,
+      "last_updated": "2025-02-02"
+    },
+    {
+      "title": "Netgear PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear Incorporated FCC ID Applications (PY3)",
+      "url": "https://fccid.io/PY3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3DM200  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c02ec53c-a34b-474f-a955-1a84744f24f0",
+  "model": "sonar-pro",
+  "created": 1752335803,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 32,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q9DARUBA6061",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/Q9DAP6061SDR/User-Manual/User-Manual-820632",
+    "https://deviwiki.com/wiki/Aruba_Networks_AP61",
+    "https://fcc.report/FCC-ID/Q9DAPIN0304305"
+  ],
+  "search_results": [
+    {
+      "title": "q9daruba6061 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q9DARUBA6061",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AP6061SDR AP 60 and AP 61 Single-Radio Wireless Access ...",
+      "url": "https://fccid.io/Q9DAP6061SDR/User-Manual/User-Manual-820632",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks AP61",
+      "url": "https://deviwiki.com/wiki/Aruba_Networks_AP61",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q9DAPIN0304305",
+      "url": "https://fcc.report/FCC-ID/Q9DAPIN0304305",
+      "date": "2018-01-02",
+      "last_updated": "2025-01-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DAP6061SDR; Q9DARUBA6061  \nsources: [3]; [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "47b815bb-d16b-41ad-a25d-88ce33a7928d",
+  "model": "sonar-pro",
+  "created": 1752337693,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.draytek.co.uk/support/downloads/legacy-products/legacy-router/vigor-2200-usb",
+    "https://fcc.report/company/Draytek-Corp",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek/Wired",
+    "https://wikidevi.wi-cat.ru/0675",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek"
+  ],
+  "search_results": [
+    {
+      "title": "Vigor 2200 USB - DrayTek",
+      "url": "https://www.draytek.co.uk/support/downloads/legacy-products/legacy-router/vigor-2200-usb",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Draytek Corporation FCC Filings",
+      "url": "https://fcc.report/company/Draytek-Corp",
+      "date": "2025-03-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/DrayTek/Wired - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek/Wired",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DrayTek - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/0675",
+      "date": "2023-07-18",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/DrayTek",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: DRADL01BV120  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

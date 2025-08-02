@@ -1,0 +1,65 @@
+{
+  "id": "288a3a32-97a4-419b-be41-02c4255368e4",
+  "model": "sonar-pro",
+  "created": 1752340769,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 91,
+    "total_tokens": 157,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/YCP-MB1263-001/4761732.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.st.com/resource/en/user_manual/um2648-evaluation-boards-with-increasedfrequency-800-mhz-stm32mp157-mpus-stmicroelectronics.pdf",
+    "https://fcc.report/FCC-ID/RI7WE310G4/6218026.pdf",
+    "https://openwrt.org/toh/unbranded/a5-v11"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Evaluation board with increased-frequency 800 MHz STM32MP157 ...",
+      "url": "https://fcc.report/FCC-ID/YCP-MB1263-001/4761732.pdf",
+      "date": null,
+      "last_updated": "2024-11-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] UM2648 - STMicroelectronics",
+      "url": "https://www.st.com/resource/en/user_manual/um2648-evaluation-boards-with-increasedfrequency-800-mhz-stm32mp157-mpus-stmicroelectronics.pdf",
+      "date": null,
+      "last_updated": "2024-04-19"
+    },
+    {
+      "title": "[PDF] WE310G4-I/P Module - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RI7WE310G4/6218026.pdf",
+      "date": "2022-11-08",
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "[OpenWrt Wiki] A5-V11 3G/4G Router",
+      "url": "https://openwrt.org/toh/unbranded/a5-v11",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no confirmed FCCID for the **A5-V11** evaluation board or unbranded board in the provided search results. Community documentation for the A5-V11 3G/4G router suggests it is a generic, often unbranded device, and recommends physically inspecting the PCB for identification markings, as FCC certification details are generally not provided for such unbranded models[5].\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

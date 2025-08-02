@@ -1,0 +1,65 @@
+{
+  "id": "0ef26a88-8bc8-4d0f-bd9a-624f7d0c4db7",
+  "model": "sonar-pro",
+  "created": 1752336502,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-300S_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DIR-300_rev_C1",
+    "https://deviwiki.com/wiki/D-Link_DIR-300_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DIR-300_rev_D1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-300S rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-300S_rev_A1",
+      "date": "2022-03-27",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "D-Link DIR-300 rev C1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-300_rev_C1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-300 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-300_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-300 rev D1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-300_rev_D1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR300D1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

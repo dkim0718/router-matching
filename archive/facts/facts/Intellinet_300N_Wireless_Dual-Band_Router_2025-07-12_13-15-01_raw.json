@@ -1,0 +1,65 @@
+{
+  "id": "56f8ddc3-35db-4135-a059-529b2903979f",
+  "model": "sonar-pro",
+  "created": 1752340501,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 28,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Intellinet_300N_Wireless_LAN_Broadband_Router_(unk._model)",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=285551&sid=93a5cd0734b60a6b6298c5fe9f270707",
+    "https://wikidevi.wi-cat.ru/Intellinet_524490_Wireless_300N_4-Port_Router",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Intellinet_524780"
+  ],
+  "search_results": [
+    {
+      "title": "Intellinet 300N Wireless LAN Broadband Router (unk. model ...",
+      "url": "https://wikidevi.wi-cat.ru/Intellinet_300N_Wireless_LAN_Broadband_Router_(unk._model)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - intellinet 300n router rev 1",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=285551&sid=93a5cd0734b60a6b6298c5fe9f270707",
+      "date": "2015-08-31",
+      "last_updated": null
+    },
+    {
+      "title": "Intellinet 524490 Wireless 300N 4-Port Router - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intellinet_524490_Wireless_300N_4-Port_Router",
+      "date": "2023-06-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Intellinet 524780 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intellinet_524780",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564250816; NDD9564281014  \nsources: [1]; [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

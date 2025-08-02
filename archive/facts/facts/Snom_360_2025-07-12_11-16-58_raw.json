@@ -1,0 +1,65 @@
+{
+  "id": "641eac83-4f55-4fab-b72c-009f11bcb0ec",
+  "model": "sonar-pro",
+  "created": 1752333418,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 15,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.bicomsystems.com/UADs/Snom_360",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/XPYBMD360/4546030.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/"
+  ],
+  "search_results": [
+    {
+      "title": "Snom 360 User Manual",
+      "url": "https://wiki.bicomsystems.com/UADs/Snom_360",
+      "date": "2022-07-27",
+      "last_updated": "2024-11-19"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "BMD-360",
+      "url": "https://fcc.report/FCC-ID/XPYBMD360/4546030.pdf",
+      "date": "2019-10-21",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XPYBMD360  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

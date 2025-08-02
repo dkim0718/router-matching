@@ -1,0 +1,65 @@
+{
+  "id": "d3183e90-d900-476e-a62a-fb05a04a01ec",
+  "model": "sonar-pro",
+  "created": 1752340080,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7438RPn_Air",
+    "https://edimax.freshdesk.com/support/solutions/articles/14000032335-setup-or-reconfigure-ew-7438rpn-series-n300-wifi-extender",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7438RPn_v1",
+    "https://device.report/edimax",
+    "https://wikidevi.wi-cat.ru/Edimax_EW-7438RPn_v1"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax EW-7438RPn Air - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7438RPn_Air",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Setup or Reconfigure EW-7438RPn Series N300 WiFi Extender",
+      "url": "https://edimax.freshdesk.com/support/solutions/articles/14000032335-setup-or-reconfigure-ew-7438rpn-series-n300-wifi-extender",
+      "date": "2016-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax EW-7438RPn v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7438RPn_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax Technology Co., Ltd. Device Database",
+      "url": "https://device.report/edimax",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax EW-7438RPn v1",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_EW-7438RPn_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9574381114  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

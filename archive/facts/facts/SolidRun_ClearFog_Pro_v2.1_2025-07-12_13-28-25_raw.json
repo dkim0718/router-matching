@@ -1,0 +1,65 @@
+{
+  "id": "1547d847-16c0-4477-a4d9-b78a8a3c7f05",
+  "model": "sonar-pro",
+  "created": 1752341305,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://solidrun.atlassian.net/wiki/spaces/developer/pages/197493369",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/company/Solidrun-L-T-D",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://community.solid-run.com/t/clearfog-pro-cn9130-networking-lan-switch-1-2-3-4-5-rj45/556"
+  ],
+  "search_results": [
+    {
+      "title": "ClearFog Pro - Developer Center - SolidRun",
+      "url": "https://solidrun.atlassian.net/wiki/spaces/developer/pages/197493369",
+      "date": "2021-12-07",
+      "last_updated": "2025-01-10"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "SolidRun Ltd FCC Filings",
+      "url": "https://fcc.report/company/Solidrun-L-T-D",
+      "date": "2023-09-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Clearfog PRO CN9130: networking LAN switch (1-2-3-4-5)",
+      "url": "https://community.solid-run.com/t/clearfog-pro-cn9130-networking-lan-switch-1-2-3-4-5-rj45/556",
+      "date": "2023-01-10",
+      "last_updated": "2025-02-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2BA24-SRG0400  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

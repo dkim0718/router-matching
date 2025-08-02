@@ -1,0 +1,65 @@
+{
+  "id": "f3786cf5-44ca-411e-a045-8a230053eaae",
+  "model": "sonar-pro",
+  "created": 1752343829,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://wikidevi.wi-cat.ru/AMIT",
+    "https://router-network.com/amit/wqs418"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AMIT - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AMIT",
+      "date": "2017-09-21",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "AMIT - WQS418 Default Login and Password - Router Network",
+      "url": "https://router-network.com/amit/wqs418",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PBLWL541M  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

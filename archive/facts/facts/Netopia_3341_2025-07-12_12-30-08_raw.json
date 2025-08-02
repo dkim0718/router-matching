@@ -1,0 +1,65 @@
+{
+  "id": "c72c5140-ed1a-45fd-89da-5e7f6002f31c",
+  "model": "sonar-pro",
+  "created": 1752337808,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 24,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.modem.tools/router/netopia/3341-006",
+    "https://www.manualslib.com/manual/299098/Netopia-Cayman-3341.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.manualslib.com/manual/299107/Netopia-3341-Ent.html"
+  ],
+  "search_results": [
+    {
+      "title": "3341-006 Netopia Default Router Login and Password - Modem.Tools",
+      "url": "https://www.modem.tools/router/netopia/3341-006",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netopia Cayman 3341 Quick Start Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/299098/Netopia-Cayman-3341.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Netopia 3341-ENT Firmware User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/299107/Netopia-3341-Ent.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided results.  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

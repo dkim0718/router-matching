@@ -1,0 +1,65 @@
+{
+  "id": "dc9bdbcc-1b05-439e-ae28-986838226ee5",
+  "model": "sonar-pro",
+  "created": 1752334825,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 24,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek",
+    "http://b1s.eu/en/?start=28",
+    "https://deviwiki.com/wiki/DrayTek_Vigor_2800VG",
+    "https://fcc.report/FCC-ID/VGY2767AX",
+    "https://fccid.io/VGY2865AX"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/DrayTek",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Strona g\u0142\u00f3wna - EN",
+      "url": "http://b1s.eu/en/?start=28",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DrayTek Vigor 2800VG",
+      "url": "https://deviwiki.com/wiki/DrayTek_Vigor_2800VG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VGY2767AX - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VGY2767AX",
+      "date": "2024-09-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID VGY2865AX 35b & G.Fast Security Router by Draytek ...",
+      "url": "https://fccid.io/VGY2865AX",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JCK-GN-WIAG02  \nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

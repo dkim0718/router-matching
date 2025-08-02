@@ -1,0 +1,65 @@
+{
+  "id": "8e794960-eb01-499b-872e-a2112a39075a",
+  "model": "sonar-pro",
+  "created": 1752341784,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 45,
+    "total_tokens": 107,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/UIDG54",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://fccid.io/2AQV6BUFFALO-D5/Label/FCC-ID-Label-3982683",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/RI7LE910C1ST"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID UIDG54",
+      "url": "https://fcc.report/FCC-ID/UIDG54",
+      "date": "2023-07-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Suzhou Pairlink Network Technology . Buffalo Bluetooth 5 BLE Module",
+      "url": "https://fccid.io/2AQV6BUFFALO-D5/Label/FCC-ID-Label-3982683",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "RI7LE910C1ST - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RI7LE910C1ST",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found in the provided sources for Buffalo WVR-G54-NF; it is likely a Japan-only model and may not have an FCC ID assigned[2].  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6a57f5ab-0af1-4bde-82fb-b155e3a5915d",
+  "model": "sonar-pro",
+  "created": 1752336809,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/SWX-UAPACM",
+    "https://device.report/manual/5645949",
+    "https://fccid.io/SWX-UAPACM/User-Manual/User-Manual-3092374",
+    "https://dl.ubnt.com/guides/UniFi/UniFi_AP-AC-LR_QSG.pdf",
+    "https://techspecs.ui.com/unifi/wifi/uap-ac-mesh?subcategory=all-wifi"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID SWX-UAPACM UniFi AC Access Point by Ubiquiti ...",
+      "url": "https://fccid.io/SWX-UAPACM",
+      "date": "2017-12-01",
+      "last_updated": "2024-12-14"
+    },
+    {
+      "title": "UBIQUITI UAP-AC-M UniFi Access Point AC Mesh User ...",
+      "url": "https://device.report/manual/5645949",
+      "date": null,
+      "last_updated": "2023-11-07"
+    },
+    {
+      "title": "User Manual - Ubiquiti Networks, . UniFi AC Access Point",
+      "url": "https://fccid.io/SWX-UAPACM/User-Manual/User-Manual-3092374",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "UniFi UAP-AC-LR Quick Start Guide",
+      "url": "https://dl.ubnt.com/guides/UniFi/UniFi_AP-AC-LR_QSG.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "UniFi AC Mesh - Tech Specs",
+      "url": "https://techspecs.ui.com/unifi/wifi/uap-ac-mesh?subcategory=all-wifi",
+      "date": "2025-01-01",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-UAPACM  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

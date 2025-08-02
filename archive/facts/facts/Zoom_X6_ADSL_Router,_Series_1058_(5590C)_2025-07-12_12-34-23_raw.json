@@ -1,0 +1,65 @@
+{
+  "id": "9fbd31f5-690f-4ea2-8f24-770cba7fa034",
+  "model": "sonar-pro",
+  "created": 1752338063,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 24,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/zoom/25-115-112/5590_X6_2_2.pdf",
+    "https://fccid.io/BDN",
+    "https://fcc.report/FCC-ID/BDN-WL1046/521684.pdf",
+    "https://fcc.report/FCC-ID/BDN1058AWL",
+    "https://techinfodepot.shoutwiki.com/wiki/Zoom_X6_ADSL_Router,_Series_1058_(5590C)"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Zoom ADSL X6",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/zoom/25-115-112/5590_X6_2_2.pdf",
+      "date": null,
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "Zoom Telephonics, Inc FCC ID Applications (BDN)",
+      "url": "https://fccid.io/BDN",
+      "date": "2010-02-03",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/BDN-WL1046/521684.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BDN1058AWL - FCC ID",
+      "url": "https://fcc.report/FCC-ID/BDN1058AWL",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom X6 ADSL Router, Series 1058 (5590C) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zoom_X6_ADSL_Router,_Series_1058_(5590C)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDN1058WL; BDN1058AWL  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

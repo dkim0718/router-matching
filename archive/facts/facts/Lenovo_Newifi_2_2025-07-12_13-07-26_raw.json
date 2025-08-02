@@ -1,0 +1,65 @@
+{
+  "id": "913473a2-d66e-4761-a237-7e2e9a657563",
+  "model": "sonar-pro",
+  "created": 1752340046,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Lenovo_Newifi_2",
+    "https://techinfodepot.shoutwiki.com/wiki/Lenovo_Newifi_2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/O57TB330FU",
+    "https://www.lenovo.com/us/en/glossary/fcc-id/"
+  ],
+  "search_results": [
+    {
+      "title": "Lenovo Newifi 2",
+      "url": "https://wikidevi.wi-cat.ru/Lenovo_Newifi_2",
+      "date": "2020-01-14",
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "Lenovo Newifi 2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Lenovo_Newifi_2",
+      "date": "2016-10-27",
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID O57TB330FU Portable Tablet Computer by Lenovo ...",
+      "url": "https://fccid.io/O57TB330FU",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Why is FCC ID important?",
+      "url": "https://www.lenovo.com/us/en/glossary/fcc-id/",
+      "date": "2025-02-10",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none available  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

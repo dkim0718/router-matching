@@ -1,0 +1,65 @@
+{
+  "id": "7b3d0f72-c5b8-4a3e-97de-7e06e8289ac7",
+  "model": "sonar-pro",
+  "created": 1752334903,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-AC54U",
+    "https://openwrt.org/toh/hwdata/asus/asus_rt-ac54u",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N54U",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC54U"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC54U - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC54U",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ASUS RT-AC54U - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/asus/asus_rt-ac54u",
+      "date": "2025-07-06",
+      "last_updated": "2025-01-20"
+    },
+    {
+      "title": "ASUS RT-N54U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N54U",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS RT-AC54U - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC54U",
+      "date": "2015-01-01",
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTN54U  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

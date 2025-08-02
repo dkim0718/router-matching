@@ -1,0 +1,65 @@
+{
+  "id": "087984db-e315-4705-9b5a-0b15d7064d62",
+  "model": "sonar-pro",
+  "created": 1752340457,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 27,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Airlink101_AR360W3G",
+    "https://techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_WT-2000R",
+    "https://en.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11g",
+    "https://techinfodepot.shoutwiki.com/wiki/OvisLink_WMU-6500FS-MPCI",
+    "https://deviwiki.com/wiki/MSI_RG60G"
+  ],
+  "search_results": [
+    {
+      "title": "Airlink101 AR360W3G",
+      "url": "https://deviwiki.com/wiki/Airlink101_AR360W3G",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "OvisLink AirLive WT-2000R - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_WT-2000R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Airlink101/802dot11g",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OvisLink WMU-6500FS-MPCI - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OvisLink_WMU-6500FS-MPCI",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSI RG60G",
+      "url": "https://deviwiki.com/wiki/MSI_RG60G",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PBLWL533M  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

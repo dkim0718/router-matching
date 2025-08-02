@@ -1,0 +1,65 @@
+{
+  "id": "ad86df20-489f-4d90-8b88-9dd917d7a81a",
+  "model": "sonar-pro",
+  "created": 1752338054,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 98,
+    "total_tokens": 160,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/WatchGuard",
+    "https://fccid.io/Q6G-MF16S32E9W/Letter/Additional-Information-478870",
+    "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_Firebox_Edge_X20e-W",
+    "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_Firebox_SOHO_6_(BF4S16E5W)",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/WatchGuard",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/WatchGuard",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MF16S32E9W Firebox X Edge Cover Letter 478870.DOC ...",
+      "url": "https://fccid.io/Q6G-MF16S32E9W/Letter/Additional-Information-478870",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WatchGuard Firebox Edge X20e-W - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_Firebox_Edge_X20e-W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WatchGuard Firebox SOHO 6 (BF4S16E5W) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_Firebox_SOHO_6_(BF4S16E5W)",
+      "date": "2008-04-21",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the search results for Watchguard Firebox X1000. However, closely related Watchguard Firebox models typically use the grantee code Q6G (e.g., Q6G-XP2E6W, Q6G-MF16S32E9W) and similar naming conventions[4][1]. The specific FCCID for Firebox X1000 was not found in the provided sources.\n\nsources: [4][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

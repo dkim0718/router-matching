@@ -1,0 +1,65 @@
+{
+  "id": "f04bca35-5aa9-4cd4-a055-03009353b46f",
+  "model": "sonar-pro",
+  "created": 1752342915,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 67,
+    "total_tokens": 128,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Monoprice-Inc",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/2ADDH-139262",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Monoprice_9920"
+  ],
+  "search_results": [
+    {
+      "title": "Monoprice, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Monoprice-Inc",
+      "date": "2023-08-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Monoprice, Inc. Wifi stream Music Receiver 139262 - FCC ID",
+      "url": "https://fccid.io/2ADDH-139262",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Monoprice 9920 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Monoprice_9920",
+      "date": "2013-05-06",
+      "last_updated": "2025-05-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nNo FCC ID is listed in the available search results for the Monoprice 9920 powerline adapter. None of the referenced Monoprice FCC filings directly mention model 9920, and technical databases do not provide an FCC ID for this device."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

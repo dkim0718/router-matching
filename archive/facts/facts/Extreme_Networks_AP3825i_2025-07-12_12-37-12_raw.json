@@ -1,0 +1,65 @@
+{
+  "id": "c8029aa0-b33d-4d41-be77-b9dcd4bf88c9",
+  "model": "sonar-pro",
+  "created": 1752338232,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 58,
+    "total_tokens": 119,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Extreme_Networks_WS-AP3825i",
+    "https://techinfodepot.shoutwiki.com/wiki/Extreme_Networks",
+    "https://wikidevi.wi-cat.ru/Extreme_Networks_AP3825i",
+    "https://fccid.io/QXO-AP3915I/User-Manual/User-Manual-AP7632i-3515674",
+    "https://documentation.extremenetworks.com/Active_Archive/Wireless_Access_Points/HW_Doc/9034792-02_AP3825_QuickRef.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Extreme Networks WS-AP3825i - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Extreme_Networks_WS-AP3825i",
+      "date": "2014-03-27",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "Extreme Networks - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Extreme_Networks",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Extreme Networks AP3825i - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Extreme_Networks_AP3825i",
+      "date": "2022-09-24",
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "AP3915I Wireless 802.11 a/ac+b/g/n Indoor Access Point User ...",
+      "url": "https://fccid.io/QXO-AP3915I/User-Manual/User-Manual-AP7632i-3515674",
+      "date": null,
+      "last_updated": "2024-11-21"
+    },
+    {
+      "title": "[PDF] WS-AP3825i/WS-AP3825e Wireless Access Points Quick Reference",
+      "url": "https://documentation.extremenetworks.com/Active_Archive/Wireless_Access_Points/HW_Doc/9034792-02_AP3825_QuickRef.pdf",
+      "date": null,
+      "last_updated": "2025-05-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QXO-AP3825E; QXO-AP3715E; QXO-AP3715I; U2M-PCE3300AN; U2M-PCE4551AH  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "fc8c6a2e-29c9-46f1-bf4b-5270feabf0c8",
+  "model": "sonar-pro",
+  "created": 1752342303,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_whr-hp-gn_v1",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://wikidevi.wi-cat.ru/Buffalo",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_whr-g300n_v2"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: Buffalo WHR-HP-GN v1",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_whr-hp-gn_v1",
+      "date": "2025-05-16",
+      "last_updated": "2025-02-26"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "Buffalo - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo",
+      "date": "2022-12-03",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: Buffalo WHR-G300N v2",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_whr-g300n_v2",
+      "date": "2025-05-16",
+      "last_updated": "2025-05-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101538-0  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

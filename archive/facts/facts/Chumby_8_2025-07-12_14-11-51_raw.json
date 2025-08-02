@@ -1,0 +1,65 @@
+{
+  "id": "047f6515-8dbd-4dbc-bd71-a5c51f208c98",
+  "model": "sonar-pro",
+  "created": 1752343911,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/N9ZNS-DP8CH/1253376.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Chumby_8",
+    "https://cdn-learn.adafruit.com/downloads/pdf/chumby-hacker-board.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.sharetechnote.com/html/Electronics_FCC_Search.html"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] CERTIFICATION TEST REPORT FCC PART 15.247C FCC ID ...",
+      "url": "https://fcc.report/FCC-ID/N9ZNS-DP8CH/1253376.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Chumby 8 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Chumby_8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Chumby Hacker Board - Adafruit",
+      "url": "https://cdn-learn.adafruit.com/downloads/pdf/chumby-hacker-board.pdf",
+      "date": "2024-06-03",
+      "last_updated": "2024-10-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Electronics | ShareTechnote",
+      "url": "https://www.sharetechnote.com/html/Electronics_FCC_Search.html",
+      "date": null,
+      "last_updated": "2025-05-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N9ZNS-DP8CH  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e5beb5f7-2064-49ad-aef5-135203c5e0fd",
+  "model": "sonar-pro",
+  "created": 1752332446,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 29,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://flyteccomputers.com/guest-internet-gis-r6",
+    "https://www.silmicro.com/guest-internet-gis-r6-high-performance-hotspot-gateway/",
+    "https://www.guest-internet.com/GIS-R6_product_page.php",
+    "https://www.guest-internet.com/pdfs/GIS_product_manual_(English)_1.1.21.pdf",
+    "https://cdn.connectec.uk/Files/Products/WIFI/GIS-R6_EN.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Guest Internet GIS-R6 High Performance Managed Hotspot ...",
+      "url": "https://flyteccomputers.com/guest-internet-gis-r6",
+      "date": "2024-11-28",
+      "last_updated": "2024-11-28"
+    },
+    {
+      "title": "Guest Internet GIS-R6 High Performance Hotspot Gateway - Sil Micro",
+      "url": "https://www.silmicro.com/guest-internet-gis-r6-high-performance-hotspot-gateway/",
+      "date": "2025-01-17",
+      "last_updated": "2025-01-17"
+    },
+    {
+      "title": "GIS-R6 Managed WiFi Hotspot Gateway",
+      "url": "https://www.guest-internet.com/GIS-R6_product_page.php",
+      "date": "2024-01-01",
+      "last_updated": "2024-11-19"
+    },
+    {
+      "title": "[PDF] Guest Internet Product Documentation",
+      "url": "https://www.guest-internet.com/pdfs/GIS_product_manual_(English)_1.1.21.pdf",
+      "date": null,
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "GIS-R6",
+      "url": "https://cdn.connectec.uk/Files/Products/WIFI/GIS-R6_EN.pdf",
+      "date": null,
+      "last_updated": "2025-01-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in provided sources.\n\nsources: [1]; [2]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

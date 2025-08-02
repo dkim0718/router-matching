@@ -1,0 +1,65 @@
+{
+  "id": "ccc3b600-2822-422d-ac39-327db1aead9e",
+  "model": "sonar-pro",
+  "created": 1752338193,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 29,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.netgear.com/support/product/xavb1601v2/",
+    "https://fcc.report/FCC-ID/PY314200267",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manua.ls/netgear/xav1601/manual",
+    "https://www.downloads.netgear.com/files/XAV1601_UM_24AUG2011.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "XAVB1601v2 \u2013 Powerline 200 Nano PassThru - Netgear",
+      "url": "https://www.netgear.com/support/product/xavb1601v2/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY314200267 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY314200267",
+      "date": "2014-06-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "User manual Netgear XAV1601 (English - 32 pages)",
+      "url": "https://www.manua.ls/netgear/xav1601/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] XAV1601 Powerline AV+ 200 Nano User Manual",
+      "url": "https://www.downloads.netgear.com/files/XAV1601_UM_24AUG2011.pdf",
+      "date": null,
+      "last_updated": "2024-04-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided search results or public FCC databases.  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

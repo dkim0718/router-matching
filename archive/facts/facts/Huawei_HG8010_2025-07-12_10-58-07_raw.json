@@ -1,0 +1,65 @@
+{
+  "id": "f843f4eb-e732-4929-b7e2-55d52b63bdca",
+  "model": "sonar-pro",
+  "created": 1752332287,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 94,
+    "total_tokens": 153,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Huawei-Technologies-Co-L-T-D",
+    "https://wikidevi.wi-cat.ru/Huawei_EG8245H",
+    "https://wikidevi.wi-cat.ru/Huawei",
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Huawei Technologies Co.,Ltd FCC Filings",
+      "url": "https://fcc.report/company/Huawei-Technologies-Co-L-T-D",
+      "date": "2022-01-26",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "Huawei EG8245H - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei_EG8245H",
+      "date": "2024-04-21",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "Huawei - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei",
+      "date": "2020-08-26",
+      "last_updated": "2024-09-27"
+    },
+    {
+      "title": "Huawei - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei",
+      "date": "2013-03-06",
+      "last_updated": "2025-07-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [3][4][5]\n\nThere is no publicly available FCC ID for the Huawei HG8010. While some related Huawei ONT models and their FCC IDs are listed in the sources, the HG8010 itself does not appear in these references. If the device is not marketed in the US or does not include wireless/radio transmission functions (as is typical for some ONTs), it may not have an FCC ID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

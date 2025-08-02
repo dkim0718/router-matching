@@ -1,0 +1,65 @@
+{
+  "id": "4715b263-2538-41ca-9861-5653c2ba4ac5",
+  "model": "sonar-pro",
+  "created": 1752333103,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ZyXEL_NWA-3160",
+    "https://fcc.report/company/Zyxel-Communications-Corp",
+    "https://www.zyxelguard.com/NWA3160-N.asp",
+    "https://device.report/zyxel",
+    "https://device.report/zyxel-communications/nwa-3160"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL NWA-3160 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_NWA-3160",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Communications Corporation - FCC Report",
+      "url": "https://fcc.report/company/Zyxel-Communications-Corp",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Zyxel NWA3160-N 802.11a/b/g/n Business Access Point ...",
+      "url": "https://www.zyxelguard.com/NWA3160-N.asp",
+      "date": "2004-11-01",
+      "last_updated": "2025-03-25"
+    },
+    {
+      "title": "Zyxel Communications Corporation Device Database",
+      "url": "https://device.report/zyxel",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "nwa 3160 - Zyxel Communications Corporation - device.report",
+      "url": "https://device.report/zyxel-communications/nwa-3160",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-AG623G2\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

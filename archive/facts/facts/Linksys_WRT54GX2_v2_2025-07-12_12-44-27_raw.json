@@ -1,0 +1,65 @@
+{
+  "id": "830bbc17-7f1b-45db-9317-20cba54f6f60",
+  "model": "sonar-pro",
+  "created": 1752338667,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q87-WRT54GX2",
+    "https://infodepot.fandom.com/wiki/Linksys_WRT54GX2_v2.0",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54GX2_v2",
+    "https://device.report/linksys/wrt54gx2",
+    "https://fccid.io/Q87-WRT54GX2V2"
+  ],
+  "search_results": [
+    {
+      "title": "LINKSYS 802.11b/g 2x2 APx MIMO Module WRT54GX2 ... - FCC ID",
+      "url": "https://fccid.io/Q87-WRT54GX2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT54GX2 v2.0 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Linksys_WRT54GX2_v2.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT54GX2 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54GX2_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys, LLC WRT54GX2 - device.report",
+      "url": "https://device.report/linksys/wrt54gx2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q87-WRT54GX2V2",
+      "url": "https://fccid.io/Q87-WRT54GX2V2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRT54GX2V2\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

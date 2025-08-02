@@ -1,0 +1,65 @@
+{
+  "id": "bffb62a0-a371-4a8c-a210-9b71302dc78a",
+  "model": "sonar-pro",
+  "created": 1752339240,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 17,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Apple_AirPort_Extreme_Base_Station_A1354_(MC340LL/A)",
+    "https://discussions.apple.com/thread/4748922",
+    "https://fccid.io/BCGA1354/User-Manual/Manual-1185835",
+    "https://router-network.com/apple/airport-extreme-base-station-a1354-mc340ll-a",
+    "https://cdsassets.apple.com/live/6GJYWVAV/user/ma1644_airport_extreme_80211ac_setup.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Apple AirPort Extreme Base Station A1354 (MC340LL/A)",
+      "url": "https://wikidevi.wi-cat.ru/Apple_AirPort_Extreme_Base_Station_A1354_(MC340LL/A)",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-02"
+    },
+    {
+      "title": "how do I know which generation my airport extreme is?",
+      "url": "https://discussions.apple.com/thread/4748922",
+      "date": "2013-01-27",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "A1354 Access Point User Manual Manual Apple . - FCC ID",
+      "url": "https://fccid.io/BCGA1354/User-Manual/Manual-1185835",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Apple - AirPort Extreme Base Station A1354 (MC340LL/A) ...",
+      "url": "https://router-network.com/apple/airport-extreme-base-station-a1354-mc340ll-a",
+      "date": null,
+      "last_updated": "2025-02-02"
+    },
+    {
+      "title": "AirPort Extreme Setup Guide",
+      "url": "https://cdsassets.apple.com/live/6GJYWVAV/user/ma1644_airport_extreme_80211ac_setup.pdf",
+      "date": null,
+      "last_updated": "2025-07-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BCGA1354  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

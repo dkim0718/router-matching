@@ -1,0 +1,65 @@
+{
+  "id": "a68e031a-68cc-44ff-82f2-802412287a7d",
+  "model": "sonar-pro",
+  "created": 1752338039,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 28,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.usr.com/support/5451/5451-ug/regulatory.html",
+    "https://fccid.io/CJE",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=57747",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics"
+  ],
+  "search_results": [
+    {
+      "title": "Regulatory Information - Wireless MAXg Access Point User Guide",
+      "url": "https://support.usr.com/support/5451/5451-ug/regulatory.html",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "U.S. Robotics Corporation FCC ID Applications (CJE)",
+      "url": "https://fccid.io/CJE",
+      "date": "2013-11-06",
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Success: unbricked US Robotics USR5465 - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=57747",
+      "date": "2009-09-07",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/USRobotics ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IXM-APGBR02; IXM-RTGBR02  \nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

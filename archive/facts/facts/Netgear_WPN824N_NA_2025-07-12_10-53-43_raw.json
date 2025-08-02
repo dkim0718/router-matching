@@ -1,0 +1,65 @@
+{
+  "id": "b7ef3b4c-4d62-497e-81e9-e55e7be85d10",
+  "model": "sonar-pro",
+  "created": 1752332023,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 99,
+    "total_tokens": 161,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_WPN824v2",
+    "https://images10.newegg.com/User-Manual/User_Manual_33-122-510.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WPN824N_NA",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://wikidevi.wi-cat.ru/List_of_Netgear_Nighthawk_Products"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WPN824v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WPN824v2",
+      "date": "2022-09-14",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "[PDF] RangeMax Wireless-N 150 Router WPN824N User Manual",
+      "url": "https://images10.newegg.com/User-Manual/User_Manual_33-122-510.pdf",
+      "date": null,
+      "last_updated": "2024-03-18"
+    },
+    {
+      "title": "Netgear WPN824N NA - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WPN824N_NA",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "List of Netgear Nighthawk Products",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Netgear_Nighthawk_Products",
+      "date": "2024-11-30",
+      "last_updated": "2025-03-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified for the Netgear WPN824N NA in the available sources. Multiple databases, including TechInfoDepot and WikiDevi, list no FCC ID for this specific model[3]. There is an FCC ID (PY305300021) for the Netgear WPN824v2, but this does not necessarily apply to the WPN824N NA, as versions and hardware can differ[1][3]. \n\nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f4936ac5-a207-44ed-9dfa-283851187f0e",
+  "model": "sonar-pro",
+  "created": 1752336196,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 22,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/o9cwl553/662424.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Gemtek",
+    "https://3com.manymanuals.com/hardware/3crwdr200a-75/user-manual-38055/137",
+    "https://deviwiki.com/wiki/Gemtek",
+    "https://it-market.com/en/router/wireless/3com/3crwdr200a-75"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] 990-700-0006R-P1-V1.0 Model (1) - FCC Report",
+      "url": "https://fcc.report/FCC-ID/o9cwl553/662424.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gemtek",
+      "date": "2008-09-02",
+      "last_updated": "2025-06-20"
+    },
+    {
+      "title": "3com 3CRWDR200A-75 User Manual download pdf (Page 137)",
+      "url": "https://3com.manymanuals.com/hardware/3crwdr200a-75/user-manual-38055/137",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Gemtek",
+      "date": "2019-04-27",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "3Com 3CRWDR200A-75 used, refurbished & new - Router - IT-Market",
+      "url": "https://it-market.com/en/router/wireless/3com/3crwdr200a-75",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O9C-WL553  \nsources: [1];[2];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

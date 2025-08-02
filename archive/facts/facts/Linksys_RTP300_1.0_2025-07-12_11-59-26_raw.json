@@ -1,0 +1,65 @@
+{
+  "id": "d32d873c-2c42-44f6-8ff6-176abb87786e",
+  "model": "sonar-pro",
+  "created": 1752335966,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/Q87-EA8300",
+    "https://www.vsatplus.com/products/linksys-broadband-router-with-2-phone-ports-rtp300-router-4-port-switch-voip-phone-adapter-desktop",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Q87-EA8300 Linksys Tri-Band Wireless-AC Router by ...",
+      "url": "https://fccid.io/Q87-EA8300",
+      "date": "2018-09-04",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "Linksys Broadband Router with 2 Phone Ports RTP300",
+      "url": "https://www.vsatplus.com/products/linksys-broadband-router-with-2-phone-ports-rtp300-router-4-port-switch-voip-phone-adapter-desktop",
+      "date": null,
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "List of Linksys Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys",
+      "date": "2011-09-22",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-RTP300  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

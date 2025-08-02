@@ -1,0 +1,65 @@
+{
+  "id": "01bb3260-e7b5-42ef-be6c-c481f35d484f",
+  "model": "sonar-pro",
+  "created": 1752338918,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_RE200_v3.x",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_RE_series",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://device.report/manual/2012158",
+    "https://fcc.report/FCC-ID/TE7RE200"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK RE200 v3.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_RE200_v3.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK RE series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_RE_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "tp-link RE200 Range Extender Installation Guide - device.report",
+      "url": "https://device.report/manual/2012158",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TE7RE200 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7RE200",
+      "date": "2015-08-21",
+      "last_updated": "2025-05-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7RE200  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

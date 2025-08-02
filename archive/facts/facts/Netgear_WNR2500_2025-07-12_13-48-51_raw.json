@@ -1,0 +1,65 @@
+{
+  "id": "12445673-36a5-4bf7-bec8-c64769196a1c",
+  "model": "sonar-pro",
+  "created": 1752342531,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PY313400243/Users-Manual/User-Manual-2172228",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR2500",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/PY320100480"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "13400243 UNIVERSAL DUAL BAND WIFI RANGE EXTENDER ...",
+      "url": "https://fccid.io/PY313400243/Users-Manual/User-Manual-2172228",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNR2500 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR2500",
+      "date": "2013-07-23",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID PY320100480",
+      "url": "https://fcc.report/FCC-ID/PY320100480",
+      "date": "2020-08-27",
+      "last_updated": "2024-10-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY313200232  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

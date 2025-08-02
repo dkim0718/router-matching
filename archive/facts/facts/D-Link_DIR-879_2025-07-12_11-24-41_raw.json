@@ -1,0 +1,65 @@
+{
+  "id": "3a0579f7-000b-4856-9872-8623f5589ba8",
+  "model": "sonar-pro",
+  "created": 1752333881,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2IRX1860A1/4644214.pdf",
+    "https://deviwiki.com/wiki/D-Link_DIR-879",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://support.simplybroadband.co.nz/instruction/d-link-dir-879-ac1900",
+    "https://device.report/fccid/ka2ir879a1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] 4644214.pdf - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2IRX1860A1/4644214.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-879 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-879",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DIR-879 AC1900 Configuration - Simply Broadband",
+      "url": "https://support.simplybroadband.co.nz/instruction/d-link-dir-879-ac1900",
+      "date": "2024-12-17",
+      "last_updated": "2025-02-09"
+    },
+    {
+      "title": "AC1900 Wi-Fi Router - FCC ID - device.report",
+      "url": "https://device.report/fccid/ka2ir879a1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR879A1  \nsources: [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

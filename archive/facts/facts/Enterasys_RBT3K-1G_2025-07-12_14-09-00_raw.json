@@ -1,0 +1,65 @@
+{
+  "id": "6d2cf2ef-e40b-4ff5-ae3e-895415f89537",
+  "model": "sonar-pro",
+  "created": 1752343740,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 15,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Enterasys_RBT3K-1G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://ftp.xenya.si/sup/info/enterasys-cabletron/X-pedition/product-catalog.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.manualslib.com/manual/2043309/Enterasys-Roamabout-R2.html"
+  ],
+  "search_results": [
+    {
+      "title": "Enterasys RBT3K-1G - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Enterasys_RBT3K-1G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Product Catalog 2004/05",
+      "url": "http://ftp.xenya.si/sup/info/enterasys-cabletron/X-pedition/product-catalog.pdf",
+      "date": null,
+      "last_updated": "2025-05-29"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Enterasys RoamAbout R2 Installation Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/2043309/Enterasys-Roamabout-R2.html",
+      "date": "2021-05-08",
+      "last_updated": "2024-12-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWA410160\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

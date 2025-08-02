@@ -1,0 +1,65 @@
+{
+  "id": "de91c872-933b-45f6-8384-0353c92aaae9",
+  "model": "sonar-pro",
+  "created": 1752341700,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://infodepot.fandom.com/wiki/Linksys_BEFSX41_v2.0",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+    "https://techinfodepot.shoutwiki.com/wiki/Category:Linksys",
+    "https://fcc.report/company/Linksys-L-L-C"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys BEFSX41 v2.0 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Linksys_BEFSX41_v2.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys/Linksys Page 3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Category:Linksys - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Category:Linksys",
+      "date": "2000-01-01",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "LINKSYS LLC FCC Filings",
+      "url": "https://fcc.report/company/Linksys-L-L-C",
+      "date": "2020-08-12",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided sources.\n\nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

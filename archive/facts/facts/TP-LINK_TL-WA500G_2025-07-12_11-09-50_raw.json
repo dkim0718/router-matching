@@ -1,0 +1,65 @@
+{
+  "id": "d90a02df-dd8e-48fa-8ae6-9c39dc3da20e",
+  "model": "sonar-pro",
+  "created": 1752332990,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TE7WA500G",
+    "https://fccid.io/TE7WA500G",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WA500G",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://static.tp-link.com/resources/software/TL-WA500G_User_Guide_201003.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TE7WA500G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WA500G",
+      "date": "2009-11-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID TE7WA500G - TP-Link Technologies Co., Ltd.",
+      "url": "https://fccid.io/TE7WA500G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WA500G - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WA500G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "[PDF] TL-WA500G 54M Wireless Access Point - TP-Link",
+      "url": "https://static.tp-link.com/resources/software/TL-WA500G_User_Guide_201003.pdf",
+      "date": null,
+      "last_updated": "2025-05-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA500G  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

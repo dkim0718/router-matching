@@ -1,0 +1,65 @@
+{
+  "id": "f34e10e8-c73e-4111-acde-17687645c9ca",
+  "model": "sonar-pro",
+  "created": 1752337620,
+  "usage": {
+    "prompt_tokens": 87,
+    "completion_tokens": 24,
+    "total_tokens": 111,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.flysky-cn.com/nb4",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://hobbymatehobby.com/products/flysky-rc-noble-nb4-gyro-receiver-4-channels-inr4-gyb-for-flysky-nb4-noble-lite-noble-pro-radio-transmitter-afhds-3",
+    "https://flyskytech.com/u_file/photo/20200226/Noble%E5%BF%AB%E9%80%9F%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%9720190614.pdf",
+    "https://fcc.report/FCC-ID/N4Z-NB4"
+  ],
+  "search_results": [
+    {
+      "title": "NB4 - Flysky",
+      "url": "https://www.flysky-cn.com/nb4",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Flysky Noble NB4 Noble Pro Gyro Receiver 4 Channels INr4 GYB",
+      "url": "https://hobbymatehobby.com/products/flysky-rc-noble-nb4-gyro-receiver-4-channels-inr4-gyb-for-flysky-nb4-noble-lite-noble-pro-radio-transmitter-afhds-3",
+      "date": "2022-05-05",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "[PDF] Noble NB4",
+      "url": "https://flyskytech.com/u_file/photo/20200226/Noble%E5%BF%AB%E9%80%9F%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%9720190614.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "N4Z-NB4 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/N4Z-NB4",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for SFR Neufbox4 (NB4)\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

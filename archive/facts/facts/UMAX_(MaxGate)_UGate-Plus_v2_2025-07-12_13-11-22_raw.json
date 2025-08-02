@@ -1,0 +1,65 @@
+{
+  "id": "45546f4b-3e84-4914-8d38-7205ccf1071a",
+  "model": "sonar-pro",
+  "created": 1752340282,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 101,
+    "total_tokens": 168,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/AMD",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://fccid.io/G2E-MAXMEDIAMR"
+  ],
+  "search_results": [
+    {
+      "title": "AMD - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AMD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "fcc id g2e-maxmediamr",
+      "url": "https://fccid.io/G2E-MAXMEDIAMR",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][5]\n\nNo direct FCCID for the UMAX (MaxGate) UGate-Plus v2 was identified in the available sources. One FCCID (G2E-MAXMEDIAMR) exists for a different Umax Data Systems Inc device, but not for the UGate-Plus v2. The TechInfoDepot listing provides technical specifications for UGate-Plus v2 but does not specify an FCCID[1]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

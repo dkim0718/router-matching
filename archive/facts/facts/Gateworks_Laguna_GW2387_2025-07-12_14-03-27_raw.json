@@ -1,0 +1,65 @@
+{
+  "id": "0e3c9973-8e64-4067-8b0e-3f527fa02c9b",
+  "model": "sonar-pro",
+  "created": 1752343407,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 84,
+    "total_tokens": 145,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.gateworks.com/products/econa-single-board-computer-gateworks-laguna-family/",
+    "https://openwrt.org/toh/hwdata/gateworks/gateworks_lagunagw2388",
+    "https://techinfodepot.shoutwiki.com/wiki/Gateworks",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation"
+  ],
+  "search_results": [
+    {
+      "title": "Laguna Single Board Computers - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/econa-single-board-computer-gateworks-laguna-family/",
+      "date": "2021-02-24",
+      "last_updated": "2024-09-29"
+    },
+    {
+      "title": "Gateworks Laguna GW2388 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/gateworks/gateworks_lagunagw2388",
+      "date": "2025-05-26",
+      "last_updated": "2024-09-29"
+    },
+    {
+      "title": "Gateworks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateworks",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found for Gateworks Laguna GW2387 in the provided sources. The device is listed as having \"none\" under FCC ID on available technical databases, indicating it likely does not have an FCC ID assigned as a host device[3]. It may rely on add-on wireless cards (such as Mini PCI or Mini PCIe modules) that have their own FCC IDs.\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

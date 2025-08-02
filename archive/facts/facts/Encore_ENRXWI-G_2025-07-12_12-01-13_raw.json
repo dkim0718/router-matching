@@ -1,0 +1,65 @@
+{
+  "id": "e6fa4920-e8b2-4722-b294-78898ea432df",
+  "model": "sonar-pro",
+  "created": 1752336072,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Encore_ENRXWI-G",
+    "https://www.manua.ls/encore/enrxwi-g/manual",
+    "https://techinfodepot.shoutwiki.com/wiki/Encore_ENRXWI-G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186"
+  ],
+  "search_results": [
+    {
+      "title": "Encore ENRXWI-G",
+      "url": "https://wikidevi.wi-cat.ru/Encore_ENRXWI-G",
+      "date": "2021-10-11",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "User manual ENCORE ENRXWI-G (English - 34 pages)",
+      "url": "https://www.manua.ls/encore/enrxwi-g/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Encore ENRXWI-G - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore_ENRXWI-G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Realtek RTL8186 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+      "date": "2007-02-10",
+      "last_updated": "2025-01-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLG2012  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

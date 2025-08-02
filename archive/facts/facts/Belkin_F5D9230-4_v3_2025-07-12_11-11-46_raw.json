@@ -1,0 +1,65 @@
+{
+  "id": "d1f7277c-036b-491e-8aa7-f654c7fc3568",
+  "model": "sonar-pro",
+  "created": 1752333106,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 21,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F5D9230-4_v3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Belkin_F5D8230-4_v1",
+    "https://device.report/belkin",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D9230-4_v3"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D9230-4 v3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D9230-4_v3",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Belkin F5D8230-4 v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D8230-4_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "belkin Device Database",
+      "url": "https://device.report/belkin",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D9230-4 v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D9230-4_v3",
+      "date": "2010-08-01",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D9230-4\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

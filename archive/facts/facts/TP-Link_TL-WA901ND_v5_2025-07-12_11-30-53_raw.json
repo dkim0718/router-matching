@@ -1,0 +1,65 @@
+{
+  "id": "23c5c321-eb6c-40d4-975c-24c762c343b9",
+  "model": "sonar-pro",
+  "created": 1752334253,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WA901NDV5/Label/TL-WA901ND-Label-Location-FCC-3285265",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wa901nd_v3",
+    "https://fcc.report/FCC-ID/TE7WA901NDV3/2015658.pdf",
+    "https://fcc.report/FCC-ID/TE7WA901ND",
+    "https://fccid.io/TE7WA901NDV5"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Technologies 450Mbps Wireless N Access Point",
+      "url": "https://fccid.io/TE7WA901NDV5/Label/TL-WA901ND-Label-Location-FCC-3285265",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link TL-WA901ND v3",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wa901nd_v3",
+      "date": "2025-05-17",
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "RF EXPOSURE REPORT",
+      "url": "https://fcc.report/FCC-ID/TE7WA901NDV3/2015658.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TE7WA901ND - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WA901ND",
+      "date": "2010-04-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID TE7WA901NDV5 450Mbps Wireless N Access Point ...",
+      "url": "https://fccid.io/TE7WA901NDV5",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA901NDV5\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

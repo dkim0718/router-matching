@@ -1,0 +1,65 @@
+{
+  "id": "ce92abfb-a463-4045-b020-3877ae66cf96",
+  "model": "sonar-pro",
+  "created": 1752338459,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-1-1-ip.co/manuals/1005.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/RVW2202ABG",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Nortel_WLAN_Access_Point_2221"
+  ],
+  "search_results": [
+    {
+      "title": "Using the Nortel Networks Wireless LAN Access Point 2220 ...",
+      "url": "https://www.192-168-1-1-ip.co/manuals/1005.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "RVW2202ABG - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RVW2202ABG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Nortel WLAN Access Point 2221 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Nortel_WLAN_Access_Point_2221",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWA6101BCC  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

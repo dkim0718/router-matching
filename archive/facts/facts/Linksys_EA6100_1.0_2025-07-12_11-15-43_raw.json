@@ -1,0 +1,65 @@
+{
+  "id": "0f108aec-f436-4619-b751-cf108f70e82c",
+  "model": "sonar-pro",
+  "created": 1752333343,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_EA6100",
+    "https://en.wikipedia.org/wiki/Linksys_routers",
+    "https://fccid.io/Q87-EA6100",
+    "https://fcc.report/company/Linksys-L-L-C",
+    "https://texas.gs.shi.com/product/28474027/Linksys-EA6100-Wireless-router"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys EA6100 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_EA6100",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-11"
+    },
+    {
+      "title": "Linksys routers",
+      "url": "https://en.wikipedia.org/wiki/Linksys_routers",
+      "date": "2009-10-20",
+      "last_updated": "2025-05-31"
+    },
+    {
+      "title": "FCC ID Q87-EA6100 - LINKSYS LLC",
+      "url": "https://fccid.io/Q87-EA6100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LINKSYS LLC FCC Filings",
+      "url": "https://fcc.report/company/Linksys-L-L-C",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys EA6100 - Wireless router | Overview, Specs, Details",
+      "url": "https://texas.gs.shi.com/product/28474027/Linksys-EA6100-Wireless-router",
+      "date": "2020-01-01",
+      "last_updated": "2025-03-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-EA6100  \nsources: [1];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

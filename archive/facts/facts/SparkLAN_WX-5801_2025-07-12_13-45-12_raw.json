@@ -1,0 +1,65 @@
+{
+  "id": "9ed57338-578a-4b99-a926-70361bb9cf8a",
+  "model": "sonar-pro",
+  "created": 1752342312,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 26,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFW11S4_v2_(WL-375)",
+    "https://deviwiki.com/wiki/Gemtek_WL-375",
+    "https://wikidevi.wi-cat.ru/SparkLAN_WX-5801",
+    "https://fcc.report/FCC-ID/RYK-WNFT237ACNBT",
+    "https://deviwiki.com/wiki/Linksys_BEFW11S4_v2_(WL-375)"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys BEFW11S4 v2 (WL-375) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFW11S4_v2_(WL-375)",
+      "date": "2001-12-07",
+      "last_updated": "2025-04-13"
+    },
+    {
+      "title": "Gemtek WL-375",
+      "url": "https://deviwiki.com/wiki/Gemtek_WL-375",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SparkLAN WX-5801",
+      "url": "https://wikidevi.wi-cat.ru/SparkLAN_WX-5801",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID RYK-WNFT237ACNBT",
+      "url": "https://fcc.report/FCC-ID/RYK-WNFT237ACNBT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys BEFW11S4 v2 (WL-375)",
+      "url": "https://deviwiki.com/wiki/Linksys_BEFW11S4_v2_(WL-375)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-AD920429; MXF-C901114  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

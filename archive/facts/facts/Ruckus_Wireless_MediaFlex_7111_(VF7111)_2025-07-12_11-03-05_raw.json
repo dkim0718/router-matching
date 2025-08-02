@@ -1,0 +1,65 @@
+{
+  "id": "f68d291b-eba5-4604-bfae-47a6561ce996",
+  "model": "sonar-pro",
+  "created": 1752332585,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 21,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Ruckus_Wireless_MediaFlex_7111_(VF7111)",
+    "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+    "https://www.4gon.co.uk/documents/ruckus_mediaflex_7000_user_guide.pdf",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ruckus_Wireless",
+    "https://deviwiki.com/wiki/Ruckus_Wireless_MediaFlex_7811_(VF7811)"
+  ],
+  "search_results": [
+    {
+      "title": "Ruckus Wireless MediaFlex 7111 (VF7111) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Ruckus_Wireless_MediaFlex_7111_(VF7111)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "List of Ruckus Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+      "date": "2020-05-04",
+      "last_updated": "2024-11-24"
+    },
+    {
+      "title": "[PDF] Ruckus Wireless MediaFlex 7811 Access Point/7111 Adapter",
+      "url": "https://www.4gon.co.uk/documents/ruckus_mediaflex_7000_user_guide.pdf",
+      "date": null,
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Ruckus Wireless",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless MediaFlex 7811 (VF7811) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Ruckus_Wireless_MediaFlex_7811_(VF7811)",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9GVF7XX1  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

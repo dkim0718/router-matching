@@ -1,0 +1,65 @@
+{
+  "id": "bdffd5f0-081c-4eeb-a8c9-9485559e6c0a",
+  "model": "sonar-pro",
+  "created": 1752339788,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.microcenter.com/product/666873/ubiquiti-unifi-uisp-edgerouter-x-sfp",
+    "https://community.ui.com/questions/Looking-for-FCC-ID-for-Unifi-Switch/c53dc625-d77f-45c1-901c-cb158f22cd50",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+    "https://www.digi.com/support/knowledge-base/how-to-access-fcc-test-reports",
+    "https://fccid.io/ANATEL/02579-16-08356/Manual/EAB66807-30B2-4DCA-9A2A-9CEBE2D16D80"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti UniFi UISP EdgeRouter X SFP - Micro Center",
+      "url": "https://www.microcenter.com/product/666873/ubiquiti-unifi-uisp-edgerouter-x-sfp",
+      "date": "1999-01-01",
+      "last_updated": "2025-05-04"
+    },
+    {
+      "title": "Looking for FCC ID for Unifi Switch - Ubiquiti Community",
+      "url": "https://community.ui.com/questions/Looking-for-FCC-ID-for-Unifi-Switch/c53dc625-d77f-45c1-901c-cb158f22cd50",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+      "date": "2019-05-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to access FCC test reports | Digi International",
+      "url": "https://www.digi.com/support/knowledge-base/how-to-access-fcc-test-reports",
+      "date": "2024-01-01",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "Manual Manual ER-X-SFP, Ubiquiti Networks Ltd. - FCC ID",
+      "url": "https://fccid.io/ANATEL/02579-16-08356/Manual/EAB66807-30B2-4DCA-9A2A-9CEBE2D16D80",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-ERX  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

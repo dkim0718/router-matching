@@ -1,0 +1,65 @@
+{
+  "id": "231dbed7-4df6-4186-aa00-3625affb137e",
+  "model": "sonar-pro",
+  "created": 1752342971,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 16,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/zoom/25-115-111/5654_5624_X5_2_2.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.speedguide.net/routers/zoom-5654-x5-adsl2-gateway-416&print=friendly",
+    "https://www.hardreset.info/devices/zoom/zoom-x5-adsl-router-series-1065-model-5654b/faq/default-password/default-password/",
+    "https://portforward.com/zoom/passwords/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Zoom ADSL X5",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/zoom/25-115-111/5654_5624_X5_2_2.pdf",
+      "date": null,
+      "last_updated": "2024-01-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SG :: Zoom 5654 X5 DSL Router - SpeedGuide.net",
+      "url": "https://www.speedguide.net/routers/zoom-5654-x5-adsl2-gateway-416&print=friendly",
+      "date": "2009-09-07",
+      "last_updated": null
+    },
+    {
+      "title": "default ZOOM X5 ADSL Router Series 1065, Model 5654B password",
+      "url": "https://www.hardreset.info/devices/zoom/zoom-x5-adsl-router-series-1065-model-5654b/faq/default-password/default-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom Passwords - Port Forward",
+      "url": "https://portforward.com/zoom/passwords/",
+      "date": "2024-11-05",
+      "last_updated": "2025-01-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VJ95654\n\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

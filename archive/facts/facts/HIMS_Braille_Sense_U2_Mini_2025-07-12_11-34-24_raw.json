@@ -1,0 +1,65 @@
+{
+  "id": "ccdab806-d579-4ed6-bdf3-041160f82033",
+  "model": "sonar-pro",
+  "created": 1752334464,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://aging.networkofcare.org/butte/AssistiveDevices/ProductDetail?productId=105028",
+    "https://fccid.io/QJCH-200/User-Manual/User-Manual-430509",
+    "https://techinfodepot.shoutwiki.com/wiki/HIMS_Braille_Sense_U2_Mini",
+    "https://fccid.io/QJCH432B/User-Manual/Manual-1627098",
+    "https://fccid.io/QJCH418B/Users-Manual/User-Manual-2104882"
+  ],
+  "search_results": [
+    {
+      "title": "Butte Assistive Devices - Hims Braille Sense U2 Mini",
+      "url": "https://aging.networkofcare.org/butte/AssistiveDevices/ProductDetail?productId=105028",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "H-200 Braille PDA User Manual 1 HIMS - FCC ID",
+      "url": "https://fccid.io/QJCH-200/User-Manual/User-Manual-430509",
+      "date": "2004-06-11",
+      "last_updated": "2024-11-07"
+    },
+    {
+      "title": "HIMS Braille Sense U2 Mini - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HIMS_Braille_Sense_U2_Mini",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "H432B Braile Sense U2 User Manual Braille Sense U2 manual HIMS",
+      "url": "https://fccid.io/QJCH432B/User-Manual/Manual-1627098",
+      "date": "2012-01-26",
+      "last_updated": "2024-11-07"
+    },
+    {
+      "title": "H418B BRAILLE SENSE U2 MINI User Manual HIMS - FCC ID",
+      "url": "https://fccid.io/QJCH418B/Users-Manual/User-Manual-2104882",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QJCH418B  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

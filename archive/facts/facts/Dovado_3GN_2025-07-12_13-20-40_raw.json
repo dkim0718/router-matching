@@ -1,0 +1,65 @@
+{
+  "id": "ecc2e519-b6a6-4cb7-82e5-301848bff50c",
+  "model": "sonar-pro",
+  "created": 1752340840,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Dovado_3GN",
+    "https://de.scribd.com/document/79024957/dovado-3gn-guide4",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://device.report/klw"
+  ],
+  "search_results": [
+    {
+      "title": "Dovado 3GN - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Dovado_3GN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Dovado 3gn Guide4 | PDF",
+      "url": "https://de.scribd.com/document/79024957/dovado-3gn-guide4",
+      "date": "2025-06-15",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Klw Device Database - device.report",
+      "url": "https://device.report/klw",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for Dovado 3GN[1].\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

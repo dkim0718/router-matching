@@ -1,0 +1,65 @@
+{
+  "id": "1028ea0d-dd0b-40f8-bb0d-f3ac0c5f5256",
+  "model": "sonar-pro",
+  "created": 1752341322,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/RPF_Raspberry_Pi_3_Model_B+",
+    "https://techinfodepot.shoutwiki.com/wiki/Raspberry_Pi_Foundation_(RPF)",
+    "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_3_Model_B+",
+    "https://deviwiki.com/wiki/RPF_Raspberry_Pi_3_Model_B",
+    "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_series"
+  ],
+  "search_results": [
+    {
+      "title": "RPF Raspberry Pi 3 Model B+ - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/RPF_Raspberry_Pi_3_Model_B+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Raspberry Pi Foundation (RPF) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Raspberry_Pi_Foundation_(RPF)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RPF Raspberry Pi 3 Model B+ - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_3_Model_B+",
+      "date": "2021-01-05",
+      "last_updated": "2024-11-26"
+    },
+    {
+      "title": "RPF Raspberry Pi 3 Model B - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/RPF_Raspberry_Pi_3_Model_B",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-23"
+    },
+    {
+      "title": "RPF Raspberry Pi series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_series",
+      "date": "2025-05-10",
+      "last_updated": "2025-06-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABCB-RPI21\nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

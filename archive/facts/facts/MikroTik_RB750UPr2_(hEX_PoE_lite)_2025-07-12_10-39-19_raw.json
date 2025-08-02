@@ -1,0 +1,65 @@
+{
+  "id": "18ebf2d1-8e1a-49e7-a7d4-94f152f9820c",
+  "model": "sonar-pro",
+  "created": 1752331159,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 64,
+    "total_tokens": 134,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.wifi-stock.com/details/mikrotik_rb750upr2.html",
+    "https://multilink.us/hex-poe-lite-ethernet-router/",
+    "https://www.wavonline.com/hEX-PoE-lite",
+    "https://wikidevi.wi-cat.ru/MikroTik",
+    "https://www.cticonnect.com/RB750UPr2"
+  ],
+  "search_results": [
+    {
+      "title": "MIKROTIK hEX POE Lite (RB750UPr2) (RouterOS Level 4)",
+      "url": "https://www.wifi-stock.com/details/mikrotik_rb750upr2.html",
+      "date": "2025-01-01",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "Mikrotik hEX PoE lite Ethernet Router",
+      "url": "https://multilink.us/hex-poe-lite-ethernet-router/",
+      "date": "2024-01-04",
+      "last_updated": "2025-06-17"
+    },
+    {
+      "title": "MikroTik RouterBOARD 750UPr2 hEX PoE Lite - WAV",
+      "url": "https://www.wavonline.com/hEX-PoE-lite",
+      "date": "2010-01-01",
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "MikroTik - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik",
+      "date": "2024-07-27",
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RB750UPr2 hEX PoE lite - CTIconnect",
+      "url": "https://www.cticonnect.com/RB750UPr2",
+      "date": null,
+      "last_updated": "2025-06-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no FCCID provided for the MikroTik RB750UPr2 (hEX PoE lite) router in the available search results. This device may not have an FCCID listed publicly or in the provided sources.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

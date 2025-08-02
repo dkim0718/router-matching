@@ -1,0 +1,65 @@
+{
+  "id": "99bb916b-08e0-4baa-8784-6565adba1b48",
+  "model": "sonar-pro",
+  "created": 1752334779,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/RPF_Raspberry_Pi_3_Model_B+",
+    "https://community.element14.com/products/raspberry-pi/b/blog/posts/how-to-identify-which-model-of-the-raspberry-pi-you-have",
+    "https://forums.raspberrypi.com/viewtopic.php?t=96665",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_series"
+  ],
+  "search_results": [
+    {
+      "title": "RPF Raspberry Pi 3 Model B+",
+      "url": "https://deviwiki.com/wiki/RPF_Raspberry_Pi_3_Model_B+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "How To Identify Which Model Of The Raspberry Pi You Have",
+      "url": "https://community.element14.com/products/raspberry-pi/b/blog/posts/how-to-identify-which-model-of-the-raspberry-pi-you-have",
+      "date": "2016-11-21",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "B+ FCC ID?",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=96665",
+      "date": "2015-01-14",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RPF Raspberry Pi series",
+      "url": "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_series",
+      "date": "2025-05-10",
+      "last_updated": "2025-06-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABCB-RPI3BP  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

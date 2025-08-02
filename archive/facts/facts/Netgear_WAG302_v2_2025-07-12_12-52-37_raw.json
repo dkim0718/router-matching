@@ -1,0 +1,65 @@
+{
+  "id": "c95b3d4f-dacb-4019-9f6c-1bfe48f4c19e",
+  "model": "sonar-pro",
+  "created": 1752339157,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 28,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_WAG302v2",
+    "https://openwrt.org/toh/hwdata/netgear/netgear_wag302_v1",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WAG302v2",
+    "https://docs.rs-online.com/173a/0900766b803e1764.pdf",
+    "https://www.downloads.netgear.com/files/wag302v2_ref_man_15may06.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WAG302v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WAG302v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Techdata: NETGEAR WAG302 v1",
+      "url": "https://openwrt.org/toh/hwdata/netgear/netgear_wag302_v1",
+      "date": "2024-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WAG302v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WAG302v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Reference Manual for the WG302 802.11g ProSafe Wireless ...",
+      "url": "https://docs.rs-online.com/173a/0900766b803e1764.pdf",
+      "date": null,
+      "last_updated": "2024-08-04"
+    },
+    {
+      "title": "[PDF] NETGEAR ProSafe Dual Band Wireless Access Point WAG302v2 ...",
+      "url": "https://www.downloads.netgear.com/files/wag302v2_ref_man_15may06.pdf",
+      "date": "2006-05-01",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY306100028; PY3WAG302v2  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

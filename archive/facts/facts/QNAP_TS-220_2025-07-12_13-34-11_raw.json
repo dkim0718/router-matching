@@ -1,0 +1,65 @@
+{
+  "id": "b46558c7-d580-41b1-a5bf-87bae6bba709",
+  "model": "sonar-pro",
+  "created": 1752341651,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 48,
+    "total_tokens": 109,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2ACFN-QMIRO201W",
+    "https://www.qnap.com/en-us/how-to/faq/article/how-to-find-my-nas-model-name",
+    "https://www.nextag.de/shopping/products?search=netzteil-qnap&page=8",
+    "https://www.qnap.com/en/how-to/faq/article/how-to-find-nas-model-name-firmware-version-serial-number-and-mac-address",
+    "https://techinfodepot.shoutwiki.com/wiki/QNAP"
+  ],
+  "search_results": [
+    {
+      "title": "2acfn-qmiro201w - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2ACFN-QMIRO201W",
+      "date": "2020-09-29",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "How to find NAS model name , firmware version , serial ...",
+      "url": "https://www.qnap.com/en-us/how-to/faq/article/how-to-find-my-nas-model-name",
+      "date": "2022-03-30",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "Netzteil qnap | Machen Sie den Preisvergleich bei Nextag",
+      "url": "https://www.nextag.de/shopping/products?search=netzteil-qnap&page=8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find NAS model name, firmware version, serial ...",
+      "url": "https://www.qnap.com/en/how-to/faq/article/how-to-find-nas-model-name-firmware-version-serial-number-and-mac-address",
+      "date": "2022-03-30",
+      "last_updated": "2024-10-27"
+    },
+    {
+      "title": "QNAP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/QNAP",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None (no FCC ID assigned)\nsources: [5]\n\nThe QNAP TS-220 is categorized as a NAS enclosure and, according to search results, does not have an FCC ID assigned to it[5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

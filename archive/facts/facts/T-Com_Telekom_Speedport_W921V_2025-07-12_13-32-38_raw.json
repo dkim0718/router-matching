@@ -1,0 +1,65 @@
+{
+  "id": "07dc9088-565f-47ce-8200-83a5b68c73fa",
+  "model": "sonar-pro",
+  "created": 1752341558,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 12,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W921V",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.telekom.com/resource/blob/323624/124da2b19b0964df7017ba6f12d3bf83/dl-03-telekom-speedport-w-921v-data.pdf",
+    "https://wikidevi.wi-cat.ru/083a",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W900V"
+  ],
+  "search_results": [
+    {
+      "title": "T-Com Speedport W921V - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W921V",
+      "date": "2009-01-01",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Telekom Speedport W 921V - Technical data",
+      "url": "https://www.telekom.com/resource/blob/323624/124da2b19b0964df7017ba6f12d3bf83/dl-03-telekom-speedport-w-921v-data.pdf",
+      "date": null,
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "Arcadyan - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/083a",
+      "date": "2025-01-30",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "T-Com Speedport W900V - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W900V",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

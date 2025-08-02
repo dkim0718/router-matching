@@ -1,0 +1,65 @@
+{
+  "id": "b8ca396a-9df5-44b5-9942-7ba227f93ddb",
+  "model": "sonar-pro",
+  "created": 1752331664,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/CradlePoint_MBR1400_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/UXX-MBR1400V2/User-Manual/User-Manual-1853196",
+    "https://fcc.report/FCC-ID/UXX-MBR1400",
+    "https://www.cellularforless.com/products/14565/CradlePoint-MBR1400-Mission-Critical-Broadband-Router.html"
+  ],
+  "search_results": [
+    {
+      "title": "CradlePoint MBR1400 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/CradlePoint_MBR1400_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MBR1400V2 Dual Band Router User Manual Cradlepoint, . - FCC ID",
+      "url": "https://fccid.io/UXX-MBR1400V2/User-Manual/User-Manual-1853196",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "UXX-MBR1400 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/UXX-MBR1400",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CradlePoint MBR1400 Mission-Critical Broadband Router",
+      "url": "https://www.cellularforless.com/products/14565/CradlePoint-MBR1400-Mission-Critical-Broadband-Router.html",
+      "date": "2023-03-02",
+      "last_updated": "2025-03-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UXX-MBR1400V2  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

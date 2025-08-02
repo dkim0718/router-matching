@@ -1,0 +1,65 @@
+{
+  "id": "4fb81b53-2a83-459e-a027-9bdc6eeb626f",
+  "model": "sonar-pro",
+  "created": 1752337642,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/en/-/media/consumer_products/dcs/dcs-933l/datasheet/dcs_933l_datasheet_en_uk.pdf",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://deviwiki.com/wiki/D-Link_DCS-933L_rev_A2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-933L_rev_A2"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DCS-933L Datasheet (source files).indd - D-Link",
+      "url": "https://www.dlink.com/en/-/media/consumer_products/dcs/dcs-933l/datasheet/dcs_933l_datasheet_en_uk.pdf",
+      "date": null,
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DCS-933L rev A2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DCS-933L_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DCS-933L rev A2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-933L_rev_A2",
+      "date": "2013-02-04",
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CS933LA1  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

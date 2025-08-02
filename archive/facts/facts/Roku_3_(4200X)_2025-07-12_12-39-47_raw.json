@@ -1,0 +1,65 @@
+{
+  "id": "a02ec2eb-460b-493f-9bd0-c5645e298a7a",
+  "model": "sonar-pro",
+  "created": 1752338387,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Roku",
+    "https://www.walmart.com/ip/Kircuit-AC-Power-Adapter-Switching-Supply-Cord-Replacement-For-Roku-3-Streaming-Media-Player-Model-4200R-4200X-FA-1201000SUC-FCC-ID-TC2-R1004-IC-5959/2664516621",
+    "https://fccid.io/TC2-R1004/User-Manual/TempConfidential-4200X-user-manual-1894472",
+    "https://support.roku.com/article/360010968833",
+    "https://www.walmart.com/ip/Guy-Tech-AC-Adapter-Roku-3-Streaming-Media-Player-Model-4200R-4200X-FA-1201000SUC-FCC-ID-TC2-R1004-IC-5959A-R1004-BP125-N-BP-125-Blu-Ray-Disc-DVD-Pla/5565653512"
+  ],
+  "search_results": [
+    {
+      "title": "Roku - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku",
+      "date": "2024-08-06",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "Kircuit AC Power Adapter Switching Power Supply Cord ...",
+      "url": "https://www.walmart.com/ip/Kircuit-AC-Power-Adapter-Switching-Supply-Cord-Replacement-For-Roku-3-Streaming-Media-Player-Model-4200R-4200X-FA-1201000SUC-FCC-ID-TC2-R1004-IC-5959/2664516621",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "R1004 IP-STB User Manual TempConfidential_(4200X) Roku, .",
+      "url": "https://fccid.io/TC2-R1004/User-Manual/TempConfidential-4200X-user-manual-1894472",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku ...",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "Guy-Tech AC Adapter for Roku 3 Streaming Media Player, Model ...",
+      "url": "https://www.walmart.com/ip/Guy-Tech-AC-Adapter-Roku-3-Streaming-Media-Player-Model-4200R-4200X-FA-1201000SUC-FCC-ID-TC2-R1004-IC-5959A-R1004-BP125-N-BP-125-Blu-Ray-Disc-DVD-Pla/5565653512",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC2-R1004  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

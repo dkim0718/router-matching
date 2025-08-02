@@ -1,0 +1,65 @@
+{
+  "id": "204d8f74-cf39-4db0-a57e-357f92b529b8",
+  "model": "sonar-pro",
+  "created": 1752341797,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/VW3FAST3965CV",
+    "https://fcc.report/company/Sagem-S-A",
+    "https://fcc.report/FCC-ID/VW3FAST3965CV",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Sagem/802dot11g"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID VW3FAST3965CV F@st 3965CV Managed Home Router by ...",
+      "url": "https://fccid.io/VW3FAST3965CV",
+      "date": null,
+      "last_updated": "2024-06-27"
+    },
+    {
+      "title": "SAGEMCOM BROADBAND SAS FCC Filings",
+      "url": "https://fcc.report/company/Sagem-S-A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VW3FAST3965CV - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VW3FAST3965CV",
+      "date": "2012-12-14",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Sagem/802dot11g ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Sagem/802dot11g",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

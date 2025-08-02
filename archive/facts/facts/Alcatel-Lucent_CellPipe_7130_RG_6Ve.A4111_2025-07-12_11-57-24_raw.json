@@ -1,0 +1,65 @@
+{
+  "id": "95751be4-09ae-46ac-af67-1ff8e469b593",
+  "model": "sonar-pro",
+  "created": 1752335844,
+  "usage": {
+    "prompt_tokens": 73,
+    "completion_tokens": 22,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Alcatel-Lucent_CellPipe_7130_RG_6Ve.A4111",
+    "https://www.techinfodepot.shoutwiki.com/wiki/15a9",
+    "https://www.192-168-1-1-ip.co/manuals/4179.pdf",
+    "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+    "https://fccid.io/ANATEL/00919-09-01780/Manual-do-Usuario/542A5713-7112-4FF8-AE4D-713A911AD86D"
+  ],
+  "search_results": [
+    {
+      "title": "Alcatel-Lucent CellPipe 7130 RG 6Ve.A4111 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Alcatel-Lucent_CellPipe_7130_RG_6Ve.A4111",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "Gemtek - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/15a9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] CellPipe 7130",
+      "url": "https://www.192-168-1-1-ip.co/manuals/4179.pdf",
+      "date": null,
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "User:Omega/List of Wireless Modules Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CELLPipe 7130 Residential Gateway, Alcatel-Lucent Enterprise",
+      "url": "https://fccid.io/ANATEL/00919-09-01780/Manual-do-Usuario/542A5713-7112-4FF8-AE4D-713A911AD86D",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-WADB132GN  \nsources: [1]; [2]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

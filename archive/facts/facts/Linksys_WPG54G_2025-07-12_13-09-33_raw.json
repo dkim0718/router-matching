@@ -1,0 +1,65 @@
+{
+  "id": "a81fa60d-2026-4909-9b8b-e8496f00db2a",
+  "model": "sonar-pro",
+  "created": 1752340173,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 29,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PKW-WMP54G",
+    "https://fccid.io/Q87-WAG54GV3",
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Linksys/802dot11g",
+    "https://fccid.io/Q87-WRT54GC",
+    "https://deviwiki.com/wiki/Linksys_WPG54G"
+  ],
+  "search_results": [
+    {
+      "title": "PKW-WMP54G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PKW-WMP54G",
+      "date": "2002-12-20",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LINKSYS Wireless-G ADSL Gateway WAG54GV3 FCC ID Q87 ...",
+      "url": "https://fccid.io/Q87-WAG54GV3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DeviWiki:Network/Hardware Specific/Linksys/802dot11g",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Linksys/802dot11g",
+      "date": "2016-12-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Q87-WRT54GC Compact Wireless-G Broadband Router by ...",
+      "url": "https://fccid.io/Q87-WRT54GC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WPG54G - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_WPG54G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WPG54G; PKWWPG12; PKW-WPG11  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

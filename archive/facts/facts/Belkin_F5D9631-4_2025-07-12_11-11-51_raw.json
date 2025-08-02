@@ -1,0 +1,65 @@
+{
+  "id": "1a45e267-d363-48ce-8eec-2b424babbbe8",
+  "model": "sonar-pro",
+  "created": 1752333111,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D8631-4C",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/K7SF5D9230-4",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin"
+  ],
+  "search_results": [
+    {
+      "title": "K7SF5D8631-4C - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8631-4C",
+      "date": "2008-01-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID K7SF5D9230-4 Wireless G Plus MIMO Router by Belkin ...",
+      "url": "https://fccid.io/K7SF5D9230-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": "2025-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D9631A  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

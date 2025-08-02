@@ -1,0 +1,65 @@
+{
+  "id": "01bcb017-d8d0-48ee-a288-1a9d43e6c9d7",
+  "model": "sonar-pro",
+  "created": 1752343524,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 81,
+    "total_tokens": 145,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/ORiNOCO",
+    "https://fcc.report/company/Allied-Telesis-K-K",
+    "https://wikidevi.wi-cat.ru/ORiNOCO"
+  ],
+  "search_results": [
+    {
+      "title": "Fix Me/Fix/Embedded System - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ORiNOCO - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ORiNOCO",
+      "date": "2017-09-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Allied Telesis K.K. FCC Filings",
+      "url": "https://fcc.report/company/Allied-Telesis-K-K",
+      "date": "2024-12-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ORiNOCO - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ORiNOCO",
+      "date": "2024-08-21",
+      "last_updated": "2025-01-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][4][3][5]\n\nThe provided search results do not specify an FCCID for the Allied Telesyn AT-WL2400. Multiple databases and device lists were referenced, but none explicitly list the FCCID associated with this model. If further verification is essential, a direct search on the FCC's official ID database is recommended[2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

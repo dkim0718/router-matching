@@ -1,0 +1,65 @@
+{
+  "id": "c3595fd2-1d35-409d-b6b2-46d277c7f632",
+  "model": "sonar-pro",
+  "created": 1752332624,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 83,
+    "total_tokens": 146,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/ZyXEL/Camera",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.smallnetbuilder.com/smarthome/smarthome-reviews/zyxel-ipc-4605n-cloudenabled-network-camera-reviewed/"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network\u200e | Hardware Specific\u200e | ZyXEL - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "DeviWiki:Network/Hardware Specific/ZyXEL/Camera",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/ZyXEL/Camera",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Zyxel IPC-4605N CloudEnabled Network Camera Reviewed",
+      "url": "https://www.smallnetbuilder.com/smarthome/smarthome-reviews/zyxel-ipc-4605n-cloudenabled-network-camera-reviewed/",
+      "date": "2022-10-21",
+      "last_updated": "2025-04-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID could be definitively identified for the ZyXEL IPC-4605N based on current sources. Some similar ZyXEL camera models use FCC IDs such as HXICS530W and I88IPC2605N, but these do not correspond to the IPC-4605N model[1][3][5].\n\nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

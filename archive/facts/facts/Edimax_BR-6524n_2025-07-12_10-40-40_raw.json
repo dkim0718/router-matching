@@ -1,0 +1,65 @@
+{
+  "id": "17903e37-bb74-48b7-a52c-80ec2c31a785",
+  "model": "sonar-pro",
+  "created": 1752331240,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=66672",
+    "https://device.report/edimax-technology/edimax",
+    "https://fcc.report/FCC-ID/NDD9564751027",
+    "https://fcc.report/FCC-ID/NDD9573361403",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6524n"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - Edimax BR-6524N - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=66672",
+      "date": "2010-02-14",
+      "last_updated": null
+    },
+    {
+      "title": "Edimax Technology Co., Ltd. - device.report",
+      "url": "https://device.report/edimax-technology/edimax",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NDD9564751027 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564751027",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID NDD9573361403",
+      "url": "https://fcc.report/FCC-ID/NDD9573361403",
+      "date": "2016-05-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax BR-6524n - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6524n",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9565240719\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d71abfdf-b136-41d5-b5ee-86a83f59c9be",
+  "model": "sonar-pro",
+  "created": 1752336622,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 28,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PPQ-PLAYFIP1/User-Manual/Play-Fi-Player-UserMan-1737813",
+    "https://device.report/phorus",
+    "https://fcc.report/FCC-ID/2AAWQ-CAPRICA2L/2746602.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_Wireless_Speaker_Systems",
+    "https://fcc.report/company/Phorus-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "PLAYFIP1 Play-Fi Player User Manual Phorus LITE-ON Technology .",
+      "url": "https://fccid.io/PPQ-PLAYFIP1/User-Manual/Play-Fi-Player-UserMan-1737813",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "phorus Device Database",
+      "url": "https://device.report/phorus",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Caprica 2L Play-Fi Wireless Module Design Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2AAWQ-CAPRICA2L/2746602.pdf",
+      "date": "2015-04-20",
+      "last_updated": null
+    },
+    {
+      "title": "List of Wireless Speaker Systems - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Wireless_Speaker_Systems",
+      "date": "2021-03-25",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "Phorus, Inc. - FCC Report",
+      "url": "https://fcc.report/company/Phorus-Inc",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PPQ-PLAYFIP1; PPQ-PLAYFIR1  \nsources: [1]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

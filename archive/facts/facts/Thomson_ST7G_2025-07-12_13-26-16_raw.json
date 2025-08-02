@@ -1,0 +1,65 @@
+{
+  "id": "e523101b-4dbb-466a-9957-89cf8f781ea7",
+  "model": "sonar-pro",
+  "created": 1752341176,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 17,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Thomson-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io",
+    "https://fccid.io/G9H2-9632"
+  ],
+  "search_results": [
+    {
+      "title": "Thomson Inc. - FCC Report",
+      "url": "https://fcc.report/company/Thomson-Inc",
+      "date": "2009-09-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Thomson . 2-9632 FCC ID G9H2-9632",
+      "url": "https://fccid.io/G9H2-9632",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: G9H2-9632  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "24628b64-f73e-4a37-bf32-013f5ac3fd2c",
+  "model": "sonar-pro",
+  "created": 1752332904,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_R6900v1",
+    "https://deviwiki.com/wiki/Netgear_R6900v1",
+    "https://deviwiki.com/wiki/Netgear_R6900P",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+    "https://fcc.report/FCC-ID/PY313200233"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear R6900v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_R6900v1",
+      "date": "2022-11-10",
+      "last_updated": "2024-12-17"
+    },
+    {
+      "title": "Netgear R6900v1",
+      "url": "https://deviwiki.com/wiki/Netgear_R6900v1",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-17"
+    },
+    {
+      "title": "Netgear R6900P - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_R6900P",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-17"
+    },
+    {
+      "title": "Netgear - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+      "date": "2017-10-22",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "PY313200233 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313200233",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY313200233  \nsources: [1][2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

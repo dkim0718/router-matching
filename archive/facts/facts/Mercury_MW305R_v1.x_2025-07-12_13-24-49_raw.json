@@ -1,0 +1,65 @@
+{
+  "id": "ac54f12c-617c-4cea-b6cd-b2f9bb49be66",
+  "model": "sonar-pro",
+  "created": 1752341089,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Mercury_MW305R_v3.x",
+    "https://www.router-reset.com/info/Mercury/MW305R-v1x",
+    "https://www.mercusys.com/ae/download/mw305r/v1/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+    "https://gfx3.senetic.com/akeneo-catalog/b/2/7/a/b27a0040aaa11ddf2261916f6e3c3f41e1b9a893_1692211_MW305R_icecat_multimedia_manual_pdf_1_en_GB.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Mercury MW305R v3.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Mercury_MW305R_v3.x",
+      "date": "2013-01-01",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "MW305R v1.x N300 Wireless Router - Mercury - RouterReset",
+      "url": "https://www.router-reset.com/info/Mercury/MW305R-v1x",
+      "date": null,
+      "last_updated": "2023-12-26"
+    },
+    {
+      "title": "Download for MW305R - Welcome to MERCUSYS",
+      "url": "https://www.mercusys.com/ae/download/mw305r/v1/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] MW305R 300Mbps Wireless N Router",
+      "url": "https://gfx3.senetic.com/akeneo-catalog/b/2/7/a/b27a0040aaa11ddf2261916f6e3c3f41e1b9a893_1692211_MW305R_icecat_multimedia_manual_pdf_1_en_GB.pdf",
+      "date": null,
+      "last_updated": "2025-04-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [2][1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

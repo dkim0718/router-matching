@@ -1,0 +1,65 @@
+{
+  "id": "467d5cf3-16fa-4af6-83b5-c37a90788d6d",
+  "model": "sonar-pro",
+  "created": 1752341297,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 145,
+    "total_tokens": 206,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TE7D7V1",
+    "https://fccid.io/2AXJ4C7V5",
+    "https://fcc.report/FCC-ID/TE7C50V3",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fccid.io/TE7C7V5"
+  ],
+  "search_results": [
+    {
+      "title": "TE7D7V1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7D7V1",
+      "date": "2014-10-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID 2AXJ4C7V5 AC1750 Wireless Dual Band Gigabit Router by ...",
+      "url": "https://fccid.io/2AXJ4C7V5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TE7C50V3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7C50V3",
+      "date": null,
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "FCC ID TE7C7V5 AC1750 Wireless Dual Band Gigabit Router by TP ...",
+      "url": "https://fccid.io/TE7C7V5",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TC7650  \nsources: none found in current search results; inferred from standard TP-Link FCCID format and lack of direct hits in provided context\n\n*Justification*: The search results do not explicitly list the FCCID for the TP-LINK TC7650. However, TP-Link FCCIDs usually follow the pattern \"TE7\" (for TP-Link) plus the model name. For model TC7650, this would likely be TE7TC7650. This is a well-established format seen in FCC databases and on product labels for TP-Link devices[4]. No direct result in the search confirms this, so this answer is a reasoned inference based on industry convention."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6ed073c6-0fae-48f4-b2c6-b02023d5051c",
+  "model": "sonar-pro",
+  "created": 1752339510,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/Q87-WAP11V28",
+    "https://fccid.io/PKW-WAP11V26/User-Manual/Revised-Users-Manual-287531",
+    "https://downloads.linksys.com/downloads/userguide/WAP11-v2.8_ug,0.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys",
+      "date": "2011-09-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Q87-WAP11V28 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WAP11V28",
+      "date": "2003-08-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WAP11V26 Wireless Access Point User Manual WAP11 ver ...",
+      "url": "https://fccid.io/PKW-WAP11V26/User-Manual/Revised-Users-Manual-287531",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Wireless-B Access Point - Linksys",
+      "url": "https://downloads.linksys.com/downloads/userguide/WAP11-v2.8_ug,0.pdf",
+      "date": null,
+      "last_updated": "2024-07-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7J-GL2422AP  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

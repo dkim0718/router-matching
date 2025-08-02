@@ -1,0 +1,65 @@
+{
+  "id": "36dda5f9-d5e6-4d7e-8f8c-900ea28e77c9",
+  "model": "sonar-pro",
+  "created": 1752334630,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/xiaomi",
+    "https://wikidevi.wi-cat.ru/Xiaomi_MiWiFi_3_(R3)",
+    "https://techinfodepot.shoutwiki.com/wiki/Xiaomi_MiWiFi_3C",
+    "https://fccid.io",
+    "https://wikidevi.wi-cat.ru/List_of_Xiaomi_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Xiaomi Device Database",
+      "url": "https://device.report/xiaomi",
+      "date": null,
+      "last_updated": "2023-11-08"
+    },
+    {
+      "title": "Xiaomi MiWiFi 3 (R3) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Xiaomi_MiWiFi_3_(R3)",
+      "date": "2021-04-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Xiaomi MiWiFi 3C - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Xiaomi_MiWiFi_3C",
+      "date": "2016-01-01",
+      "last_updated": "2025-02-20"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "List of Xiaomi Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Xiaomi_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

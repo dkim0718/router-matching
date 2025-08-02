@@ -1,0 +1,65 @@
+{
+  "id": "fc47de7c-2cb9-4e84-bb5a-1e70979dd87b",
+  "model": "sonar-pro",
+  "created": 1752340309,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 26,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_Valet_M10_v2",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://fcc.report/FCC-ID/Q87-M10V2/1282985.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/Q87-M10V2/User-Manual/Manual-Part-1-1282985"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco Valet M10 v2",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_Valet_M10_v2",
+      "date": "2022-11-09",
+      "last_updated": "2025-05-11"
+    },
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "user guide",
+      "url": "https://fcc.report/FCC-ID/Q87-M10V2/1282985.pdf",
+      "date": null,
+      "last_updated": "2025-06-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "M10V2 Wireless-N Broadband Router User Manual ... - FCC ID",
+      "url": "https://fccid.io/Q87-M10V2/User-Manual/Manual-Part-1-1282985",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-M10V2; Q87-E1000V2  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

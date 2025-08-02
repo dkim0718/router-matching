@@ -1,0 +1,65 @@
+{
+  "id": "f61cc332-493a-44ed-8c8a-72d93d92536b",
+  "model": "sonar-pro",
+  "created": 1752334236,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 21,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V4V1SN4IBN",
+    "https://fccid.io/V4V",
+    "https://device.report/shenzhen-gongjin-electronics",
+    "https://fcc.report/FCC-ID/V4VGAW95Z97-4/",
+    "https://device.report/gongjin"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID V4V1SN4IBN",
+      "url": "https://fcc.report/FCC-ID/V4V1SN4IBN",
+      "date": "2023-12-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics Co., Ltd FCC ID Applications (V4V)",
+      "url": "https://fccid.io/V4V",
+      "date": "2012-05-22",
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics Co., Ltd Device Database",
+      "url": "https://device.report/shenzhen-gongjin-electronics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID V4VGAW95Z97-4",
+      "url": "https://fcc.report/FCC-ID/V4VGAW95Z97-4/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gongjin Device Database",
+      "url": "https://device.report/gongjin",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V4VGAW95Z97-4  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

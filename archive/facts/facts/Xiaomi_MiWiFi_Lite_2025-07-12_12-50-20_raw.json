@@ -1,0 +1,65 @@
+{
+  "id": "61af0d56-aa04-4186-92fe-541f4fa4e528",
+  "model": "sonar-pro",
+  "created": 1752339020,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 12,
+    "total_tokens": 71,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AFZZ-REDMIWT02",
+    "https://www.techbone.net/xiaomi/mi-watch-lite/fcc-id",
+    "https://device.report/xiaomi",
+    "https://fcc.report/company/Xiaomi-Communications-Co-L-T-D",
+    "https://techinfodepot.shoutwiki.com/wiki/Xiaomi_MiWiFi_Mini"
+  ],
+  "search_results": [
+    {
+      "title": "Xiaomi Communications Mi Watch Lite REDMIWT02 FCC ID 2AFZZ ...",
+      "url": "https://fccid.io/2AFZZ-REDMIWT02",
+      "date": null,
+      "last_updated": "2024-07-09"
+    },
+    {
+      "title": "Xiaomi Mi Watch Lite FCC ID - TechBone",
+      "url": "https://www.techbone.net/xiaomi/mi-watch-lite/fcc-id",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Xiaomi Device Database",
+      "url": "https://device.report/xiaomi",
+      "date": null,
+      "last_updated": "2023-11-08"
+    },
+    {
+      "title": "Xiaomi Communications Co., Ltd. FCC Filings",
+      "url": "https://fcc.report/company/Xiaomi-Communications-Co-L-T-D",
+      "date": null,
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "Xiaomi MiWiFi Mini - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Xiaomi_MiWiFi_Mini",
+      "date": "2014-01-01",
+      "last_updated": "2025-02-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c203a80e-f509-4999-8971-a37363bd411b",
+  "model": "sonar-pro",
+  "created": 1752340213,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.barcodesinc.com/media/pdf/ViewSonic/wpg370.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/ViewSonic_WPG-370",
+    "https://www.bhphotovideo.com/c/product/926057-REG/viewsonic_wpg_370_1080p_wireless_presentation.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.newegg.com/viewsonic-wpg-370/p/0FC-001B-00019"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] ViewSonic ViewSync WPG-370 1080p Wireless Presentation Gateway",
+      "url": "https://www.barcodesinc.com/media/pdf/ViewSonic/wpg370.pdf",
+      "date": null,
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "ViewSonic WPG-370 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ViewSonic_WPG-370",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ViewSonic WPG-370 1080p Wireless Presentation Gateway",
+      "url": "https://www.bhphotovideo.com/c/product/926057-REG/viewsonic_wpg_370_1080p_wireless_presentation.html",
+      "date": "2025-02-19",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Viewsonic ViewSonic WPG-370 Full HD 1080p Wireless ... - Newegg",
+      "url": "https://www.newegg.com/viewsonic-wpg-370/p/0FC-001B-00019",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: GSS-VS15180  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

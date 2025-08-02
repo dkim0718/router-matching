@@ -1,0 +1,65 @@
+{
+  "id": "41989fb4-192a-489f-9ed0-c3cc03ba9f2f",
+  "model": "sonar-pro",
+  "created": 1752331622,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://esaitech.com/products/wyse-902059-01-wt1125se-winterm-266mhz-processor-32mb-ram-1125se-tower-thin-client-terminal",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Dell_Wyse_3010-T00X_Thin_/_Zero_Client",
+    "https://techinfodepot.shoutwiki.com/wiki/Dell_Wyse_3020_Thin_/_Zero_Client",
+    "https://fcc.report/FCC-ID/DYDWT3125/260226.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Wyse 902059-01 / WT1125SE Winterm 266Mhz Processor 32Mb ...",
+      "url": "https://esaitech.com/products/wyse-902059-01-wt1125se-winterm-266mhz-processor-32mb-ram-1125se-tower-thin-client-terminal",
+      "date": "2021-10-09",
+      "last_updated": "2025-06-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Dell Wyse 3010-T00X Thin / Zero Client - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Dell_Wyse_3010-T00X_Thin_/_Zero_Client",
+      "date": "2023-02-02",
+      "last_updated": null
+    },
+    {
+      "title": "Dell Wyse 3020 Thin / Zero Client - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Dell_Wyse_3020_Thin_/_Zero_Client",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] July 29, 2003 WYSE Technology FCC 3M Class B Test Record for ...",
+      "url": "https://fcc.report/FCC-ID/DYDWT3125/260226.pdf",
+      "date": "2003-07-29",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available or none assigned\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

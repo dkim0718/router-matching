@@ -1,0 +1,65 @@
+{
+  "id": "4625e4cf-d8ef-4e01-9bd7-2409211d5a69",
+  "model": "sonar-pro",
+  "created": 1752343167,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_AIR-CAP3502E-A-K9",
+    "https://fcc.report/FCC-ID/LDK102100/2949472.pdf",
+    "https://deviwiki.com/wiki/Cisco_AIR-CAP3502E-A-K9",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.pcliquidations.com/p124085-cisco-3500-series-air"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco AIR-CAP3502E-A-K9 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_AIR-CAP3502E-A-K9",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AIR-AP3802I-B-K9 AIR-AP3802I-UXK9 AIR-AP2802I-B- ...",
+      "url": "https://fcc.report/FCC-ID/LDK102100/2949472.pdf",
+      "date": null,
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "Cisco AIR-CAP3502E-A-K9 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Cisco_AIR-CAP3502E-A-K9",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cisco 3500 Series AIR-CAP3502E-A-K9 Wireless Access Point",
+      "url": "https://www.pcliquidations.com/p124085-cisco-3500-series-air",
+      "date": "2025-02-12",
+      "last_updated": "2025-02-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102073  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

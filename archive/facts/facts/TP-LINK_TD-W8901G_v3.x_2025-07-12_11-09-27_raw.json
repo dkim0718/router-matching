@@ -1,0 +1,65 @@
+{
+  "id": "76770e39-f4d1-499d-9c85-be3b970f9882",
+  "model": "sonar-pro",
+  "created": 1752332967,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TD-W8901G_v3.x",
+    "https://deviwiki.com/wiki/TP-LINK_TD-W8901G_v1.x",
+    "https://fcc.report/FCC-ID/TE7TDW8901G3/1185513",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TP-LINK",
+    "https://fcc.report/FCC-ID/TE7TDW8901G3"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TD-W8901G v3.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TD-W8901G_v3.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK TD-W8901G v1.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TD-W8901G_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TDW8901G LabelLocation TE7TDW8901G3 ID Label/Location Info",
+      "url": "https://fcc.report/FCC-ID/TE7TDW8901G3/1185513",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TP-LINK",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TP-LINK",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TE7TDW8901G3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7TDW8901G3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW8901G3  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

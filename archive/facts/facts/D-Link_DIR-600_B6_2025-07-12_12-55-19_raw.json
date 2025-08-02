@@ -1,0 +1,65 @@
+{
+  "id": "702f5d47-d0d1-4b8a-93db-a28812b9ecea",
+  "model": "sonar-pro",
+  "created": 1752339319,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 54,
+    "total_tokens": 117,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_rev_B6",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_rev_C1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-600 rev B1/B2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-600 rev B6 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_rev_B6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-600 rev C1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_rev_C1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-600 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified for DIR-600 B6; closest known IDs for other revisions include KA2DIR300B1 (B1/B2) and KA2DIR600C1 (C1)\n\nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

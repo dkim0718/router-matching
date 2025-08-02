@@ -1,0 +1,65 @@
+{
+  "id": "744caeb9-7484-48ba-975b-33fb9c9574ea",
+  "model": "sonar-pro",
+  "created": 1752342148,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_PLW1000v2",
+    "https://www.bestbuy.com/site/netgear-powerline-ac1000-wi-fi-access-point-and-adapter-white/4760605.p?skuId=4760605",
+    "https://deviwiki.com/wiki/Netgear_PLW1000",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PY326200346/User-Manual/PLW1000v2-Manual-3178271"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PLW1000v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_PLW1000v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NETGEAR Powerline AC1000 Wi Fi Access Point and Adapter White ...",
+      "url": "https://www.bestbuy.com/site/netgear-powerline-ac1000-wi-fi-access-point-and-adapter-white/4760605.p?skuId=4760605",
+      "date": "2024-06-27",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "Netgear PLW1000 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_PLW1000",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PLW1000v2 Manual - 26200346 - FCC ID",
+      "url": "https://fccid.io/PY326200346/User-Manual/PLW1000v2-Manual-3178271",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY315200311; PY326200346  \nsources: [3]; [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

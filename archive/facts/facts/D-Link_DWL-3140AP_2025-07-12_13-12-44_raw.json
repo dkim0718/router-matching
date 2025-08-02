@@ -1,0 +1,65 @@
+{
+  "id": "0a9c7a11-dd1a-4b6d-b4aa-3102bd990250",
+  "model": "sonar-pro",
+  "created": 1752340364,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.dlink.com/resource/products/DWL-3140AP/REVA/DWL-3140AP_DATASHEET_1.06_EN.PDF",
+    "https://fccid.io/KA2WL8630APA1/Label/Label-and-label-location-DWL-8630APE-4708282",
+    "https://fccid.io/KA2WL3140APA1/Label/Label-817806",
+    "https://fccid.io",
+    "https://device.report/d-link/DWL-2700AP"
+  ],
+  "search_results": [
+    {
+      "title": "DES-1228P & DWL-3140AP",
+      "url": "https://support.dlink.com/resource/products/DWL-3140AP/REVA/DWL-3140AP_DATASHEET_1.06_EN.PDF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link Unified AX Dual-Band PoE Access Point - FCC ID",
+      "url": "https://fccid.io/KA2WL8630APA1/Label/Label-and-label-location-DWL-8630APE-4708282",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Wireless 108G Web Smart Thin AP with PoE - FCC ID",
+      "url": "https://fccid.io/KA2WL3140APA1/Label/Label-817806",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "D-Link Corporation DWL 2700AP",
+      "url": "https://device.report/d-link/DWL-2700AP",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WL3140APA1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

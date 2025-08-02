@@ -1,0 +1,65 @@
+{
+  "id": "4e2c7bde-8329-4a1b-973e-720a65bd2070",
+  "model": "sonar-pro",
+  "created": 1752336060,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/fccid/ryk230200403m",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://fcc.report/FCC-ID/MXFR920220G/323629.pdf",
+    "https://fcc.report/FCC-ID/RYK-WPET236ACNBT",
+    "https://device.report/sparklan-communications/230200403m"
+  ],
+  "search_results": [
+    {
+      "title": "Wireless Router - device.report",
+      "url": "https://device.report/fccid/ryk230200403m",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/MXFR920220G/323629.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ryk-wpet236acnbt - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RYK-WPET236ACNBT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SparkLAN Communications, Inc. 230200403M - device.report",
+      "url": "https://device.report/sparklan-communications/230200403m",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RYK230200403M  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

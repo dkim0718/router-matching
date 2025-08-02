@@ -1,0 +1,65 @@
+{
+  "id": "d733f91d-03b9-4534-94d0-725ed1af5398",
+  "model": "sonar-pro",
+  "created": 1752338487,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 29,
+    "total_tokens": 98,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+    "https://deviwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+    "https://fcc.report/FCC-ID/2AH3O-V3PRO"
+  ],
+  "search_results": [
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2023-05-05",
+      "last_updated": "2025-04-21"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Cloud Engines Pogoplug V3 (POGO-P21) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "2AH3O-V3PRO - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AH3O-V3PRO",
+      "date": "2021-01-17",
+      "last_updated": "2025-03-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUIPOGOPLUG; VQF-RT3090-1T1R  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

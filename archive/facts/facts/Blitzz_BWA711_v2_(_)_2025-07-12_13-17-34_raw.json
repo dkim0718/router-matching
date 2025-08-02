@@ -1,0 +1,65 @@
+{
+  "id": "08bc3b95-ea17-4d55-92e1-f9a8ff8c5048",
+  "model": "sonar-pro",
+  "created": 1752340654,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Blitzz_BWA711_v1_(%3F%3F)",
+    "https://www.youtube.com/watch?v=hEjmRYLXIfg",
+    "https://techinfodepot.shoutwiki.com/wiki/Blitzz",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Gigabyte_GN-WIAG"
+  ],
+  "search_results": [
+    {
+      "title": "Blitzz BWA711 v1 (??) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Blitzz_BWA711_v1_(%3F%3F)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to Generate Xhorse Remotes With Correct FCC ID# (2022)",
+      "url": "https://www.youtube.com/watch?v=hEjmRYLXIfg",
+      "date": null,
+      "last_updated": "2024-07-29"
+    },
+    {
+      "title": "Blitzz - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Blitzz",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Gigabyte GN-WIAG - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Gigabyte_GN-WIAG",
+      "date": "2021-11-29",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RYU-XG6640G  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

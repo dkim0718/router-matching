@@ -1,0 +1,65 @@
+{
+  "id": "302143a9-ec42-4c42-908c-92ebb29e30b0",
+  "model": "sonar-pro",
+  "created": 1752335015,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_SRXN3205",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://wdi.rfwel.com/fcc-id/?page=7",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_SRXN3205"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear SRXN3205",
+      "url": "https://deviwiki.com/wiki/Netgear_SRXN3205",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC IDs | Rfwel Wireless Engineering & Technology Research",
+      "url": "https://wdi.rfwel.com/fcc-id/?page=7",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear SRXN3205 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_SRXN3205",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY308200084  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

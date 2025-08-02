@@ -1,0 +1,65 @@
+{
+  "id": "2b7eaf07-be03-4ad1-bfdf-7d70a8b61859",
+  "model": "sonar-pro",
+  "created": 1752339437,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 16,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/QWU-06E/1488493.pdf",
+    "https://itinstock.com/sonicwall-sonicpoint-ne-dual-band-poe-wireless-access-point-apl21-06e--antennas-86747-p.asp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/SonicWALL_SonicPoint-Ni_(APL21-083)",
+    "https://manuals.plus/trane/comfortlink-xl850-smart-control-manual"
+  ],
+  "search_results": [
+    {
+      "title": "SonicWALL SonicPoint-Ne / SonicPoint-Ni Getting Started ...",
+      "url": "https://fcc.report/FCC-ID/QWU-06E/1488493.pdf",
+      "date": null,
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "SonicWall SonicPoint-Ne Dual Band PoE Wireless Access Point ...",
+      "url": "https://itinstock.com/sonicwall-sonicpoint-ne-dual-band-poe-wireless-access-point-apl21-06e--antennas-86747-p.asp",
+      "date": null,
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SonicWALL SonicPoint-Ni (APL21-083) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SonicWALL_SonicPoint-Ni_(APL21-083)",
+      "date": "2021-02-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TRANE ComfortLink XL850 Smart Control User Guide",
+      "url": "https://manuals.plus/trane/comfortlink-xl850-smart-control-manual",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QWU-06E\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "61ee226f-ca6c-4bdd-9a62-35fa9fd2ead8",
+  "model": "sonar-pro",
+  "created": 1752343924,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/O6ZT9X",
+    "https://techinfodepot.shoutwiki.com/wiki/Humax_Quantum_T9",
+    "https://fccid.io/O6ZT9/Test-Report/Test-Report-3606390",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/O6ZT9"
+  ],
+  "search_results": [
+    {
+      "title": "O6ZT9X - FCC ID",
+      "url": "https://fcc.report/FCC-ID/O6ZT9X",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Humax Quantum T9 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Humax_Quantum_T9",
+      "date": "2017-10-16",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "T9 Wi-Fi Router Test Report QUANTUM T9 Humax - FCC ID",
+      "url": "https://fccid.io/O6ZT9/Test-Report/Test-Report-3606390",
+      "date": "2017-10-16",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Humax Wi-Fi Router T9 FCC ID O6ZT9",
+      "url": "https://fccid.io/O6ZT9",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O6ZT9  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

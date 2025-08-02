@@ -1,0 +1,65 @@
+{
+  "id": "2d26c707-4cc1-4f42-bc87-c48195b46d24",
+  "model": "sonar-pro",
+  "created": 1752332761,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 60,
+    "total_tokens": 120,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://allnet.de/ftp-downloads/allnet/wireless/all0258/ALL0258_User_Manual.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/Bureaus/Common_Carrier/Reports/FCC-State_Link/Locator/ldc1q97.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ALL0258",
+      "url": "https://allnet.de/ftp-downloads/allnet/wireless/all0258/ALL0258_User_Manual.pdf",
+      "date": null,
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Long Distance Carrier Code Assignments",
+      "url": "https://www.fcc.gov/Bureaus/Common_Carrier/Reports/FCC-State_Link/Locator/ldc1q97.pdf",
+      "date": null,
+      "last_updated": "2025-05-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The specific FCC ID for the Allnet ALL0258 is not found in the provided search results. The user manual and documentation for the ALL0258[1] do not list an FCC ID, and none of the other references directly provide this information.\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

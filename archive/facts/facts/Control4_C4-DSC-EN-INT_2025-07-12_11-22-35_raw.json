@@ -1,0 +1,65 @@
+{
+  "id": "e0e8ab78-cb17-4a0e-989d-120a05eae406",
+  "model": "sonar-pro",
+  "created": 1752333755,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/R33C4DSCINT/Label/Label-Sample-1777602",
+    "https://fccid.io/R33C4DSC",
+    "https://www.control4.com/docs/product/door-station-exterior/data-sheet/english/latest/",
+    "https://fcc.report/company/Control4",
+    "https://www.scribd.com/document/552696567/door-station-exterior-data-sheet-rev-a"
+  ],
+  "search_results": [
+    {
+      "title": "C4DSCINT INTERIOR DOOR STATION Label Diagram C4-DSC-EN ...",
+      "url": "https://fccid.io/R33C4DSCINT/Label/Label-Sample-1777602",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID R33C4DSC EXTERIOR DOOR STATION by Control4",
+      "url": "https://fccid.io/R33C4DSC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Control4\u00ae Door Station\u2014Exterior",
+      "url": "https://www.control4.com/docs/product/door-station-exterior/data-sheet/english/latest/",
+      "date": null,
+      "last_updated": "2025-06-20"
+    },
+    {
+      "title": "Control4 FCC Filings",
+      "url": "https://fcc.report/company/Control4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Control4\u00ae Door Station-Exterior C4-DSC-EN-SN C4-DSC ... - Scribd",
+      "url": "https://www.scribd.com/document/552696567/door-station-exterior-data-sheet-rev-a",
+      "date": "2025-06-28",
+      "last_updated": "2025-06-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: R33C4DSCINT  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

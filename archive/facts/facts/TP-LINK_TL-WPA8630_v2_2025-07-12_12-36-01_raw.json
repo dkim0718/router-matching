@@ -1,0 +1,65 @@
+{
+  "id": "60928779-85e7-474e-aa45-09be074f4437",
+  "model": "sonar-pro",
+  "created": 1752338161,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WPA8630_v2",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wpa8630",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WPA8630P_v2",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Powerline_series"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WPA8630 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WPA8630_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-Link TL-WPA8630 v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wpa8630",
+      "date": "2025-04-12",
+      "last_updated": "2025-02-21"
+    },
+    {
+      "title": "TP-LINK TL-WPA8630P v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WPA8630P_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Powerline series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Powerline_series",
+      "date": "2019-11-30",
+      "last_updated": "2025-05-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WPA8630V2  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

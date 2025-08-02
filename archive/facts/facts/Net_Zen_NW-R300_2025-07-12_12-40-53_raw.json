@@ -1,0 +1,65 @@
+{
+  "id": "3275b238-634b-4e00-a4ca-58431c5e12c2",
+  "model": "sonar-pro",
+  "created": 1752338453,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/CD-R_KING_WR-NET-005-CC",
+    "https://www.jdzj.com/jiage/2_2_5437227.html",
+    "https://wikidevi.wi-cat.ru/List_of_DD-WRT_firmware_supported_devices",
+    "https://picclick.de/Computer-Tablets-Netzwerk/Heimnetzwerke-Zubeh%C3%B6r/Wireless-Access-Points/",
+    "https://www.mobilefun.fr/acefast-wireless-clear-bluetooth-earphones-with-digital-display-96281"
+  ],
+  "search_results": [
+    {
+      "title": "CD-R KING WR-NET-005-CC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/CD-R_KING_WR-NET-005-CC",
+      "date": "2021-12-28",
+      "last_updated": null
+    },
+    {
+      "title": "MARATHON 5KH36KNA510X\u53a6\u95e8\u5929\u7edc\u7eac",
+      "url": "https://www.jdzj.com/jiage/2_2_5437227.html",
+      "date": "2017-05-19",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "List of DD-WRT firmware supported devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_DD-WRT_firmware_supported_devices",
+      "date": "2021-03-08",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Wireless Access Points, Heimnetzwerke & Zubeh\u00f6r ... - PicClick DE",
+      "url": "https://picclick.de/Computer-Tablets-Netzwerk/Heimnetzwerke-Zubeh%C3%B6r/Wireless-Access-Points/",
+      "date": "2024-11-19",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "Acefast Wireless Clear Bluetooth Earphones with Digital Display",
+      "url": "https://www.mobilefun.fr/acefast-wireless-clear-bluetooth-earphones-with-digital-display-96281",
+      "date": null,
+      "last_updated": "2025-04-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IFA-NRXX  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

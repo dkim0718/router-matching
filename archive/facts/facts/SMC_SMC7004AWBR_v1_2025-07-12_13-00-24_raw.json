@@ -1,0 +1,65 @@
+{
+  "id": "f2b7a0d5-d80e-417e-9670-13415ae580b3",
+  "model": "sonar-pro",
+  "created": 1752339624,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 32,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7004AWBR_v1",
+    "https://techinfodepot.shoutwiki.com/wiki/AMIT_WIP-300",
+    "https://wikidevi.wi-cat.ru/AMIT_WIP-300",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://hri.sourceforge.net/hw/index.html"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC7004AWBR v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7004AWBR_v1",
+      "date": "2005-01-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "AMIT WIP-300 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AMIT_WIP-300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AMIT WIP-300 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AMIT_WIP-300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Hardware Reviews",
+      "url": "https://hri.sourceforge.net/hw/index.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 34-WIP300-A1; HEDWG3004A-17  \nsources: [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

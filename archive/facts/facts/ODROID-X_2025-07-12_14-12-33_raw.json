@@ -1,0 +1,65 @@
+{
+  "id": "b108c502-dbb0-46aa-9913-f0bc494b2eca",
+  "model": "sonar-pro",
+  "created": 1752343953,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 88,
+    "total_tokens": 146,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://app2.osuosl.org:8090/projects/replicant/wiki/Exynos4412Devices.html",
+    "https://redmine.replicant.us/projects/replicant/wiki/Exynos4412Devices/89/diff",
+    "https://wiki.odroid.com/odroid-hc4/application_note/misc/board_identity",
+    "https://en.wikipedia.org/wiki/ESP32",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Exynos4412 Devices - Replicant",
+      "url": "http://app2.osuosl.org:8090/projects/replicant/wiki/Exynos4412Devices.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Revision 89 - History - Exynos4412Devices - Replicant",
+      "url": "https://redmine.replicant.us/projects/replicant/wiki/Exynos4412Devices/89/diff",
+      "date": "2020-01-27",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "How to check board identity - ODROID Wiki",
+      "url": "https://wiki.odroid.com/odroid-hc4/application_note/misc/board_identity",
+      "date": "2020-03-19",
+      "last_updated": null
+    },
+    {
+      "title": "ESP32 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ESP32",
+      "date": "2016-09-03",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][5]\n\nThe available search results did not provide a specific FCC ID for the ODROID-X device. If the ODROID-X includes wireless components (WiFi/Bluetooth), the FCCID would typically be located on the wireless module itself, not the main board. No direct FCCID information for ODROID-X or confirmation of its certification is present in the provided sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

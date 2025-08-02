@@ -1,0 +1,65 @@
+{
+  "id": "d379a65c-8734-4821-bdb3-6f4c32820f2f",
+  "model": "sonar-pro",
+  "created": 1752331279,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Roku_HD_(2000C)",
+    "https://wikidevi.wi-cat.ru/Roku_HD_v2_Wireless_Module",
+    "https://techinfodepot.shoutwiki.com/wiki/Roku_HD_Wireless_Module",
+    "https://support.roku.com/article/360010968833",
+    "https://wikidevi.wi-cat.ru/Roku"
+  ],
+  "search_results": [
+    {
+      "title": "Roku HD (2000C) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku_HD_(2000C)",
+      "date": "2015-02-04",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "Roku HD v2 Wireless Module",
+      "url": "https://wikidevi.wi-cat.ru/Roku_HD_v2_Wireless_Module",
+      "date": "2017-10-03",
+      "last_updated": null
+    },
+    {
+      "title": "Roku HD Wireless Module - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku_HD_Wireless_Module",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku ...",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "Roku - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku",
+      "date": "2024-08-06",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC22000C  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

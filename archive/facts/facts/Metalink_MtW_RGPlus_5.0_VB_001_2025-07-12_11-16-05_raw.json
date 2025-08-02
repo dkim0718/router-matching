@@ -1,0 +1,65 @@
+{
+  "id": "50328a28-be02-49ff-9652-d36274ff7574",
+  "model": "sonar-pro",
+  "created": 1752333365,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 33,
+    "total_tokens": 101,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/index.php/Metalink_MtW_RGPlus_5.0_VB_001",
+    "https://wikidevi.wi-cat.ru/Metalink_MtW_RGPlus_5.0_VB_001",
+    "https://wikidevi.wi-cat.ru/Cavium",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Cavium"
+  ],
+  "search_results": [
+    {
+      "title": "Metalink MtW RGPlus 5.0 VB 001 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/index.php/Metalink_MtW_RGPlus_5.0_VB_001",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Metalink MtW RGPlus 5.0 VB 001 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Metalink_MtW_RGPlus_5.0_VB_001",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Cavium - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cavium",
+      "date": "2021-06-23",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cavium - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cavium",
+      "date": null,
+      "last_updated": "2025-03-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VT6-237VB-4B; VT6-237VB  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

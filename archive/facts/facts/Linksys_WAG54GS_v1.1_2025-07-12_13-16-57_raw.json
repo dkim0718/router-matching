@@ -1,0 +1,65 @@
+{
+  "id": "a1a5a42b-216a-4244-9dde-1ed0f9f975e9",
+  "model": "sonar-pro",
+  "created": 1752340617,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 31,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54GL_v1.1",
+    "https://fccid.io/Q87-WAG54GV3",
+    "https://fcc.report/FCC-ID/Q87-WGA54AG",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54GS_v1.0",
+    "https://fcc.report/FCC-ID/Q87-HGA5T-1/477223.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRT54GL v1.1",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54GL_v1.1",
+      "date": "2019-10-05",
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "LINKSYS Wireless-G ADSL Gateway WAG54GV3 FCC ID Q87 ...",
+      "url": "https://fccid.io/Q87-WAG54GV3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Q87-WGA54AG - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WGA54AG",
+      "date": "2004-11-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys WRT54GS v1.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54GS_v1.0",
+      "date": "2024-10-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Cisco-Linksys, LLC",
+      "url": "https://fcc.report/FCC-ID/Q87-HGA5T-1/477223.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Linksys WAG54GS v1.1 in the provided sources.\nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

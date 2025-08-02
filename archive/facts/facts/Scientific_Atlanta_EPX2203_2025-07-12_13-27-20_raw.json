@@ -1,0 +1,65 @@
+{
+  "id": "db2ae372-d388-4bff-ab6f-468f61ac977d",
+  "model": "sonar-pro",
+  "created": 1752341240,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.softtel.ro/files/HG/Modems/WebSTAR%20EPX2203.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://archive.org/details/manualsbase-id-239610",
+    "https://archive.org/download/manualsonline-id-b271d469-a14a-4de9-aff4-1d0dfee55129/b271d469-a14a-4de9-aff4-1d0dfee55129.pdf",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "WebSTAR\u2122 EPX2203\u2122Cable Modem with Embedded MTA",
+      "url": "https://www.softtel.ro/files/HG/Modems/WebSTAR%20EPX2203.pdf",
+      "date": null,
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Scientific Atlanta WebSTAR EPX2203 user manual",
+      "url": "https://archive.org/details/manualsbase-id-239610",
+      "date": "2020-08-14",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "[PDF] WebSTAR\u2122 DPX2203\u2122 and EPX2203\u2122 VoIP Cable Modem ...",
+      "url": "https://archive.org/download/manualsonline-id-b271d469-a14a-4de9-aff4-1d0dfee55129/b271d469-a14a-4de9-aff4-1d0dfee55129.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ACQDPX2203\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

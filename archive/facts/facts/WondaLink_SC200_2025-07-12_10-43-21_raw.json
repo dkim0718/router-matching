@@ -1,0 +1,65 @@
+{
+  "id": "d9998ce0-9123-488b-8f5d-e8c4427ba65e",
+  "model": "sonar-pro",
+  "created": 1752331401,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fccidlookup.com/fcc-id/2AGDE/-SC200/WiFi-travel-adapter",
+    "https://fcc.report/FCC-ID/2AGDE-SC200/3523089.pdf",
+    "https://fcc.report/FCC-ID/2AGDE-SC200",
+    "https://www.fccinsights.com/wondalink-inc/2AGDE-SC200",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2AGDE-SC200: WiFi travel adapter",
+      "url": "https://www.fccidlookup.com/fcc-id/2AGDE/-SC200/WiFi-travel-adapter",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC MPE Evaluation Report",
+      "url": "https://fcc.report/FCC-ID/2AGDE-SC200/3523089.pdf",
+      "date": "2017-07-21",
+      "last_updated": null
+    },
+    {
+      "title": "2AGDE-SC200 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AGDE-SC200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WiFi travel adapter from WondaLink Inc. FCC ID 2AGDE-SC200",
+      "url": "https://www.fccinsights.com/wondalink-inc/2AGDE-SC200",
+      "date": "2017-08-23",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AGDE-SC200  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

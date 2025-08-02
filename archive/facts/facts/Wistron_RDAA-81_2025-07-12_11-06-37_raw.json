@@ -1,0 +1,65 @@
+{
+  "id": "e1dda372-6b66-4612-9c3d-6aef48308e94",
+  "model": "sonar-pro",
+  "created": 1752332797,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb_CA8-4_Pro",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Wistron_NeWeb",
+    "https://techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb_RDAT-81_PCBA"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Wistron NeWeb CA8-4 Pro - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb_CA8-4_Pro",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Wistron NeWeb",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Wistron_NeWeb",
+      "date": "2020-08-04",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "Wistron NeWeb RDAT-81 PCBA - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb_RDAT-81_PCBA",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NKRDRMR81\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

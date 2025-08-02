@@ -1,0 +1,65 @@
+{
+  "id": "e943c961-d64d-45e7-bb91-36e0d08e1c89",
+  "model": "sonar-pro",
+  "created": 1752342139,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 65,
+    "total_tokens": 131,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.4gon.co.uk/engenius-eoc2611p-p-1485.html",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius EOC-2611P Outdoor Access Point",
+      "url": "https://www.4gon.co.uk/engenius-eoc2611p-p-1485.html",
+      "date": null,
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-06-26",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the available sources for the Senao / EnGenius EOC-2611. The DD-WRT supported devices list references a missing FCC ID for this model[2][3]. No direct FCCID is provided in the current sources. \n\nsources: [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

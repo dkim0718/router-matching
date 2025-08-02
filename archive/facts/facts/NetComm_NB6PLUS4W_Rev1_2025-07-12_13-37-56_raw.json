@@ -1,0 +1,65 @@
+{
+  "id": "4188721a-7437-4cf9-ac5e-c234b17507b0",
+  "model": "sonar-pro",
+  "created": 1752341876,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/NetComm_NB6Plus4W",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://support.netcommwireless.com/legacy-products/NB6PLUS4W%20REV1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://support.netcommwireless.com/legacy-products/NB6%20REV1"
+  ],
+  "search_results": [
+    {
+      "title": "NetComm NB6Plus4W - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NetComm_NB6Plus4W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "NB6PLUS4W REV1 - NetComm Wireless Support",
+      "url": "https://support.netcommwireless.com/legacy-products/NB6PLUS4W%20REV1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "NB6 REV1 - NetComm Wireless Support",
+      "url": "https://support.netcommwireless.com/legacy-products/NB6%20REV1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XIA-N; H8N-RTA103XW  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

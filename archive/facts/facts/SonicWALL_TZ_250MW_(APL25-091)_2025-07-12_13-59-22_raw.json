@@ -1,0 +1,65 @@
+{
+  "id": "78ba87b6-c057-419a-b173-567f6af1dc79",
+  "model": "sonar-pro",
+  "created": 1752343162,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 24,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/QWU-091/1569866.pdf",
+    "https://deviwiki.com/wiki/SonicWALL_TZ_250MW_(APL25-091)",
+    "https://wikidevi.wi-cat.ru/SonicWALL_TZ_270W_(APL57-101)",
+    "https://www.192-168-1-1-ip.co/manuals/17862.pdf",
+    "https://wikidevi.wi-cat.ru/SonicWALL"
+  ],
+  "search_results": [
+    {
+      "title": "TZ 250MW - Serial Number",
+      "url": "https://fcc.report/FCC-ID/QWU-091/1569866.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SonicWALL TZ 250MW (APL25-091)",
+      "url": "https://deviwiki.com/wiki/SonicWALL_TZ_250MW_(APL25-091)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SonicWALL TZ 270W (APL57-101)",
+      "url": "https://wikidevi.wi-cat.ru/SonicWALL_TZ_270W_(APL57-101)",
+      "date": "2024-03-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SonicWALL NSA Series Appliances",
+      "url": "https://www.192-168-1-1-ip.co/manuals/17862.pdf",
+      "date": null,
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "SonicWALL - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SonicWALL",
+      "date": "2021-06-22",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QWU-091  \nsources: [1];[2];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9d1b6db5-5576-4405-929c-5a9bde1e5368",
+  "model": "sonar-pro",
+  "created": 1752343933,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/lenovo/lenovo_newifi_y1s",
+    "https://support.lenovo.com/kw/en/videos/vid100751-how-to-locate-serial-number-and-machine-type-model-number-may-2020-update",
+    "https://www.lenovo.com/us/en/glossary/fcc-id/",
+    "https://www.scribd.com/document/668367061/Lenovo-Moto-Tab-TB-X704A-User-Manual",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "Lenovo Newifi Y1S - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/lenovo/lenovo_newifi_y1s",
+      "date": "2025-05-13",
+      "last_updated": "2024-11-27"
+    },
+    {
+      "title": "Locate Serial Number and Machine-Type Model Number",
+      "url": "https://support.lenovo.com/kw/en/videos/vid100751-how-to-locate-serial-number-and-machine-type-model-number-may-2020-update",
+      "date": "2020-05-31",
+      "last_updated": null
+    },
+    {
+      "title": "Why is FCC ID important? | Lenovo US",
+      "url": "https://www.lenovo.com/us/en/glossary/fcc-id/",
+      "date": "2025-02-10",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Lenovo Moto Tab TB-X704A - User Manual | PDF - Scribd",
+      "url": "https://www.scribd.com/document/668367061/Lenovo-Moto-Tab-TB-X704A-User-Manual",
+      "date": "2025-06-13",
+      "last_updated": "2025-06-13"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

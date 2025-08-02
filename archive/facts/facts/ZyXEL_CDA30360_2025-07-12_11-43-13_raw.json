@@ -1,0 +1,65 @@
+{
+  "id": "aabee8e3-cfd6-4b72-a0f5-f3dc74c0d673",
+  "model": "sonar-pro",
+  "created": 1752334993,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.buyyourownmodem.com/zyxel-cda-30360-cable-modem-docsis-3-0-time-warner-cox-more-approved/",
+    "https://fcc.report/FCC-ID/I8803935",
+    "https://www.neweggbusiness.com/product/product.aspx?item=9b-0b1-00tn-00001",
+    "https://dl.ui.com/compliance/finding_products_FCC_ID.pdf",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL CDA-30360 Cable Modem Docsis 3.0 (Time Warner, Cox, + ...",
+      "url": "https://www.buyyourownmodem.com/zyxel-cda-30360-cable-modem-docsis-3-0-time-warner-cox-more-approved/",
+      "date": "2025-01-10",
+      "last_updated": "2025-01-10"
+    },
+    {
+      "title": "FCC ID I8803935",
+      "url": "https://fcc.report/FCC-ID/I8803935",
+      "date": null,
+      "last_updated": "2025-05-31"
+    },
+    {
+      "title": "ZyXEL CDA30360 DOCSIS 3.0 Cable Modem Compatible with Time ...",
+      "url": "https://www.neweggbusiness.com/product/product.aspx?item=9b-0b1-00tn-00001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Finding a Product's FCC ID",
+      "url": "https://dl.ui.com/compliance/finding_products_FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I8803935  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

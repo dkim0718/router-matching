@@ -1,0 +1,65 @@
+{
+  "id": "ff82d120-688f-4c7e-a55c-e04b72f4f260",
+  "model": "sonar-pro",
+  "created": 1752341197,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tiger-technik.de/Netzwerktechnik/Router-Modem-Switches/Deutsche-Telekom-Speedport-W-701V-Router-WLAN-ADSL-ADSL2-VOIP-2x-TAE-nw464::5459.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://boxmatrix.info/wiki/Speedport_W_701V",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://openwrt.org/toh/hwdata/t-comtelekom/t-comtelekom_speedportw701v"
+  ],
+  "search_results": [
+    {
+      "title": "Deutsche Telekom Speedport W 701V Router WLAN ADSL",
+      "url": "https://www.tiger-technik.de/Netzwerktechnik/Router-Modem-Switches/Deutsche-Telekom-Speedport-W-701V-Router-WLAN-ADSL-ADSL2-VOIP-2x-TAE-nw464::5459.html",
+      "date": "2024-01-01",
+      "last_updated": "2024-11-25"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Speedport W 701V - BoxMatrix",
+      "url": "https://boxmatrix.info/wiki/Speedport_W_701V",
+      "date": "2025-03-30",
+      "last_updated": "2025-03-30"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T-Com / Telekom Speedport W 701V - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/t-comtelekom/t-comtelekom_speedportw701v",
+      "date": "2025-05-15",
+      "last_updated": "2025-04-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

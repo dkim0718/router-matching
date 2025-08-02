@@ -1,0 +1,65 @@
+{
+  "id": "745ea2e3-defd-48c9-9a74-0124682339e6",
+  "model": "sonar-pro",
+  "created": 1752331290,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_WPN802v2",
+    "https://industrycanada.co/number.php?ic=4054A-05300021&id=110162",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WPN802v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WPN802v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WPN802v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "IC: 4054A-05300021 by NETGEAR, Inc. for -- (0)",
+      "url": "https://industrycanada.co/number.php?ic=4054A-05300021&id=110162",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WPN802v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WPN802v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY305300021  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

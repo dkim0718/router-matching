@@ -1,0 +1,65 @@
+{
+  "id": "cc59a090-a587-4fd7-8328-675a697e066b",
+  "model": "sonar-pro",
+  "created": 1752335450,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 26,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Intel_AnyPoint_DSL_Gateway_(Model_4400)",
+    "https://wikidevi.wi-cat.ru/Intel/List_of_Intel_Wireless_Devices",
+    "https://fcc.report/FCC-ID/EJM-X400/253558.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Intel",
+    "https://device.report/m/b332ad36b211dd9a42aa2e416070823a8ece1ffd80fda527ae2d5402eb7451fe.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Intel AnyPoint DSL Gateway (Model 4400)",
+      "url": "https://wikidevi.wi-cat.ru/Intel_AnyPoint_DSL_Gateway_(Model_4400)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intel/List of Intel Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/Intel/List_of_Intel_Wireless_Devices",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EJM-X400 - Exhibit C: Band Edge Compliance FCC ID",
+      "url": "https://fcc.report/FCC-ID/EJM-X400/253558.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Intel - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Intel",
+      "date": "2019-11-30",
+      "last_updated": "2025-06-08"
+    },
+    {
+      "title": "Exhibit A: AC Powerline Conducted Emissions FCC ID: EJM-X400",
+      "url": "https://device.report/m/b332ad36b211dd9a42aa2e416070823a8ece1ffd80fda527ae2d5402eb7451fe.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: EJM-X400  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

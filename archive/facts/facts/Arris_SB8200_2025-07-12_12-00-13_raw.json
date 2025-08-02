@@ -1,0 +1,65 @@
+{
+  "id": "a0462554-2551-442a-b628-be3103620d6e",
+  "model": "sonar-pro",
+  "created": 1752336013,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://files.bbystatic.com/NT8AfJlDyqwNNAoU+BwG7g==/673e9c5e-1489-48d6-8d58-a63e7167dc95.pdf",
+    "https://wikidevi.wi-cat.ru/Arris_SB8200",
+    "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SB8200-Locating-the-Serial-Number/?l=en_US&fs=RelatedArticle",
+    "https://www.focusbroadband.com/Images/focusbroadband/support/internet/equipment/SB8200_UG_x5.pdf",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] SB8200",
+      "url": "https://files.bbystatic.com/NT8AfJlDyqwNNAoU+BwG7g==/673e9c5e-1489-48d6-8d58-a63e7167dc95.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arris SB8200 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arris_SB8200",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "Knowledge: SB8200: Locating the Serial Number - Salesforce",
+      "url": "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SB8200-Locating-the-Serial-Number/?l=en_US&fs=RelatedArticle",
+      "date": "2025-01-05",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "[PDF] 3.1 Cable Modem - FOCUS Broadband",
+      "url": "https://www.focusbroadband.com/Images/focusbroadband/support/internet/equipment/SB8200_UG_x5.pdf",
+      "date": null,
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None available  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

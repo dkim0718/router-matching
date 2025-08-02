@@ -1,0 +1,65 @@
+{
+  "id": "e62392ca-243c-4a0f-b50b-03fe58b0d391",
+  "model": "sonar-pro",
+  "created": 1752334107,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/BCGA1625",
+    "https://discussions.apple.com/thread/253076105",
+    "https://fcc.report/FCC-ID/BCGA1625",
+    "https://fccid.io/BCGA1625/Letter/A1625-FCC-Authorization-Application-Letter-v1-0-2731247",
+    "https://device.report/apple/a1625"
+  ],
+  "search_results": [
+    {
+      "title": "Apple . Apple TV A1625 FCC ID BCGA1625",
+      "url": "https://fccid.io/BCGA1625",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is the FCC ID for an Apple TV 4K?",
+      "url": "https://discussions.apple.com/thread/253076105",
+      "date": "2021-08-23",
+      "last_updated": "2025-02-26"
+    },
+    {
+      "title": "BCGA1625 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/BCGA1625",
+      "date": "2016-03-06",
+      "last_updated": "2024-11-23"
+    },
+    {
+      "title": "Apple . Apple TV - A1625 - FCC ID",
+      "url": "https://fccid.io/BCGA1625/Letter/A1625-FCC-Authorization-Application-Letter-v1-0-2731247",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A1625 - APPLE - device.report",
+      "url": "https://device.report/apple/a1625",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BCGA1625  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

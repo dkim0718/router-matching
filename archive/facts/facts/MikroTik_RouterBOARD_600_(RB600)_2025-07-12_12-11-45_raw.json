@@ -1,0 +1,65 @@
+{
+  "id": "ce520973-37e8-4396-9962-e842c892f2a8",
+  "model": "sonar-pro",
+  "created": 1752336705,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 14,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://mikrotik.com/product/RB600A",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/TV7RBCM2ND/3092412.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik Routers and Wireless - Products: RB600A",
+      "url": "https://mikrotik.com/product/RB600A",
+      "date": null,
+      "last_updated": "2025-06-04"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "RouterBOARD cAP 2nD",
+      "url": "https://fcc.report/FCC-ID/TV7RBCM2ND/3092412.pdf",
+      "date": "2016-08-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik/FCC ID",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: **TV7RB**\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

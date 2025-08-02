@@ -1,0 +1,65 @@
+{
+  "id": "a642c2a4-34b7-46ac-b4d8-1039a00a1b65",
+  "model": "sonar-pro",
+  "created": 1752333182,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/AirMagnet_SmartEdge_Sensor_A5123",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Gemtek_P-780",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/AirMagnet_SmartEdge_Sensor_A5123"
+  ],
+  "search_results": [
+    {
+      "title": "AirMagnet SmartEdge Sensor A5123 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AirMagnet_SmartEdge_Sensor_A5123",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Gemtek P-780 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Gemtek_P-780",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AirMagnet SmartEdge Sensor A5123 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AirMagnet_SmartEdge_Sensor_A5123",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-AP931229AG  \nsources: [3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a012f0f5-251b-4ea6-af8a-fe0e344fef6d",
+  "model": "sonar-pro",
+  "created": 1752336243,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 86,
+    "total_tokens": 149,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://static.tp-link.com/res/down/doc/TL-WPA8730(UK)_V1_UG.pdf",
+    "https://fccid.io/TE7WPA4220V5/Label/TE7WPA4220V5-Label-Location-4932076",
+    "https://www.tp-link.com/us/home-networking/powerline/tl-wpa8730-kit/",
+    "https://www.manua.ls/tp-link/tl-wpa8730-kit/manual",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Powerline_series"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] TL-WPA8730 | TP-Link - User Guide",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WPA8730(UK)_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-05-02"
+    },
+    {
+      "title": "TP-Link TL-WPA4220 AV600 Powerline Wi-Fi Extender ... - FCC ID",
+      "url": "https://fccid.io/TE7WPA4220V5/Label/TE7WPA4220V5-Label-Location-4932076",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AC1750 Wi-Fi Range Extender, AV1200 Powerline Edition - TP-Link",
+      "url": "https://www.tp-link.com/us/home-networking/powerline/tl-wpa8730-kit/",
+      "date": "2025-06-09",
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "User manual TP-Link TL-WPA8730 KIT (English - 75 pages)",
+      "url": "https://www.manua.ls/tp-link/tl-wpa8730-kit/manual",
+      "date": "2024-07-08",
+      "last_updated": "2025-01-01"
+    },
+    {
+      "title": "TP-LINK Powerline series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Powerline_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the provided search results.\n\nsources: [1][3][4][5]\n\nThe specific FCCID for the TP-LINK TL-WPA8730 is not listed in the search results. If you need the FCCID, it is typically found on the product label or the box. If you require further assistance, you may need to check the device itself or contact TP-Link support directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

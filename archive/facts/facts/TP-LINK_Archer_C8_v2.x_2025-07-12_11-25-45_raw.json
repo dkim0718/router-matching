@@ -1,0 +1,65 @@
+{
+  "id": "065437bf-2209-4567-9c56-8d00cc3c2f46",
+  "model": "sonar-pro",
+  "created": 1752333945,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7C8V2/Label/FCC-ID-Label-and-Location-2826711",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C8_v1.x",
+    "https://static.tp-link.com/Archer_C8(UN)_V2_UG_1472198085218h.pdf",
+    "https://fccid.io/TE7C8",
+    "https://static.tp-link.com/res/down/doc/Archer_C8_V2_QIG_.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "C8V2 AC1750 Wireless Dual Band Gigabit Router Label ...",
+      "url": "https://fccid.io/TE7C8V2/Label/FCC-ID-Label-and-Location-2826711",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer C8 v1.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C8_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Archer C8 - User Guide - TP-Link",
+      "url": "https://static.tp-link.com/Archer_C8(UN)_V2_UG_1472198085218h.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7C8 AC1750 Wireless Dual Band gigabit Router by ...",
+      "url": "https://fccid.io/TE7C8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Archer_C8_V2_QIG_.pdf - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/Archer_C8_V2_QIG_.pdf",
+      "date": null,
+      "last_updated": "2024-03-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C8V2  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

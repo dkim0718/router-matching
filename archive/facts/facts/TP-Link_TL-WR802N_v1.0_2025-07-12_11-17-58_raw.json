@@ -1,0 +1,65 @@
+{
+  "id": "4cc25116-75b2-4766-9db3-2037627f285d",
+  "model": "sonar-pro",
+  "created": 1752333478,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR802N_v1.0",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR802N_v4.x",
+    "https://fccid.io/TE7WR802NV4/Test-Report/1722110R-RF-FCC-FCC-Part15-247-300Mbps-Wireless-N-Nano-Router-TL-WR802N-V1-0-3389984",
+    "https://device.report/manual/1295265",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR802N_v4.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR802N v1.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR802N_v1.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "TP-LINK TL-WR802N v4.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR802N_v4.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "WR802NV4 300Mbps Wireless N Nano Router Test Report TP-Link ...",
+      "url": "https://fccid.io/TE7WR802NV4/Test-Report/1722110R-RF-FCC-FCC-Part15-247-300Mbps-Wireless-N-Nano-Router-TL-WR802N-V1-0-3389984",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "tp-link Wireless N Nano Router TL-WR802N Installation Guide",
+      "url": "https://device.report/manual/1295265",
+      "date": null,
+      "last_updated": "2024-12-31"
+    },
+    {
+      "title": "TP-LINK TL-WR802N v4.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR802N_v4.x",
+      "date": "2023-05-05",
+      "last_updated": "2025-01-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR802N  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

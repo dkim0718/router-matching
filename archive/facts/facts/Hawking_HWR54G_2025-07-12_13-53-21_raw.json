@@ -1,0 +1,65 @@
+{
+  "id": "43da1fc4-5f5a-45f6-a75c-d929c730f154",
+  "model": "sonar-pro",
+  "created": 1752342801,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 36,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Hawking",
+    "https://deviwiki.com/wiki/Linksys_WRT54GC_v1",
+    "https://deviwiki.com/wiki/Hawking_HWR54G",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Hawking",
+    "https://wikidevi.wi-cat.ru/Hawking_HWR54G_rev_M"
+  ],
+  "search_results": [
+    {
+      "title": "Hawking - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Hawking",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT54GC v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_WRT54GC_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Hawking HWR54G",
+      "url": "https://deviwiki.com/wiki/Hawking_HWR54G",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Hawking",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Hawking",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Hawking HWR54G rev M",
+      "url": "https://wikidevi.wi-cat.ru/Hawking_HWR54G_rev_M",
+      "date": "2024-08-22",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4ARM904; M4Y-XG-600; MQ4ARM914  \nsources: [3]; [4]; [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

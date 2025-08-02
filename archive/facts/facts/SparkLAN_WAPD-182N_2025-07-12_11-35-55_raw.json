@@ -1,0 +1,65 @@
+{
+  "id": "af775608-0f9c-4618-8eb3-a1d9dc2fd8c3",
+  "model": "sonar-pro",
+  "created": 1752334555,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 56,
+    "total_tokens": 119,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/RYK-WPEA-121N/Label/label-1510250",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://fcc.report/FCC-ID/RYK-AP6275SDSR",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/RYK-WPEQ268AXBT"
+  ],
+  "search_results": [
+    {
+      "title": "WPEA-121N 802.11n, Dual Band, Wireless LAN PCI Express ...",
+      "url": "https://fccid.io/RYK-WPEA-121N/Label/label-1510250",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-06-26",
+      "last_updated": null
+    },
+    {
+      "title": "RYK-AP6275SDSR - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RYK-AP6275SDSR",
+      "date": "2023-01-12",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID RYK-WPEQ268AXBT",
+      "url": "https://fccid.io/RYK-WPEQ268AXBT",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No definitive FCCID found for SparkLAN WAPD-182N in the provided search results. None of the results specifically list the WAPD-182N model or its FCCID.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

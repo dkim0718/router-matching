@@ -1,0 +1,65 @@
+{
+  "id": "716881bc-c2ab-4e52-98c6-2b6c0632a0cb",
+  "model": "sonar-pro",
+  "created": 1752340270,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/8devices_Carambola_2",
+    "https://fcc.report/company/8devices",
+    "https://wikidevi.wi-cat.ru/8devices_Carambola_2",
+    "https://wikidevi.wi-cat.ru/8devices",
+    "https://wikidevi.wi-cat.ru/8devices_Carambola_2_Development_Board"
+  ],
+  "search_results": [
+    {
+      "title": "8devices Carambola 2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/8devices_Carambola_2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "8devices FCC Filings",
+      "url": "https://fcc.report/company/8devices",
+      "date": "2024-08-30",
+      "last_updated": "2024-12-24"
+    },
+    {
+      "title": "8devices Carambola 2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/8devices_Carambola_2",
+      "date": "2019-10-05",
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "8devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/8devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "8devices Carambola 2 Development Board - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/8devices_Carambola_2_Development_Board",
+      "date": "2020-02-11",
+      "last_updated": "2025-04-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Z9W-CM2  \nsources: [1];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

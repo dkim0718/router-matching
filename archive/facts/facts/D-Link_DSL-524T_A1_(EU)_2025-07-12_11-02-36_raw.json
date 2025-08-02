@@ -1,0 +1,65 @@
+{
+  "id": "ec8c9d59-04f9-4556-93ce-aafd1a971d53",
+  "model": "sonar-pro",
+  "created": 1752332556,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 33,
+    "total_tokens": 99,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-G624T_rev_A1",
+    "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+    "https://openwrt.org/toh/d-link/dsl-524t",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://media.dlink.eu/support/products/dsl/dsl-524t/documentation/dsl-524t_ver_a1_03012006.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-G624T rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-G624T_rev_A1",
+      "date": "2024-12-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DSL-524T",
+      "url": "https://openwrt.org/toh/d-link/dsl-524t",
+      "date": "2019-08-19",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] No. 289, Sinhu 3rd Road, Neihu District, Taipei City 114, Taiwan Tel",
+      "url": "https://media.dlink.eu/support/products/dsl/dsl-524t/documentation/dsl-524t_ver_a1_03012006.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed in current FCC databases; not applicable for DSL-524T A1 (EU).  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

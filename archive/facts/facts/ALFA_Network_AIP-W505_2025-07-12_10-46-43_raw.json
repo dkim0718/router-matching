@@ -1,0 +1,65 @@
+{
+  "id": "63a3b4f8-1b33-4c70-818e-f4126089dbf1",
+  "model": "sonar-pro",
+  "created": 1752331603,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.net-wifi.it/en/wireless-lan/262-alfa-network-aip-w505-wi-fi-router.html",
+    "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W502U",
+    "https://www.techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W505",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network"
+  ],
+  "search_results": [
+    {
+      "title": "Alfa Network AIP-W505 Wi-Fi router",
+      "url": "https://www.net-wifi.it/en/wireless-lan/262-alfa-network-aip-w505-wi-fi-router.html",
+      "date": "2025-01-01",
+      "last_updated": "2025-01-04"
+    },
+    {
+      "title": "ALFA Network AIP-W502U - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W502U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ALFA Network AIP-W505 - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W505",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ALFA Network ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V8YFIU176205T01W; UQ2505  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

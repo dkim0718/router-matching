@@ -1,0 +1,65 @@
+{
+  "id": "becd41b6-6896-44d9-b5a7-16d0836db5f8",
+  "model": "sonar-pro",
+  "created": 1752340464,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 117,
+    "total_tokens": 177,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Toshiba-Corp",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "Toshiba TEC Corporation FCC Filings",
+      "url": "https://fcc.report/company/Toshiba-Corp",
+      "date": "2024-12-09",
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine\n\nsources: [1][4]\n\nNone of the provided search results list an FCCID for the Toshiba TH-GW10. The FCC's own database and reference listings for Toshiba devices do not mention this model specifically, nor does any alternative database shown in the results. If you have physical access to the device, the FCCID is typically located on a label on the device itself, possibly inside the battery compartment or in the user manual[3][4]. If you can provide more context or a photo of the label, I could help further."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "de5ca010-9d7a-4d1c-95ad-d3057bef0f82",
+  "model": "sonar-pro",
+  "created": 1752337258,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 40,
+    "total_tokens": 103,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Qualcomm_65-VN780-P3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/J9C-DC544D1/1285478.pdf",
+    "https://deviwiki.com/wiki/Qualcomm_Atheros_reference_design",
+    "https://wikidevi.wi-cat.ru/Qualcomm"
+  ],
+  "search_results": [
+    {
+      "title": "Qualcomm 65-VN780-P3 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Qualcomm_65-VN780-P3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DC544D PCIe Daughter Card Regulatory Internal Photos",
+      "url": "https://fcc.report/FCC-ID/J9C-DC544D1/1285478.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Qualcomm Atheros reference design",
+      "url": "https://deviwiki.com/wiki/Qualcomm_Atheros_reference_design",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Qualcomm - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Qualcomm",
+      "date": "2025-01-15",
+      "last_updated": "2025-03-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: J9C-DC544D3; J9C-DC544D2; J9C-DC544D1  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

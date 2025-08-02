@@ -1,0 +1,65 @@
+{
+  "id": "63812759-a050-4a63-b1eb-5e93169364eb",
+  "model": "sonar-pro",
+  "created": 1752340326,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL_series",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/asus-rt-n16-gigabit-n-router-reviewed/",
+    "https://fcc.report/FCC-ID/MSQ-RTBE7L00",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N16U"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS DSL series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Asus routers - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS RT-N16 Multi-functional Gigabit SuperSpeedN Router ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/asus-rt-n16-gigabit-n-router-reviewed/",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "MSQ-RTBE7L00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTBE7L00",
+      "date": "2024-07-26",
+      "last_updated": "2025-01-10"
+    },
+    {
+      "title": "ASUS DSL-N16U - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N16U",
+      "date": "2009-01-01",
+      "last_updated": "2025-03-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

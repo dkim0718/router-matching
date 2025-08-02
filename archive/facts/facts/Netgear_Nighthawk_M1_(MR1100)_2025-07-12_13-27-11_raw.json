@@ -1,0 +1,65 @@
+{
+  "id": "064c080b-f1f8-4448-9f90-c04dcf6993c3",
+  "model": "sonar-pro",
+  "created": 1752341231,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_Nighthawk_M1_(MR1100)",
+    "https://fccid.io/PY317200378/Letter/Model-Name-Declaration-3773139",
+    "https://wikidevi.wi-cat.ru/List_of_Netgear_Nighthawk_Products",
+    "https://community.netgear.com/discussions/aircard/serial-number-search---netgear-nighthawk-m1-mobile-router/1959035",
+    "https://device.report/netgear/mr1100"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear Nighthawk M1 (MR1100) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_Nighthawk_M1_(MR1100)",
+      "date": "2016-10-17",
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "Netgear orporated Mobile Router - 17200378 - FCC ID",
+      "url": "https://fccid.io/PY317200378/Letter/Model-Name-Declaration-3773139",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Netgear Nighthawk Products - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Netgear_Nighthawk_Products",
+      "date": "2024-11-30",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "Serial Number Search - Netgear Nighthawk M1 Mobile ...",
+      "url": "https://community.netgear.com/discussions/aircard/serial-number-search---netgear-nighthawk-m1-mobile-router/1959035",
+      "date": "2020-08-12",
+      "last_updated": "2025-05-09"
+    },
+    {
+      "title": "netgear MR1100 - Nighthawk M1 - device.report",
+      "url": "https://device.report/netgear/mr1100",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY317200378  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

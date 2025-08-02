@@ -1,0 +1,65 @@
+{
+  "id": "ceae6a5c-78e8-42ce-a852-51003a10b0b0",
+  "model": "sonar-pro",
+  "created": 1752338737,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PY313300241",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://fcc.report/FCC-ID/PY305400025/1109992.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_CGD24Nv2"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID PY313300241 WiFi Cable Modem Router by Netgear ...",
+      "url": "https://fccid.io/PY313300241",
+      "date": "2016-05-31",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LABEL",
+      "url": "https://fcc.report/FCC-ID/PY305400025/1109992.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear CGD24Nv2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_CGD24Nv2",
+      "date": "2010-02-03",
+      "last_updated": "2024-12-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY305400025\nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

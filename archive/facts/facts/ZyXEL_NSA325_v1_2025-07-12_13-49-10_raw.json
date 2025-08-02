@@ -1,0 +1,65 @@
+{
+  "id": "3f7492a5-884f-4f77-a5ae-c385554077b7",
+  "model": "sonar-pro",
+  "created": 1752342550,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 72,
+    "total_tokens": 134,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+    "https://support.zyxel.eu/hc/en-us/articles/360001473174-Zyxel-Device-Serial-Number-SN-Model-Where-can-I-Find-Serial-Number-or-Model-Name",
+    "https://openwrt.org/toh/hwdata/zyxel/zyxel_nsa325",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://community.zyxel.com/en/discussion/5976/hardware-issue-with-nsa325-v1"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network\u200e | Hardware Specific\u200e | ZyXEL - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zyxel Device Serial Number [SN / Model] - Where can I Find Serial ...",
+      "url": "https://support.zyxel.eu/hc/en-us/articles/360001473174-Zyxel-Device-Serial-Number-SN-Model-Where-can-I-Find-Serial-Number-or-Model-Name",
+      "date": "2018-03-02",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: ZyXEL NSA325 v1, v2",
+      "url": "https://openwrt.org/toh/hwdata/zyxel/zyxel_nsa325",
+      "date": "2025-04-09",
+      "last_updated": "2025-02-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Hardware issue with NSA325 V1?",
+      "url": "https://community.zyxel.com/en/discussion/5976/hardware-issue-with-nsa325-v1",
+      "date": "2017-12-18",
+      "last_updated": "2025-03-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not confirmed; no direct FCCID found in provided results. Some third-party databases (e.g., OpenWrt's hardware table) loosely associate ZyXEL NSA325 v1 with KA2IR505A1, but this reference is not directly confirmed from FCC records or official documentation[3].  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

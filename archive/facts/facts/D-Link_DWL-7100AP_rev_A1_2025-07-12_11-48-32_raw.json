@@ -1,0 +1,65 @@
+{
+  "id": "58b4033c-2ad1-4e95-bf8a-28be6379ccaa",
+  "model": "sonar-pro",
+  "created": 1752335312,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 19,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-700AP_rev_A1",
+    "https://fccid.io/JVPS6/Test-Report/Test-Report-1152631.pdf",
+    "https://ftp.dlink.de/@archive/datenblatt/DWL-7100AP_datasheet_engl.pdf",
+    "https://forum.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=159948&sid=2efb472f53e7abb4ae96327cb85c2c0a"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-700AP rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-700AP_rev_A1",
+      "date": "2013-11-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] FCC RF Test Report - FCC ID",
+      "url": "https://fccid.io/JVPS6/Test-Report/Test-Report-1152631.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "802.11a/g Tri-Mode Dualband Wireless Access Point",
+      "url": "https://ftp.dlink.de/@archive/datenblatt/DWL-7100AP_datasheet_engl.pdf",
+      "date": null,
+      "last_updated": "2024-10-20"
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+      "date": "2025-04-24",
+      "last_updated": "2024-11-05"
+    },
+    {
+      "title": "View topic - D-Link DWL-7100AP (AR5002AP-2X)",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=159948&sid=2efb472f53e7abb4ae96327cb85c2c0a",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA22003040018-1  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

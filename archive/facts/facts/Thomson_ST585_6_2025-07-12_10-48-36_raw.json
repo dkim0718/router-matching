@@ -1,0 +1,65 @@
+{
+  "id": "bfb41677-ae81-449f-8ee8-f4b15e8af5f3",
+  "model": "sonar-pro",
+  "created": 1752331716,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Thomson_SpeedTouch_585_(ST585)_v6",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Broadcom_BCM6348S",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "Thomson SpeedTouch 585 (ST585) v6 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Thomson_SpeedTouch_585_(ST585)_v6",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Broadcom BCM6348S - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Broadcom_BCM6348S",
+      "date": "2025-02-04",
+      "last_updated": "2024-10-30"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RSE-ST585V6\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

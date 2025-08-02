@@ -1,0 +1,65 @@
+{
+  "id": "9b127077-ef6d-4043-bcc3-9472729ce151",
+  "model": "sonar-pro",
+  "created": 1752332649,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Category:WRTnode",
+    "https://techinfodepot.shoutwiki.com/wiki/WRTnode_7",
+    "https://www.mediatek.jp/products/home-networking/mt7620n-a",
+    "https://openwrt.org/toh/hwdata/nexx/nexx_wt3020f",
+    "https://deviwiki.com/wiki/MediaTek_MT7620"
+  ],
+  "search_results": [
+    {
+      "title": "Category:WRTnode - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Category:WRTnode",
+      "date": "2018-08-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WRTnode 7 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WRTnode_7",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MT7620N/A - MediaTek",
+      "url": "https://www.mediatek.jp/products/home-networking/mt7620n-a",
+      "date": "2023-12-22",
+      "last_updated": "2024-11-03"
+    },
+    {
+      "title": "Nexx WT3020F - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/nexx/nexx_wt3020f",
+      "date": "2025-05-14",
+      "last_updated": null
+    },
+    {
+      "title": "MediaTek MT7620 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MediaTek_MT7620",
+      "date": "2021-09-24",
+      "last_updated": "2025-05-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ALR4-WRTNODE7  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

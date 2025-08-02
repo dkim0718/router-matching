@@ -1,0 +1,65 @@
+{
+  "id": "8e927519-2971-4e13-855f-e7f343707d0a",
+  "model": "sonar-pro",
+  "created": 1752335002,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-657-hd-media-router-1000-reviewed/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/KA2IR657A1/1441333.pdf",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=754981"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-657 HD Media Router 1000 Reviewed",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-657-hd-media-router-1000-reviewed/",
+      "date": null,
+      "last_updated": "2025-06-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DIR-657_A1_device label_127x29",
+      "url": "https://fcc.report/FCC-ID/KA2IR657A1/1441333.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - Willing to donate DIR-657 for testing",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=754981",
+      "date": "2013-05-11",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR657A1  \nsources: [3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

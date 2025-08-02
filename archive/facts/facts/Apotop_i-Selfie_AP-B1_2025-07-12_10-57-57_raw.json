@@ -1,0 +1,65 @@
+{
+  "id": "e29eecfd-26d7-4fc0-83ef-a64c21e2ca87",
+  "model": "sonar-pro",
+  "created": 1752332277,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+    "https://fccid.io/2BOA7-B1",
+    "https://fccid.io/MSQP00I",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/aava-mobile-oy/inari8b1"
+  ],
+  "search_results": [
+    {
+      "title": "Fix Me/Fix/Embedded System - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2BOA7-B1 Wireless CarPlay/Android Auto Adapter by ...",
+      "url": "https://fccid.io/2BOA7-B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUSTeK Computer ASUS Tablet P00I FCC ID MSQP00I",
+      "url": "https://fccid.io/MSQP00I",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Aava Mobile Oy INARI8B1",
+      "url": "https://device.report/aava-mobile-oy/inari8b1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JY8-BT001  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

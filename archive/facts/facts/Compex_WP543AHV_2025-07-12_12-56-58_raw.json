@@ -1,0 +1,65 @@
+{
+  "id": "dfcb1630-de13-42a2-b516-6394b1d1912b",
+  "model": "sonar-pro",
+  "created": 1752339418,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TK4MMC2N28/1653906.pdf",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Compex",
+    "https://www.youtube.com/watch?v=hEjmRYLXIfg",
+    "https://fcc.report/company/Compex-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "Compex Systems Pte Ltd",
+      "url": "https://fcc.report/FCC-ID/TK4MMC2N28/1653906.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-06-26",
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Compex - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Compex",
+      "date": "2019-12-12",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "How to Generate Xhorse Remotes With Correct FCC ID# (2022)",
+      "url": "https://www.youtube.com/watch?v=hEjmRYLXIfg",
+      "date": "2022-06-11",
+      "last_updated": "2024-07-29"
+    },
+    {
+      "title": "Compex Inc FCC Filings",
+      "url": "https://fcc.report/company/Compex-Inc",
+      "date": "2005-11-01",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TK4MMC2N28  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9dca4b11-7741-4638-acff-dd18bc5e5ce2",
+  "model": "sonar-pro",
+  "created": 1752336960,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://multilink.us/mikrotik-router-board-rb911g-5hpnd-us/",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://help.mikrotik.com/docs/spaces/UM/pages/14222444/RB912UAG-series",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://manuals.plus/mikrotik/rb911g-5hpacd-qrt-wireless-router-device-manual"
+  ],
+  "search_results": [
+    {
+      "title": "Mikrotik Router Board RB911G-5HPnD US - Multilink Solutions Inc",
+      "url": "https://multilink.us/mikrotik-router-board-rb911g-5hpnd-us/",
+      "date": "2024-01-04",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "MikroTik/FCC ID",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "RB912UAG-series - User manuals - MikroTik Documentation - Support",
+      "url": "https://help.mikrotik.com/docs/spaces/UM/pages/14222444/RB912UAG-series",
+      "date": "2022-08-25",
+      "last_updated": "2025-01-24"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "MikroTik RB911G-5HPacD-QRT Wireless Router Device User Guide",
+      "url": "https://manuals.plus/mikrotik/rb911g-5hpacd-qrt-wireless-router-device-manual",
+      "date": "2023-10-09",
+      "last_updated": "2025-04-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB911G5HPND  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

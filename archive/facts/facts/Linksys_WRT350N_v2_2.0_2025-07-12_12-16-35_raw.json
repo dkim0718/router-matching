@@ -1,0 +1,65 @@
+{
+  "id": "dc3b6c02-9ffe-4e34-9a4b-e7d84d318f28",
+  "model": "sonar-pro",
+  "created": 1752336995,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q87WRT350NV2/728329.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+    "https://device.report/linksys/wrt350n-v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/document.php?id=711093"
+  ],
+  "search_results": [
+    {
+      "title": "949-823-3002 Federal Communications Commissio",
+      "url": "https://fcc.report/FCC-ID/Q87WRT350NV2/728329.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Linksys - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+      "date": "2022-12-13",
+      "last_updated": "2024-11-03"
+    },
+    {
+      "title": "Linksys WRT350N V2",
+      "url": "https://device.report/linksys/wrt350n-v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WRT350N Wireless-N Gigabit Router with Storage Link ... - FCC ID",
+      "url": "https://fccid.io/document.php?id=711093",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRT350NV2  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

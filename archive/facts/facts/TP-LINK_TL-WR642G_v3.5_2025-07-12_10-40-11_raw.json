@@ -1,0 +1,65 @@
+{
+  "id": "2e860d9e-283b-4ed8-b927-69c66b5c174d",
+  "model": "sonar-pro",
+  "created": 1752331211,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR642G_v3.6",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=200635",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR642G_v3.5",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fccid.io/ANATEL/00605-06-03177/Manual/CCCE1370-796D-42D0-9496-7BF9F64724A8"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR642G v3.6",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR642G_v3.6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - tp-link - which atheros dd-wrt",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=200635",
+      "date": "2008-08-02",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR642G v3.5 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR642G_v3.5",
+      "date": null,
+      "last_updated": "2024-08-16"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "Manual Manual TL-WR542G, TL-WR642G, TL-WR541G ... - FCC ID",
+      "url": "https://fccid.io/ANATEL/00605-06-03177/Manual/CCCE1370-796D-42D0-9496-7BF9F64724A8",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR64XGV2  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

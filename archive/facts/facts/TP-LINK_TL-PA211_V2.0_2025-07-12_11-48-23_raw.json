@@ -1,0 +1,65 @@
+{
+  "id": "e73e50df-0f45-46fe-8432-dd598b2a7f82",
+  "model": "sonar-pro",
+  "created": 1752335303,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 14,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/sa/home-networking/powerline/tl-pa211/",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://www.tp-link.com/us/support/download/tl-pa211/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_WPA_series",
+    "https://www.tp-link.com/uk/support/download/tl-pa211/"
+  ],
+  "search_results": [
+    {
+      "title": "TL-PA211 | AV200 Mini Multi-Streaming Powerline Adapter",
+      "url": "https://www.tp-link.com/sa/home-networking/powerline/tl-pa211/",
+      "date": "2024-12-30",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "Download for TL-PA211 V2 - TP-Link",
+      "url": "https://www.tp-link.com/us/support/download/tl-pa211/",
+      "date": "2024-01-24",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "TP-LINK WPA series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_WPA_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Download for TL-PA211 V2 - TP-Link",
+      "url": "https://www.tp-link.com/uk/support/download/tl-pa211/",
+      "date": "2025-05-29",
+      "last_updated": "2025-06-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7PA211\n\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

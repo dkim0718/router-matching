@@ -1,0 +1,65 @@
+{
+  "id": "43aaf369-6a61-4378-bca6-9078b970216e",
+  "model": "sonar-pro",
+  "created": 1752337554,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC55U",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://fcc.report/FCC-ID/MSQ-RTAC55U",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wdi.rfwel.com/wireless-devices-info/asus-4g-ac55u/"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC55U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC55U",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "List of Asus routers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "MSQ-RTAC55U - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAC55U",
+      "date": "2016-05-24",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Asus 4G-AC55U - Wireless Devices - Rfwel Engineering",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/asus-4g-ac55u/",
+      "date": null,
+      "last_updated": "2025-05-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

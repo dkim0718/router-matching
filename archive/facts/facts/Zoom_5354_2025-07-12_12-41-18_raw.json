@@ -1,0 +1,65 @@
+{
+  "id": "3abd63f3-daf3-4302-af31-55f0db60f823",
+  "model": "sonar-pro",
+  "created": 1752338478,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 15,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manualslib.com/products/Zoom-5354-4114493.html",
+    "https://www.keylessentryremotefob.com/codealarm-h5ot59-cat4-key-fob-remote/",
+    "https://device.report/zoom-telephonics",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Zoom_5354"
+  ],
+  "search_results": [
+    {
+      "title": "User Manuals: Zoom 5354 Cable Modem Router - ManualsLib",
+      "url": "https://www.manualslib.com/products/Zoom-5354-4114493.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CodeAlarm H5OT59 CAT4 Key Fob Remote",
+      "url": "https://www.keylessentryremotefob.com/codealarm-h5ot59-cat4-key-fob-remote/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom Telephonics, Inc Device Database",
+      "url": "https://device.report/zoom-telephonics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Zoom 5354 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zoom_5354",
+      "date": "2015-01-21",
+      "last_updated": "2025-01-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDN1110WL  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

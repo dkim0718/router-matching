@@ -1,0 +1,65 @@
+{
+  "id": "1ecdbb2a-ae5f-418c-aba7-9daf4e63bd5b",
+  "model": "sonar-pro",
+  "created": 1752334834,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_Omni_II",
+    "https://fcc.report/company/Zyxel-Communications-Corp",
+    "https://www.techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_Omni_Rev._A",
+    "https://fcc.report/FCC-ID/I88NBG6816",
+    "https://fcc.report/FCC-ID/I88DX4510-B0"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL Keenetic Omni II - TechInfoDepot",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_Omni_II",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Communications Corporation FCC Filings",
+      "url": "https://fcc.report/company/Zyxel-Communications-Corp",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL Keenetic Omni rev A - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_Omni_Rev._A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID I88NBG6816",
+      "url": "https://fcc.report/FCC-ID/I88NBG6816",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I88DX4510-B0 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88DX4510-B0",
+      "date": "2022-05-12",
+      "last_updated": "2025-04-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: not specified  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

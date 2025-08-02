@@ -1,0 +1,65 @@
+{
+  "id": "1edccbd0-fdc9-47e7-b163-41c0a03a3097",
+  "model": "sonar-pro",
+  "created": 1752337409,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 77,
+    "total_tokens": 141,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Afoundry",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8186"
+  ],
+  "search_results": [
+    {
+      "title": "Afoundry - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Afoundry",
+      "date": "2020-12-07",
+      "last_updated": "2024-12-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Realtek RTL8186 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+      "date": "2007-02-10",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Realtek RTL8186 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2024-10-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the available sources for RadioLabs AWR1114gA. Although there is detailed hardware information confirming it as a wireless router with the Realtek RTL8186 chipset and its connection to Afoundry, none of the provided sources explicitly state an FCCID for this specific device[1][3].\n\nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

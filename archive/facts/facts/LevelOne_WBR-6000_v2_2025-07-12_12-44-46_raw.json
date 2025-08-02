@@ -1,0 +1,65 @@
+{
+  "id": "808f5735-7348-445b-ba2a-3a7ba3d5dfd6",
+  "model": "sonar-pro",
+  "created": 1752338686,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 29,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v2",
+    "https://fccid.io/2AFIW-MT6000",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "List of LevelOne Wireless Devices - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8231-4 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AFIW-MT6000 AX6000 Wireless Router by GL ...",
+      "url": "https://fccid.io/2AFIW-MT6000",
+      "date": null,
+      "last_updated": "2024-07-15"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8231-4D; P27IP1006AA  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6b1ad883-ae06-4783-81a4-9d05c656c122",
+  "model": "sonar-pro",
+  "created": 1752343496,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY318400434",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.phone-master.nl/Homeplug/Netgear/NETGEAR_POWERLINE_XAVB1004_LEAFLET.pdf",
+    "https://fccid.io/PY320100490/Label/Label-Sample-RAX40v2-4826074",
+    "https://fcc.report/FCC-ID/PY316400362"
+  ],
+  "search_results": [
+    {
+      "title": "PY318400434 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY318400434",
+      "date": "2019-12-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Powerline AV Adapter Kit with Ethernet Switch - Phone Master",
+      "url": "https://www.phone-master.nl/Homeplug/Netgear/NETGEAR_POWERLINE_XAVB1004_LEAFLET.pdf",
+      "date": null,
+      "last_updated": "2024-10-09"
+    },
+    {
+      "title": "Netgear orporated Nighthawk AX4 AX3000 4-Stream WiFi Router",
+      "url": "https://fccid.io/PY320100490/Label/Label-Sample-RAX40v2-4826074",
+      "date": "2020-07-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "PY316400362 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY316400362",
+      "date": "2017-12-22",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316400362  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

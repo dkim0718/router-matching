@@ -1,0 +1,65 @@
+{
+  "id": "89ec93df-c766-4c68-8a6f-7727c067a2b0",
+  "model": "sonar-pro",
+  "created": 1752335811,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.downloads.netgear.com/files/XAV2101_UM_25Mar11.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+    "https://fcc.report/FCC-ID/PY310100129",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Powerline AV 200 Nano Adapter XAV2101 User Manual - Netgear",
+      "url": "https://www.downloads.netgear.com/files/XAV2101_UM_25Mar11.pdf",
+      "date": null,
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of PowerLine Devices - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "PY310100129 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY310100129",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear/3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3",
+      "date": "2011-11-06",
+      "last_updated": "2025-04-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY310100129  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

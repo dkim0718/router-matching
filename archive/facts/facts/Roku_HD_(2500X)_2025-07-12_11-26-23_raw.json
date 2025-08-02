@@ -1,0 +1,65 @@
+{
+  "id": "04018869-ce1b-430d-8b03-77fab611e663",
+  "model": "sonar-pro",
+  "created": 1752333983,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Roku_HD_(2500X)",
+    "https://techinfodepot.shoutwiki.com/wiki/Roku_HD_Wireless_Module",
+    "https://techinfodepot.shoutwiki.com/wiki/Roku_HD_(2500X)",
+    "https://fcc.report/FCC-ID/TC2-N1001",
+    "https://wikidevi.wi-cat.ru/Roku_HD_(2500X)_Wireless_Module"
+  ],
+  "search_results": [
+    {
+      "title": "Roku HD (2500X) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku_HD_(2500X)",
+      "date": "2017-10-04",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Roku HD Wireless Module - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku_HD_Wireless_Module",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Roku HD (2500X) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku_HD_(2500X)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TC2-N1001 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TC2-N1001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Roku HD (2500X) Wireless Module - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku_HD_(2500X)_Wireless_Module",
+      "date": "2018-01-02",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC2R1001  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

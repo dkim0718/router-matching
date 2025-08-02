@@ -1,0 +1,65 @@
+{
+  "id": "1203f62c-377c-4667-8f81-55240c5829b9",
+  "model": "sonar-pro",
+  "created": 1752332498,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://legacyfiles.us.dlink.com/DNS-323/REVB/DNS-323_REVB_MANUAL_v1.40.pdf",
+    "https://www.dlink.com/uk/en/support/faq/network-storage-and-backup/nas/dns-series/how-can-i-access-my-dns-323",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.dlink.com/en/-/media/consumer_products/dns/dns-323/manual/dns_323_manual_v1_4_en.pdf",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] D-Link DNS-323 User Manual",
+      "url": "http://legacyfiles.us.dlink.com/DNS-323/REVB/DNS-323_REVB_MANUAL_v1.40.pdf",
+      "date": null,
+      "last_updated": "2024-12-23"
+    },
+    {
+      "title": "How can I access my DNS-323? | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/support/faq/network-storage-and-backup/nas/dns-series/how-can-i-access-my-dns-323",
+      "date": null,
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] D-Link DNS-323 User Manual Table of Contents",
+      "url": "https://www.dlink.com/en/-/media/consumer_products/dns/dns-323/manual/dns_323_manual_v1_4_en.pdf",
+      "date": null,
+      "last_updated": "2024-10-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DNS323A1  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9a8e3f61-48fd-43fd-8f5f-1766eb3b03b9",
+  "model": "sonar-pro",
+  "created": 1752331530,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 25,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/PY319200453",
+    "https://help.mikrotik.com/docs/spaces/UM/pages/16351551/cAP+ac",
+    "https://fcc.report/FCC-ID/TV7WAPG60AD"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik/FCC ID",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "PY319200453 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY319200453",
+      "date": "2021-08-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "cAP ac - User manuals - MikroTik Documentation",
+      "url": "https://help.mikrotik.com/docs/spaces/UM/pages/16351551/cAP+ac",
+      "date": "2024-08-29",
+      "last_updated": null
+    },
+    {
+      "title": "TV7WAPG60AD - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TV7WAPG60AD",
+      "date": "2017-08-22",
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found for MikroTik RB450 in the provided sources.\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

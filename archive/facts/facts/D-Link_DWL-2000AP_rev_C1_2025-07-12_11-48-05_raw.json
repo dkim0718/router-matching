@@ -1,0 +1,65 @@
+{
+  "id": "90f0dd3c-e096-4da8-aa2c-2687a9cc16c7",
+  "model": "sonar-pro",
+  "created": 1752335285,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.dlink.com/resource/products/DWL-2000AP/REVC/",
+    "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+    "https://deviwiki.com/wiki/D-Link_DWL-2000AP+_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-2000AP_rev_C1"
+  ],
+  "search_results": [
+    {
+      "title": "support.dlink.com - /resource/products/DWL-2000AP/REVC/",
+      "url": "https://support.dlink.com/resource/products/DWL-2000AP/REVC/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Global Sun - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-2000AP+ rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-2000AP+_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DWL-2000AP rev C1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-2000AP_rev_C1",
+      "date": "2003-10-27",
+      "last_updated": "2024-10-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWL2000APC1  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

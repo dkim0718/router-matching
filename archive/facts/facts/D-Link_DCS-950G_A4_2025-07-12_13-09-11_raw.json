@@ -1,0 +1,65 @@
+{
+  "id": "f5708ac6-2e6a-4681-8614-58b661ddeaf8",
+  "model": "sonar-pro",
+  "created": 1752340151,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 150,
+    "total_tokens": 215,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://legacyfiles.us.dlink.com/DCS-950G/REVA/DCS-950G_DATASHEET_1.00_EN.PDF",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://ftp.dlink.ru/pub/Multimedia/DCS-950/Description/DCS950_manual_101.pdf",
+    "https://fcc.report/company/D-Link-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DCS-950G Wireless Internet Camera - D-Link",
+      "url": "http://legacyfiles.us.dlink.com/DCS-950G/REVA/DCS-950G_DATASHEET_1.00_EN.PDF",
+      "date": null,
+      "last_updated": "2024-09-21"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DCS950_manual_101.pdf - FTP Directory Listing - D-Link",
+      "url": "https://ftp.dlink.ru/pub/Multimedia/DCS-950/Description/DCS950_manual_101.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found for \"D-Link DCS-950G A4\" in available sources. No matching FCC ID appears in official product documentation or recent FCC certification listings for D-Link Corporation devices corresponding to this exact model and A4 revision[3][5][1].\n\nsources:  \n- D-Link DCS-950G datasheet[1]  \n- FCC ID Search (fcc.gov)[3]  \n- D Link Corporation FCC Report[5]  \n\n*Note: The official D-Link DCS-950G documentation does not list an FCC ID for the specific model or A4 revision, and current FCC databases do not show a registration matching \"D-Link DCS-950G A4.\"*"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

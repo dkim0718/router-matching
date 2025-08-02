@@ -1,0 +1,65 @@
+{
+  "id": "6f1d894b-0a9b-4ea1-a2b4-07cb315d169a",
+  "model": "sonar-pro",
+  "created": 1752341666,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 24,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_3764",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Sagemcom_F@ST_3764",
+    "https://fcc.report/FCC-ID/VW3FAST1704N",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sagemcom"
+  ],
+  "search_results": [
+    {
+      "title": "Sagemcom F@ST 3764 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_3764",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Sagemcom F@ST 3764 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Sagemcom_F@ST_3764",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VW3FAST1704N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VW3FAST1704N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Sagemcom",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sagemcom",
+      "date": "2019-07-04",
+      "last_updated": "2025-06-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-XN625V01  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

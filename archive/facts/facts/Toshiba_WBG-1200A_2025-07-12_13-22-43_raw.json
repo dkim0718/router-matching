@@ -1,0 +1,65 @@
+{
+  "id": "7a847e49-20f7-4a3e-a4c8-c5afd4640c13",
+  "model": "sonar-pro",
+  "created": 1752340963,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Toshiba_WBG-1200A",
+    "https://techinfodepot.shoutwiki.com/wiki/GlobespanVirata",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Toshiba/802dot11b",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/company/Toshiba-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "Toshiba WBG-1200A",
+      "url": "https://wikidevi.wi-cat.ru/Toshiba_WBG-1200A",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "GlobespanVirata - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/GlobespanVirata",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Toshiba/802dot11b",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Toshiba/802dot11b",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Toshiba TEC Corporation FCC Filings",
+      "url": "https://fcc.report/company/Toshiba-Corp",
+      "date": "2024-12-09",
+      "last_updated": "2025-03-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMRWLPCE24H  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

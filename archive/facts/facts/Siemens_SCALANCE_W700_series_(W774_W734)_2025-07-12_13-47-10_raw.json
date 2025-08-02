@@ -1,0 +1,65 @@
+{
+  "id": "dc8de7ec-d077-4f33-b89f-f71c23545006",
+  "model": "sonar-pro",
+  "created": 1752342430,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://media.automation24.com/manual/us/42784493_PH_SCALANCE-W-700_76.pdf",
+    "https://fcc.report/FCC-ID/LYHMSN1V1/2972618.pdf",
+    "https://fccid.io/LYHELN1V1/User-Manual/Reference-Manual-3028984",
+    "https://cache.industry.siemens.com/dl/files/805/89534805/att_911027/v1/BA_SCALANCE-W774-W734_76.pdf",
+    "https://fcc.report/FCC-ID/LYHMSAX65V1/6611841.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] SCALANCE W-700 - Automation24",
+      "url": "https://media.automation24.com/manual/us/42784493_PH_SCALANCE-W-700_76.pdf",
+      "date": null,
+      "last_updated": "2023-12-13"
+    },
+    {
+      "title": "[PDF] SCALANCE W774-1/W734-1 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/LYHMSN1V1/2972618.pdf",
+      "date": null,
+      "last_updated": "2025-01-10"
+    },
+    {
+      "title": "ELN1V1 Industrial WLAN Access Point User Manual Approvals ...",
+      "url": "https://fccid.io/LYHELN1V1/User-Manual/Reference-Manual-3028984",
+      "date": null,
+      "last_updated": "2024-08-26"
+    },
+    {
+      "title": "[PDF] SCALANCE W774-1 /W734-1 - Siemens Industry Online Support",
+      "url": "https://cache.industry.siemens.com/dl/files/805/89534805/att_911027/v1/BA_SCALANCE-W774-W734_76.pdf",
+      "date": null,
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "[PDF] Industrial WLAN Access Point / Client SCALANCE W700 / MSAX",
+      "url": "https://fcc.report/FCC-ID/LYHMSAX65V1/6611841.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LYHMSN1V1\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

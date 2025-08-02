@@ -1,0 +1,65 @@
+{
+  "id": "a99b25f9-087c-4b6e-8d84-24f1f4be3f88",
+  "model": "sonar-pro",
+  "created": 1752332726,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 20,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2740B_rev_F1",
+    "https://www.scribd.com/document/467646661/WPS",
+    "https://deviwiki.com/wiki/D-Link_DSL-2740B_rev_F1",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL_series",
+    "https://fccid.io/KA2DSL-2640U/Label/label-1394717"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2740B rev F1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2740B_rev_F1",
+      "date": "2024-01-20",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "WPS | PDF | Abstract Strategy Games | Computing - Scribd",
+      "url": "https://www.scribd.com/document/467646661/WPS",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2740B rev F1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2740B_rev_F1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL_series",
+      "date": "2024-12-09",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "DSL-2640U ADSL2+ 4-port Wireless Router Label Diagram 2640B ...",
+      "url": "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2740BF1  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

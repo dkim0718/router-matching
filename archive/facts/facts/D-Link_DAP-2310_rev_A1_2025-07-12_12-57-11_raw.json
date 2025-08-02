@@ -1,0 +1,65 @@
+{
+  "id": "84a9624d-7d42-4d2e-88a2-708536afa047",
+  "model": "sonar-pro",
+  "created": 1752339431,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/-/media/business_products/dap/dap-2310/manual/dap_2310_b1_manual_v2-00_ww.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+    "https://www.dlink.com/uk/en/products/dap-2310-airpremier-n-high-port-access-point",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-2310_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] 2 D-Link DAP-2310 User Manual Table of Contents",
+      "url": "https://www.dlink.com/-/media/business_products/dap/dap-2310/manual/dap_2310_b1_manual_v2-00_ww.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DAP-2310 Wireless N Access Point | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dap-2310-airpremier-n-high-port-access-point",
+      "date": "2021-10-03",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-2310 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-2310_rev_A1",
+      "date": null,
+      "last_updated": "2024-06-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP2310A1  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

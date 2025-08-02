@@ -1,0 +1,65 @@
+{
+  "id": "7e17d8f5-3a6f-437d-8a49-d5b2d91212f1",
+  "model": "sonar-pro",
+  "created": 1752335338,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/L9VNL-3111U/2003196.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/L9VNL-3111U"
+  ],
+  "search_results": [
+    {
+      "title": "Comtrend - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Label Format:",
+      "url": "https://fcc.report/FCC-ID/L9VNL-3111U/2003196.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Comtrend A/VDSL Bonded Router NL-3111U FCC ID L9VNL ...",
+      "url": "https://fccid.io/L9VNL-3111U",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: L9VNL-3111U  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

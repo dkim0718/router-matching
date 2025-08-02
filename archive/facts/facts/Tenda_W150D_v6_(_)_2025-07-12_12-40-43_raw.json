@@ -1,0 +1,65 @@
+{
+  "id": "22068eab-7bb5-4ce0-88d0-d790746a798f",
+  "model": "sonar-pro",
+  "created": 1752338443,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Tenda_W150D_v6",
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_W150D_v3",
+    "https://deviwiki.com/wiki/Tenda_W150D_v6_(%3F%3F)",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://fcc.report/FCC-ID/V7TW150D"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda W150D v6 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Tenda_W150D_v6",
+      "date": "2024-02-29",
+      "last_updated": null
+    },
+    {
+      "title": "Tenda W150D v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_W150D_v3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Tenda W150D v6 (??) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Tenda_W150D_v6_(%3F%3F)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a ...",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "V7TW150D - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TW150D",
+      "date": "2011-08-30",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TW150DV6\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

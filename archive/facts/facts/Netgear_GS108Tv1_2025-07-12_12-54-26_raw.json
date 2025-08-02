@@ -1,0 +1,65 @@
+{
+  "id": "9b2215f9-c291-4f8d-ba57-717391538968",
+  "model": "sonar-pro",
+  "created": 1752339266,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 71,
+    "total_tokens": 132,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY316200351",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/PY320100478",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3"
+  ],
+  "search_results": [
+    {
+      "title": "PY316200351 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY316200351",
+      "date": "2019-06-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear/3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3",
+      "date": "2011-11-06",
+      "last_updated": "2025-04-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found\n\nsources: [2][5]\n\nThe search results do not provide an FCCID for the Netgear GS108Tv1. TechInfoDepot lists the device but does not specify an FCCID, and no FCCID is directly associated with this model in available FCC or third-party databases in the results provided."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

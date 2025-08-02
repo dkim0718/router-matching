@@ -1,0 +1,65 @@
+{
+  "id": "04fa6a6b-b967-4c72-9bda-11e1f0f21468",
+  "model": "sonar-pro",
+  "created": 1752338907,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 112,
+    "total_tokens": 178,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/BT_Dual-Band_Wi-Fi_Extender_N_600",
+    "https://fcc.report/FCC-ID/PD99560D2L/3805098.pdf",
+    "https://www.bt.com/help/user-guides/broadband-and-wi-fi-devices/wi-fi-and-home-networking/broadband-extenders/dual-band-wi-fi-extender-600",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/BT"
+  ],
+  "search_results": [
+    {
+      "title": "BT Dual-Band Wi-Fi Extender N 600 - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/BT_Dual-Band_Wi-Fi_Extender_N_600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/PD99560D2L/3805098.pdf",
+      "date": null,
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "Dual-Band Wi-Fi Extender 600 | BT Help",
+      "url": "https://www.bt.com/help/user-guides/broadband-and-wi-fi-devices/wi-fi-and-home-networking/broadband-extenders/dual-band-wi-fi-extender-600",
+      "date": "2023-05-16",
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/BT - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/BT",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][3][5]\n\nThe available search results do not list a specific FCCID for the BT Dual-Band Wi-Fi Extender N 600. Technical information and product support details are provided, but there is no reference to an FCCID in any of the documented product listings or technical sources found. If you require the FCCID for regulatory or import purposes, it is recommended to check the device label itself or perform an FCC advanced search using the manufacturer's details as described in the FCC guidelines[4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

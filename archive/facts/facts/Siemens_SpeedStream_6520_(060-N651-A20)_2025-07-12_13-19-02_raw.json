@@ -1,0 +1,65 @@
+{
+  "id": "16909a93-440a-4e42-9d47-0bd46e07e87f",
+  "model": "sonar-pro",
+  "created": 1752340742,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Siemens_SpeedStream_6520_(060-N651-A20)",
+    "https://en.ipshu.com/router/12981",
+    "https://wikidevi.wi-cat.ru/Siemens_SpeedStream_6520_(060-N651-A20)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/fccid/SN8N650A01"
+  ],
+  "search_results": [
+    {
+      "title": "Siemens SpeedStream 6520 (060-N651-A20) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Siemens_SpeedStream_6520_(060-N651-A20)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siemens SpeedStream-6520-060-N651-A20 Login Page ... - IPshu",
+      "url": "https://en.ipshu.com/router/12981",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siemens SpeedStream 6520 (060-N651-A20) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Siemens_SpeedStream_6520_(060-N651-A20)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Wireless DSL Modem - device.report",
+      "url": "https://device.report/fccid/SN8N650A01",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SN8N651  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

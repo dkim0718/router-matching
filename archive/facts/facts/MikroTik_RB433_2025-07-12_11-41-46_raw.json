@@ -1,0 +1,65 @@
+{
+  "id": "c8ccc112-cf16-4ec1-8fba-5565f1b96c29",
+  "model": "sonar-pro",
+  "created": 1752334906,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/TV7WAPG60AD",
+    "https://help.mikrotik.com/docs/spaces/UM/pages/16351392/hAP+lite+TC",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik/FCC ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "TV7WAPG60AD - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TV7WAPG60AD",
+      "date": "2017-08-22",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "hAP lite TC - User manuals - MikroTik Documentation - Support",
+      "url": "https://help.mikrotik.com/docs/spaces/UM/pages/16351392/hAP+lite+TC",
+      "date": "2022-08-25",
+      "last_updated": "2024-10-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB433  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

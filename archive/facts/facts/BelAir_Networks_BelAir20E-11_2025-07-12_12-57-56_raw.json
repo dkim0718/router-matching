@@ -1,0 +1,65 @@
+{
+  "id": "bb8caddd-9328-4ba1-8763-154893877cb5",
+  "model": "sonar-pro",
+  "created": 1752339476,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RAR40002001/1669281.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/BelAir_Networks_BelAir20EO-11",
+    "https://techinfodepot.shoutwiki.com/wiki/BelAir_Networks_BelAir20",
+    "https://techinfodepot.shoutwiki.com/wiki/BelAir_Networks_BelAir20E-11"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] BelAir20E - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RAR40002001/1669281.pdf",
+      "date": "2012-04-02",
+      "last_updated": "2024-05-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "BelAir Networks BelAir20EO-11 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BelAir_Networks_BelAir20EO-11",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BelAir Networks BelAir20 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BelAir_Networks_BelAir20",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BelAir Networks BelAir20E-11 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BelAir_Networks_BelAir20E-11",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAR-40005001  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b662a512-4324-40c6-bc9e-d3b8a674528e",
+  "model": "sonar-pro",
+  "created": 1752339302,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Airlink101_AR420W",
+    "https://wikidevi.wi-cat.ru/Dell_Wireless_2350_Broadband_Router_(WRTA-108GD)",
+    "https://deviwiki.com/wiki/Airlink101_AR430W",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://www.techinfodepot.shoutwiki.com/wiki/15a9"
+  ],
+  "search_results": [
+    {
+      "title": "Airlink101 AR420W",
+      "url": "https://deviwiki.com/wiki/Airlink101_AR420W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Dell Wireless 2350 Broadband Router (WRTA-108GD)",
+      "url": "https://wikidevi.wi-cat.ru/Dell_Wireless_2350_Broadband_Router_(WRTA-108GD)",
+      "date": "2024-11-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Airlink101 AR430W",
+      "url": "https://deviwiki.com/wiki/Airlink101_AR430W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Gemtek - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/15a9",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-R930720G  \nsources: [1];[2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

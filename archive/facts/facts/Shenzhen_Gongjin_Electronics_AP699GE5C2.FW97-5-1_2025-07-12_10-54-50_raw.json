@@ -1,0 +1,65 @@
+{
+  "id": "851df374-937a-40a4-aa07-1ee0e7887caf",
+  "model": "sonar-pro",
+  "created": 1752332090,
+  "usage": {
+    "prompt_tokens": 73,
+    "completion_tokens": 14,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/shenzhen-gongjin-electronics",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Shenzhen_Gongjin_Electronics_AP699GE5C2.FW97-5-1",
+    "https://device.report/gongjin",
+    "https://deviwiki.com/wiki/Shenzhen_Gongjin_Electronics",
+    "https://fcc.report/company/Shenzhen-Gongjin-Electronics-Co-L-T-D"
+  ],
+  "search_results": [
+    {
+      "title": "Shenzhen Gongjin Electronics Co., Ltd Device Database",
+      "url": "https://device.report/shenzhen-gongjin-electronics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics AP699GE5C2.FW97-5-1",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Shenzhen_Gongjin_Electronics_AP699GE5C2.FW97-5-1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gongjin Device Database - device.report",
+      "url": "https://device.report/gongjin",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Shenzhen_Gongjin_Electronics",
+      "date": "2019-03-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics Co., Ltd - FCC Report",
+      "url": "https://fcc.report/company/Shenzhen-Gongjin-Electronics-Co-L-T-D",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

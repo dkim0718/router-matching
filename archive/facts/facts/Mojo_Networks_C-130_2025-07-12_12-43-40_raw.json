@@ -1,0 +1,65 @@
+{
+  "id": "e67b4f59-e347-495d-99ea-e702ad235160",
+  "model": "sonar-pro",
+  "created": 1752338620,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.openwrt.org/t/adding-support-for-arista-c-130-mojo-c-130-watchguard-ap420/117925",
+    "https://www.arista.com/assets/data/pdf/qsg/qsg-books/QS_C130_Access_Point.pdf",
+    "https://fccid.io/TOR-C130/Letter/Confidentiality-Request-Letter-3069037",
+    "https://fcc.report/FCC-ID/TOR-C130/3069046.pdf",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Adding support for Arista C-130 / Mojo C-130 / WatchGuard AP420",
+      "url": "https://forum.openwrt.org/t/adding-support-for-arista-c-130-mojo-c-130-watchguard-ap420/117925",
+      "date": "2022-01-21",
+      "last_updated": "2025-04-22"
+    },
+    {
+      "title": "[PDF] C-130 Access Point Quick Start Guide - Arista",
+      "url": "https://www.arista.com/assets/data/pdf/qsg/qsg-books/QS_C130_Access_Point.pdf",
+      "date": null,
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "C130 802.11a/b/g/n/ac AP Cover Letter Confidentiality Request ...",
+      "url": "https://fccid.io/TOR-C130/Letter/Confidentiality-Request-Letter-3069037",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] C-130 Mojo Access Point Quick Start Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TOR-C130/3069046.pdf",
+      "date": null,
+      "last_updated": "2025-01-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TOR-C130  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7405a36a-17f3-4b32-882c-425e5a87f82e",
+  "model": "sonar-pro",
+  "created": 1752336682,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 98,
+    "total_tokens": 166,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://router-passwords.com/brands/zyxel/routers/p-870hnu-51c",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/I88P870HW51AV2/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/ZyXEL_P-870HNU-51c"
+  ],
+  "search_results": [
+    {
+      "title": "Login as Admin at ZyXEL P-870HNU-51c - Router Passwords",
+      "url": "https://router-passwords.com/brands/zyxel/routers/p-870hnu-51c",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID I88P870HW51AV2",
+      "url": "https://fcc.report/FCC-ID/I88P870HW51AV2/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ZyXEL P-870HNU-51c - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P-870HNU-51c",
+      "date": "2019-07-10",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nNo source in the search results lists a specific FCCID for the ZyXEL P-870HNU-51c. The closest FCCID found is I88P870HW51AV2, which is associated with a different ZyXEL model (P-870HW-51AV2)[3]. None of the sources confirm the FCCID for the P-870HNU-51c specifically."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

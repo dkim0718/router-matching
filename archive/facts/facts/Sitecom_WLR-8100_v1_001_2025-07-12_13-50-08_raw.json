@@ -1,0 +1,65 @@
+{
+  "id": "4daa8e9c-92d7-4c59-9c9a-86f6da758690",
+  "model": "sonar-pro",
+  "created": 1752342608,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 28,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://media.kieskeurig.nl/images/01/62/01/a6/8b53/4a6d/84fe/c7957b8103ad/orig.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WLR-8100_v1-_002",
+    "https://www.hardreset.info/devices/sitecom/sitecom-wlr-8100v1-001/faq/default-login/default-login/",
+    "https://wikidevi.wi-cat.ru/List_of_Sitecom_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Wi-Fi router X8 AC1750 - Kieskeurig",
+      "url": "https://media.kieskeurig.nl/images/01/62/01/a6/8b53/4a6d/84fe/c7957b8103ad/orig.pdf",
+      "date": null,
+      "last_updated": "2024-12-06"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Sitecom",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sitecom WLR-8100 v1- 002 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WLR-8100_v1-_002",
+      "date": "2024-10-02",
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "SITECOM WLR-8100v1 - 001 Default Login, How To",
+      "url": "https://www.hardreset.info/devices/sitecom/sitecom-wlr-8100v1-001/faq/default-login/default-login/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Sitecom Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Sitecom_Wireless_Devices",
+      "date": "2016-06-15",
+      "last_updated": "2025-03-31"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available; this device does not have a specified FCC ID in public device listings.\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

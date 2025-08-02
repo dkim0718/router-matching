@@ -1,0 +1,65 @@
+{
+  "id": "0e052772-4fef-4c43-9ff4-7f646ce1ff5a",
+  "model": "sonar-pro",
+  "created": 1752343634,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://www.linksprite.com/linksprite-pcduino1/",
+    "https://techinfodepot.shoutwiki.com/wiki/LinkSprite_pcDuino9s",
+    "http://www.linksprite.com/linksprite-pcduino/",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/LinkSprite_pcDuino"
+  ],
+  "search_results": [
+    {
+      "title": "LinkSprite pcDuino1",
+      "url": "http://www.linksprite.com/linksprite-pcduino1/",
+      "date": "2014-11-28",
+      "last_updated": "2024-07-04"
+    },
+    {
+      "title": "LinkSprite pcDuino9s - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LinkSprite_pcDuino9s",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LinkSprite pcDuino",
+      "url": "http://www.linksprite.com/linksprite-pcduino/",
+      "date": "2014-11-28",
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LinkSprite pcDuino - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LinkSprite_pcDuino",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e40947ce-a8e5-4f42-9b8d-ad0631fef543",
+  "model": "sonar-pro",
+  "created": 1752341126,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 67,
+    "total_tokens": 130,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/2357",
+    "https://fccid.io/TE7WDR3600",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr6500_v2",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/2357",
+      "date": "2023-01-23",
+      "last_updated": "2025-06-08"
+    },
+    {
+      "title": "FCC ID TE7WDR3600 N600 Wireless Dual Band Gigabit Router by ...",
+      "url": "https://fccid.io/TE7WDR3600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TL-WDR6500 v2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr6500_v2",
+      "date": "2025-05-15",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in public FCC databases or available documentation for TP-LINK TL-WDR6500. The device appears to lack a published FCCID, possibly because it is a China-specific or non-US model not certified for FCC markets[1][3][5].\n\nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

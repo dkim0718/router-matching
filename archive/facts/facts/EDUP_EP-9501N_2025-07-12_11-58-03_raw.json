@@ -1,0 +1,65 @@
+{
+  "id": "77f666be-9cff-4634-a125-6b073a9553b0",
+  "model": "sonar-pro",
+  "created": 1752335883,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 172,
+    "total_tokens": 234,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/EDUP",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/EDUP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2AHRD-EPEP9651"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/EDUP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/EDUP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EDUP",
+      "url": "https://wikidevi.wi-cat.ru/EDUP",
+      "date": "2024-11-20",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "2AHRD-EPEP9651 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AHRD-EPEP9651",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found; likely none assigned\n\nsources: [1];[3]\n\nThe available search results indicate that the **EDUP EP-9501N** is a travel router produced by Shenzhen EDUP Electronics Technology Co., Ltd. However, multiple references specifically note that while similar EDUP models (like the EP-9651) do list an FCC ID (e.g., 2AHRD-EPEP9651), there is no FCC ID recorded or assigned for the EP-9501N itself. The device is listed with technical details but marked as \"(no FCC)\" in at least one reputable hardware database[3].\n\nIf you require regulatory certification for use in the United States, this model does not appear to have an FCC ID and therefore may not be authorized for sale or operation under FCC rules[1][3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

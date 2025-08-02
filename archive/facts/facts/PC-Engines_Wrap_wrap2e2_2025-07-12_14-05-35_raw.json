@@ -1,0 +1,65 @@
+{
+  "id": "dbd1b6bd-0589-449c-8f46-2e2e70093f1e",
+  "model": "sonar-pro",
+  "created": 1752343535,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 143,
+    "total_tokens": 207,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pcengines.ch/wrap2e1.htm",
+    "https://public.dhe.ibm.com/systems/power/docs/hw/p9/p9eb7.pdf",
+    "https://store.develooper.com/collections/pc-engines-wrap-boards",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.pcengines.ch/pdf/wrap1c.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "PC Engines wrap2e1 product file",
+      "url": "https://www.pcengines.ch/wrap2e1.htm",
+      "date": "2021-01-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Power Systems: - IBM",
+      "url": "https://public.dhe.ibm.com/systems/power/docs/hw/p9/p9eb7.pdf",
+      "date": null,
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "PC Engines WRAP Boards",
+      "url": "https://store.develooper.com/collections/pc-engines-wrap-boards",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PC Engines WRAP router platform",
+      "url": "https://www.pcengines.ch/pdf/wrap1c.pdf",
+      "date": "2007-02-13",
+      "last_updated": "2025-04-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nThe available search results do not provide an FCC ID for the PC-Engines WRAP wrap2e2 board. PC Engines documentation and product pages do not mention any FCC certification or provide an FCC ID for this product, which is not uncommon for mainboards that do not incorporate a radio module themselves; the wireless functionality typically comes from separately installed miniPCI cards, each of which would have its own FCC ID[1][3][5]. If you require an FCC ID for regulatory or certification purposes, you would need to check the specific miniPCI wireless card installed in the board, as that is the component subject to FCC regulations."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

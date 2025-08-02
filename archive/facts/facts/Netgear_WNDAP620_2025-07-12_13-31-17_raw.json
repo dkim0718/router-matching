@@ -1,0 +1,65 @@
+{
+  "id": "f6ddd883-44d7-4f1e-b701-4d776d8a01b6",
+  "model": "sonar-pro",
+  "created": 1752341477,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_WNDAP620",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://deviwiki.com/wiki/List_of_Netgear_Wireless_Devices",
+    "https://www.downloads.netgear.com/files/GDC/WNDAP620/WNDAP620_RM_10Aug2012.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNDAP620",
+      "url": "https://deviwiki.com/wiki/Netgear_WNDAP620",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Netgear Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_Netgear_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ProSafe Premium 3 x 3 Dual Band Wireless-N Access Point ...",
+      "url": "https://www.downloads.netgear.com/files/GDC/WNDAP620/WNDAP620_RM_10Aug2012.pdf",
+      "date": null,
+      "last_updated": "2025-02-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312200202; NKR-DNXAG1  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

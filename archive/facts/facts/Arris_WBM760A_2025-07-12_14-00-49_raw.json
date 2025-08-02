@@ -1,0 +1,65 @@
+{
+  "id": "e7103a66-8a57-4339-84cc-60468ddd5483",
+  "model": "sonar-pro",
+  "created": 1752343249,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 84,
+    "total_tokens": 145,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Arris-Group-Inc",
+    "https://www.cox.com/content/dam/cox/residential/support/internet/print_media/Arris_WBM760_userguide.pdf",
+    "https://wikidevi.wi-cat.ru/Arris",
+    "https://fccid.io/UIDTG4482",
+    "http://gditechnology.com/manuals/ARRIS_WBM760_User_Guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ARRIS Group, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Arris-Group-Inc",
+      "date": "2018-01-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Touchstone\u00ae WBM760 Wideband Cable Modem User's ...",
+      "url": "https://www.cox.com/content/dam/cox/residential/support/internet/print_media/Arris_WBM760_userguide.pdf",
+      "date": null,
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "Arris - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arris",
+      "date": "2024-04-12",
+      "last_updated": null
+    },
+    {
+      "title": "ARRIS Wireless Gateway TG4482 FCC ID UIDTG4482",
+      "url": "https://fccid.io/UIDTG4482",
+      "date": "2020-04-10",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "Touchstone\u00ae WBM760 Wideband Cable Modem User's ...",
+      "url": "http://gditechnology.com/manuals/ARRIS_WBM760_User_Guide.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][3][5]\n\nNone of the provided sources list an FCC ID for the Arris WBM760A cable modem. The user guides and device documentation do not mention an FCC ID, and device databases do not return a result for this model. Based on the available evidence and search results, the FCC ID for Arris WBM760A cannot be confirmed."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "bcd0f560-5579-4564-96a5-a7ae2c7106cf",
+  "model": "sonar-pro",
+  "created": 1752332656,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://router-network.com/d-link/dir-803-rev-b1",
+    "https://deviwiki.com/wiki/D-Link_DIR-803_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-803_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "D-Link - DIR-803 rev B1 Default Login and Password - Router Network",
+      "url": "https://router-network.com/d-link/dir-803-rev-b1",
+      "date": null,
+      "last_updated": "2024-12-05"
+    },
+    {
+      "title": "D-Link DIR-803 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-803_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-803 rev B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-803_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR803B1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

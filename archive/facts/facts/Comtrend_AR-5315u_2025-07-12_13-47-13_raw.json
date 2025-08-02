@@ -1,0 +1,65 @@
+{
+  "id": "39ba48cf-8549-4edf-a558-7c2ce275b03c",
+  "model": "sonar-pro",
+  "created": 1752342433,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend_AR-5315u",
+    "https://fccid.io/L9VAR-5312U/User-Manual/5-User-manual-1-2458920",
+    "https://fcc.report/FCC-ID/L9VAR5313U",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend"
+  ],
+  "search_results": [
+    {
+      "title": "Comtrend AR-5315u - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend_AR-5315u",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AR-5312U A/VDSL Bonded Router User Manual UM_AR5312u_A1 ...",
+      "url": "https://fccid.io/L9VAR-5312U/User-Manual/5-User-manual-1-2458920",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "L9VAR5313U - FCC ID",
+      "url": "https://fcc.report/FCC-ID/L9VAR5313U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Comtrend - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

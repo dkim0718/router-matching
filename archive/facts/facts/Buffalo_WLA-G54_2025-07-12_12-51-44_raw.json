@@ -1,0 +1,65 @@
+{
+  "id": "a68aa11f-412a-4da1-81bf-315d555eb25f",
+  "model": "sonar-pro",
+  "created": 1752339104,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 28,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://wiki.dd-wrt.com/wiki/index.php/Buffalo_WBR-G54_WLA-G54_WLA-G54C_WBR2-G54_WBR2-G54S",
+    "https://fccid.io/UIDG54",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo AirStation",
+      "url": "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+      "date": "2007-12-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "Buffalo WBR-G54 WLA-G54 WLA-G54C WBR2-G54 WBR2 ...",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Buffalo_WBR-G54_WLA-G54_WLA-G54C_WBR2-G54_WBR2-G54S",
+      "date": "2018-04-02",
+      "last_updated": null
+    },
+    {
+      "title": "ARRIS Cable Modem G54 FCC ID UIDG54",
+      "url": "https://fccid.io/UIDG54",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Buffalo WLA-G54 in the provided sources.\n\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

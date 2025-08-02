@@ -1,0 +1,65 @@
+{
+  "id": "e9583b0b-4648-4e82-a5b2-31332c61ba08",
+  "model": "sonar-pro",
+  "created": 1752338419,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Amazon_Echo_Plus_(ZE39KL)",
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Amazon_Echo_Plus_(ZE39KL)",
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_Studio_(O2T2V3)",
+    "https://www.youtube.com/watch?v=kWMnYoLOACo"
+  ],
+  "search_results": [
+    {
+      "title": "Amazon Echo Plus (ZE39KL)",
+      "url": "https://deviwiki.com/wiki/Amazon_Echo_Plus_(ZE39KL)",
+      "date": "2018-01-28",
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "Amazon Echo Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_Devices",
+      "date": "2024-03-13",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Amazon Echo Plus (ZE39KL) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Amazon_Echo_Plus_(ZE39KL)",
+      "date": "2018-03-25",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "Amazon Echo Studio (O2T2V3)",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_Studio_(O2T2V3)",
+      "date": "2019-12-02",
+      "last_updated": null
+    },
+    {
+      "title": "How to Reset Your Echo Plus (1st Generation)",
+      "url": "https://www.youtube.com/watch?v=kWMnYoLOACo",
+      "date": "2018-10-11",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AHUF-6294  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "75b98a42-220f-4a4c-a087-0403582b2be2",
+  "model": "sonar-pro",
+  "created": 1752343508,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pcengines.ch/wrap2e1.htm",
+    "https://www.pcengines.ch/pdf/wrap1c.pdf",
+    "https://wikidevi.wi-cat.ru/AMD",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://store.develooper.com/collections/pc-engines-wrap-boards"
+  ],
+  "search_results": [
+    {
+      "title": "PC Engines wrap2e1 product file",
+      "url": "https://www.pcengines.ch/wrap2e1.htm",
+      "date": "2021-01-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PC Engines WRAP router platform",
+      "url": "https://www.pcengines.ch/pdf/wrap1c.pdf",
+      "date": null,
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "AMD",
+      "url": "https://wikidevi.wi-cat.ru/AMD",
+      "date": "2025-02-07",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PC Engines WRAP Boards",
+      "url": "https://store.develooper.com/collections/pc-engines-wrap-boards",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified for PC-Engines Wrap wrap2e\n\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

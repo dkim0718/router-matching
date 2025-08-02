@@ -1,0 +1,65 @@
+{
+  "id": "6db83f1b-e469-4906-b196-0b4c711520bb",
+  "model": "sonar-pro",
+  "created": 1752339030,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 16,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-WDR8500_v1.x",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR8500_v1.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WDR8500 v1.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WDR8500_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TP-LINK PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TP-LINK TL-WDR8500 v1.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR8500_v1.x",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none available\nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

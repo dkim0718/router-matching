@@ -1,0 +1,65 @@
+{
+  "id": "2e776c1d-6a61-4c6b-9bfb-2524f6bcac28",
+  "model": "sonar-pro",
+  "created": 1752338944,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://gditechnology.com/manuals/Scientific_Atlanta_DPC2100_Specs.pdf",
+    "https://www.192-168-1-1-ip.co/router/scientific-atlanta/webstar-dpc2100r2/21234/",
+    "https://www.manualslib.com/manual/149618/Scientific-Atlanta-Webstar-Dpc2100.html",
+    "https://wikidevi.wi-cat.ru/Scientific_Atlanta_WebSTAR_DPC2100",
+    "https://www.elisa.ee/0000/0000/0001/files/WEBSTAR_EPC2100_ENG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Model DPC2100\u2122 WebSTAR\u2122 Cable Modem - GDI Technology, Inc.",
+      "url": "http://gditechnology.com/manuals/Scientific_Atlanta_DPC2100_Specs.pdf",
+      "date": null,
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "Scientific Atlanta WebSTAR DPC2100R2 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/scientific-atlanta/webstar-dpc2100r2/21234/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Scientific Atlanta WebSTAR DPC2100 User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/149618/Scientific-Atlanta-Webstar-Dpc2100.html",
+      "date": null,
+      "last_updated": "2024-09-12"
+    },
+    {
+      "title": "Scientific Atlanta WebSTAR DPC2100",
+      "url": "https://wikidevi.wi-cat.ru/Scientific_Atlanta_WebSTAR_DPC2100",
+      "date": "2020-03-19",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] WebSTAR Model DPC2100 and EPC2100 Cable Modem",
+      "url": "https://www.elisa.ee/0000/0000/0001/files/WEBSTAR_EPC2100_ENG.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: L6NDPC2100  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

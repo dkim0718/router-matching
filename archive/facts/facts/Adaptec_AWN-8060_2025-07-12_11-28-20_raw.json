@@ -1,0 +1,65 @@
+{
+  "id": "7a73b3b7-e090-46b2-b98f-5f593df3984d",
+  "model": "sonar-pro",
+  "created": 1752334100,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/03f3",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/Adaptec_AWN-8060"
+  ],
+  "search_results": [
+    {
+      "title": "Adaptec - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/03f3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Fix Me/Fix/Embedded System - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Adaptec AWN-8060 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Adaptec_AWN-8060",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O6M-WA301  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

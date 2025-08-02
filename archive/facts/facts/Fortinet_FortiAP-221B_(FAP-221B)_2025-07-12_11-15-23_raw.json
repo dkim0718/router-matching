@@ -1,0 +1,65 @@
+{
+  "id": "c519d8e3-59d7-41f2-9d42-741b64dd6350",
+  "model": "sonar-pro",
+  "created": 1752333323,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 15,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ANATEL/03783-13-08867/FAP-223B-GUIA/8710D007-0D3F-461B-93A3-6181ABD82C74",
+    "https://modemly.com/Fortinet-FortiAP-221B-FAP-221B-router-setup",
+    "https://www.avfirewalls.com/FortiAP-221B.asp",
+    "https://community.fortinet.com/t5/Support-Forum/FortiAP-221B-compatibility/td-p/17311",
+    "https://techinfodepot.shoutwiki.com/wiki/Fortinet_FortiAP-221B_(FAP-221B)"
+  ],
+  "search_results": [
+    {
+      "title": "FAP-223B GUIA Manual FortiAP-224D, FortiAP-223B ... - FCC ID",
+      "url": "https://fccid.io/ANATEL/03783-13-08867/FAP-223B-GUIA/8710D007-0D3F-461B-93A3-6181ABD82C74",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fortinet FortiAP-221B FAP-221B Router Login and Password",
+      "url": "https://modemly.com/Fortinet-FortiAP-221B-FAP-221B-router-setup",
+      "date": null,
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "Fortinet FortiAP 221B Wireless Access Point - AVFirewalls.com",
+      "url": "https://www.avfirewalls.com/FortiAP-221B.asp",
+      "date": "2024-06-30",
+      "last_updated": "2024-12-21"
+    },
+    {
+      "title": "FortiAP 221B compatibility - the Fortinet Community!",
+      "url": "https://community.fortinet.com/t5/Support-Forum/FortiAP-221B-compatibility/td-p/17311",
+      "date": "2022-12-08",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "Fortinet FortiAP-221B (FAP-221B) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fortinet_FortiAP-221B_(FAP-221B)",
+      "date": "2012-01-06",
+      "last_updated": "2025-04-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TVE-220105\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

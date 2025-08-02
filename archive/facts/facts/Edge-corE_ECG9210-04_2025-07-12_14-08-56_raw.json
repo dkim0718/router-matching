@@ -1,0 +1,65 @@
+{
+  "id": "c902f0a9-a17d-48f8-8756-cd20c2c7661a",
+  "model": "sonar-pro",
+  "created": 1752343736,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Edge-corE_ECG9210-04",
+    "https://www.edge-core.com/productsEOLInfo.php?cls=1&cls2=154&cls3=45&id=18",
+    "https://wikidevi.wi-cat.ru/Ikanos",
+    "https://techinfodepot.shoutwiki.com/wiki/Ikanos"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Edge-corE ECG9210-04 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edge-corE_ECG9210-04",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "AS5600-52X",
+      "url": "https://www.edge-core.com/productsEOLInfo.php?cls=1&cls2=154&cls3=45&id=18",
+      "date": "2017-10-05",
+      "last_updated": "2024-11-23"
+    },
+    {
+      "title": "Ikanos - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ikanos",
+      "date": "2022-11-07",
+      "last_updated": "2024-08-28"
+    },
+    {
+      "title": "Ikanos - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ikanos",
+      "date": null,
+      "last_updated": "2025-03-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDECG9210  \nsources: [2];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

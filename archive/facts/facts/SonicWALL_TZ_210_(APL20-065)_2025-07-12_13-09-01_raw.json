@@ -1,0 +1,65 @@
+{
+  "id": "b3b4e552-69aa-4a15-860c-59e8e1708ac9",
+  "model": "sonar-pro",
+  "created": 1752340141,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 25,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SonicWALL_TZ_210_(APL20-065)",
+    "https://fcc.report/FCC-ID/QWU-06C/1036524.pdf",
+    "https://www.192-168-1-1-ip.co/manuals/3171.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SonicWALL",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=285467&sid=644a3b5636bba435c886bbcc41e4d7ed"
+  ],
+  "search_results": [
+    {
+      "title": "SonicWALL TZ 210 (APL20-065) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SonicWALL_TZ_210_(APL20-065)",
+      "date": "2021-03-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SonicWALL TZ 210 Series Getting Started Guide",
+      "url": "https://fcc.report/FCC-ID/QWU-06C/1036524.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] SonicWALL TZ 210 Series Getting Started Guide",
+      "url": "https://www.192-168-1-1-ip.co/manuals/3171.pdf",
+      "date": null,
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/ ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SonicWALL",
+      "date": "2020-12-23",
+      "last_updated": null
+    },
+    {
+      "title": "View topic - SonicWall TZ 210 Model APL20-065 FCC ID ... - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=285467&sid=644a3b5636bba435c886bbcc41e4d7ed",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QWU-06C  \nsources: [1]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

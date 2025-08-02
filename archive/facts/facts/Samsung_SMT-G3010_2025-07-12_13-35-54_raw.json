@@ -1,0 +1,65 @@
+{
+  "id": "895b197c-71c3-4814-93f0-744832a96b55",
+  "model": "sonar-pro",
+  "created": 1752341754,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 33,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/A3LSMA217M",
+    "https://r2.community.samsung.com/t5/Galaxy-A/FCC-ID-Number/td-p/8097145",
+    "https://fcc.report/FCC-ID/UDX-60089010",
+    "https://www.youtube.com/watch?v=GKuG9CYM014",
+    "https://fccid.io/A3LSMX358U"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID A3LSMA217M - Samsung Electronics Co Ltd",
+      "url": "https://fccid.io/A3LSMA217M",
+      "date": "2020-04-20",
+      "last_updated": "2024-10-21"
+    },
+    {
+      "title": "FCC ID Number",
+      "url": "https://r2.community.samsung.com/t5/Galaxy-A/FCC-ID-Number/td-p/8097145",
+      "date": "2021-04-27",
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "UDX-60089010 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/UDX-60089010",
+      "date": "2019-11-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to Locate FCC Certification in SAMSUNG Galaxy S21+",
+      "url": "https://www.youtube.com/watch?v=GKuG9CYM014",
+      "date": null,
+      "last_updated": "2023-12-29"
+    },
+    {
+      "title": "FCC ID A3LSMX358U - Samsung Electronics Co Ltd",
+      "url": "https://fccid.io/A3LSMX358U",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Samsung SMT-G3010 in the provided sources.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

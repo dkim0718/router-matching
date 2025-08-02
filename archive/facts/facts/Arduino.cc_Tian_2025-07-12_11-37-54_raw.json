@@ -1,0 +1,65 @@
+{
+  "id": "57b54a06-7371-492d-aa1d-37494271a224",
+  "model": "sonar-pro",
+  "created": 1752334674,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 20,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.arduino.cc/en/Main/ArduinoBoardTian",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.arduino.cc/en/Guide/ArduinoTian",
+    "https://fcc.report/FCC-ID/2AN9S-ABX00023",
+    "https://compliancetesting.com/fcc-certification-guide-for-arduino-devices/"
+  ],
+  "search_results": [
+    {
+      "title": "Arduino Tian | Arduino Documentation",
+      "url": "https://www.arduino.cc/en/Main/ArduinoBoardTian",
+      "date": null,
+      "last_updated": "2024-05-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Getting Started with the Arduino Tian",
+      "url": "https://www.arduino.cc/en/Guide/ArduinoTian",
+      "date": null,
+      "last_updated": "2024-05-24"
+    },
+    {
+      "title": "2AN9S-ABX00023 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AN9S-ABX00023",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC Certification Guide for Arduino Devices - Compliance Testing",
+      "url": "https://compliancetesting.com/fcc-certification-guide-for-arduino-devices/",
+      "date": "2024-05-07",
+      "last_updated": "2025-02-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AN9S-ABX00023  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

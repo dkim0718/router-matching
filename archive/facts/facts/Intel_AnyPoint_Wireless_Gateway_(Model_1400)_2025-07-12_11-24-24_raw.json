@@ -1,0 +1,65 @@
+{
+  "id": "a4f1d98b-3627-405e-8aa2-2c24c8d41896",
+  "model": "sonar-pro",
+  "created": 1752333864,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 23,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Intel_AnyPoint_Wireless_Gateway_(Model_1400)",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Intel",
+    "https://deviwiki.com/wiki/Intel/List_of_Intel_Wireless_Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Intel"
+  ],
+  "search_results": [
+    {
+      "title": "Intel AnyPoint Wireless Gateway (Model 1400) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intel_AnyPoint_Wireless_Gateway_(Model_1400)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Intel - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Intel",
+      "date": "2019-11-30",
+      "last_updated": "2025-06-08"
+    },
+    {
+      "title": "Intel/List of Intel Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Intel/List_of_Intel_Wireless_Devices",
+      "date": "2019-03-05",
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Intel",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Intel",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: EJM-X400  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

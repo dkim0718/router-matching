@@ -1,0 +1,65 @@
+{
+  "id": "7bc25258-cfe5-4a12-9287-8b27de08c51c",
+  "model": "sonar-pro",
+  "created": 1752338399,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7632-4_v5",
+    "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+    "https://fccid.io/K7SF5D8232-4",
+    "https://fcc.report/FCC-ID/k7sf5d76324v5/663722.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7632-4_v3"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D7632-4 v5 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7632-4_v5",
+      "date": "2006-06-01",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "FCC ID K7SF5D8232-4 N1 Vision Wireless Router by Belkin ...",
+      "url": "https://fccid.io/K7SF5D8232-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/k7sf5d76324v5/663722.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7632-4 v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7632-4_v3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7632-4\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

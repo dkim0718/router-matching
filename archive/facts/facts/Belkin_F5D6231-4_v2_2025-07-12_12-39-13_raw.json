@@ -1,0 +1,65 @@
+{
+  "id": "55bb2ef5-e8e1-4fc1-bb4c-9c520728dff6",
+  "model": "sonar-pro",
+  "created": 1752338353,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 30,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D6231-4_v2",
+    "https://www.192-168-1-1-ip.co/manuals/2314.pdf",
+    "https://fcc.report/FCC-ID/k7sf5d62314/289404.pdf",
+    "https://fcc.report/FCC-ID/K7SF5D8231-4/",
+    "https://www.belkin.com/support-article/?articleNum=5090"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D6231-4 v2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D6231-4_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Router - 192.168.1.1 \u2013 Wireless Router Configuration",
+      "url": "https://www.192-168-1-1-ip.co/manuals/2314.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "\u7533\u8acb\u65e5\u671f",
+      "url": "https://fcc.report/FCC-ID/k7sf5d62314/289404.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF5D8231-4",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8231-4/",
+      "date": "2006-05-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin Official Support - F5D6231-4 Downloads",
+      "url": "https://www.belkin.com/support-article/?articleNum=5090",
+      "date": null,
+      "last_updated": "2024-09-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D623142; K7SF5D6231-4\nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

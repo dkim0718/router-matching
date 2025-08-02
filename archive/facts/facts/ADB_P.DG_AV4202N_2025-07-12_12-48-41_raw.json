@@ -1,0 +1,65 @@
+{
+  "id": "e58b8432-5f62-436b-846f-878052ffbb70",
+  "model": "sonar-pro",
+  "created": 1752338921,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 12,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/advanced-digital-broadcast",
+    "https://github.com/openwrt/openwrt/issues/6976",
+    "https://techinfodepot.shoutwiki.com/wiki/ADB_P.DG_AV4202N",
+    "https://www.hardreset.info/devices/adb/adb-pdg-av4202n/faq/admin-page/admin-page/",
+    "https://openwrt.org/toh/adb/p.dg_av4202n"
+  ],
+  "search_results": [
+    {
+      "title": "Advanced Digital Broadcast SA - device.report",
+      "url": "https://device.report/advanced-digital-broadcast",
+      "date": null,
+      "last_updated": "2023-11-27"
+    },
+    {
+      "title": "FS#2135 - ADB AV4202 (BCM43222) wifi gets broadcasted ... - GitHub",
+      "url": "https://github.com/openwrt/openwrt/issues/6976",
+      "date": "2019-02-19",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "ADB P.DG AV4202N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ADB_P.DG_AV4202N",
+      "date": "2023-05-05",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "How to open ADB P.DG AV4202N admin page - HardReset.info",
+      "url": "https://www.hardreset.info/devices/adb/adb-pdg-av4202n/faq/admin-page/admin-page/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] ADB P.DG AV4202N",
+      "url": "https://openwrt.org/toh/adb/p.dg_av4202n",
+      "date": "2024-02-12",
+      "last_updated": "2025-02-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

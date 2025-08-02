@@ -1,0 +1,65 @@
+{
+  "id": "2dd314a2-cbfa-4451-bc1b-b46940fb808e",
+  "model": "sonar-pro",
+  "created": 1752334431,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.visus.pt/mirrors/draytek/Vigor2952/Manual/DrayTek_UG_Vigor2952_V1.5.pdf",
+    "https://fcc.report/FCC-ID/VGYAR9582",
+    "https://www.ipphone-warehouse.com/draytek-vigor2952n-dual-wan-wifi-firewall-p/vigor2952n.htm",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/DrayTek",
+    "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2860ac"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Untitled",
+      "url": "https://www.visus.pt/mirrors/draytek/Vigor2952/Manual/DrayTek_UG_Vigor2952_V1.5.pdf",
+      "date": null,
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "vgyar9582 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VGYAR9582",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DrayTek Vigor2952n Dual-WAN WiFi VPN Gateway & Firewall",
+      "url": "https://www.ipphone-warehouse.com/draytek-vigor2952n-dual-wan-wifi-firewall-p/vigor2952n.htm",
+      "date": "2025-04-03",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/DrayTek - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/DrayTek",
+      "date": "2020-12-26",
+      "last_updated": null
+    },
+    {
+      "title": "DrayTek Vigor 2860ac - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2860ac",
+      "date": "2022-10-29",
+      "last_updated": "2025-03-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VGY2952  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

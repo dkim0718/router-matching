@@ -1,0 +1,65 @@
+{
+  "id": "41d32c83-c741-4e0d-9db3-d351daf7a425",
+  "model": "sonar-pro",
+  "created": 1752336103,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://picclick.com/Computers-Tablets-Networking/Home-Networking-Connectivity/Modem-Router-Combos/",
+    "https://modem.tools/router/netopia/3346n-002",
+    "https://picclick.ca/Computers-Tablets-Networking/Home-Networking-Connectivity/Modem-Router-Combos/",
+    "https://portforward.com/netopia/3346n-002/",
+    "https://fccid.io/GZ5224742/User-Manual/User-Manual-Part-Two-899060.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Modem-Router Combos, Home Networking & Connectivity ... - PicClick",
+      "url": "https://picclick.com/Computers-Tablets-Networking/Home-Networking-Connectivity/Modem-Router-Combos/",
+      "date": "2018-07-10",
+      "last_updated": "2025-04-11"
+    },
+    {
+      "title": "3346N-002 Netopia Default Router Login and Password",
+      "url": "https://modem.tools/router/netopia/3346n-002",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Modem-Router Combos - PicClick CA",
+      "url": "https://picclick.ca/Computers-Tablets-Networking/Home-Networking-Connectivity/Modem-Router-Combos/",
+      "date": "2018-07-10",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "Simple Netopia 3346N-002 Router Port Forwarding Guide",
+      "url": "https://portforward.com/netopia/3346n-002/",
+      "date": "2024-05-24",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Administrator's Handbook V7.7.4 - FCC ID",
+      "url": "https://fccid.io/GZ5224742/User-Manual/User-Manual-Part-Two-899060.pdf",
+      "date": null,
+      "last_updated": "2024-10-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: GZ5224742  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "875c9ab7-9bc3-4dec-94cc-757a0248ff93",
+  "model": "sonar-pro",
+  "created": 1752340924,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 34,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_802.11ac_Hardware/4G_LTE_Routers",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_4G_LTE_Devices",
+    "https://wikidevi.wi-cat.ru/List_of_802.11ac_Hardware/Gateways",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/List_of_4G_LTE_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "List of 802.11ac Hardware/4G LTE Routers - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_802.11ac_Hardware/4G_LTE_Routers",
+      "date": null,
+      "last_updated": "2024-08-30"
+    },
+    {
+      "title": "List of 4G LTE Devices - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_4G_LTE_Devices",
+      "date": null,
+      "last_updated": "2024-08-17"
+    },
+    {
+      "title": "List of 802.11ac Hardware/Gateways - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_802.11ac_Hardware/Gateways",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of 4G LTE Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_4G_LTE_Devices",
+      "date": null,
+      "last_updated": "2024-08-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed in the available search results for AdvanWISE SRG-P201.\n\nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

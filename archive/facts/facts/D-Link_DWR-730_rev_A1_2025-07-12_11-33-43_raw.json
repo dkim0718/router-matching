@@ -1,0 +1,65 @@
+{
+  "id": "ee824215-8a9c-4bd3-ad97-b9030732d3bd",
+  "model": "sonar-pro",
+  "created": 1752334423,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2WR730B1/2108535.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G730AP_rev_A1",
+    "https://ftp.dlink.de/dwr/dwr-730/documentation/DWR-730_man_reva_Manual_en.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "DWR-730 Made in China - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2WR730B1/2108535.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-G730AP rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G730AP_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] D-Link DWR-730 User Manual - DLink FTP",
+      "url": "https://ftp.dlink.de/dwr/dwr-730/documentation/DWR-730_man_reva_Manual_en.pdf",
+      "date": null,
+      "last_updated": "2024-04-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WR730B1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

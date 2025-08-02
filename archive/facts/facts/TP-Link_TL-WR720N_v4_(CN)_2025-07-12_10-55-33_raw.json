@@ -1,0 +1,65 @@
+{
+  "id": "801b5e07-f273-4dbe-a475-dd4f40b13fda",
+  "model": "sonar-pro",
+  "created": 1752332133,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 15,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-Link_TL-WR720N_v4_(CN)",
+    "https://device.report/tp-link-technologies/wr802n",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr720n_v4",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://device.report/m/5954800823b4c84973ad47d6065e11f9b02e59d3f3a1638afc9069df28b2911e.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR720N v4 (CN) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-Link_TL-WR720N_v4_(CN)",
+      "date": "2025-04-19",
+      "last_updated": null
+    },
+    {
+      "title": "TL-WR802N - TP-Link Technologies Co., Ltd., China",
+      "url": "https://device.report/tp-link-technologies/wr802n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TL-WR720N v4 (CN) - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr720n_v4",
+      "date": "2025-05-17",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "[PDF] \u6599\u53f7",
+      "url": "https://device.report/m/5954800823b4c84973ad47d6065e11f9b02e59d3f3a1638afc9069df28b2911e.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\n\nsources: [1], [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

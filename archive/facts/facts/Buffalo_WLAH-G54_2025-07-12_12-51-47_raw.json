@@ -1,0 +1,65 @@
+{
+  "id": "9a042c0b-8092-4c62-8d04-7fdf79596abb",
+  "model": "sonar-pro",
+  "created": 1752339107,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Buffalo_WLI-MPCI-G54",
+    "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+    "https://deviwiki.com/wiki/Buffalo_WHR-HP-G54",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/UIDG54"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WLI-MPCI-G54",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WLI-MPCI-G54",
+      "date": "2013-11-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Buffalo AirStation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+      "date": "2007-12-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "Buffalo WHR-HP-G54",
+      "url": "https://deviwiki.com/wiki/Buffalo_WHR-HP-G54",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID UIDG54",
+      "url": "https://fcc.report/FCC-ID/UIDG54",
+      "date": "2023-07-03",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

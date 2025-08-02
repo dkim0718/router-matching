@@ -1,0 +1,65 @@
+{
+  "id": "0d41b3fb-c891-47c0-b96c-0c80d59532d2",
+  "model": "sonar-pro",
+  "created": 1752342952,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_PLW1000",
+    "https://fccid.io/PY326200346/User-Manual/PLW1000v2-Manual-3178271",
+    "https://fcc.report/FCC-ID/PY318300430",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/PY313300241"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PLW1000",
+      "url": "https://deviwiki.com/wiki/Netgear_PLW1000",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PLW1000v2 Manual - 26200346 - FCC ID",
+      "url": "https://fccid.io/PY326200346/User-Manual/PLW1000v2-Manual-3178271",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY318300430 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY318300430",
+      "date": "2019-03-15",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PY313300241 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313300241",
+      "date": "2016-05-31",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY313300241  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

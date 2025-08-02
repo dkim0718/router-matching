@@ -1,0 +1,65 @@
+{
+  "id": "7f767c4b-bc0c-475c-8fa7-60a25281e7cd",
+  "model": "sonar-pro",
+  "created": 1752339087,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1800hp",
+    "https://www.hardreset.info/devices/nec/nec-aterm-wg1800hp/faq/factory-password/router-factory-password/",
+    "https://wdi.rfwel.com/wireless-devices-info/nec-aterm-wg1800hp/",
+    "http://wikidevi.wi-cat.ru/NEC",
+    "https://wikidevi.wi-cat.ru/NEC_Aterm_WG1800HP"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: NEC Aterm WG1800HP",
+      "url": "https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1800hp",
+      "date": "2025-03-31",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "NEC Aterm WG1800HP Factory Password, How To",
+      "url": "https://www.hardreset.info/devices/nec/nec-aterm-wg1800hp/faq/factory-password/router-factory-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NEC Aterm WG1800HP - Wireless Devices - Rfwel Engineering",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/nec-aterm-wg1800hp/",
+      "date": null,
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "NEC - WikiDevi.Wi-Cat.RU",
+      "url": "http://wikidevi.wi-cat.ru/NEC",
+      "date": "2019-04-08",
+      "last_updated": null
+    },
+    {
+      "title": "NEC Aterm WG1800HP",
+      "url": "https://wikidevi.wi-cat.ru/NEC_Aterm_WG1800HP",
+      "date": "2019-10-05",
+      "last_updated": "2025-03-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

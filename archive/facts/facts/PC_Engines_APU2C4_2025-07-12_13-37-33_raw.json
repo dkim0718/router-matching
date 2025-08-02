@@ -1,0 +1,65 @@
+{
+  "id": "58045ecd-f545-426c-9a7f-fa5267ac4b95",
+  "model": "sonar-pro",
+  "created": 1752341853,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 146,
+    "total_tokens": 208,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pcengines.ch/apu2c4.htm",
+    "https://www.pcengines.ch/apu4c4.htm",
+    "https://thnee.se/pcengines-apu2c4-assembly",
+    "https://www.pcengines.ch/ht_macid.htm",
+    "http://siliconkit.com/mirror/www.pcengines.ch/apu2c4.html"
+  ],
+  "search_results": [
+    {
+      "title": "PC Engines apu2c4 product file",
+      "url": "https://www.pcengines.ch/apu2c4.htm",
+      "date": "2016-11-03",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "PC Engines apu4c4 product file",
+      "url": "https://www.pcengines.ch/apu4c4.htm",
+      "date": "2021-01-01",
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "PC Engines APU2C4 Assembly - thnee.se",
+      "url": "https://thnee.se/pcengines-apu2c4-assembly",
+      "date": "2016-06-05",
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "PC Engines Ethernet MAC IDs",
+      "url": "https://www.pcengines.ch/ht_macid.htm",
+      "date": "2023-01-01",
+      "last_updated": "2025-01-14"
+    },
+    {
+      "title": "PC Engines apu2c4 product file",
+      "url": "http://siliconkit.com/mirror/www.pcengines.ch/apu2c4.html",
+      "date": "2016-01-20",
+      "last_updated": "2024-12-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable / None found\n\nsources: [1][3][5]\n\nNo FCC ID is assigned specifically to the PC Engines APU2C4 system board. This board does not contain an integrated radio module and is typically sold as a motherboard/base platform without any wireless transmission capability. Wireless features, if needed, rely on separate user-installed modules (such as miniPCIe Wi-Fi cards), each of which would have its own FCC ID. If you have installed a wireless card into the APU2C4, check that card for its FCC ID. The APU2C4 itself, as a system board, does not require nor have a standalone FCC ID[1][3][5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

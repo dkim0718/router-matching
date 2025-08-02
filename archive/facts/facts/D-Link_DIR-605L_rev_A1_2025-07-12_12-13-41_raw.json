@@ -1,0 +1,65 @@
+{
+  "id": "2a58ef57-bf50-4f6d-931e-b1f7734d4047",
+  "model": "sonar-pro",
+  "created": 1752336821,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+    "https://fcc.report/FCC-ID/KA2IR605LB1/1940367.pdf",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-605l-cloud-router-reviewed/",
+    "https://openwrt.org/toh/d-link/dir-615",
+    "https://fccid.io/NCC/CCAJ13LP1070T3"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-605L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "[PDF] DIR-605LB1Device Label_FCC_IC \u8a8d\u8b49)_ID2321 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2IR605LB1/1940367.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-605L Cloud Router Reviewed - SmallNetBuilder",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-605l-cloud-router-reviewed/",
+      "date": "2012-03-08",
+      "last_updated": "2025-06-06"
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DIR-615",
+      "url": "https://openwrt.org/toh/d-link/dir-615",
+      "date": "2025-03-11",
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "D-Link DIR-605L NCC CCAJ13LP1070T3 - FCC ID",
+      "url": "https://fccid.io/NCC/CCAJ13LP1070T3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR605LA1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

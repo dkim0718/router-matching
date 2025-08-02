@@ -1,0 +1,65 @@
+{
+  "id": "97ebe196-999c-4608-8d79-5f7d106d9876",
+  "model": "sonar-pro",
+  "created": 1752331952,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 16,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/hootoo/hootoo_ht-tm05",
+    "https://www.youtube.com/watch?v=N4ScbsbiSpE",
+    "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate_Titan",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate"
+  ],
+  "search_results": [
+    {
+      "title": "HooToo HT-TM05 (TripMate Titan) - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/hootoo/hootoo_ht-tm05",
+      "date": "2025-02-15",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "HooToo Tripmate Titan Router Mode Setup and Bandwidth ...",
+      "url": "https://www.youtube.com/watch?v=N4ScbsbiSpE",
+      "date": null,
+      "last_updated": "2024-08-05"
+    },
+    {
+      "title": "HooToo TripMate Titan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate_Titan",
+      "date": "2010-10-10",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HooToo TripMate - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate",
+      "date": null,
+      "last_updated": "2025-02-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

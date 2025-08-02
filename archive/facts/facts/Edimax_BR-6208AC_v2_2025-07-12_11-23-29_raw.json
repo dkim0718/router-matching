@@ -1,0 +1,65 @@
+{
+  "id": "8f9c81bd-8328-4a62-8d7a-474d5cab6ce3",
+  "model": "sonar-pro",
+  "created": 1752333809,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 24,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/NDD6208AC/User-Manual/User-Manual-3182720",
+    "https://fcc.report/FCC-ID/NDD6208AC",
+    "https://deviwiki.com/wiki/Edimax_BR-6208AC_v2",
+    "https://openwrt.org/toh/hwdata/edimax/edimax_br-6478ac_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6208AC_v2"
+  ],
+  "search_results": [
+    {
+      "title": "6208AC Wireless Router User Manual BR-6208AC V2 ...",
+      "url": "https://fccid.io/NDD6208AC/User-Manual/User-Manual-3182720",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NDD6208AC - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD6208AC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6208AC v2",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6208AC_v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: Edimax BR-6478AC V2",
+      "url": "https://openwrt.org/toh/hwdata/edimax/edimax_br-6478ac_v2",
+      "date": "2025-02-15",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "Edimax BR-6208AC v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6208AC_v2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD6208AC  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

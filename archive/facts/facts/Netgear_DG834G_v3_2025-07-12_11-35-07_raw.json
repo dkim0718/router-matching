@@ -1,0 +1,65 @@
+{
+  "id": "d6d3b4b8-cf6c-43e9-b98e-17fa4bad8241",
+  "model": "sonar-pro",
+  "created": 1752334507,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_D_series",
+    "https://wikidevi.wi-cat.ru/Netgear_DG834Gv3",
+    "https://fccid.io/PY3DG834GT",
+    "https://fcc.report/FCC-ID/PY326200348",
+    "https://fcc.report/FCC-ID/py3dg834gv2/450688.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear D series",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_D_series",
+      "date": "2020-04-09",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear DG834Gv3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_DG834Gv3",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY3DG834GT 108 Mbps Super Wireless ADSL ...",
+      "url": "https://fccid.io/PY3DG834GT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY326200348",
+      "url": "https://fcc.report/FCC-ID/PY326200348",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TEST",
+      "url": "https://fcc.report/FCC-ID/py3dg834gv2/450688.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY305300023  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

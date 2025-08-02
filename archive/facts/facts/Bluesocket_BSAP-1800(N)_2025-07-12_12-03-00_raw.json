@@ -1,0 +1,65 @@
+{
+  "id": "735297ac-834b-401c-97a6-65521ac7d4b2",
+  "model": "sonar-pro",
+  "created": 1752336180,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.commgear.com/adtran-bluesocket-bsap-1800-access-point.html",
+    "https://fcc.report/FCC-ID/TIH-BSAP1800V2/1253343.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Adtran_Bluesocket_BSAP-1800V2",
+    "https://techinfodepot.shoutwiki.com/wiki/Adtran",
+    "https://techinfodepot.shoutwiki.com/wiki/Adtran_Bluesocket_BSAP-1800"
+  ],
+  "search_results": [
+    {
+      "title": "ADTRAN BLUESOCKET BSAP-1800 ACCESS POINT - CommGear",
+      "url": "https://www.commgear.com/adtran-bluesocket-bsap-1800-access-point.html",
+      "date": null,
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "[PDF] bluesocket - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TIH-BSAP1800V2/1253343.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Adtran Bluesocket BSAP-1800V2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Adtran_Bluesocket_BSAP-1800V2",
+      "date": "2015-06-02",
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "Adtran - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Adtran",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Adtran Bluesocket BSAP-1800 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Adtran_Bluesocket_BSAP-1800",
+      "date": "2007-11-30",
+      "last_updated": "2025-03-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TIH-BSAP1800N\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

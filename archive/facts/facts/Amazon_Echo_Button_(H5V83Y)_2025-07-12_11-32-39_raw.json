@@ -1,0 +1,65 @@
+{
+  "id": "f6048619-a529-42f0-ab09-9b2f37e87089",
+  "model": "sonar-pro",
+  "created": 1752334359,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 24,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Amazon_Echo_Devices",
+    "https://fccid.io/UUU-4612/User-Manual/UserMan-3605113.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Amazon_Echo_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Amazon Echo Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_Devices",
+      "date": "2024-03-13",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Amazon Echo Devices - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Amazon_Echo_Devices",
+      "date": "2023-09-20",
+      "last_updated": "2025-06-10"
+    },
+    {
+      "title": "[PDF] Radio Frequency Exposure - FCC ID",
+      "url": "https://fccid.io/UUU-4612/User-Manual/UserMan-3605113.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Amazon Echo Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Amazon_Echo_Devices",
+      "date": "2019-04-14",
+      "last_updated": "2025-03-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UUU-4612  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

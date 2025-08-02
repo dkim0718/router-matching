@@ -1,0 +1,65 @@
+{
+  "id": "84b66265-bbb2-4ac3-9d1f-ac503915d92f",
+  "model": "sonar-pro",
+  "created": 1752341285,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 22,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Aerohive_HiveAP_121",
+    "https://fccid.io/WBV-HIVEAP1X1/User-Manual/User-manual-statement-1718313",
+    "https://openwrt.org/toh/hwdata/aerohive/aerohive_ap121",
+    "https://openwrt.org/toh/aerohive/ap121",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Aerohive HiveAP 121",
+      "url": "https://wikidevi.wi-cat.ru/Aerohive_HiveAP_121",
+      "date": "2021-10-16",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "HIVEAP1X1 AP Router User Manual Aerohive_Compliance ...",
+      "url": "https://fccid.io/WBV-HIVEAP1X1/User-Manual/User-manual-statement-1718313",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: Aerohive AP121",
+      "url": "https://openwrt.org/toh/hwdata/aerohive/aerohive_ap121",
+      "date": "2025-07-01",
+      "last_updated": "2025-04-20"
+    },
+    {
+      "title": "[OpenWrt Wiki] Aerohive AP121 / HiveAP 121",
+      "url": "https://openwrt.org/toh/aerohive/ap121",
+      "date": "2025-04-14",
+      "last_updated": "2025-04-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WBV-HIVEAP1X1  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

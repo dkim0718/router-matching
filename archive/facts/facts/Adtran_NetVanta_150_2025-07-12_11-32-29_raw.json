@@ -1,0 +1,65 @@
+{
+  "id": "a4f3b827-8c3d-4a78-976d-a7d0e12b0ac2",
+  "model": "sonar-pro",
+  "created": 1752334349,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/HDC1700412E1",
+    "https://fcc.report/FCC-ID/HDC17600021F1",
+    "https://fccid.io/HDC",
+    "https://supportcommunity.adtran.com/t5/General/NetVanta-Switches-User-Resource-Manual/ta-p/26990",
+    "https://fcc.report/FCC-ID/HDC1700412E1"
+  ],
+  "search_results": [
+    {
+      "title": "Adtran NetVanta 150 1700412E1 FCC ID HDC1700412E1",
+      "url": "https://fccid.io/HDC1700412E1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID HDC17600021F1",
+      "url": "https://fcc.report/FCC-ID/HDC17600021F1",
+      "date": "2021-09-08",
+      "last_updated": "2024-10-24"
+    },
+    {
+      "title": "Adtran FCC ID Applications (HDC)",
+      "url": "https://fccid.io/HDC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NetVanta Switches User Resource Manual",
+      "url": "https://supportcommunity.adtran.com/t5/General/NetVanta-Switches-User-Resource-Manual/ta-p/26990",
+      "date": "2014-10-06",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "HDC1700412E1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/HDC1700412E1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HDC1700412E1\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

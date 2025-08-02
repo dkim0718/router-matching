@@ -1,0 +1,65 @@
+{
+  "id": "14b448a3-fb36-43ca-a167-c28a681327fc",
+  "model": "sonar-pro",
+  "created": 1752343159,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Uniden-Corp",
+    "https://fcc.report/FCC-ID/AMWUP744",
+    "https://techinfodepot.shoutwiki.com/wiki/Uniden_WNR2004",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Uniden_WNR2004"
+  ],
+  "search_results": [
+    {
+      "title": "Uniden Corporation FCC Filings",
+      "url": "https://fcc.report/company/Uniden-Corp",
+      "date": "2025-02-27",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "amwup744 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/AMWUP744",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Uniden WNR2004 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Uniden_WNR2004",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Uniden WNR2004",
+      "url": "https://wikidevi.wi-cat.ru/Uniden_WNR2004",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PD5LMWP201RB; PD5LMWP201  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

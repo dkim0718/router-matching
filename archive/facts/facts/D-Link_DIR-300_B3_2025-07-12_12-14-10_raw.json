@@ -1,0 +1,65 @@
+{
+  "id": "982279c4-358b-4b13-a9f0-0a2cd11a4f7f",
+  "model": "sonar-pro",
+  "created": 1752336850,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 32,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20300/Manual/DIR_300_Manual_v_2_00_en_uk.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-300",
+    "https://fcc.report/FCC-ID/2AFZZPC21G/7208784.pdf",
+    "https://openwrt.org/toh/d-link/dir-300revb"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] D-Link DIR-300 User Manual Table of Contents",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20300/Manual/DIR_300_Manual_v_2_00_en_uk.pdf",
+      "date": null,
+      "last_updated": "2024-05-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-300 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-300",
+      "date": "2019-10-08",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "FCC RF Test Report",
+      "url": "https://fcc.report/FCC-ID/2AFZZPC21G/7208784.pdf",
+      "date": "2024-03-27",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DIR-300(Bx)/DIR-600(Bx)",
+      "url": "https://openwrt.org/toh/d-link/dir-300revb",
+      "date": "2024-07-23",
+      "last_updated": "2025-05-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for the D-Link DIR-300 B3 revision in the provided search results. Sources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9258c525-372a-458a-bfb1-41e813c273bf",
+  "model": "sonar-pro",
+  "created": 1752338279,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_G-570U",
+    "https://deviwiki.com/wiki/ZyXEL_G-570S_v2",
+    "https://fcc.report/FCC-ID/I88G570S/",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL",
+    "https://fccid.io/I88G570S"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL G-570U",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_G-570U",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL G-570S v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_G-570S_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "I88G570S - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88G570S/",
+      "date": "2005-12-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL",
+      "date": "2017-06-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL Communications Access Point G570S FCC ID I88G570S",
+      "url": "https://fccid.io/I88G570S",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88G570S  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

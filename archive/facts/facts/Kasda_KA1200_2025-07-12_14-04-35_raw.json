@@ -1,0 +1,65 @@
+{
+  "id": "a9b0157f-6a41-445a-b97e-c123a6e559c2",
+  "model": "sonar-pro",
+  "created": 1752343475,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/OWI-KW6516/User-Manual/User-manual-3704402",
+    "https://fccid.io/OWI",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Kasda_KA1750",
+    "https://deviwiki.com/wiki/Kasda_KA1750"
+  ],
+  "search_results": [
+    {
+      "title": "Kasda Networks AC 1200Mbps Dual Band Gigabit Wireless Router",
+      "url": "https://fccid.io/OWI-KW6516/User-Manual/User-manual-3704402",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Kasda Networks inc FCC ID Applications (OWI)",
+      "url": "https://fccid.io/OWI",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Kasda KA1750 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Kasda_KA1750",
+      "date": "2020-09-10",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "Kasda KA1750 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Kasda_KA1750",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: OWI-KA1750  \nsources: [4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9370cf04-e8c8-4319-ab2b-74717279824c",
+  "model": "sonar-pro",
+  "created": 1752336854,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20300/Manual/DIR_300_Manual_v_2_00_en_uk.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-300",
+    "http://files.dlink.com.au/products/DIR-300/Manuals/DIR-300_B1_Manual_v2.01.pdf",
+    "https://openwrt.org/toh/d-link/dir-300revb"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] D-Link DIR-300 User Manual Table of Contents",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20300/Manual/DIR_300_Manual_v_2_00_en_uk.pdf",
+      "date": null,
+      "last_updated": "2024-05-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-300 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-300",
+      "date": "2019-10-08",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "2 D-Link DIR-300 User Manual Table of Contents",
+      "url": "http://files.dlink.com.au/products/DIR-300/Manuals/DIR-300_B1_Manual_v2.01.pdf",
+      "date": null,
+      "last_updated": "2024-12-19"
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DIR-300(Bx)/DIR-600(Bx)",
+      "url": "https://openwrt.org/toh/d-link/dir-300revb",
+      "date": "2024-07-23",
+      "last_updated": "2025-05-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR300B6  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

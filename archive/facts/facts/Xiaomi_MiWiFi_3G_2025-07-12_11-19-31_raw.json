@@ -1,0 +1,65 @@
+{
+  "id": "5b75009f-1a5e-43d2-b258-db54200a9f26",
+  "model": "sonar-pro",
+  "created": 1752333571,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AFZZRA75",
+    "https://fccid.io/2AIMRMIWIFIR3P",
+    "https://openwrt.org/toh/hwdata/xiaomi/xiaomi_miwifi_3g",
+    "https://wikidevi.wi-cat.ru/Xiaomi_MiWiFi_3_(R3)",
+    "https://wikidevi.wi-cat.ru/Xiaomi_MiWiFi_3G_(R3G)"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2AFZZRA75 Mi WiFi Range Extender AC1200 by Xiaomi ...",
+      "url": "https://fccid.io/2AFZZRA75",
+      "date": null,
+      "last_updated": "2024-04-03"
+    },
+    {
+      "title": "FCC ID 2AIMRMIWIFIR3P Xiaomi Router 3 Pro by Beijing ...",
+      "url": "https://fccid.io/2AIMRMIWIFIR3P",
+      "date": null,
+      "last_updated": "2024-06-23"
+    },
+    {
+      "title": "Xiaomi MiWiFi 3G v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/xiaomi/xiaomi_miwifi_3g",
+      "date": "2025-02-15",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "Xiaomi MiWiFi 3 (R3)",
+      "url": "https://wikidevi.wi-cat.ru/Xiaomi_MiWiFi_3_(R3)",
+      "date": "2021-04-15",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "Xiaomi MiWiFi 3G (R3G) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Xiaomi_MiWiFi_3G_(R3G)",
+      "date": "2022-12-10",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None available  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

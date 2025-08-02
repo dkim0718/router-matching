@@ -1,0 +1,65 @@
+{
+  "id": "dd2d6011-9b1f-4b9e-9c19-711506861b01",
+  "model": "sonar-pro",
+  "created": 1752338503,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 25,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Hawking_HWABN1_rev_1",
+    "https://wikidevi.wi-cat.ru/Sitecom_WL-330",
+    "https://techinfodepot.shoutwiki.com/wiki/Hawking_HOWABN1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Hawking_HWABN1_rev_1"
+  ],
+  "search_results": [
+    {
+      "title": "Hawking HWABN1 rev 1",
+      "url": "https://wikidevi.wi-cat.ru/Hawking_HWABN1_rev_1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sitecom WL-330 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Sitecom_WL-330",
+      "date": "2022-04-20",
+      "last_updated": null
+    },
+    {
+      "title": "Hawking HOWABN1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Hawking_HOWABN1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Hawking HWABN1 rev 1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Hawking_HWABN1_rev_1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9574150902  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

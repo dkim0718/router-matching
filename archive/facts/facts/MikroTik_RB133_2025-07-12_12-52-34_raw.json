@@ -1,0 +1,65 @@
+{
+  "id": "5fbc1dde-d398-49ef-968b-4cde45df60d9",
+  "model": "sonar-pro",
+  "created": 1752339154,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 27,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://fccid.io/RR-TRQ-RBM33G",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://forum.mikrotik.com/t/3-65ghz-fcc-certification/18606?page=2"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MikroTik/FCC ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "RR-TRQ-RBM33G Wired router - FCC ID",
+      "url": "https://fccid.io/RR-TRQ-RBM33G",
+      "date": "2020-05-22",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "3.65Ghz FCC certification - Wireless Networking - MikroTik Forum",
+      "url": "https://forum.mikrotik.com/t/3-65ghz-fcc-certification/18606?page=2",
+      "date": "2008-01-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for MikroTik RB133 in the provided sources.\n\nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

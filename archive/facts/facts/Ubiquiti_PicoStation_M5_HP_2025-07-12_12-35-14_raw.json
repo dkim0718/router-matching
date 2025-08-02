@@ -1,0 +1,65 @@
+{
+  "id": "87dec24f-408a-4d27-a02c-de9ccbcb4873",
+  "model": "sonar-pro",
+  "created": 1752338114,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_PicoStation_5",
+    "https://www.ui.com.cn/compliance/",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_NanoStation_M5_xw",
+    "https://community.ui.com/questions/FCC-ID/3789b85a-6fcc-49e2-bf18-bd591d4bf0cf",
+    "https://dl.ubnt.com/guides/NanoStation_M/NanoStation_M_Loco_M_QSG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks PicoStation5 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_PicoStation_5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "\u5b89\u89c4 - \u4f18\u500d\u5feb\u7f51\u7edc\u6280\u672f\u54a8\u8be2\uff08\u4e0a\u6d77\uff09\u6709\u9650\u516c\u53f8 | UI",
+      "url": "https://www.ui.com.cn/compliance/",
+      "date": "2025-01-01",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "Ubiquiti Networks NanoStation M5 xw - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_NanoStation_M5_xw",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID - Ubiquiti Community",
+      "url": "https://community.ui.com/questions/FCC-ID/3789b85a-6fcc-49e2-bf18-bd591d4bf0cf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] NanoStationM/locoM Quick Start Guide - Ubiquiti",
+      "url": "https://dl.ubnt.com/guides/NanoStation_M/NanoStation_M_Loco_M_QSG.pdf",
+      "date": null,
+      "last_updated": "2024-02-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-B5\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

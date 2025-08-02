@@ -1,0 +1,65 @@
+{
+  "id": "2c3c40a2-cded-40dc-9699-808107002f83",
+  "model": "sonar-pro",
+  "created": 1752341044,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://www.totalaircard.com/downloads/datasheet/RB1732_EN.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=665354",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://my.saintcorporation.com/cgi-bin/exploit_info/sapido_rb1732"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] WiFi King",
+      "url": "http://www.totalaircard.com/downloads/datasheet/RB1732_EN.pdf",
+      "date": null,
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "View topic - Realtek (SoCs are NOT SUPPORTED) - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=665354",
+      "date": "2012-01-19",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SAPIDO RB-1732 command injection",
+      "url": "https://my.saintcorporation.com/cgi-bin/exploit_info/sapido_rb1732",
+      "date": "2019-06-28",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U6A-BR280N  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

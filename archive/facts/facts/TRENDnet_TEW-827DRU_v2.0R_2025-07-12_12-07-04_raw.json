@@ -1,0 +1,65 @@
+{
+  "id": "0cd7b95c-6e7c-40e2-a097-36a13af90632",
+  "model": "sonar-pro",
+  "created": 1752336424,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 21,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-827DRU_v2.0R",
+    "https://www.trendnet.com/products/wifi/AC2600-MU-MIMO-AC-routers/TEW-827DRU",
+    "https://www.trendnet.com/products/wireless-router/ac2600-MU-MIMO-WiFi-Router-TEW-827DRU-v2",
+    "https://fccid.io/XU8TEW827DRUV2/User-Manual/Users-Manual-3509897",
+    "https://www.trendnet.com/support/support-detail.asp?prod=100_TEW-827DRU"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-827DRU v2.0R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-827DRU_v2.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "AC2600 StreamBoost\u2122 MU-MIMO WiFi Router",
+      "url": "https://www.trendnet.com/products/wifi/AC2600-MU-MIMO-AC-routers/TEW-827DRU",
+      "date": null,
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "AC2600 MU-MIMO WiFi Router - TRENDnet TEW-827DRU",
+      "url": "https://www.trendnet.com/products/wireless-router/ac2600-MU-MIMO-WiFi-Router-TEW-827DRU-v2",
+      "date": null,
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "User Manual - TRENDNET, . AC2600 MU-MIMO WiFi Router",
+      "url": "https://fccid.io/XU8TEW827DRUV2/User-Manual/Users-Manual-3509897",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AC2600 StreamBoost\u2122 MU-MIMO WiFi Router - TRENDnet",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=100_TEW-827DRU",
+      "date": "2020-07-13",
+      "last_updated": "2025-05-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW827DRUV2  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

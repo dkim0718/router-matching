@@ -1,0 +1,65 @@
+{
+  "id": "dea5d7f0-31ca-4f5b-a4ce-030f046af0b8",
+  "model": "sonar-pro",
+  "created": 1752338297,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/M4Y-WL2450",
+    "https://fccid.io/M4Y-WL2420",
+    "https://techinfodepot.shoutwiki.com/wiki/Z-Com_LANEscape_WL2450",
+    "https://techinfodepot.shoutwiki.com/wiki/AMD",
+    "https://device.report/z-com-inc/wl2420"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID M4Y-WL2450",
+      "url": "https://fccid.io/M4Y-WL2450",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID M4Y-WL2420 LAN Adapter Card Maximum Output Power ...",
+      "url": "https://fccid.io/M4Y-WL2420",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Z-Com LANEscape WL2450 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Z-Com_LANEscape_WL2450",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AMD - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AMD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Z Com Inc WL2420",
+      "url": "https://device.report/z-com-inc/wl2420",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-WL2450  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

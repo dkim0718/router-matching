@@ -1,0 +1,65 @@
+{
+  "id": "9ced12ad-1775-4585-b526-f3ccd17f4890",
+  "model": "sonar-pro",
+  "created": 1752331644,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/UQ2512/User-Manual/Users-Manual-1818043",
+    "https://wikidevi.wi-cat.ru/List_of_ALFA_Network_Wireless_Devices",
+    "https://www.alfa.com.tw/products/aip-w512"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ALFA Network ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "512 802.11b/g/n AP/Router User Manual AIP-W512 maual ALFA ...",
+      "url": "https://fccid.io/UQ2512/User-Manual/Users-Manual-1818043",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of ALFA Network Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ALFA_Network_Wireless_Devices",
+      "date": "2020-12-16",
+      "last_updated": "2025-03-06"
+    },
+    {
+      "title": "AIP-W512 - ALFA Network",
+      "url": "https://www.alfa.com.tw/products/aip-w512",
+      "date": "2020-11-11",
+      "last_updated": "2025-06-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UQ2512  \nsources: [1];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

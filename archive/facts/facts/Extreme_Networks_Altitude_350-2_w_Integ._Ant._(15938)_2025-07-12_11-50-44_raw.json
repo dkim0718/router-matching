@@ -1,0 +1,65 @@
+{
+  "id": "448c4296-0c71-45f0-9cba-8e82120aeb61",
+  "model": "sonar-pro",
+  "created": 1752335444,
+  "usage": {
+    "prompt_tokens": 73,
+    "completion_tokens": 18,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/RJF-A3502A/Internal-Photos/INTERNAL-PHOTOS-683359.pdf",
+    "https://fcc.report/company/Extreme-Networks-Inc",
+    "https://deviwiki.com/wiki/Extreme_Networks_Altitude_350-2_w/_Integ._Ant._(15938)",
+    "https://www.hardreset.info/devices/extreme-networks/extreme-networks-altitude-350-2-w-integ-ant-15938/faq/default-password/default-password/",
+    "https://manuals.plus/m/1aa476382ef3c580108d44908b653ed62661c3cf43b73ced9167896d06e34c13"
+  ],
+  "search_results": [
+    {
+      "title": "ANNEX 3 \u2013 INTERNAL PHOTOGRAPHS Internal Antenna ... - FCC ID",
+      "url": "https://fccid.io/RJF-A3502A/Internal-Photos/INTERNAL-PHOTOS-683359.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Extreme Networks, Inc. - FCC Report",
+      "url": "https://fcc.report/company/Extreme-Networks-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Extreme Networks Altitude 350-2 w/ Integ. Ant. (15938) - DeviWiki ...",
+      "url": "https://deviwiki.com/wiki/Extreme_Networks_Altitude_350-2_w/_Integ._Ant._(15938)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Extreme Networks Altitude 350-2 w/ Integ. Ant. (15938) password",
+      "url": "https://www.hardreset.info/devices/extreme-networks/extreme-networks-altitude-350-2-w-integ-ant-15938/faq/default-password/default-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Altitude 350-2--TSup - Manuals.plus",
+      "url": "https://manuals.plus/m/1aa476382ef3c580108d44908b653ed62661c3cf43b73ced9167896d06e34c13",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RJF-A3502A; sources: [1][3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9870436e-3ac5-45aa-afbf-6efd54da17a7",
+  "model": "sonar-pro",
+  "created": 1752341094,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 12,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/AppNeta_PathView_microAppliance_m35",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/AppNeta_PathView_microAppliance_m35",
+    "https://techinfodepot.shoutwiki.com/wiki/AppNeta_PathView_microAppliance_m22"
+  ],
+  "search_results": [
+    {
+      "title": "AppNeta PathView microAppliance m35 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AppNeta_PathView_microAppliance_m35",
+      "date": "2023-07-27",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "User:Omega/List of Wireless Modules Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AppNeta PathView microAppliance m35 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AppNeta_PathView_microAppliance_m35",
+      "date": null,
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "AppNeta PathView microAppliance m22 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AppNeta_PathView_microAppliance_m22",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "1cead53d-2d2d-4321-ab37-832ce873030d",
+  "model": "sonar-pro",
+  "created": 1752342334,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 38,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Comtrend_CT-536+",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/Comtrend_CT-536+",
+    "https://www.192-168-1-1-ip.co/router/comtrend/ct-5621/12991/",
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend"
+  ],
+  "search_results": [
+    {
+      "title": "Comtrend CT-536+ - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Comtrend_CT-536+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Comtrend CT-536+ - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Comtrend_CT-536+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "Comtrend CT-5621 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/comtrend/ct-5621/12991/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (no FCCID is listed for the Comtrend CT-5621 in the provided search results)\nsources: [5][1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

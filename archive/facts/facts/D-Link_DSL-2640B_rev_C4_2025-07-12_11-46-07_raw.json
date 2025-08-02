@@ -1,0 +1,65 @@
+{
+  "id": "b4475b01-e522-4710-b70b-84cfb9f3a88f",
+  "model": "sonar-pro",
+  "created": 1752335167,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 21,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640B_rev_B2",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640U_rev_C4",
+    "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+    "https://deviwiki.com/wiki/D-Link_DSL-2640_series",
+    "https://www.dlink.com/uk/en/products/dsl-2640b-adsl-2-wireless-g-router-with-4-port-10-100-switch"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2640B rev B2",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640B_rev_B2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSL-2640U rev C4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640U_rev_C4",
+      "date": "2012-05-24",
+      "last_updated": "2025-06-19"
+    },
+    {
+      "title": "DSL-2640U ADSL2+ 4-port Wireless Router Label Diagram ...",
+      "url": "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2640 series - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2640_series",
+      "date": "2016-11-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DSL-2640B Wireless G ADSL2+ Modem Router",
+      "url": "https://www.dlink.com/uk/en/products/dsl-2640b-adsl-2-wireless-g-router-with-4-port-10-100-switch",
+      "date": "2016-05-30",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DSL-2640U  \nsources: [2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

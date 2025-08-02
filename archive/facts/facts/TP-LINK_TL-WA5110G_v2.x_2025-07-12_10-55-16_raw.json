@@ -1,0 +1,65 @@
+{
+  "id": "acde9b2c-9b85-4747-8866-d463617b23ca",
+  "model": "sonar-pro",
+  "created": 1752332116,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-WA5110G_v2.x",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WA5110G_v2.x",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WA5110G_v1.x",
+    "https://fccid.io/TE7WA5110G/Label/TL-WA5110G-Label-Label-Location-rev1-1171554.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WA5110G v2.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WA5110G_v2.x",
+      "date": "2019-09-14",
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK TL-WA5110G v2.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WA5110G_v2.x",
+      "date": "2019-09-14",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WA5110G v1.x - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WA5110G_v1.x",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "72325399 TL-WA501G\u9521\u7b94\u6807\u8d34",
+      "url": "https://fccid.io/TE7WA5110G/Label/TL-WA5110G-Label-Label-Location-rev1-1171554.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA5110GV2  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

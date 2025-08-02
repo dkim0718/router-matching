@@ -1,0 +1,65 @@
+{
+  "id": "604fd4e9-4bd5-4c76-8462-6e0b230aef1c",
+  "model": "sonar-pro",
+  "created": 1752341352,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-114",
+    "https://www.hardreset.info/devices/sitecom/sitecom-wl-114/faq/admin-page/admin-page/",
+    "https://www.manualslib.com/manual/654886/Sitecom-Wl-114v2.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "Sitecom WL-114 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-114",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to open up admin on SITECOM WL-114? - HardReset.info",
+      "url": "https://www.hardreset.info/devices/sitecom/sitecom-wl-114/faq/admin-page/admin-page/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SITECOM WL-114V2 USER MANUAL Pdf Download - ManualsLib",
+      "url": "https://www.manualslib.com/manual/654886/Sitecom-Wl-114v2.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sitecom - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom",
+      "date": "2013-06-01",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PBLWL531M  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

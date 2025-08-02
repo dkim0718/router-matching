@@ -1,0 +1,65 @@
+{
+  "id": "5d7a0f2d-8381-4563-ba1d-a60eac8679d2",
+  "model": "sonar-pro",
+  "created": 1752331748,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Oxford_Semiconductor",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://wikidevi.wi-cat.ru/AKiTio_MyCloud_Mini_(AK-MCS-LN2SPS)",
+    "https://www.akitio.com/manuals/akitio-mycloudmini-setup-guide.pdf",
+    "https://www.akitio.com/blog/discontinued/mycloud-mini-eol"
+  ],
+  "search_results": [
+    {
+      "title": "PLX Technology - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Oxford_Semiconductor",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "AKiTio MyCloud Mini (AK-MCS-LN2SPS) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AKiTio_MyCloud_Mini_(AK-MCS-LN2SPS)",
+      "date": "2023-12-21",
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "MyCloud Mini User Manual",
+      "url": "https://www.akitio.com/manuals/akitio-mycloudmini-setup-guide.pdf",
+      "date": "2011-07-28",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "MyCloud Mini Personal Cloud Server | Network Attached Storage",
+      "url": "https://www.akitio.com/blog/discontinued/mycloud-mini-eol",
+      "date": "2019-08-31",
+      "last_updated": "2024-12-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUIPOGOPLUG\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

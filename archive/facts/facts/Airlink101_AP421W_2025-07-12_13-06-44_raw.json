@@ -1,0 +1,65 @@
+{
+  "id": "812f700a-6c66-47d7-85bf-c7968ef6301b",
+  "model": "sonar-pro",
+  "created": 1752340004,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11g",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/Airlink101_AR430W",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.techinfodepot.shoutwiki.com/wiki/15a9"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Airlink101/802dot11g ...",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Airlink101 AR430W - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Airlink101_AR430W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Gemtek - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/15a9",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-A940711G  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

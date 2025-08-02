@@ -1,0 +1,65 @@
+{
+  "id": "1b9a0c64-3248-4ff1-bfeb-2a5a19a78c0c",
+  "model": "sonar-pro",
+  "created": 1752343088,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/HiWiFi_HC6361",
+    "https://www.hardreset.info/devices/hiwifi/hiwifi-hc6361/faq/connect-router/connect-router/",
+    "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR9331",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_OpenWrt_firmware_supported_devices"
+  ],
+  "search_results": [
+    {
+      "title": "HiWiFi HC6361 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HiWiFi_HC6361",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Connect to the HiWiFi HC6361 router, How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/hiwifi/hiwifi-hc6361/faq/connect-router/connect-router/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Atheros AR9331 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR9331",
+      "date": "2018-08-01",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of OpenWrt firmware supported devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_OpenWrt_firmware_supported_devices",
+      "date": "2021-03-08",
+      "last_updated": "2025-03-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

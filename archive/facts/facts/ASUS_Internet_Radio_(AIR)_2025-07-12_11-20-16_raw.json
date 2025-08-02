@@ -1,0 +1,65 @@
+{
+  "id": "04818958-bbc2-4a1b-a90e-93a5cac2a696",
+  "model": "sonar-pro",
+  "created": 1752333616,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 13,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/MSQAIR/User-Manual/Manual-843312",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://fcc.report/FCC-ID/MSQ-RTAX5000"
+  ],
+  "search_results": [
+    {
+      "title": "AIR Asus Internet Radio User Manual Manual ASUSTeK Computer",
+      "url": "https://fccid.io/MSQAIR/User-Manual/Manual-843312",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "MSQ-RTAX5000 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAX5000",
+      "date": "2022-01-31",
+      "last_updated": "2024-11-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQAIR  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

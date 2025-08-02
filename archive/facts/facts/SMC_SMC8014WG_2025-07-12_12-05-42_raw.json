@@ -1,0 +1,65 @@
+{
+  "id": "8cf58e4a-efa2-4eb5-a123-90fdfb0120e4",
+  "model": "sonar-pro",
+  "created": 1752336342,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC8014WG-TWC",
+    "https://modem.tools/router/smc/smc8014wg",
+    "http://gditechnology.com/manuals/SMC_SMC8014WG-Data-Sheet.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC8014WG-TWC - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC8014WG-TWC",
+      "date": "2008-12-11",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "SMC8014WG SMC Default Router Login and Password",
+      "url": "https://modem.tools/router/smc/smc8014wg",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] SMC8014WG-BIZ www.smc.com - GDI Technology, Inc.",
+      "url": "http://gditechnology.com/manuals/SMC_SMC8014WG-Data-Sheet.pdf",
+      "date": null,
+      "last_updated": "2024-09-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMCWBR14-GM - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+      "date": "2019-12-14",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWN4403A  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

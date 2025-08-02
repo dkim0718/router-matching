@@ -1,0 +1,65 @@
+{
+  "id": "c1ae6f9b-f4d4-4233-aa79-4067bf003c09",
+  "model": "sonar-pro",
+  "created": 1752343603,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 71,
+    "total_tokens": 134,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://dwmzone.com/en/wifi-module/55-dwm-hlk-rm10-uart-eth-wifi-module.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.hlktech.net/index.php?id=135",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/ZXVHLK-RM04"
+  ],
+  "search_results": [
+    {
+      "title": "HLK-RM10 UART-ETH-WIFI module - Dwmzone",
+      "url": "https://dwmzone.com/en/wifi-module/55-dwm-hlk-rm10-uart-eth-wifi-module.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "HLK-10M03 AC/DC 3.3v 10w Step Down mini Power Supply Module ...",
+      "url": "https://www.hlktech.net/index.php?id=135",
+      "date": null,
+      "last_updated": "2024-05-18"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "zxvhlk-rm04 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ZXVHLK-RM04",
+      "date": "2013-02-04",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Hi-Link HLK-RM10 in the available search results. Closest match is HLK-RM04 with FCCID: ZXVHLK-RM04[5]. No direct FCCID listing for HLK-RM10 was found in the supplied sources.\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

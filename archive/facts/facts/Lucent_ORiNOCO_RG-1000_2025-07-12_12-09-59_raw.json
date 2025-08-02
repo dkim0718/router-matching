@@ -1,0 +1,65 @@
+{
+  "id": "f9838635-9169-4966-bc23-54be195e852f",
+  "model": "sonar-pro",
+  "created": 1752336599,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 28,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/2Wire_ORiNOCO_PC_Card_(1000-100010-001)",
+    "https://deviwiki.com/wiki/Buffalo_WLI-PCM-L11G",
+    "https://wikidevi.wi-cat.ru/AMD",
+    "https://wikidevi.wi-cat.ru/Buffalo_WLI-PCM-L11G",
+    "https://deviwiki.com/wiki/Lucent_ORiNOCO_AP-500"
+  ],
+  "search_results": [
+    {
+      "title": "2Wire ORiNOCO PC Card (1000-100010-001) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/2Wire_ORiNOCO_PC_Card_(1000-100010-001)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WLI-PCM-L11G - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Buffalo_WLI-PCM-L11G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AMD - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AMD",
+      "date": "2025-02-07",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "Buffalo WLI-PCM-L11G - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WLI-PCM-L11G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Lucent ORiNOCO AP-500 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Lucent_ORiNOCO_AP-500",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMRWLPCE24H  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

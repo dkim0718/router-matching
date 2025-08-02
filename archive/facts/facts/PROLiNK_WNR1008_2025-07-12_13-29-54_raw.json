@@ -1,0 +1,65 @@
+{
+  "id": "bae4d0f2-26c0-4e44-908f-96a831a5bd5b",
+  "model": "sonar-pro",
+  "created": 1752341394,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/PROLiNK_WNR1008-23_QUERYc257e105af90a135a1db72a6862f51a6",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=695638",
+    "https://www.scribd.com/document/746222111/Wouxun-KGUV8D-2326642"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PROLiNK WNR1008 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/PROLiNK_WNR1008-23_QUERYc257e105af90a135a1db72a6862f51a6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Realtek (SoCs are NOT SUPPORTED) - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=695638",
+      "date": "2012-01-19",
+      "last_updated": null
+    },
+    {
+      "title": "Wouxun KGUV8D-2326642 | PDF | Electromagnetic Interference ...",
+      "url": "https://www.scribd.com/document/746222111/Wouxun-KGUV8D-2326642",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ded123fc-8538-440c-ab6c-75fd3a02cbea",
+  "model": "sonar-pro",
+  "created": 1752342967,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.pe-energy.com/obsolete-rare-parts-2/",
+    "https://wikidevi.wi-cat.ru/List_of_Single-board_computers",
+    "https://deviwiki.com/wiki/List_of_Single-board_computers"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Obsolete & Rare Parts Catalog - Page 2 - PE Energy",
+      "url": "https://www.pe-energy.com/obsolete-rare-parts-2/",
+      "date": "2023-11-20",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "List of Single-board computers - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Single-board_computers",
+      "date": "2024-09-15",
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "List of Single-board computers - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_Single-board_computers",
+      "date": "2018-04-28",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

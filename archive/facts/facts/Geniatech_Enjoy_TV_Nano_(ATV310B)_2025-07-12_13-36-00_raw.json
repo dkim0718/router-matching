@@ -1,0 +1,65 @@
+{
+  "id": "b06aa710-9040-4d38-bf60-5b809b5a93d8",
+  "model": "sonar-pro",
+  "created": 1752341760,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+    "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+    "https://deviwiki.com/wiki/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Geniatech_Enjoy_TV_Nano_(ATV310B)"
+  ],
+  "search_results": [
+    {
+      "title": "Geniatech Enjoy TV Nano (ATV310B) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "User:Omega/List of Wireless Modules Devices",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Geniatech Enjoy TV Nano (ATV310B) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Geniatech Enjoy TV Nano (ATV310B) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZJU-000120010  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "63261318-6c66-44f9-8dcc-4bf1ae1ac7a3",
+  "model": "sonar-pro",
+  "created": 1752332230,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 21,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.sonicguard.com/TZ170Wireless.asp",
+    "https://www.192-168-0-1login.org/router/sonicwall/tz-170-wireless-apl14-034/4260/",
+    "https://techinfodepot.shoutwiki.com/wiki/SonicWALL_TZ_170_Wireless_(APL14-034)",
+    "https://deviwiki.com/wiki/SonicWALL_TZ_170_Wireless_(APL14-034)",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/SonicWALL/802dot11g"
+  ],
+  "search_results": [
+    {
+      "title": "SonicWall TZ 170 Wireless Series",
+      "url": "https://www.sonicguard.com/TZ170Wireless.asp",
+      "date": "2024-01-01",
+      "last_updated": "2025-03-02"
+    },
+    {
+      "title": "SonicWALL TZ 170 Wireless (APL14-034) - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/sonicwall/tz-170-wireless-apl14-034/4260/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SonicWALL TZ 170 Wireless (APL14-034) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SonicWALL_TZ_170_Wireless_(APL14-034)",
+      "date": "2004-06-15",
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "SonicWALL TZ 170 Wireless (APL14-034)",
+      "url": "https://deviwiki.com/wiki/SonicWALL_TZ_170_Wireless_(APL14-034)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/SonicWALL/802dot11g ...",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/SonicWALL/802dot11g",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QWU-034  \nsources: [3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "fa316c09-04f8-41ad-b031-99ee0c6cedf3",
+  "model": "sonar-pro",
+  "created": 1752340824,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/MXF-CXWR100/1281671.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://techinfodepot.shoutwiki.com/wiki/VIZIO_XWR100",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "D:\\miya\\WRTA-267\\990-400-0185R-P1-V1.0 Model (1)",
+      "url": "https://fcc.report/FCC-ID/MXF-CXWR100/1281671.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "VIZIO XWR100 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/VIZIO_XWR100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-CXWR100  \nsources: [1];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

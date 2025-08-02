@@ -1,0 +1,65 @@
+{
+  "id": "0e3a035e-a493-4f71-aa9a-9f206d2cc5bf",
+  "model": "sonar-pro",
+  "created": 1752336509,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DGL-4500_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DGL-4500",
+    "https://fcc.report/FCC-ID/KA2IR842G1",
+    "https://wikidevi.wi-cat.ru/D-Link_DGL-4500_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DGL-4500 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DGL-4500_rev_A1",
+      "date": "2007-09-20",
+      "last_updated": "2024-12-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DGL-4500",
+      "url": "https://deviwiki.com/wiki/D-Link_DGL-4500",
+      "date": "2016-11-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "KA2IR842G1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2IR842G1",
+      "date": "2020-08-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DGL-4500 rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DGL-4500_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DGL4500A1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "21fec8ba-60f5-44ab-941d-71236762874f",
+  "model": "sonar-pro",
+  "created": 1752333875,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 32,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9562881417/2497961.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+    "https://fccid.io/NDD9562881314/Label/label-2187338.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] 5V DC Router Login: http://edimax.setup Username ... - FCC Report",
+      "url": "https://fcc.report/FCC-ID/NDD9562881417/2497961.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of Edimax Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Edimax",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "EDIMAX Operation is subject to the following two conditions. - FCC ID",
+      "url": "https://fccid.io/NDD9562881314/Label/label-2187338.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562881417; NDD9562881314  \nsources: [1]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b53be53f-fbe2-4850-9a61-9e5ab223c43f",
+  "model": "sonar-pro",
+  "created": 1752336801,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manualslib.com/manual/757312/Sierra-Wireless-AtAndt-Mobile-Hotspot-Elevate-4g.html",
+    "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/AT-26T_Elevate_4G_Mobile_Hotspot-23_QUERY1d408f8d8b31b14b65d4d2d830787aa7",
+    "https://www.scribd.com/document/613916661/att-velocity-mf923",
+    "https://www.downloads.netgear.com/files/aircard/2400186ATT%20Elevate%20AC754S%20QSGr1printready.pdf",
+    "https://www.att.com/support_static_files/manuals/ATT_Mobile_Hotspot_Elevate_4G.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Sierra Wireless AT&T Mobile Hotspot ?Elevate 4G User Manual",
+      "url": "https://www.manualslib.com/manual/757312/Sierra-Wireless-AtAndt-Mobile-Hotspot-Elevate-4g.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AT&T Elevate 4G Mobile Hotspot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/AT-26T_Elevate_4G_Mobile_Hotspot-23_QUERY1d408f8d8b31b14b65d4d2d830787aa7",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Att Velocity mf923 | PDF | Wi Fi | Login - Scribd",
+      "url": "https://www.scribd.com/document/613916661/att-velocity-mf923",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AT&T Mobile Hotspot Elevate 4G",
+      "url": "https://www.downloads.netgear.com/files/aircard/2400186ATT%20Elevate%20AC754S%20QSGr1printready.pdf",
+      "date": null,
+      "last_updated": "2024-10-05"
+    },
+    {
+      "title": "[PDF] AT&T Mobile Hotspot Elevate 4G User Guide",
+      "url": "https://www.att.com/support_static_files/manuals/ATT_Mobile_Hotspot_Elevate_4G.pdf",
+      "date": null,
+      "last_updated": "2025-03-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N7NAC754S  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

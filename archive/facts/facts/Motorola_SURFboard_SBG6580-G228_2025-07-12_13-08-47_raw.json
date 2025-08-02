@@ -1,0 +1,65 @@
+{
+  "id": "8eb4cc5e-1cfd-4fc5-866b-03e2b85d5cf3",
+  "model": "sonar-pro",
+  "created": 1752340127,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Motorola_SURFboard_SBG6580-G228",
+    "https://scibroadband.com/wp-content/uploads/2017/05/Arris-SBG6580-User-Guide.pdf",
+    "https://fcc.report/FCC-ID/W5HSBG6580-G228/1756600.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/W5HSBG6580-G228"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola SURFboard SBG6580-G228",
+      "url": "https://deviwiki.com/wiki/Motorola_SURFboard_SBG6580-G228",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "[PDF] Arris-SBG6580-User-Guide.pdf - SCI Broadband",
+      "url": "https://scibroadband.com/wp-content/uploads/2017/05/Arris-SBG6580-User-Guide.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Model: SBG6580-G228 - P/N: 583315-014-00",
+      "url": "https://fcc.report/FCC-ID/W5HSBG6580-G228/1756600.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "W5HSBG6580-G228 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W5HSBG6580-G228",
+      "date": "2012-07-31",
+      "last_updated": "2025-06-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: W5HSBG6580-G228  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

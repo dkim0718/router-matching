@@ -1,0 +1,65 @@
+{
+  "id": "58e4b00b-5052-41bf-a90c-cc098c6ff368",
+  "model": "sonar-pro",
+  "created": 1752336644,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/H5P-WT100/User-Manual/User-Manual-1418626",
+    "https://fcc.report/company/Topcon-Corp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "WT100 Wireless Terminal User Manual WT-100_E(\u00e3\u201a\u00af\u00e3\u0192\u00aa\u00e3 ... - FCC ID",
+      "url": "https://fccid.io/H5P-WT100/User-Manual/User-Manual-1418626",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Topcon Corporation - FCC Report",
+      "url": "https://fcc.report/company/Topcon-Corp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H5P-WT100  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

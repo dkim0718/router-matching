@@ -1,0 +1,65 @@
+{
+  "id": "d964062e-e5f6-4a2c-98a9-526a4961ed2c",
+  "model": "sonar-pro",
+  "created": 1752332358,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 17,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fccidlookup.com/fcc-id/2ADVN/BPRO-A20/BANANAPRO",
+    "https://linux-sunxi.org/LeMaker_Banana_Pro",
+    "http://mirror.lemaker.org/Banana%20Pro%20&%20Pi%20User%20Manual-V1.0.pdf",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2ADVNBPRO-A20: BANANAPRO",
+      "url": "https://www.fccidlookup.com/fcc-id/2ADVN/BPRO-A20/BANANAPRO",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LeMaker Banana Pro - linux-sunxi.org",
+      "url": "https://linux-sunxi.org/LeMaker_Banana_Pro",
+      "date": "2021-03-15",
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "[PDF] Banana Pro&Pi User Manual - LeMaker",
+      "url": "http://mirror.lemaker.org/Banana%20Pro%20&%20Pi%20User%20Manual-V1.0.pdf",
+      "date": "2015-04-17",
+      "last_updated": "2024-04-20"
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ADVNBPRO-A20  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

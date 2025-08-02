@@ -1,0 +1,65 @@
+{
+  "id": "44347090-a938-4ede-a4a4-4c0d989dbb13",
+  "model": "sonar-pro",
+  "created": 1752343977,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V7TA8",
+    "https://fccid.io/V7TAC8/Label/06-AC8-LabelSmpl-US-4491024",
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_AC8",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.tendacn.com/faq/3545.html"
+  ],
+  "search_results": [
+    {
+      "title": "V7TA8 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TA8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Tenda AC8 AC1200 Dual-band Gigabit Wireless Router ... - FCC ID",
+      "url": "https://fccid.io/V7TAC8/Label/06-AC8-LabelSmpl-US-4491024",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Tenda AC8 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_AC8",
+      "date": "2020-02-22",
+      "last_updated": "2025-06-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a Tenda device",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TA8\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

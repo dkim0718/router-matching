@@ -1,0 +1,65 @@
+{
+  "id": "5323685d-2593-4928-9d43-952889072c38",
+  "model": "sonar-pro",
+  "created": 1752333772,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 34,
+    "total_tokens": 98,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-855_rev_A1",
+    "https://fcc.report/FCC-ID/IHDT56YF2/4400630.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-855_rev_A2",
+    "https://deviwiki.com/wiki/D-Link_DIR-825_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-855_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-855 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-855_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] FCC Test Report",
+      "url": "https://fcc.report/FCC-ID/IHDT56YF2/4400630.pdf",
+      "date": "2019-08-15",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-855 rev A2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-855_rev_A2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-825 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-825_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-855 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-855_rev_A1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR855A2; PPD-AR5BMB81; PPD-AR5BMB82\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

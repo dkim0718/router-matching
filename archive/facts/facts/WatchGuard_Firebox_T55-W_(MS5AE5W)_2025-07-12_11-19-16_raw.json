@@ -1,0 +1,65 @@
+{
+  "id": "92aa06dc-8bf6-48b2-8a73-be8ed4124c02",
+  "model": "sonar-pro",
+  "created": 1752333556,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 16,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.boc.de/pub/media/documents/t55/25_Hardware-Guide-WatchGuard-Firebox-T55.pdf",
+    "https://www.youtube.com/watch?v=Ig8CsC3FCTo",
+    "https://www.guardsite.com/Firebox-T55-Wireless.asp",
+    "https://wikidevi.wi-cat.ru/WatchGuard_Firebox_Edge_XTM_22",
+    "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_Firebox_T55-W_(MS5AE5W)"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Firebox T55, T55-W Hardware Guide - BOC IT-Security GmbH",
+      "url": "https://www.boc.de/pub/media/documents/t55/25_Hardware-Guide-WatchGuard-Firebox-T55.pdf",
+      "date": "2019-07-16",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "Tutorial: How to Find WatchGuard Serial Numbers - YouTube",
+      "url": "https://www.youtube.com/watch?v=Ig8CsC3FCTo",
+      "date": "2023-11-03",
+      "last_updated": "2024-05-21"
+    },
+    {
+      "title": "WatchGuard Firebox T55 Wireless \u2013 EOL - GuardSite.com",
+      "url": "https://www.guardsite.com/Firebox-T55-Wireless.asp",
+      "date": "2025-01-01",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "WatchGuard Firebox Edge XTM 22 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/WatchGuard_Firebox_Edge_XTM_22",
+      "date": "2024-07-16",
+      "last_updated": "2025-05-27"
+    },
+    {
+      "title": "WatchGuard Firebox T55-W (MS5AE5W) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_Firebox_T55-W_(MS5AE5W)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q6G-T55W  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

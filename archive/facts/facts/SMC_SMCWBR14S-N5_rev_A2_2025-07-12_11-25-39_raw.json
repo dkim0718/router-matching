@@ -1,0 +1,65 @@
+{
+  "id": "e642dfd6-7d50-4646-b8dc-bb439c31f843",
+  "model": "sonar-pro",
+  "created": 1752333939,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 21,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N5_rev_A1",
+    "https://deviwiki.com/wiki/Planet_WNRT-617_v2",
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+    "https://techinfodepot.shoutwiki.com/wiki/Rosewill_RNX-N150RT_v2",
+    "https://fcc.report/FCC-ID/YZKSMCWBR14SN5"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14S-N5 rev A1",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N5_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Planet WNRT-617 v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Planet_WNRT-617_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14S-N",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "Rosewill RNX-N150RT v2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Rosewill_RNX-N150RT_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID YZKSMCWBR14SN5",
+      "url": "https://fcc.report/FCC-ID/YZKSMCWBR14SN5",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YZKSMCWBR14SN5V2  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

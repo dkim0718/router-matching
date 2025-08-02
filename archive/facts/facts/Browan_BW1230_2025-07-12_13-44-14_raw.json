@@ -1,0 +1,65 @@
+{
+  "id": "e5c3a694-f03a-4a6a-ad2d-b154b6e48a51",
+  "model": "sonar-pro",
+  "created": 1752342254,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 21,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Browan_BW1257",
+    "https://fcc.report/company/Browan-Communications-Inc",
+    "https://fcc.report/company/Browan-Communications-Co-L-T-D",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Browan_BW1257"
+  ],
+  "search_results": [
+    {
+      "title": "Browan BW1257 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Browan_BW1257",
+      "date": "2022-10-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "BROWAN COMMUNICATIONS INCORPORATION FCC Filings",
+      "url": "https://fcc.report/company/Browan-Communications-Inc",
+      "date": "2024-05-08",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "BROWAN COMMUNICATIONS Co., Ltd. FCC Filings",
+      "url": "https://fcc.report/company/Browan-Communications-Co-L-T-D",
+      "date": "2019-06-21",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Browan BW1257 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Browan_BW1257",
+      "date": "2022-10-04",
+      "last_updated": "2025-03-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AAS9-BW1230  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

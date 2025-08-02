@@ -1,0 +1,65 @@
+{
+  "id": "9f39c33a-6b6e-4719-aaf3-62117a45095b",
+  "model": "sonar-pro",
+  "created": 1752339985,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Getnet_GA-524WA",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.hardreset.info/devices/getnet/getnet-ga-524wa/faq/setup-router/setup-router/",
+    "https://router-network.com/default-ip-addresses",
+    "https://wikidevi.wi-cat.ru/Edimax_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "getnet GA-524WA - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Getnet_GA-524WA",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to setup getnet GA-524WA? , How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/getnet/getnet-ga-524wa/faq/setup-router/setup-router/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Default IP Addresses - Router Network",
+      "url": "https://router-network.com/default-ip-addresses",
+      "date": "2010-10-10",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "Edimax PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_PCB_ID",
+      "date": "2021-11-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9571661002  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

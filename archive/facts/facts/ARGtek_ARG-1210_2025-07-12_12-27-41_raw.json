@@ -1,0 +1,65 @@
+{
+  "id": "88f2c35c-4d2d-4164-acf7-3542e7ced417",
+  "model": "sonar-pro",
+  "created": 1752337661,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.scribd.com/document/368620477/RE108-Hardwire-to-Wireless-Converter",
+    "https://fccid.io/VYX",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.scribd.com/document/148282621/ARGtek-ARG-1210-QIG",
+    "https://router-network.com/argtek/arg-1210"
+  ],
+  "search_results": [
+    {
+      "title": "RE108 Hardwire To Wireless Converter | PDF - Scribd",
+      "url": "https://www.scribd.com/document/368620477/RE108-Hardwire-to-Wireless-Converter",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ARGtek Communication Inc. FCC ID Applications (VYX)",
+      "url": "https://fccid.io/VYX",
+      "date": "2008-01-21",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ARGtek ARG-1210 QIG | PDF | Wireless Lan - Scribd",
+      "url": "https://www.scribd.com/document/148282621/ARGtek-ARG-1210-QIG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ARGtek - ARG-1210 Default Login and Password - Router Network",
+      "url": "https://router-network.com/argtek/arg-1210",
+      "date": "2010-10-10",
+      "last_updated": "2025-03-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VYXWIFI-011  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

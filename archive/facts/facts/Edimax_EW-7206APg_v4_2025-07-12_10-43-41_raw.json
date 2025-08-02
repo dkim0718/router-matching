@@ -1,0 +1,65 @@
+{
+  "id": "36b92341-7b9d-4ec9-930d-fdca6c3c6bfc",
+  "model": "sonar-pro",
+  "created": 1752331421,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/fccid/NDD9572060508",
+    "https://fcc.report/FCC-ID/NDD9562250817",
+    "https://fcc.report/FCC-ID/NDD9573170407",
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+    "https://manuals.plus/edimax/ew-7206apg-wireless-access-point-manual"
+  ],
+  "search_results": [
+    {
+      "title": "Wireless LAN Access Point - device.report",
+      "url": "https://device.report/fccid/NDD9572060508",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NDD9562250817 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9562250817",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID NDD9573170407",
+      "url": "https://fcc.report/FCC-ID/NDD9573170407",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Realtek RTL8186",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "EDiMAX EW-7206APg Wireless Access Point Installation Guide",
+      "url": "https://manuals.plus/edimax/ew-7206apg-wireless-access-point-manual",
+      "date": "2024-02-06",
+      "last_updated": "2025-02-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9572060708  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

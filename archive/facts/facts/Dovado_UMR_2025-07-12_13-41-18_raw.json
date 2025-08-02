@@ -1,0 +1,65 @@
+{
+  "id": "e6f6f626-aba4-44e7-9e15-773a87fad708",
+  "model": "sonar-pro",
+  "created": 1752342078,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 47,
+    "total_tokens": 107,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://modem.tools/router/dovado/umr-mobile-broadband",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dovado",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.hardreset.info/devices/dovado/dovado-umr/faq/admin-page/admin-page/"
+  ],
+  "search_results": [
+    {
+      "title": "UMR mobile Broadband Dovado Default Router Login and Password",
+      "url": "https://modem.tools/router/dovado/umr-mobile-broadband",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Dovado",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dovado",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to open up admin on Dovado UMR? - HardReset.info",
+      "url": "https://www.hardreset.info/devices/dovado/dovado-umr/faq/admin-page/admin-page/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in current search results. Only the Dovado WRG model FCC ID (MXF-M940830G) is listed, not the Dovado UMR[2].\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

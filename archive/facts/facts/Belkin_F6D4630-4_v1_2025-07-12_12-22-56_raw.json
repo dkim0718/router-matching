@@ -1,0 +1,65 @@
+{
+  "id": "74d6220e-801d-49df-b8e1-2f29b8028e4d",
+  "model": "sonar-pro",
+  "created": 1752337376,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 25,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F6D4630-4_v2",
+    "https://www.belkin.com/support-article/?articleNum=8064",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F6D4630-4_v1",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+    "https://fcc.report/FCC-ID/K7SF6D4630V1"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F6D4630-4 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F6D4630-4_v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Finding the model, version, and serial number of your Belkin device",
+      "url": "https://www.belkin.com/support-article/?articleNum=8064",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F6D4630-4 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F6D4630-4_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "K7SF6D4630V1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF6D4630V1",
+      "date": "2009-03-09",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF6D4630V1  \nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

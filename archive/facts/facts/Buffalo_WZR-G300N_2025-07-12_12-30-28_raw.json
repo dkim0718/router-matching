@@ -1,0 +1,65 @@
+{
+  "id": "03b22844-c430-4548-9923-ce62ce31539e",
+  "model": "sonar-pro",
+  "created": 1752337828,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_whr-g300n_v2",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=436196&highlight=&sid=e198c3f7931dbea45040d4e73b398767",
+    "https://fccid.io/FDI-09101561/Letter/PoA-1208137.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://cdn.cloudfiles.mosso.com/c85091/WZR-G300N-Manual-v1.1-web.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: Buffalo WHR-G300N v2",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_whr-g300n_v2",
+      "date": "2025-05-16",
+      "last_updated": "2025-05-03"
+    },
+    {
+      "title": "View topic - WHR-G300N Flash Issue - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=436196&highlight=&sid=e198c3f7931dbea45040d4e73b398767",
+      "date": "2010-04-30",
+      "last_updated": null
+    },
+    {
+      "title": "Untitled - FCC ID",
+      "url": "https://fccid.io/FDI-09101561/Letter/PoA-1208137.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AirStation Draft-N WZR-G300N Nfiniti Wireless Router & AP",
+      "url": "http://cdn.cloudfiles.mosso.com/c85091/WZR-G300N-Manual-v1.1-web.pdf",
+      "date": null,
+      "last_updated": "2024-06-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101561  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

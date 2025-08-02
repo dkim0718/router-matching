@@ -1,0 +1,65 @@
+{
+  "id": "d46682a1-0150-47bf-8125-b745eba2e99a",
+  "model": "sonar-pro",
+  "created": 1752339379,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 15,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TRENDnet/802dot11b",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/xu8tew21brm",
+    "https://router-network.com/trendnet/tew-211brp",
+    "https://www.trendnet.com/press/view.asp?id=91"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/TRENDnet ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TRENDnet/802dot11b",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "XU8TEW21BRM - FCC ID",
+      "url": "https://fcc.report/FCC-ID/xu8tew21brm",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet - TEW-211BRP Default Login and Password",
+      "url": "https://router-network.com/trendnet/tew-211brp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet's 802.11b Wireless Broadband Router Featured ...",
+      "url": "https://www.trendnet.com/press/view.asp?id=91",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-R910130  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

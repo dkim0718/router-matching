@@ -1,0 +1,65 @@
+{
+  "id": "afc27ee5-7978-40ef-a93e-68917949efce",
+  "model": "sonar-pro",
+  "created": 1752336715,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 58,
+    "total_tokens": 126,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Compex_WPMN543-5G16dBi",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+    "https://infodepot.fandom.com/wiki/Compex_WPMN543-5G16dBi"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Compex WPMN543-5G16dBi - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Compex_WPMN543-5G16dBi",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Compex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+      "date": "2015-05-21",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "Compex WPMN543-5G16dBi | InfoDepot Wiki | Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Compex_WPMN543-5G16dBi",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified for Compex WPMN543-5G16dBi. Available databases and device information sources do not list an FCC ID for this model[3][4][1][5].\n\nsources: [1]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

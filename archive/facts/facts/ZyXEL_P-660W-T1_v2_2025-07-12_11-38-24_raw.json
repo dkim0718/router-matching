@@ -1,0 +1,65 @@
+{
+  "id": "1a7c9be8-9a94-42c7-8de0-479504a8f62b",
+  "model": "sonar-pro",
+  "created": 1752334704,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_P660_series",
+    "https://fcc.report/FCC-ID/I88P660HWD1V2/717816.pdf",
+    "https://fcc.report/FCC-ID/I88P660HWTX/565835.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/ZyXEL",
+    "https://fcc.report/FCC-ID/I88P660HWD1V2"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL P660 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P660_series",
+      "date": "2019-02-10",
+      "last_updated": "2024-09-21"
+    },
+    {
+      "title": "ZyXEL Communications Corporation",
+      "url": "https://fcc.report/FCC-ID/I88P660HWD1V2/717816.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] ZyXEL Communications Corporation - Model Number - FCC Report",
+      "url": "https://fcc.report/FCC-ID/I88P660HWTX/565835.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/ZyXEL - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/ZyXEL",
+      "date": "2023-07-16",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "I88P660HWD1V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88P660HWD1V2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88P660WTXV2  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

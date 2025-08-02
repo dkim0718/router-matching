@@ -1,0 +1,65 @@
+{
+  "id": "af6a5344-88c0-4d08-b1e5-a0d9e387d93c",
+  "model": "sonar-pro",
+  "created": 1752341720,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 25,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+    "http://www.vaxhaven.com/images/2/25/EK-VGB25-IN-A01.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/BEJL23LC/User-Manual/User-Manual-320522.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices 802.11n - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+      "date": "2025-02-12",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "VGB25 Color Video Terminal Installation and Operating ...",
+      "url": "http://www.vaxhaven.com/images/2/25/EK-VGB25-IN-A01.pdf",
+      "date": null,
+      "last_updated": "2025-06-18"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "APPENDIX F : USER'S MANUAL - FCC ID",
+      "url": "https://fccid.io/BEJL23LC/User-Manual/User-Manual-320522.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in provided sources.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

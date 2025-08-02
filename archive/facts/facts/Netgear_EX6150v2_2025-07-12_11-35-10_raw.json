@@ -1,0 +1,65 @@
+{
+  "id": "893036dd-7316-4972-81e4-9b9cdcb38772",
+  "model": "sonar-pro",
+  "created": 1752334510,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_EX6150v2",
+    "https://fccid.io/PY314200268/User-Manual/User-Manual-2339432",
+    "https://deviwiki.com/wiki/Netgear_EX6150",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://manuals.plus/m/a5e044a8220f187ce1121c056829ccb59ac2e19f0d4a988f139359e3aed3a75c"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear EX6150v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_EX6150v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "14200268 Universal WiFi Range Extender User Manual ...",
+      "url": "https://fccid.io/PY314200268/User-Manual/User-Manual-2339432",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear EX6150 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_EX6150",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": null
+    },
+    {
+      "title": "SA160715C03 AC1200 WiFi Range Extender FCC MPE 0805 RF ...",
+      "url": "https://manuals.plus/m/a5e044a8220f187ce1121c056829ccb59ac2e19f0d4a988f139359e3aed3a75c",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316100334  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

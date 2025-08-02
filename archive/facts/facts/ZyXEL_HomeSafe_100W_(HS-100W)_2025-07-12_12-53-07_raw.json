@@ -1,0 +1,65 @@
+{
+  "id": "cd3310a8-0ce7-41d5-8f9f-f40fdd399dbf",
+  "model": "sonar-pro",
+  "created": 1752339187,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 23,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_HomeSafe_100W_(HS-100W)",
+    "https://deviwiki.com/wiki/Z-Com_XG-601",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+    "https://wikidevi.wi-cat.ru/ZyXEL_ZyAIR_G-1000"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL HomeSafe 100W (HS-100W) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_HomeSafe_100W_(HS-100W)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Z-Com XG-601",
+      "url": "https://deviwiki.com/wiki/Z-Com_XG-601",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "List of ZyXEL Devices - Wireless Routers",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL ZyAIR G-1000 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_ZyAIR_G-1000",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-XG-600\nsources: [1];[2];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

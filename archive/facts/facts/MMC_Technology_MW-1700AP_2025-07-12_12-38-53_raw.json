@@ -1,0 +1,58 @@
+{
+  "id": "36503464-2401-49a2-8443-f9e6230e5a6a",
+  "model": "sonar-pro",
+  "created": 1752338333,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KCC-CMM-MMC-MW-2080AP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/User:Omega/WFA_ID",
+    "https://fccid.io/PWD"
+  ],
+  "search_results": [
+    {
+      "title": "KCC-CMM-MMC-MW-2080AP Specific low power wireless ... - FCC ID",
+      "url": "https://fccid.io/KCC-CMM-MMC-MW-2080AP",
+      "date": "2012-10-04",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "User:Omega/WFA ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/WFA_ID",
+      "date": "2018-03-06",
+      "last_updated": null
+    },
+    {
+      "title": "MMC Technology Inc. FCC ID Applications (PWD)",
+      "url": "https://fccid.io/PWD",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PWD-MW-1700AP  \nsources: [3], [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

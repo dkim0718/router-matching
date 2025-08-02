@@ -1,0 +1,65 @@
+{
+  "id": "10c5399c-84fc-40cf-9868-cfae252cd5b6",
+  "model": "sonar-pro",
+  "created": 1752334286,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 31,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Westell_VersaLink_327W_(D90-327W15-06)",
+    "https://modem.tools/router/westell/d90-327w15-06",
+    "https://techinfodepot.shoutwiki.com/wiki/Westell_VersaLink_327W_(D90-327W30-06)",
+    "https://router-network.com/westell/d90-327w30-06",
+    "https://fccid.io/CH8D90327W30XX"
+  ],
+  "search_results": [
+    {
+      "title": "Westell VersaLink 327W (D90-327W15-06) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Westell_VersaLink_327W_(D90-327W15-06)",
+      "date": "2022-09-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D90-327W15-06 Westell Default Router Login and Password",
+      "url": "https://modem.tools/router/westell/d90-327w15-06",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Westell VersaLink 327W (D90-327W30-06) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Westell_VersaLink_327W_(D90-327W30-06)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Westell - D90-327W30-06 Default Login and Password",
+      "url": "https://router-network.com/westell/d90-327w30-06",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID CH8D90327W30-XX 802.11g wireless router by Westell Inc",
+      "url": "https://fccid.io/CH8D90327W30XX",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: CH8D90327W30-XX; CH8D90327WXXX-06  \nsources: [3][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9160b519-b8bf-4621-8807-04ee3d48992d",
+  "model": "sonar-pro",
+  "created": 1752331272,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9562281102",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/NDD9562281408",
+    "http://www.edimax.us/download/manual/BR-6258n_Manual_rev_1.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "NDD9562281102 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9562281102",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "NDD9562281408 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9562281408",
+      "date": "2015-03-16",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "[PDF] BR-6258n_Manual_rev_1.pdf - Edimax US",
+      "url": "http://www.edimax.us/download/manual/BR-6258n_Manual_rev_1.pdf",
+      "date": null,
+      "last_updated": "2024-12-12"
+    },
+    {
+      "title": "List of Edimax Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562581023\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

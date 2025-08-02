@@ -1,0 +1,65 @@
+{
+  "id": "c940b880-b596-4132-9c44-4f7f6d183130",
+  "model": "sonar-pro",
+  "created": 1752340800,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 104,
+    "total_tokens": 166,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://wiki.dd-wrt.com/wiki/index.php/Wrt54g_v7",
+    "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://www.prodimex.ch/docs/32879_en.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "List of LevelOne Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Wrt54g_v7",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+      "date": "2020-08-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "[PDF] WBR-6001 N_Max Wireless Broadband Router Wireless Broadband ...",
+      "url": "https://www.prodimex.ch/docs/32879_en.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][5]\n\nNone of the provided search results list an FCC ID for the LevelOne WBR-6001. The available sources give FCC IDs for related models (e.g., WBR-6006 and WBR-6011), but not for the WBR-6001 itself. If you have physical access to the device, the FCC ID may be printed on a label on the device itself or in the user manual[4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

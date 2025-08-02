@@ -1,0 +1,65 @@
+{
+  "id": "674f6c58-0725-4669-99c6-fe1dfd207de1",
+  "model": "sonar-pro",
+  "created": 1752335541,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://static.tp-link.com/res/down/doc/Auranet_EAP320_V1_UG.pdf",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://deviwiki.com/wiki/TP-LINK_EAP330_v1.x",
+    "https://fccid.io/TE7EAP330"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] User Guide - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/Auranet_EAP320_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK EAP330 v1.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_EAP330_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7EAP330 AC1900 Wireless Dual Band Gigabit Access ...",
+      "url": "https://fccid.io/TE7EAP330",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7EAP330  \nsources: [4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

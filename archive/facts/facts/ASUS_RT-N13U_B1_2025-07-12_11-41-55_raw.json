@@ -1,0 +1,65 @@
+{
+  "id": "3afa5065-3da8-4a7b-bda3-bc4996392a1c",
+  "model": "sonar-pro",
+  "created": 1752334915,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N13U",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N13U_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+    "https://deviwiki.com/wiki/ASUS_RT-N13U_B1"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N13U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N13U",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-12"
+    },
+    {
+      "title": "List of Asus routers - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS RT-N13U B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N13U_B1",
+      "date": "2019-11-16",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS PCB ID - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+      "date": "2021-02-17",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "ASUS RT-N13U B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N13U_B1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTN13U  \nsources: ;[1];[2];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

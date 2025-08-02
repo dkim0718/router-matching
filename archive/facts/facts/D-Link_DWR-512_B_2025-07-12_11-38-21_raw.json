@@ -1,0 +1,65 @@
+{
+  "id": "26c55292-7b4a-4ea3-a198-9e563b7783db",
+  "model": "sonar-pro",
+  "created": 1752334701,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KA2",
+    "http://www.dlink.com/-/media/Consumer_Products/DWR/DWR%20512/Manual/DWR_512_B1_Manual_EN_EU.pdf",
+    "https://www.dlink.com/-/media/consumer_products/dwr/dwr-512/manual/dwr_512_man_reva_v1_00_all_en_20120308.pdf",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "[PDF] DWR-512 User Manual - D-Link",
+      "url": "http://www.dlink.com/-/media/Consumer_Products/DWR/DWR%20512/Manual/DWR_512_B1_Manual_EN_EU.pdf",
+      "date": "2013-11-15",
+      "last_updated": "2025-06-05"
+    },
+    {
+      "title": "[PDF] Trademarks - D-Link",
+      "url": "https://www.dlink.com/-/media/consumer_products/dwr/dwr-512/manual/dwr_512_man_reva_v1_00_all_en_20120308.pdf",
+      "date": null,
+      "last_updated": "2024-12-15"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWR512B1  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

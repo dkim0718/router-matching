@@ -1,0 +1,65 @@
+{
+  "id": "be88d86a-1c50-4fc6-9f41-785ef700f46c",
+  "model": "sonar-pro",
+  "created": 1752341775,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 47,
+    "total_tokens": 109,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Roku_2_(2720R)",
+    "https://techinfodepot.shoutwiki.com/wiki/Roku_2_HD_(3000X)",
+    "https://www.anderic.com/products/roku-roku-2-rf-headphone-jack-streaming-remote-control",
+    "https://support.roku.com/article/360010968833",
+    "https://www.replacementremotes.com/roku/buy-2-rf-headphone-jack-2-streaming-media-player-streaming-remote"
+  ],
+  "search_results": [
+    {
+      "title": "Roku 2 (2720R) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku_2_(2720R)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Roku 2 HD (3000X) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku_2_HD_(3000X)",
+      "date": "2011-06-29",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "Roku Roku 2 RF Headphone jack Streaming Remote Control - Roku2",
+      "url": "https://www.anderic.com/products/roku-roku-2-rf-headphone-jack-streaming-remote-control",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku ...",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "Buy Roku Roku 2 RF Headphone jack -Roku2 Streaming Media ...",
+      "url": "https://www.replacementremotes.com/roku/buy-2-rf-headphone-jack-2-streaming-media-player-streaming-remote",
+      "date": "2009-02-09",
+      "last_updated": "2025-01-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC2-R1006 (Roku 2 2720R main unit); TC2-RCB3 (Roku 2 2720R remote)\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

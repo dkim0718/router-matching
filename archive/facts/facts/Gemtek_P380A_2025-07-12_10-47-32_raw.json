@@ -1,0 +1,65 @@
+{
+  "id": "284dd2c1-45a2-43aa-9be7-783673664098",
+  "model": "sonar-pro",
+  "created": 1752331652,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Gemtek_P380N",
+    "https://fccid.io/NXE",
+    "https://fcc.report/FCC-ID/MXF-9901100078",
+    "https://wikidevi.wi-cat.ru/Gemtek_P380N",
+    "https://www.youtube.com/watch?v=eqLounOhtA8"
+  ],
+  "search_results": [
+    {
+      "title": "Gemtek P380N - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gemtek_P380N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek Technology Co Ltd FCC ID Applications (NXE)",
+      "url": "https://fccid.io/NXE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MXF-9901100078 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MXF-9901100078",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek P380N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Gemtek_P380N",
+      "date": "2021-11-08",
+      "last_updated": null
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": null,
+      "last_updated": "2024-06-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-R910625  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

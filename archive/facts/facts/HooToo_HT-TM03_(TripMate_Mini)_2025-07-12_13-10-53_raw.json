@@ -1,0 +1,65 @@
+{
+  "id": "e11b228a-1151-4437-b2ca-2f5f4b93f98b",
+  "model": "sonar-pro",
+  "created": 1752340253,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate_Mini",
+    "https://manuals.plus/m/1ccbe739173505829de85b77f0ad370d2e2041825174791e642b5b09359d9a40",
+    "https://device.report/hootoo",
+    "https://wikidevi.wi-cat.ru/HooToo_TripMate",
+    "https://fcc.report/FCC-ID/2ACIP-TTBR03"
+  ],
+  "search_results": [
+    {
+      "title": "HooToo TripMate Mini - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate_Mini",
+      "date": "2010-10-10",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "Preview",
+      "url": "https://manuals.plus/m/1ccbe739173505829de85b77f0ad370d2e2041825174791e642b5b09359d9a40",
+      "date": "2010-10-10",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "hootoo com inc Device Database",
+      "url": "https://device.report/hootoo",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HooToo TripMate - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/HooToo_TripMate",
+      "date": "2020-03-19",
+      "last_updated": "2025-06-13"
+    },
+    {
+      "title": "2ACIP-TTBR03 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2ACIP-TTBR03",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AHVHWR3005  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

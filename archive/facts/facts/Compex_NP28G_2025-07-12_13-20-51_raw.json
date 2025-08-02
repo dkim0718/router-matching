@@ -1,0 +1,65 @@
+{
+  "id": "ab3a9a10-0517-47a4-a1ed-8ce646d4d2df",
+  "model": "sonar-pro",
+  "created": 1752340851,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+    "https://fcc.report/FCC-ID/TK4WLE900VX",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+    "https://infodepot.fandom.com/wiki/Compex_WP288_v6A"
+  ],
+  "search_results": [
+    {
+      "title": "Compex Systems Pte Ltd - FCC Report",
+      "url": "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+      "date": "2025-03-24",
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "TK4WLE900VX - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TK4WLE900VX",
+      "date": "2022-09-29",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Compex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+      "date": "2015-05-21",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "Compex WP288 v6A - InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Compex_WP288_v6A",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IXMCBGIN01  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

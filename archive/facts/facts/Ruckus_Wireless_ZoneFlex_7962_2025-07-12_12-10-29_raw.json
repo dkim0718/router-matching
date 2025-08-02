@@ -1,0 +1,65 @@
+{
+  "id": "4521c463-80d4-4d7b-ab56-625b1674a332",
+  "model": "sonar-pro",
+  "created": 1752336628,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 27,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+    "https://fccid.io/S9G7962/User-Manual/Full-User-Manual-1218070",
+    "https://wikidevi.wi-cat.ru/Ruckus_Wireless",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7962"
+  ],
+  "search_results": [
+    {
+      "title": "List of Ruckus Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+      "date": "2020-05-04",
+      "last_updated": "2024-11-24"
+    },
+    {
+      "title": "7962 802.11a/b/g/n Access Point User Manual Full Ruckus Wireless, .",
+      "url": "https://fccid.io/S9G7962/User-Manual/Full-User-Manual-1218070",
+      "date": "2009-12-22",
+      "last_updated": "2024-10-29"
+    },
+    {
+      "title": "Ruckus Wireless",
+      "url": "https://wikidevi.wi-cat.ru/Ruckus_Wireless",
+      "date": "2024-11-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Ruckus Wireless - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless ZoneFlex 7962 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7962",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9G7962\nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

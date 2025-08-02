@@ -1,0 +1,65 @@
+{
+  "id": "cfd7e2c0-d717-4610-8c3a-12a50b59b9ae",
+  "model": "sonar-pro",
+  "created": 1752338915,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/engenius-ens200-long-range-wireless-80211n-24ghz-outdoor-bridgeap-reviewed/",
+    "https://fccid.io/A8J",
+    "https://fccid.io/A8J-ENS200/User-Manual/User-Man-ENS200-2-1848619",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ENS200"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ENS200 Long-Range Wireless 802.11n 2.4GHz Outdoor ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/engenius-ens200-long-range-wireless-80211n-24ghz-outdoor-bridgeap-reviewed/",
+      "date": null,
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "EnGenius Technologies FCC ID Applications (A8J)",
+      "url": "https://fccid.io/A8J",
+      "date": "2012-01-11",
+      "last_updated": null
+    },
+    {
+      "title": "ENS200 Secured Wireless Access Point User Manual ... - FCC ID",
+      "url": "https://fccid.io/A8J-ENS200/User-Manual/User-Man-ENS200-2-1848619",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EnGenius ENS200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ENS200",
+      "date": null,
+      "last_updated": "2024-07-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ENS200  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

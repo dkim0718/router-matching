@@ -1,0 +1,65 @@
+{
+  "id": "5df15f2d-c019-479f-8087-f62cdf7ef07d",
+  "model": "sonar-pro",
+  "created": 1752334892,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 13,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-8220AP_rev_A1",
+    "https://support.dlink.com/resource/products/DWL-8220AP/REVA/",
+    "https://www.dlink.com/uk/en/products/dwl-8220ap-wireless-switch-dualband-access-point",
+    "https://support.dlink.com/resource/products/DWL-8220AP/",
+    "https://fccid.io/KA2DWL8200APA1/Letter/Authorization-letter-from-Dlink-931684"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-8220AP rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-8220AP_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "support.dlink.com - /resource/products/DWL-8220AP/REVA/",
+      "url": "https://support.dlink.com/resource/products/DWL-8220AP/REVA/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DWL-8220AP Wireless Switch Dualband Access Point",
+      "url": "https://www.dlink.com/uk/en/products/dwl-8220ap-wireless-switch-dualband-access-point",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "support.dlink.com - /resource/products/DWL-8220AP/",
+      "url": "https://support.dlink.com/resource/products/DWL-8220AP/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DWL8200APA1 802.11a/g Dual Band Access Point Cover ...",
+      "url": "https://fccid.io/KA2DWL8200APA1/Letter/Authorization-letter-from-Dlink-931684",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QZE200  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

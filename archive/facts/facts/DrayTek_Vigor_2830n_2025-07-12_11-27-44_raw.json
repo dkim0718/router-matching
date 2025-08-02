@@ -1,0 +1,65 @@
+{
+  "id": "2bf2f790-39d7-4184-ad2f-8e6540f497d4",
+  "model": "sonar-pro",
+  "created": 1752334064,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.visus.pt/mirrors/draytek/Vigor2830/Manual/UG_Vigor2830_V2.3.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek",
+    "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2830n_plus",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://business.currys.co.uk/catalogue/computing/servers-networking/networking/modem-routers/draytek-vigor-2830n-wireless-router-dsl-802-11b-g-n-draft-2-0-desktop/P128252P"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Vigor2830 Series ADSL2+ Security Firewall User's Guide",
+      "url": "https://www.visus.pt/mirrors/draytek/Vigor2830/Manual/UG_Vigor2830_V2.3.pdf",
+      "date": null,
+      "last_updated": "2024-07-29"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/DrayTek",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DrayTek Vigor 2830n plus - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2830n_plus",
+      "date": "2022-10-29",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Draytek Vigor 2830n - wireless router - DSL - 802.11b/g/n (draft 2.0 ...",
+      "url": "https://business.currys.co.uk/catalogue/computing/servers-networking/networking/modem-routers/draytek-vigor-2830n-wireless-router-dsl-802-11b-g-n-draft-2-0-desktop/P128252P",
+      "date": "2025-04-02",
+      "last_updated": "2025-04-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-WMPND02A1  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

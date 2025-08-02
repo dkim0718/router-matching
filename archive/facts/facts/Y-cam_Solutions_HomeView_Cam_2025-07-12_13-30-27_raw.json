@@ -1,0 +1,65 @@
+{
+  "id": "ae9f22e4-5901-42c4-89e4-0828a17cef28",
+  "model": "sonar-pro",
+  "created": 1752341427,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Y-cam_Solutions_HomeView_Cam",
+    "https://fcc.report/FCC-ID/V4FCUBEHD720",
+    "https://fccid.io/V4FYCHME61",
+    "https://lightfootlabs.io/blog/fcc-id-lookups/",
+    "https://deviwiki.com/wiki/Y-cam_Solutions_HomeView_Cam"
+  ],
+  "search_results": [
+    {
+      "title": "Y-cam Solutions HomeView Cam - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Y-cam_Solutions_HomeView_Cam",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "v4fcubehd720 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V4FCUBEHD720",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "y-cam solutions ltd. network camera ychme61 - FCC ID",
+      "url": "https://fccid.io/V4FYCHME61",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Using the FCC Database for Embedded Device Recon",
+      "url": "https://lightfootlabs.io/blog/fcc-id-lookups/",
+      "date": "2024-01-22",
+      "last_updated": "2024-12-14"
+    },
+    {
+      "title": "Y-cam Solutions HomeView Cam - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Y-cam_Solutions_HomeView_Cam",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V4FPINGV002\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

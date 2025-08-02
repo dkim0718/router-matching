@@ -1,0 +1,65 @@
+{
+  "id": "040b7278-638a-4282-87dc-3b77d97f003b",
+  "model": "sonar-pro",
+  "created": 1752339281,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rbmap-2nd",
+    "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rbmapl2nd_map_lite",
+    "https://i.mt.lv/cdn/product_files/mAP-qg_191149.pdf",
+    "https://www.streakwave.com/mikrotik-rbmapl-2nd-24ghz-map-lite-ap-80211bgn-2x2",
+    "https://mikrotik.com/product/RBmAP2nD"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: MikroTik RBmAP-2nD (mAP)",
+      "url": "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rbmap-2nd",
+      "date": "2025-05-17",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "MikroTik RBmAPL-2nD (mAP lite) rev1, rev2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rbmapl2nd_map_lite",
+      "date": "2025-05-17",
+      "last_updated": "2025-02-21"
+    },
+    {
+      "title": "RouterBOARD mAP",
+      "url": "https://i.mt.lv/cdn/product_files/mAP-qg_191149.pdf",
+      "date": null,
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "MikroTik RBmAPL-2nD 2.4GHz mAP lite AP 802.11bgn 2x2",
+      "url": "https://www.streakwave.com/mikrotik-rbmapl-2nd-24ghz-map-lite-ap-80211bgn-2x2",
+      "date": null,
+      "last_updated": "2024-04-28"
+    },
+    {
+      "title": "MikroTik Routers and Wireless - Products: mAP",
+      "url": "https://mikrotik.com/product/RBmAP2nD",
+      "date": null,
+      "last_updated": "2025-07-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RBMAP2ND\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

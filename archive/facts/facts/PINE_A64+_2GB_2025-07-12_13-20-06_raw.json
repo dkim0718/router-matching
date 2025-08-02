@@ -1,0 +1,65 @@
+{
+  "id": "c72acaa7-60c9-4716-b5e0-4d8fbed56cc8",
+  "model": "sonar-pro",
+  "created": 1752340806,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/PINE_A64+_2GB",
+    "https://linux-sunxi.org/Pine64",
+    "https://ameridroid.com/products/pine-a64-2gb-lts",
+    "https://wiki.pine64.org/wiki/Pinebook",
+    "https://techinfodepot.shoutwiki.com/wiki/PINE_H64_Model_B_(3GB)"
+  ],
+  "search_results": [
+    {
+      "title": "PINE A64+ 2GB",
+      "url": "https://deviwiki.com/wiki/PINE_A64+_2GB",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "Pine64 - linux-sunxi.org",
+      "url": "https://linux-sunxi.org/Pine64",
+      "date": null,
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "PINE A64 2GB LTS",
+      "url": "https://ameridroid.com/products/pine-a64-2gb-lts",
+      "date": "2023-07-17",
+      "last_updated": "2025-05-11"
+    },
+    {
+      "title": "Pinebook - PINE64 Wiki",
+      "url": "https://wiki.pine64.org/wiki/Pinebook",
+      "date": "2023-06-27",
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "PINE H64 Model B (3GB) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/PINE_H64_Model_B_(3GB)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

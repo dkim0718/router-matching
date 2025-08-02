@@ -1,0 +1,65 @@
+{
+  "id": "32a47b3e-bce3-483a-a7c2-77dd5331b190",
+  "model": "sonar-pro",
+  "created": 1752333951,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 30,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NI3-SI-7800H/446841.pdf",
+    "https://fcc.report/FCC-ID/NI3-SI-7800H/446845.pdf",
+    "https://fccid.io/U2M-OC86107001",
+    "https://wikidevi.wi-cat.ru/Senao",
+    "https://fcc.report/FCC-ID/NI3-SI-7800H"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] AI-7800H \u00bb{\u8b49\u8cbc\u7d19.cdr - FCC Report",
+      "url": "https://fcc.report/FCC-ID/NI3-SI-7800H/446841.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/NI3-SI-7800H/446845.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Senao Networks, . Wireless-A/G OC86107001 FCC ID U2M ...",
+      "url": "https://fccid.io/U2M-OC86107001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao",
+      "date": "2024-07-17",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "NI3-SI-7800H - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NI3-SI-7800H",
+      "date": "2004-07-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-SI-7800H; NI3-SI-7800B  \nsources: [1]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

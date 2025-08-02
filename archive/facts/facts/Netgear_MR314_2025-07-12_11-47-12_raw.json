@@ -1,0 +1,65 @@
+{
+  "id": "d9fbecf6-1528-437c-b897-3024f293cc9e",
+  "model": "sonar-pro",
+  "created": 1752335232,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 15,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_MR314",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://fccid.io/PY314200269",
+    "https://fcc.report/company/Netgear-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear MR314 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_MR314",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID PY314200269 N150 Wireless Router by Netgear Incorporated",
+      "url": "https://fccid.io/PY314200269",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PD5LMWP100  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

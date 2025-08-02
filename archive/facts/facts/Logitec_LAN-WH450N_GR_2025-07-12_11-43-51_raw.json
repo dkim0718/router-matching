@@ -1,0 +1,65 @@
+{
+  "id": "062730fb-a717-4e9d-83f3-316b57e5c2b6",
+  "model": "sonar-pro",
+  "created": 1752335031,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.ipshu.com/router/2662",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.logitec.co.jp/products/wlan/lanwh450ngr/index.php",
+    "https://www.hardreset.info/devices/logitec/logitec-lan-wh450ngr/faq/factory-password/router-factory-password/",
+    "https://router-network.com/logitec/lan-wh450n-gr"
+  ],
+  "search_results": [
+    {
+      "title": "Logitec LAN-WH450N/GR Login Page Username Password",
+      "url": "https://en.ipshu.com/router/2662",
+      "date": "2022-08-17",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "LAN-WH450N/GR - \u30ed\u30b8\u30c6\u30c3\u30af\u682a\u5f0f\u4f1a\u793e",
+      "url": "https://www.logitec.co.jp/products/wlan/lanwh450ngr/index.php",
+      "date": "2023-04-17",
+      "last_updated": "2024-12-25"
+    },
+    {
+      "title": "LOGITEC LAN-WH450N/GR Factory Password, How To",
+      "url": "https://www.hardreset.info/devices/logitec/logitec-lan-wh450ngr/faq/factory-password/router-factory-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Logitec - LAN-WH450N/GR Default Login and Password",
+      "url": "https://router-network.com/logitec/lan-wh450n-gr",
+      "date": null,
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "3e019804-3170-46f0-9031-392269ee4652",
+  "model": "sonar-pro",
+  "created": 1752339458,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Guillemot_Hercules_HWNRi-300",
+    "https://ts.hercules.com/download/wifi/DoC/HWNRI-300/DoC-fra_HWNRI-300.pdf",
+    "https://wikidevi.wi-cat.ru/Edimax_PCB_ID",
+    "https://www.192-168-1-1-ip.co/router/guillemot/hercules-hwnr-300/22852/",
+    "https://fcc.report/FCC-ID/NAM5061502"
+  ],
+  "search_results": [
+    {
+      "title": "Guillemot Hercules HWNRi-300 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Guillemot_Hercules_HWNRi-300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DECLARATION OF CONFORMITY",
+      "url": "https://ts.hercules.com/download/wifi/DoC/HWNRI-300/DoC-fra_HWNRI-300.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_PCB_ID",
+      "date": "2021-11-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Guillemot Hercules HWNR-300 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/guillemot/hercules-hwnr-300/22852/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NAM5061502 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NAM5061502",
+      "date": "2010-10-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NAM5090383  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

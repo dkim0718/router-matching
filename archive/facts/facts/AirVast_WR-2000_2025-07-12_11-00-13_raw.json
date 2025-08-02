@@ -1,0 +1,65 @@
+{
+  "id": "2c49c383-92fd-45ad-a521-7d02fb316b34",
+  "model": "sonar-pro",
+  "created": 1752332413,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+    "https://www.toyota-4runner.org/3rd-gen-t4rs/285457-show-me-your-fcc-ids-back-key-fob.html",
+    "https://wikidevi.wi-cat.ru/AirVast",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/QDWAB009WN200/263653.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Show me your FCC ID's (on back of key fob)",
+      "url": "https://www.toyota-4runner.org/3rd-gen-t4rs/285457-show-me-your-fcc-ids-back-key-fob.html",
+      "date": "2020-04-27",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "AirVast - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AirVast",
+      "date": "2024-12-04",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] FCC Part 15 EMI TEST REPORT of",
+      "url": "https://fcc.report/FCC-ID/QDWAB009WN200/263653.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QDWAB015WR2000  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

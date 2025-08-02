@@ -1,0 +1,65 @@
+{
+  "id": "b99d988a-3297-41d4-85b6-0e2e1f9c1e4f",
+  "model": "sonar-pro",
+  "created": 1752335456,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_EA9500_v1",
+    "https://fccid.io/Q87-EA9500/Label/Label-Info-2773801",
+    "https://wikidevi.wi-cat.ru/Linksys_EA9500_v1.1",
+    "https://deviwiki.com/wiki/Linksys_EA9500_v1.1",
+    "https://fcc.report/FCC-ID/Q87-EA9500"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys EA9500 v1",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_EA9500_v1",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-29"
+    },
+    {
+      "title": "EA9500 Linksys Tri-Band Wireless-AC Router Label Diagram ...",
+      "url": "https://fccid.io/Q87-EA9500/Label/Label-Info-2773801",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys EA9500 v1.1",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_EA9500_v1.1",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-24"
+    },
+    {
+      "title": "Linksys EA9500 v1.1",
+      "url": "https://deviwiki.com/wiki/Linksys_EA9500_v1.1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Q87-EA9500 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-EA9500",
+      "date": "2016-04-29",
+      "last_updated": "2025-03-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-EA9500  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

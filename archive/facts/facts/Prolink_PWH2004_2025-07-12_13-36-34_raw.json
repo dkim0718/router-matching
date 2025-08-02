@@ -1,0 +1,65 @@
+{
+  "id": "50654cc6-3a61-4900-a5d1-41d4069eba60",
+  "model": "sonar-pro",
+  "created": 1752341794,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/PROLiNK_PWH2004",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.manualslib.com/manual/1216874/Prolink-Pwh2004.html",
+    "https://fccid.io",
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/9e9fe2392e4ce902745737d4dc379c4fda1f2534"
+  ],
+  "search_results": [
+    {
+      "title": "PROLiNK PWH2004 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/PROLiNK_PWH2004",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PROLINK PWH2004 USER MANUAL Pdf Download - ManualsLib",
+      "url": "https://www.manualslib.com/manual/1216874/Prolink-Pwh2004.html",
+      "date": "2017-02-04",
+      "last_updated": "2024-10-21"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "hurricos/openwrt-mirror - Git your Tea @ LaboratoryB",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/9e9fe2392e4ce902745737d4dc379c4fda1f2534",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\n\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

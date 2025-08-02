@@ -1,0 +1,65 @@
+{
+  "id": "3365f32f-8151-4aef-b1a1-ba6592dddf90",
+  "model": "sonar-pro",
+  "created": 1752343218,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.bhphotovideo.com/c/product/830983-REG/Zoom_Telephonics_5341_00_00J_5341J_DOCSIS_3_0_Cable.html",
+    "http://tobias-tobin.blogspot.com/2013/09/zoom-5341j-cable-modem-how-to-access.html",
+    "https://www.cox.com/residential/support/zoom-5341j.html",
+    "https://www.bhphotovideo.com/c/product/830983-REG/Zoom_Telephonics_5341_00_00J_5341J_DOCSIS_3_0_Cable.html/ask-question",
+    "https://business.sparklight.com/sites/default/files/documents/Zoom-5341.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Zoom Telephonics 5341J DOCSIS 3.0 Cable Modem - B&H",
+      "url": "https://www.bhphotovideo.com/c/product/830983-REG/Zoom_Telephonics_5341_00_00J_5341J_DOCSIS_3_0_Cable.html",
+      "date": "2025-04-02",
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "Zoom 5341J cable modem - how to access event log",
+      "url": "http://tobias-tobin.blogspot.com/2013/09/zoom-5341j-cable-modem-how-to-access.html",
+      "date": "2013-09-04",
+      "last_updated": null
+    },
+    {
+      "title": "Zoom 5341J - Cox",
+      "url": "https://www.cox.com/residential/support/zoom-5341j.html",
+      "date": null,
+      "last_updated": "2024-09-05"
+    },
+    {
+      "title": "Zoom Telephonics 5341J DOCSIS 3.0 Cable Modem",
+      "url": "https://www.bhphotovideo.com/c/product/830983-REG/Zoom_Telephonics_5341_00_00J_5341J_DOCSIS_3_0_Cable.html/ask-question",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Cable Modem - Sparklight Business",
+      "url": "https://business.sparklight.com/sites/default/files/documents/Zoom-5341.pdf",
+      "date": null,
+      "last_updated": "2024-12-31"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VJ8-5341J  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

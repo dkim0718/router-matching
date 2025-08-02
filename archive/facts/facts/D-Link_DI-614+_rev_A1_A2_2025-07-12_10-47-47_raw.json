@@ -1,0 +1,65 @@
+{
+  "id": "69242ad0-e48d-4b7d-ad01-4f8932149f8f",
+  "model": "sonar-pro",
+  "created": 1752331667,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/-/media/Consumer_Products/DI/DI%20614/QIG/DI_614_qig_en_uk.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-614+_rev_A1_/_A2",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-614+_rev_B1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-614_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DI-614+ - D-Link",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DI/DI%20614/QIG/DI_614_qig_en_uk.pdf",
+      "date": null,
+      "last_updated": "2025-01-17"
+    },
+    {
+      "title": "D-Link DI-614+ rev A1 / A2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-614+_rev_A1_/_A2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-614+ rev B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-614+_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DIR-614 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-614_rev_A1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI614-PLUS  \nsources: [2];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "474f1455-acc4-4134-a1bd-f149275cd51a",
+  "model": "sonar-pro",
+  "created": 1752334964,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-300_rev_D1",
+    "https://deviwiki.com/wiki/D-Link_DIR-300_rev_C1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-300",
+    "https://deviwiki.com/wiki/D-Link_DIR-300_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DIR-300_rev_D1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-300 rev D1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-300_rev_D1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "D-Link DIR-300 rev C1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-300_rev_C1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-300",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-300",
+      "date": "2019-10-08",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "D-Link DIR-300 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-300_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "D-Link DIR-300 rev D1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-300_rev_D1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR300D1  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

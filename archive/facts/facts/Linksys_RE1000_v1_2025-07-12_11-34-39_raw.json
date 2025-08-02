@@ -1,0 +1,65 @@
+{
+  "id": "ee6a87cc-5e10-406d-a280-23e87b165907",
+  "model": "sonar-pro",
+  "created": 1752334479,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://downloads.linksys.com/downloads/userguide/RE1000_UserGuide.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+    "https://deviwiki.com/wiki/Linksys_RE1000_v1",
+    "https://fcc.report/FCC-ID/Q87-WRT54GV81",
+    "https://fcc.report/FCC-ID/Q87-RE1000"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys RE1000 - User Guide",
+      "url": "https://downloads.linksys.com/downloads/userguide/RE1000_UserGuide.pdf",
+      "date": null,
+      "last_updated": "2024-07-06"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Linksys - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+      "date": "2022-12-13",
+      "last_updated": "2024-11-03"
+    },
+    {
+      "title": "Linksys RE1000 v1",
+      "url": "https://deviwiki.com/wiki/Linksys_RE1000_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Q87-WRT54GV81 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WRT54GV81",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Q87-RE1000 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-RE1000",
+      "date": "2011-07-21",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-RE1000  \nsources: [2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

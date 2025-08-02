@@ -1,0 +1,65 @@
+{
+  "id": "0619cd37-17b1-400f-9f35-56b4ec85c02f",
+  "model": "sonar-pro",
+  "created": 1752334984,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 76,
+    "total_tokens": 137,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PY320100490",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+    "https://fcc.report/FCC-ID/PY321300543",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/company/Netgear-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID PY320100490 Nighthawk AX4 AX3000 4-Stream WiFi ...",
+      "url": "https://fccid.io/PY320100490",
+      "date": "2020-07-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Netgear - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+      "date": "2017-10-22",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "PY321300543 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY321300543",
+      "date": "2022-02-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No direct FCCID found for Netgear JNR3000 in the provided sources. Based on search result context, Netgear devices typically use the grantee code PY3, but there is no explicit FCCID listed for the JNR3000 model in these results[2][4][5].  \nsources: [2], [4], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

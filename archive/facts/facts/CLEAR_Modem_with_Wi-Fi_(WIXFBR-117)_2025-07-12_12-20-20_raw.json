@@ -1,0 +1,65 @@
+{
+  "id": "95c4f534-5208-4afb-b985-507b2c9be791",
+  "model": "sonar-pro",
+  "created": 1752337220,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 18,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.clearwiredrivers.com/clear-modem-with-wi-fi.html",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://techinfodepot.shoutwiki.com/wiki/CLEAR_Modem_with_Wi-Fi_(WIXFBR-117)",
+    "https://deviwiki.com/wiki/WiMAX_USB_Dongles",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "CLEAR Modem with Wi-Fi - Clearwire",
+      "url": "https://www.clearwiredrivers.com/clear-modem-with-wi-fi.html",
+      "date": null,
+      "last_updated": "2023-11-09"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "CLEAR Modem with Wi-Fi (WIXFBR-117) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/CLEAR_Modem_with_Wi-Fi_(WIXFBR-117)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WiMAX USB Dongles",
+      "url": "https://deviwiki.com/wiki/WiMAX_USB_Dongles",
+      "date": "2019-01-04",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-WIXFBR-117  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

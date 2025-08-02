@@ -1,0 +1,65 @@
+{
+  "id": "df30ce7a-2009-49b3-bdca-58a25c6c986b",
+  "model": "sonar-pro",
+  "created": 1752343817,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv452cpw",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://openwrt.org/toh/arcadyan/arv4519pw",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan / Astoria ARV452CPW - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv452cpw",
+      "date": "2025-05-14",
+      "last_updated": "2025-05-03"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[OpenWrt Wiki] Arcadyan ARV4519PW (Vodafone, Pirelli)",
+      "url": "https://openwrt.org/toh/arcadyan/arv4519pw",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the provided sources.\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

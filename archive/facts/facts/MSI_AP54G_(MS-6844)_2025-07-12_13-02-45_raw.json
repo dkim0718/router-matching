@@ -1,0 +1,65 @@
+{
+  "id": "5d939dd6-3899-4848-b02b-7ff8d81e51c1",
+  "model": "sonar-pro",
+  "created": 1752339765,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_AP54G_(MS-6844)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/I4L-MS6844/External-Photos/External-Photos-397862",
+    "https://techinfodepot.shoutwiki.com/wiki/Intersil_ISL3893",
+    "https://www.192-168-1-1-ip.co/manuals/245.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "MSI AP54G (MS-6844) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_AP54G_(MS-6844)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MS6844 Wireless 11g Access Point External Photos Micro Star",
+      "url": "https://fccid.io/I4L-MS6844/External-Photos/External-Photos-397862",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intersil ISL3893 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intersil_ISL3893",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] MSI AP54G (MS-6844) Wireless 11g Access Point",
+      "url": "https://www.192-168-1-1-ip.co/manuals/245.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I4L-MS6844  \nsources: [4][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

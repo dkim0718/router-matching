@@ -1,0 +1,65 @@
+{
+  "id": "36d25b1c-b482-4c2c-98eb-6b9f09d7f74d",
+  "model": "sonar-pro",
+  "created": 1752336313,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.downloads.netgear.com/files/XAV5001_UM_23FEB2011.pdf",
+    "https://fcc.report/FCC-ID/PY320100490",
+    "https://fcc.report/FCC-ID/PY320300508",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Netgear-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "XAV5001 Powerline AV 500 Adapter User Manual",
+      "url": "https://www.downloads.netgear.com/files/XAV5001_UM_23FEB2011.pdf",
+      "date": null,
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "PY320100490 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100490",
+      "date": "2021-01-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID PY320300508",
+      "url": "https://fcc.report/FCC-ID/PY320300508",
+      "date": "2021-05-19",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY320100490\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

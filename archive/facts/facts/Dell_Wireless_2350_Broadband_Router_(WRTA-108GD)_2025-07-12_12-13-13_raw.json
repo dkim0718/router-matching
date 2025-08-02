@@ -1,0 +1,65 @@
+{
+  "id": "4199e31f-05cc-4917-87f3-e7c0a017efbc",
+  "model": "sonar-pro",
+  "created": 1752336793,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 35,
+    "total_tokens": 105,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Dell_Wireless_2350_Broadband_Router_(WRTA-108GD)",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dell",
+    "https://device.report/dell",
+    "https://www.manualslib.com/manual/549561/Dell-Truemobile-2350.html",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Dell"
+  ],
+  "search_results": [
+    {
+      "title": "Dell Wireless 2350 Broadband Router (WRTA-108GD)",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Dell_Wireless_2350_Broadband_Router_(WRTA-108GD)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Dell - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dell",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DELL Device Database",
+      "url": "https://device.report/dell",
+      "date": null,
+      "last_updated": "2023-10-20"
+    },
+    {
+      "title": "Dell TrueMobile 2350 User Manual",
+      "url": "https://www.manualslib.com/manual/549561/Dell-Truemobile-2350.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Dell - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Dell",
+      "date": "2020-12-26",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 3069B-WRTA108G; MXF-R930720G  \nsources: [1]; [2]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

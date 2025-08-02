@@ -1,0 +1,65 @@
+{
+  "id": "8dd85315-3865-49c8-90fc-30b3c17fa823",
+  "model": "sonar-pro",
+  "created": 1752333388,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/RXZ-WR850RL/Parts-List/Tune-Up-Info/Antenna-specification-1l-of-2-1037371",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/RXZ-WR850R/Parts-List/Tune-Up-Info/Antenna-specification-2-of-2-1151594",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/PRO-NETS_WR850RL"
+  ],
+  "search_results": [
+    {
+      "title": "WR850RL WIRELESS 11n ROUTER Parts List/Tune Up Info ...",
+      "url": "https://fccid.io/RXZ-WR850RL/Parts-List/Tune-Up-Info/Antenna-specification-1l-of-2-1037371",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WR850R WIRELESS ROUTER Parts List/Tune Up Info Pro ...",
+      "url": "https://fccid.io/RXZ-WR850R/Parts-List/Tune-Up-Info/Antenna-specification-2-of-2-1151594",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "PRO-NETS WR850RL - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/PRO-NETS_WR850RL",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RXZ-WR850R\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "19dc92a9-3d43-40e1-8bc6-39b5703dc845",
+  "model": "sonar-pro",
+  "created": 1752337858,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/msqrthd00/3492994.pdf",
+    "https://www.mbreviews.com/asus-rt-acrh17-ac1700-review/",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-ACRH17",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-ACRH17"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FCC Test Report",
+      "url": "https://fcc.report/FCC-ID/msqrthd00/3492994.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-ACRH17 AC1700 Review - MBReviews",
+      "url": "https://www.mbreviews.com/asus-rt-acrh17-ac1700-review/",
+      "date": "2019-01-24",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "ASUS RT-ACRH17 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-ACRH17",
+      "date": "2017-08-03",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "ASUS PCB ID - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-ACRH17 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-ACRH17",
+      "date": "2020-06-27",
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTHD00  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

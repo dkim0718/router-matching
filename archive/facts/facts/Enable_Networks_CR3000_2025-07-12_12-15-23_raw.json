@@ -1,0 +1,65 @@
+{
+  "id": "eab7adc4-4522-4218-b14a-84c3cf228b8d",
+  "model": "sonar-pro",
+  "created": 1752336923,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.manualslib.com/manual/1308350/Enable-Networks-Cr3000.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/WQTCG3000"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Enable Networks CR3000 Quick Install Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/1308350/Enable-Networks-Cr3000.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "KAONMEDIA DOCSIS3.1 Gateway (IT) CG3000 FCC ID WQTCG3000",
+      "url": "https://fccid.io/WQTCG3000",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-WBR2100AGN  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

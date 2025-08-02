@@ -1,0 +1,65 @@
+{
+  "id": "f60d2612-90ef-4946-9064-ff69771a9a17",
+  "model": "sonar-pro",
+  "created": 1752341279,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WDR3600",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TOTOLINK_N600R",
+    "https://wikidevi.wi-cat.ru/TOTOLINK",
+    "https://fccid.io/X7DIP04433/Label/ID-Label-and-Label-Location-5132349"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID TE7WDR3600 N600 Wireless Dual Band Gigabit Router by ...",
+      "url": "https://fccid.io/TE7WDR3600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TOTOLINK N600R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TOTOLINK_N600R",
+      "date": "2017-09-07",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TOTOLINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TOTOLINK",
+      "date": "2024-12-30",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "IP04433 AX1800 Wireless Dual Band Gigabit Router Label Diagram ...",
+      "url": "https://fccid.io/X7DIP04433/Label/ID-Label-and-Label-Location-5132349",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X7DIP04291  \nsources: [3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

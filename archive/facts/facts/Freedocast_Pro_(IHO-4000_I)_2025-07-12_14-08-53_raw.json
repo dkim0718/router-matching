@@ -1,0 +1,65 @@
+{
+  "id": "66c49b08-83e7-41d4-b364-5e421807ddc5",
+  "model": "sonar-pro",
+  "created": 1752343733,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.flipkart.com/freedocast-iho-4000-media-streaming-device/p/itmfcskbgcqwzkgf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2aifqiho4000i/3545585.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Freedocast IHO-4000 I Media Streaming Device - Flipkart",
+      "url": "https://www.flipkart.com/freedocast-iho-4000-media-streaming-device/p/itmfcskbgcqwzkgf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2aifqiho4000i/3545585.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AIFQIHO-4000I\n\nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

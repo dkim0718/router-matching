@@ -1,0 +1,65 @@
+{
+  "id": "10b0cb01-0eb4-4f41-9e71-548c15d0f84c",
+  "model": "sonar-pro",
+  "created": 1752342289,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.shi.com/product/27423409/LevelOne-WGR-6013-Wireless-router",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WGR-6013",
+    "https://router-network.com/levelone/wgr-6013",
+    "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "LevelOne WGR-6013 - Wireless router | Overview, Specs, Details | SHI",
+      "url": "https://www.shi.com/product/27423409/LevelOne-WGR-6013-Wireless-router",
+      "date": "2020-01-01",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LevelOne WGR-6013 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WGR-6013",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LevelOne - WGR-6013 Default Login and Password - Router Network",
+      "url": "https://router-network.com/levelone/wgr-6013",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+      "date": "2020-08-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified or unknown\n\nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

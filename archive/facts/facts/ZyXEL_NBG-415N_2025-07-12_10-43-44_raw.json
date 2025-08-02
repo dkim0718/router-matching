@@ -1,0 +1,65 @@
+{
+  "id": "fc7a22ec-1681-4d9c-8b4b-f204bc4eb705",
+  "model": "sonar-pro",
+  "created": 1752331424,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/I88NBG418N",
+    "https://modemly.com/ZyXEL-NBG-415N-router-setup",
+    "https://fcc.report/FCC-ID/I88NBG418N",
+    "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+    "https://wikidevi.wi-cat.ru/ZyXEL_NBG_series"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID I88NBG418N Wireless N Home Router Model No.",
+      "url": "https://fccid.io/I88NBG418N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL NBG-415N Router Login and Password - Modemly",
+      "url": "https://modemly.com/ZyXEL-NBG-415N-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I88NBG418N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88NBG418N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of ZyXEL Devices - Wireless Routers - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+      "date": "2019-02-10",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "ZyXEL NBG series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_NBG_series",
+      "date": "2022-06-14",
+      "last_updated": "2025-06-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

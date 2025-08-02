@@ -1,0 +1,65 @@
+{
+  "id": "40fe7f42-11f7-4638-976c-ea906cdef473",
+  "model": "sonar-pro",
+  "created": 1752340976,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/RFM-ACCESS-ONE-3/647258.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Strix_Systems_EWS-100",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/EWQ100W"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Strix Outdoor Wireless System (OWS)",
+      "url": "https://fcc.report/FCC-ID/RFM-ACCESS-ONE-3/647258.pdf",
+      "date": "2006-04-13",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "Strix Systems EWS-100 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Strix_Systems_EWS-100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Itron Inc AMR transceiver device for utility meters 100W - FCC ID",
+      "url": "https://fccid.io/EWQ100W",
+      "date": "2010-04-28",
+      "last_updated": "2025-01-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RYK-7800A  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

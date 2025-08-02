@@ -1,0 +1,65 @@
+{
+  "id": "afe157da-a238-4bbf-a674-d86b54b02db2",
+  "model": "sonar-pro",
+  "created": 1752340016,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/HUFWP03001/357996.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2AIDW-ZZ-H-1-001",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.192-168-0-1login.org/zero-one-technology-routers/1944/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/HUFWP03001/357996.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID 2AIDW-ZZ-H-1-001",
+      "url": "https://fcc.report/FCC-ID/2AIDW-ZZ-H-1-001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Zero One Technology Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/zero-one-technology-routers/1944/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HUFWP03001  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "1d5dc478-6e5f-46be-b6e4-528ec0e51515",
+  "model": "sonar-pro",
+  "created": 1752335416,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend_VG-8050",
+    "https://fccid.io/L9V",
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+    "https://wikidevi.wi-cat.ru/Comtrend_CT-536+",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Comtrend VG-8050 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend_VG-8050",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend Corporation FCC ID Applications (L9V)",
+      "url": "https://fccid.io/L9V",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend CT-536+ - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Comtrend_CT-536+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for the Comtrend VG-8050[1][3]\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

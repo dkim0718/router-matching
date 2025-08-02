@@ -1,0 +1,65 @@
+{
+  "id": "a3b6f7a5-5650-4827-ac19-e90ebf25209e",
+  "model": "sonar-pro",
+  "created": 1752343182,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DI-624_rev_B1",
+    "https://deviwiki.com/wiki/D-Link_DI-624+",
+    "https://fcc.report/FCC-ID/KA2DI624D2",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-624+"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-624 rev B1",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-624_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DI-624+",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-624+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "KA2DI624D2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DI624D2",
+      "date": "2005-11-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-624+",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-624+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2T1130  \nsources: [2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

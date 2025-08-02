@@ -1,0 +1,65 @@
+{
+  "id": "7b4f52ac-5795-4c56-932e-19541af7e985",
+  "model": "sonar-pro",
+  "created": 1752341493,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.furbify.eu/access-point-ubiquiti-unifi-ap-ac-lr-mn-uap-ac-lr-fcc-id-swx-uapaclr-ic-6545a-uapaclr-with-mounting-bracket-without-poe-adapter-2360002",
+    "https://fcc.report/FCC-ID/SWX-UAP",
+    "https://dl.ubnt.com/guides/UniFi/UniFi_AP-AC-LR_QSG.pdf",
+    "https://help.ui.com/hc/en-us/articles/115006745988-UniFi-MAC-IDs-and-Date-Codes",
+    "https://dl.ubnt.com/guides/UniFi/UniFi_AP-PRO_AC_UG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti UniFi AP AC-LR (M/N: UAP-AC-LR, FCC ID: SWX- ...",
+      "url": "https://www.furbify.eu/access-point-ubiquiti-unifi-ap-ac-lr-mn-uap-ac-lr-fcc-id-swx-uapaclr-ic-6545a-uapaclr-with-mounting-bracket-without-poe-adapter-2360002",
+      "date": null,
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "FCC ID SWX-UAP",
+      "url": "https://fcc.report/FCC-ID/SWX-UAP",
+      "date": "2010-12-14",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "UniFi UAP-AC-LR Quick Start Guide",
+      "url": "https://dl.ubnt.com/guides/UniFi/UniFi_AP-AC-LR_QSG.pdf",
+      "date": null,
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "UniFi MAC IDs and Date Codes - Ubiquiti Help Center",
+      "url": "https://help.ui.com/hc/en-us/articles/115006745988-UniFi-MAC-IDs-and-Date-Codes",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "UniFi AP-PRO/AP-AC User Guide - UniFi Cloud Gateways",
+      "url": "https://dl.ubnt.com/guides/UniFi/UniFi_AP-PRO_AC_UG.pdf",
+      "date": null,
+      "last_updated": "2025-01-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-UAPACLR  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

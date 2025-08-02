@@ -1,0 +1,65 @@
+{
+  "id": "4399a730-b298-441c-8e3f-bca8585cbab2",
+  "model": "sonar-pro",
+  "created": 1752331521,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_R6400_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://device.report/netgear/16200342",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+    "https://fcc.report/FCC-ID/PY316200344"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear R6400 v2",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_R6400_v2",
+      "date": "2022-11-10",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "16200342 - Netgear Incorporated",
+      "url": "https://device.report/netgear/16200342",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+      "date": "2017-10-22",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "PY316200344 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY316200344",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316200342  \nsources: [1];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,546 @@
+{% extends "base.html" %}
+
+{% block title %}Review Interface - Router Matching{% endblock %}
+
+{% block content %}
+<!-- Progress Header -->
+<div class="progress-container">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <h4><i class="fas fa-search"></i> Review Interface</h4>
+            <div id="progressInfo" class="small text-muted">Loading...</div>
+        </div>
+        <div class="col-md-6">
+            <div class="progress mb-2">
+                <div id="progressBar" class="progress-bar progress-bar-striped" style="width: 0%">0%</div>
+            </div>
+            <div class="d-flex justify-content-between">
+                <button id="prevBtn" class="btn btn-outline-secondary btn-sm" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <div class="btn-group" role="group">
+                    <button id="skipBtn" class="btn btn-warning btn-sm">
+                        <i class="fas fa-forward"></i> Skip
+                    </button>
+                    <button id="flagBtn" class="btn btn-danger btn-sm">
+                        <i class="fas fa-flag"></i> Flag
+                    </button>
+                </div>
+                <button id="nextBtn" class="btn btn-outline-secondary btn-sm">
+                    <i class="fas fa-chevron-right"></i> Next
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- Main Content -->
+    <div class="col-lg-8">
+        <!-- Wiki Entry Display -->
+        <div id="wikiEntryCard" class="card wiki-entry-card mb-4">
+            <div class="card-header">
+                <h5><i class="fas fa-wifi"></i> Wiki Entry</h5>
+            </div>
+            <div class="card-body">
+                <div id="wikiEntryContent">
+                    <div class="text-center">
+                        <div class="spinner-border" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <p class="mt-2">Loading wiki entry...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Method Results Summary -->
+        <div id="methodResultsCard" class="card method-results-card mb-4" style="display: none;">
+            <div class="card-header">
+                <h5><i class="fas fa-trophy"></i> Method Predictions</h5>
+            </div>
+            <div class="card-body">
+                <div id="methodResultsContent"></div>
+            </div>
+        </div>
+        
+        <!-- Candidate Rankings -->
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-list-ol"></i> Candidate Rankings</h5>
+            </div>
+            <div class="card-body">
+                <!-- Method Tabs -->
+                <ul class="nav nav-tabs" id="methodTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="ensemble-tab" data-bs-toggle="tab" 
+                                data-bs-target="#ensemble" type="button" role="tab">
+                            <i class="fas fa-layer-group"></i> Ensemble
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="hybrid-tab" data-bs-toggle="tab" 
+                                data-bs-target="#hybrid" type="button" role="tab">
+                            <i class="fas fa-random"></i> Hybrid
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="faiss-tab" data-bs-toggle="tab" 
+                                data-bs-target="#faiss" type="button" role="tab">
+                            <i class="fas fa-search"></i> FAISS
+                        </button>
+                    </li>
+                </ul>
+                
+                <!-- Tab Content -->
+                <div class="tab-content mt-3" id="methodTabContent">
+                    <div class="tab-pane fade show active" id="ensemble" role="tabpanel">
+                        <div id="ensembleCandidates">
+                            <div class="text-center py-4">
+                                <div class="spinner-border spinner-border-sm" role="status"></div>
+                                <p class="mt-2 small">Loading candidates...</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="hybrid" role="tabpanel">
+                        <div id="hybridCandidates">
+                            <div class="text-center py-4">
+                                <div class="spinner-border spinner-border-sm" role="status"></div>
+                                <p class="mt-2 small">Loading candidates...</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="faiss" role="tabpanel">
+                        <div id="faissCandidates">
+                            <div class="text-center py-4">
+                                <div class="spinner-border spinner-border-sm" role="status"></div>
+                                <p class="mt-2 small">Loading candidates...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Annotation Sidebar -->
+    <div class="col-lg-4">
+        <div class="sticky-annotation">
+            <div class="card annotation-card">
+                <div class="card-header">
+                    <h5><i class="fas fa-edit"></i> Annotation</h5>
+                </div>
+                <div class="card-body">
+                    <form id="annotationForm">
+                        <!-- Match Quality -->
+                        <div class="mb-3">
+                            <label class="form-label"><strong>Match Quality</strong></label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="matchQuality" 
+                                       value="Perfect" id="perfect">
+                                <label class="form-check-label" for="perfect">
+                                    <i class="fas fa-star text-success"></i> Perfect Match
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="matchQuality" 
+                                       value="Good" id="good">
+                                <label class="form-check-label" for="good">
+                                    <i class="fas fa-thumbs-up text-primary"></i> Good Match
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="matchQuality" 
+                                       value="Partial" id="partial">
+                                <label class="form-check-label" for="partial">
+                                    <i class="fas fa-adjust text-warning"></i> Partial Match
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="matchQuality" 
+                                       value="Wrong" id="wrong">
+                                <label class="form-check-label" for="wrong">
+                                    <i class="fas fa-times text-danger"></i> Wrong Match
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="matchQuality" 
+                                       value="Uncertain" id="uncertain">
+                                <label class="form-check-label" for="uncertain">
+                                    <i class="fas fa-question text-secondary"></i> Uncertain
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Confidence -->
+                        <div class="mb-3">
+                            <label for="confidence" class="form-label"><strong>Confidence</strong></label>
+                            <select class="form-select" id="confidence" name="confidence">
+                                <option value="High">High</option>
+                                <option value="Medium" selected>Medium</option>
+                                <option value="Low">Low</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Notes -->
+                        <div class="mb-3">
+                            <label for="notes" class="form-label"><strong>Notes</strong></label>
+                            <textarea class="form-control" id="notes" name="notes" rows="3" 
+                                      placeholder="Detailed comments about this match..."></textarea>
+                        </div>
+                        
+                        <!-- Correct FCC ID -->
+                        <div class="mb-3">
+                            <label for="correctFccId" class="form-label">
+                                <strong>Correct FCC ID</strong> 
+                                <small class="text-muted">(if different)</small>
+                            </label>
+                            <input type="text" class="form-control" id="correctFccId" 
+                                   name="correctFccId" placeholder="Enter correct FCC ID">
+                        </div>
+                        
+                        <!-- Action Buttons -->
+                        <div class="review-actions">
+                            <div class="d-grid gap-2">
+                                <button type="submit" class="btn btn-success btn-lg">
+                                    <i class="fas fa-save"></i> Save & Next
+                                </button>
+                                <div class="row">
+                                    <div class="col">
+                                        <button type="button" id="skipFormBtn" class="btn btn-warning w-100">
+                                            <i class="fas fa-forward"></i> Skip
+                                        </button>
+                                    </div>
+                                    <div class="col">
+                                        <button type="button" id="flagFormBtn" class="btn btn-danger w-100">
+                                            <i class="fas fa-flag"></i> Flag
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    
+                    <!-- Review Timer -->
+                    <div class="mt-3 text-center">
+                        <small class="text-muted">
+                            <i class="fas fa-clock"></i> Review time: <span id="reviewTimer">00:00</span>
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Back to Dashboard -->
+<div class="mt-4 text-center">
+    <a href="{{ url_for('index') }}" class="btn btn-outline-secondary">
+        <i class="fas fa-arrow-left"></i> Back to Dashboard
+    </a>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+$(document).ready(function() {
+    let currentWikiIndex = null;
+    let reviewStartTime = null;
+    let timerInterval = null;
+    
+    // Load initial progress and wiki entry
+    loadProgress();
+    loadCurrentWikiEntry();
+    
+    function loadProgress() {
+        $.get('/api/progress')
+            .done(function(data) {
+                const progress = data.total_items > 0 ? Math.round((data.current_index / data.total_items) * 100) : 0;
+                $('#progressBar').css('width', progress + '%').text(progress + '%');
+                $('#progressInfo').text(`Strategy: ${data.strategy} | Progress: ${data.current_index}/${data.total_items} | Reviewed: ${data.items_reviewed}`);
+            })
+            .fail(function() {
+                $('#progressInfo').text('Error loading progress');
+            });
+    }
+    
+    function loadCurrentWikiEntry() {
+        $.get('/api/queue/next')
+            .done(function(data) {
+                currentWikiIndex = data.wiki_index;
+                displayWikiEntry(data);
+                loadCandidates(data.wiki_index);
+                loadExistingAnnotation(data.wiki_index);
+                startReviewTimer();
+            })
+            .fail(function(xhr) {
+                if (xhr.status === 404) {
+                    $('#wikiEntryContent').html(`
+                        <div class="text-center">
+                            <i class="fas fa-check-circle text-success" style="font-size: 3rem;"></i>
+                            <h4 class="mt-3">Review Complete!</h4>
+                            <p>You have completed all items in your current queue.</p>
+                            <a href="${'{{ url_for("index") }}'}" class="btn btn-primary">
+                                <i class="fas fa-arrow-left"></i> Back to Dashboard
+                            </a>
+                        </div>
+                    `);
+                } else {
+                    $('#wikiEntryContent').html(`
+                        <div class="alert alert-danger">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            Error loading wiki entry: ${xhr.responseJSON?.error || 'Unknown error'}
+                        </div>
+                    `);
+                }
+            });
+    }
+    
+    function displayWikiEntry(data) {
+        const knownFccId = data.known_fcc_id || 'N/A';
+        const year = data.year || 'N/A';
+        
+        $('#wikiEntryContent').html(`
+            <div class="row">
+                <div class="col-md-6">
+                    <h6><i class="fas fa-hashtag"></i> Entry #${data.wiki_index}</h6>
+                    <div class="mb-2"><strong>Brand:</strong> ${data.brand_norm}</div>
+                    <div class="mb-2"><strong>Device:</strong> ${data.device_norm}</div>
+                </div>
+                <div class="col-md-6">
+                    <div class="mb-2"><strong>Year:</strong> ${year}</div>
+                    <div class="mb-2"><strong>Known FCC ID:</strong> ${formatFccId(knownFccId)}</div>
+                    <div><strong>Dataset:</strong> <span class="badge bg-info">${data.dataset_name}</span></div>
+                </div>
+            </div>
+        `);
+        
+        // Show method results if available
+        if (data.ensemble_top_fcc) {
+            $('#methodResultsContent').html(`
+                <div class="row">
+                    <div class="col-md-4">
+                        <h6>Ensemble</h6>
+                        <div>FCC ID: ${formatFccId(data.ensemble_top_fcc)}</div>
+                        <div>Score: ${formatScore(data.ensemble_top_score)}</div>
+                        <div>GT Rank: <span class="badge ${data.ensemble_gt_rank === 1 ? 'bg-success' : data.ensemble_gt_rank <= 5 ? 'bg-warning' : 'bg-danger'}">${data.ensemble_gt_rank || 'N/A'}</span></div>
+                    </div>
+                    <div class="col-md-4">
+                        <h6>Hybrid</h6>
+                        <div>FCC ID: ${formatFccId(data.hybrid_top_fcc)}</div>
+                        <div>Score: ${formatScore(data.hybrid_top_score)}</div>
+                        <div>GT Rank: <span class="badge ${data.hybrid_gt_rank === 1 ? 'bg-success' : data.hybrid_gt_rank <= 5 ? 'bg-warning' : 'bg-danger'}">${data.hybrid_gt_rank || 'N/A'}</span></div>
+                    </div>
+                    <div class="col-md-4">
+                        <h6>FAISS</h6>
+                        <div>FCC ID: ${formatFccId(data.faiss_top_fcc)}</div>
+                        <div>Score: ${formatScore(data.faiss_top_score)}</div>
+                        <div>GT Rank: <span class="badge ${data.faiss_gt_rank === 1 ? 'bg-success' : data.faiss_gt_rank <= 5 ? 'bg-warning' : 'bg-danger'}">${data.faiss_gt_rank || 'N/A'}</span></div>
+                    </div>
+                </div>
+            `);
+            $('#methodResultsCard').show();
+        } else {
+            $('#methodResultsCard').hide();
+        }
+    }
+    
+    function loadCandidates(wikiIndex) {
+        $.get(`/api/wiki/${wikiIndex}/candidates`)
+            .done(function(data) {
+                displayCandidates('ensemble', data.ensemble || []);
+                displayCandidates('hybrid', data.hybrid || []);
+                displayCandidates('faiss', data.faiss || []);
+            })
+            .fail(function() {
+                ['ensemble', 'hybrid', 'faiss'].forEach(method => {
+                    $(`#${method}Candidates`).html(`
+                        <div class="alert alert-warning">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            Error loading ${method} candidates
+                        </div>
+                    `);
+                });
+            });
+    }
+    
+    function displayCandidates(method, candidates) {
+        if (candidates.length === 0) {
+            $(`#${method}Candidates`).html('<p class="text-muted">No candidates found</p>');
+            return;
+        }
+        
+        let tableHtml = `
+            <div class="table-responsive">
+                <table class="table table-sm candidate-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>FCC ID</th>
+                            <th>Score</th>
+                            <th>Product</th>
+                            <th>Firm</th>
+                            <th>Year</th>
+                            <th>GT</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+        `;
+        
+        candidates.slice(0, 10).forEach(candidate => {
+            const isGroundTruth = candidate.is_ground_truth;
+            const rowClass = isGroundTruth ? 'ground-truth' : '';
+            
+            tableHtml += `
+                <tr class="${rowClass}">
+                    <td class="text-center">${candidate.rank}</td>
+                    <td>${formatFccId(candidate.fcc_norm)}</td>
+                    <td>${formatScore(candidate.score)}</td>
+                    <td style="max-width: 200px; overflow: hidden; text-overflow: ellipsis;" title="${candidate.prod_norm || 'N/A'}">
+                        ${(candidate.prod_norm || 'N/A').substring(0, 50)}${(candidate.prod_norm || '').length > 50 ? '...' : ''}
+                    </td>
+                    <td style="max-width: 150px; overflow: hidden; text-overflow: ellipsis;" title="${candidate.firm_norm || 'N/A'}">
+                        ${(candidate.firm_norm || 'N/A').substring(0, 30)}${(candidate.firm_norm || '').length > 30 ? '...' : ''}
+                    </td>
+                    <td class="text-center">${candidate.year || 'N/A'}</td>
+                    <td class="text-center">
+                        <i class="fas fa-${isGroundTruth ? 'check text-success' : 'times text-muted'}"></i>
+                    </td>
+                </tr>
+            `;
+        });
+        
+        tableHtml += '</tbody></table></div>';
+        $(`#${method}Candidates`).html(tableHtml);
+    }
+    
+    function loadExistingAnnotation(wikiIndex) {
+        $.get(`/api/annotations/${wikiIndex}`)
+            .done(function(data) {
+                if (data && data.match_quality) {
+                    // Populate form with existing annotation
+                    $(`input[name="matchQuality"][value="${data.match_quality}"]`).prop('checked', true);
+                    $('#confidence').val(data.confidence || 'Medium');
+                    $('#notes').val(data.notes || '');
+                    $('#correctFccId').val(data.correct_fcc_id || '');
+                }
+            });
+    }
+    
+    function startReviewTimer() {
+        reviewStartTime = new Date();
+        clearInterval(timerInterval);
+        
+        timerInterval = setInterval(function() {
+            const elapsed = Math.floor((new Date() - reviewStartTime) / 1000);
+            const minutes = Math.floor(elapsed / 60);
+            const seconds = elapsed % 60;
+            $('#reviewTimer').text(`${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`);
+        }, 1000);
+    }
+    
+    function getReviewTimeSeconds() {
+        return reviewStartTime ? Math.floor((new Date() - reviewStartTime) / 1000) : 0;
+    }
+    
+    function clearAnnotationForm() {
+        $('#annotationForm')[0].reset();
+        $('input[name="matchQuality"]').prop('checked', false);
+        $('#confidence').val('Medium');
+    }
+    
+    function saveAnnotation(skipToNext = true) {
+        const matchQuality = $('input[name="matchQuality"]:checked').val();
+        
+        if (!matchQuality) {
+            showAlert('Please select a match quality before saving.', 'warning');
+            return;
+        }
+        
+        const annotationData = {
+            wiki_index: currentWikiIndex,
+            match_quality: matchQuality,
+            confidence: $('#confidence').val(),
+            notes: $('#notes').val(),
+            correct_fcc_id: $('#correctFccId').val(),
+            review_time_seconds: getReviewTimeSeconds()
+        };
+        
+        $.ajax({
+            url: '/api/annotations',
+            method: 'POST',
+            contentType: 'application/json',
+            data: JSON.stringify(annotationData)
+        })
+        .done(function() {
+            showAlert(`Annotation saved for wiki entry #${currentWikiIndex}`, 'success');
+            if (skipToNext) {
+                clearAnnotationForm();
+                loadProgress();
+                loadCurrentWikiEntry();
+            }
+        })
+        .fail(function(xhr) {
+            showAlert('Error saving annotation: ' + (xhr.responseJSON?.error || 'Unknown error'), 'danger');
+        });
+    }
+    
+    // Event handlers
+    $('#annotationForm').submit(function(e) {
+        e.preventDefault();
+        saveAnnotation(true);
+    });
+    
+    $('#skipBtn, #skipFormBtn').click(function() {
+        showAlert(`Skipped wiki entry #${currentWikiIndex}`, 'info');
+        clearAnnotationForm();
+        loadProgress();
+        loadCurrentWikiEntry();
+    });
+    
+    $('#flagBtn, #flagFormBtn').click(function() {
+        const annotationData = {
+            wiki_index: currentWikiIndex,
+            match_quality: 'Flagged',
+            confidence: 'Low',
+            notes: `FLAGGED FOR REVIEW: ${$('#notes').val()}`,
+            correct_fcc_id: '',
+            review_time_seconds: 0
+        };
+        
+        $.ajax({
+            url: '/api/annotations',
+            method: 'POST',
+            contentType: 'application/json',
+            data: JSON.stringify(annotationData)
+        })
+        .done(function() {
+            showAlert(`Flagged wiki entry #${currentWikiIndex} for additional review`, 'warning');
+            clearAnnotationForm();
+            loadProgress();
+            loadCurrentWikiEntry();
+        })
+        .fail(function(xhr) {
+            showAlert('Error flagging entry: ' + (xhr.responseJSON?.error || 'Unknown error'), 'danger');
+        });
+    });
+    
+    // Navigation buttons (placeholder - would need backend support)
+    $('#prevBtn').click(function() {
+        showAlert('Previous navigation not yet implemented', 'info');
+    });
+    
+    $('#nextBtn').click(function() {
+        loadCurrentWikiEntry();
+    });
+    
+    // Auto-save draft every 30 seconds
+    setInterval(function() {
+        const matchQuality = $('input[name="matchQuality"]:checked').val();
+        if (matchQuality && currentWikiIndex) {
+            // Could implement draft saving here
+        }
+    }, 30000);
+});
+</script>
+{% endblock %}

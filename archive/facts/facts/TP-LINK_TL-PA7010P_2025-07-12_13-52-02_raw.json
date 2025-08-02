@@ -1,0 +1,65 @@
+{
+  "id": "4b03fa15-91dd-4b3c-bede-5cdd1282c2ad",
+  "model": "sonar-pro",
+  "created": 1752342722,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/us/home-networking/powerline/tl-wpa7510-kit/",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Powerline_series",
+    "https://fcc.report/FCC-ID/2AXJ4TXE70UH",
+    "https://fcc.report/FCC-ID/TE7CPE210"
+  ],
+  "search_results": [
+    {
+      "title": "TL-WPA7510 KIT | AV1000 Gigabit Powerline ac Wi-Fi Kit",
+      "url": "https://www.tp-link.com/us/home-networking/powerline/tl-wpa7510-kit/",
+      "date": "2025-06-09",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK Powerline series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Powerline_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AXJ4TXE70UH",
+      "url": "https://fcc.report/FCC-ID/2AXJ4TXE70UH",
+      "date": null,
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "TE7CPE210 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7CPE210",
+      "date": "2015-03-01",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7P7  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

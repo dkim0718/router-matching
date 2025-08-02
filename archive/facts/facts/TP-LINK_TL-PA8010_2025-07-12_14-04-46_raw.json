@@ -1,0 +1,65 @@
+{
+  "id": "a4eb79e7-eb90-4a69-840b-a1bff843fccd",
+  "model": "sonar-pro",
+  "created": 1752343486,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 106,
+    "total_tokens": 169,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://static.tp-link.com/res/down/doc/TL-PA8010_KIT(UK)_V1_UG.pdf",
+    "https://www.tp-link.com/us/home-networking/powerline/tl-wpa8730-kit/",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Powerline_series"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] TL-PA8010 AV1200 Gigabit Powerline Adapter - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-PA8010_KIT(UK)_V1_UG.pdf",
+      "date": "2016-01-20",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "AC1750 Wi-Fi Range Extender, AV1200 Powerline Edition",
+      "url": "https://www.tp-link.com/us/home-networking/powerline/tl-wpa8730-kit/",
+      "date": "2025-06-09",
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "List of PowerLine Devices - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK Powerline series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Powerline_series",
+      "date": "2019-11-30",
+      "last_updated": "2025-05-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed in provided sources\n\nsources: [1][5]\n\nBased on the search results, there is no explicit FCC ID provided for the TP-LINK TL-PA8010 model. The sources mention that the device complies with FCC regulations and list related models but do not specify the actual FCC ID for this unit. If you need the exact FCC ID, it is usually located on the label on the back or bottom of the device, or you can search the FCC database using the product model number."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

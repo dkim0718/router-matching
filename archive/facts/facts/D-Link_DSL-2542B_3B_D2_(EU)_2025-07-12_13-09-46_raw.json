@@ -1,0 +1,65 @@
+{
+  "id": "91332a62-1fe0-4ce0-be08-2eb2e025b634",
+  "model": "sonar-pro",
+  "created": 1752340186,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 129,
+    "total_tokens": 199,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/si/sl/products/dsl-2542b-asdl-wired-modem-router",
+    "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2600B",
+    "https://ftp.dlink.de/dsl/dsl-2542b/documentation/DSL-2542B_ds_revd_Datasheet_en.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U"
+  ],
+  "search_results": [
+    {
+      "title": "DSL-2542B ASDL Wired Modem Router - D-Link",
+      "url": "https://www.dlink.com/si/sl/products/dsl-2542b-asdl-wired-modem-router",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DSL-2640U ADSL2+ 4-port Wireless Router Label Diagram 2640B ...",
+      "url": "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2600B - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2600B",
+      "date": "2020-11-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] ADSL2+ 4-PORT MODEM ROUTER - DLink FTP",
+      "url": "https://ftp.dlink.de/dsl/dsl-2542b/documentation/DSL-2542B_ds_revd_Datasheet_en.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2500U - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the available sources for the D-Link DSL-2542B/3B D2 (EU). The official datasheet confirms FCC Part 15 Class B compliance but does not provide an FCCID[4]. Related D-Link DSL modem-router models, such as DSL-2600B and DSL-2500U, use FCCIDs KA2SL2600UT and MSQAAM6KVIB6[3][5], but these cannot be conclusively matched to the DSL-2542B/3B D2 without more specific documentation.\n\nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

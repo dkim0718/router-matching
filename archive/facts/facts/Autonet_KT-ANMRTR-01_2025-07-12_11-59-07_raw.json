@@ -1,0 +1,65 @@
+{
+  "id": "b4f02b76-0efb-4c21-95c5-601fa838ed18",
+  "model": "sonar-pro",
+  "created": 1752335947,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Autonet_KT-ANMRTR-01",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/VOI-ANMSTWRTR-01/RF-Exposure-Info/Antenna-Data-1101083"
+  ],
+  "search_results": [
+    {
+      "title": "Fix Me/Fix/Embedded System - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Autonet KT-ANMRTR-01 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Autonet_KT-ANMRTR-01",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ANMSTWRTR-01 In-Car Router RF Exposure Info Antenna ... - FCC ID",
+      "url": "https://fccid.io/VOI-ANMSTWRTR-01/RF-Exposure-Info/Antenna-Data-1101083",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABLK-813GV2-1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

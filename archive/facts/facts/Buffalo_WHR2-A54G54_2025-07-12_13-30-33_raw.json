@@ -1,0 +1,65 @@
+{
+  "id": "e2836354-bf11-4eaa-8699-36eac1727d76",
+  "model": "sonar-pro",
+  "created": 1752341433,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 72,
+    "total_tokens": 135,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+    "https://fccid.io/FDI-09101540-0",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Default SSID (2.4GHz) - FC MODEL: WHR-HP-G54 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BUFFALO . Wireless Access Point 09101540-0 FCC ID FDI ...",
+      "url": "https://fccid.io/FDI-09101540-0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki - DD-WRT Forum",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable (Japan model; no FCCID)\n\nsources: [3]\n\nThe Buffalo WHR2-A54G54 is identified in the DD-WRT device database as a Japan-only model, and no FCC ID is listed for it. This suggests it was not certified for the US market and does not have an FCCID[3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

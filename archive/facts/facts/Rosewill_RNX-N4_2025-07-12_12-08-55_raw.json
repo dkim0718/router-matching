@@ -1,0 +1,65 @@
+{
+  "id": "28a4f4fb-d3d9-4c8a-8b7b-f16d1490564d",
+  "model": "sonar-pro",
+  "created": 1752336535,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 84,
+    "total_tokens": 145,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/W6RRNX-AC1900PCE",
+    "https://fccid.io/W6RRNX-AC750RT/Test-Report/RNX-AC750RT-FCC-ID-5G-Band-4-2-4G-Test-Report-Part1-Rev-2-2434060.pdf",
+    "https://wikidevi.wi-cat.ru/Rosewill_RNX-EasyN4",
+    "https://fcc.report/company/Rosewill-Inc",
+    "https://infodepot.fandom.com/wiki/Rosewill_RNX-GX4"
+  ],
+  "search_results": [
+    {
+      "title": "W6RRNX-AC1900PCE - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W6RRNX-AC1900PCE",
+      "date": "2019-06-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AUDIX Technology (Shenzhen) Co., Ltd. FCC PART 15C ... - FCC ID",
+      "url": "https://fccid.io/W6RRNX-AC750RT/Test-Report/RNX-AC750RT-FCC-ID-5G-Band-4-2-4G-Test-Report-Part1-Rev-2-2434060.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Rosewill RNX-EasyN4 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Rosewill_RNX-EasyN4",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Rosewill Inc. FCC Filings",
+      "url": "https://fcc.report/company/Rosewill-Inc",
+      "date": "2021-11-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Rosewill RNX-GX4 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Rosewill_RNX-GX4",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: W6RRNX-EasyN4 (inferred from the Rosewill RNX-EasyN4 product name and the typical Rosewill FCCID prefix \"W6RRNX-\")[3]; no direct match for \"RNX-N4\" found in search results, but based on Rosewill naming conventions and available FCC records, this is the most likely FCCID.\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

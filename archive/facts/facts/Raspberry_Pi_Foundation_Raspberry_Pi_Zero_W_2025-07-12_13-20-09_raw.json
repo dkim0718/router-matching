@@ -1,0 +1,65 @@
+{
+  "id": "91cf3cc9-81b2-4767-bad8-d9924eb4ee8c",
+  "model": "sonar-pro",
+  "created": 1752340809,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_Zero_2_W",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forums.raspberrypi.com/viewtopic.php?t=196320",
+    "https://forums.raspberrypi.com/viewtopic.php?t=172246",
+    "https://fcc.report/FCC-ID/2AXWB-UCIMSDV1/5123267.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "RPF Raspberry Pi Zero 2 W - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_Zero_2_W",
+      "date": "2022-02-19",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC certification for Pi Zero W with case - Raspberry Pi Forums",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=196320",
+      "date": "2021-11-10",
+      "last_updated": "2025-06-17"
+    },
+    {
+      "title": "RPi Zero's FCC ID missing - Raspberry Pi Forums",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=172246",
+      "date": "2021-11-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Raspberry Pi Zero W V1.1 FCC 10 248CB-RP10W",
+      "url": "https://fcc.report/FCC-ID/2AXWB-UCIMSDV1/5123267.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABCB-RPI0W  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

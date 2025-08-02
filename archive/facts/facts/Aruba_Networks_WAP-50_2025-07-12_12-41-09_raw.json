@@ -1,0 +1,65 @@
+{
+  "id": "0cfbacf7-9f5d-4b88-8d23-a52cde803e93",
+  "model": "sonar-pro",
+  "created": 1752338469,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 40,
+    "total_tokens": 102,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Aruba_Networks_WAP-50",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks_WAP-50",
+    "https://wikidevi.wi-cat.ru/Aruba_Networks",
+    "https://fcc.report/FCC-ID/HEDWA6101BACC/320342.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Aruba Networks WAP-50 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks_WAP-50",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Aruba Networks WAP-50 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks_WAP-50",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks",
+      "date": "2024-10-17",
+      "last_updated": "2024-10-30"
+    },
+    {
+      "title": "Material: metalized + Glossy PP thickness: .2 mm Adhesive: UL ...",
+      "url": "https://fcc.report/FCC-ID/HEDWA6101BACC/320342.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWA6101BACC; HEDWA3101ACC; HEDM506BWN3601A\nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

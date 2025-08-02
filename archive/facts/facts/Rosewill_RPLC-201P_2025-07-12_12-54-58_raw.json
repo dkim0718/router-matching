@@ -1,0 +1,65 @@
+{
+  "id": "7a517241-14a8-49ef-8b0a-c97faaaf0c6e",
+  "model": "sonar-pro",
+  "created": 1752339298,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Rosewill",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/Rosewill/rplc_201_user_20guide1400124180470.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_Gongjin_Electronics",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Rosewill - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Rosewill",
+      "date": "2020-12-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of PowerLine Devices - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": null
+    },
+    {
+      "title": "200Mbps Powerline Ethernet Adapter RPLC-201",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/Rosewill/rplc_201_user_20guide1400124180470.pdf",
+      "date": null,
+      "last_updated": "2024-05-15"
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_Gongjin_Electronics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found\n\nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

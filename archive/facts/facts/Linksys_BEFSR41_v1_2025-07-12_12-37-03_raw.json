@@ -1,0 +1,65 @@
+{
+  "id": "0ccf3e7b-ec3e-4fff-8a44-703506c4daf4",
+  "model": "sonar-pro",
+  "created": 1752338223,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+    "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Category:Linksys",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys/Linksys Page 3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "List of Linksys Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Category:Linksys - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Category:Linksys",
+      "date": "2000-01-01",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\n\nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

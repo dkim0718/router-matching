@@ -1,0 +1,65 @@
+{
+  "id": "b8f59f4f-330b-4b81-b94f-4f3eefc753f9",
+  "model": "sonar-pro",
+  "created": 1752334680,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Linksys_WPS54GU2",
+    "https://www.eiwellspring.org/tech/FCC_ID.htm",
+    "https://techinfodepot.shoutwiki.com/wiki/Soyo_AWRO3101"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys WPS54GU2",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WPS54GU2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.htm",
+      "date": "2004-12-01",
+      "last_updated": "2025-01-17"
+    },
+    {
+      "title": "Soyo AWRO3101 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Soyo_AWRO3101",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4ARM904; M4Y-XG-600  \nsources: [5][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

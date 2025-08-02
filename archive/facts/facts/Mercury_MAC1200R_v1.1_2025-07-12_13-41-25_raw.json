@@ -1,0 +1,65 @@
+{
+  "id": "73d763e9-4481-4ce1-805b-fa02439a083b",
+  "model": "sonar-pro",
+  "created": 1752342084,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 50,
+    "total_tokens": 114,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Mercury_MAC1200R_v1.1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/2AXJ4BE805",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/ODMAC1200R"
+  ],
+  "search_results": [
+    {
+      "title": "Mercury MAC1200R v1.1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Mercury_MAC1200R_v1.1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID 2AXJ4BE805 BE19000 Tri-Band Wi-Fi 7 Router by TP-Link ...",
+      "url": "https://fccid.io/2AXJ4BE805",
+      "date": null,
+      "last_updated": "2024-09-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "OvisLink Corp. 1200Mbps 802.11AC AP Router AC1200R - FCC ID",
+      "url": "https://fccid.io/ODMAC1200R",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for Mercury MAC1200R v1.1[1]; possible match FCCID: ODMAC1200R (OvisLink AC1200R)[5]  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

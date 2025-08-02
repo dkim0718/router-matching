@@ -1,0 +1,65 @@
+{
+  "id": "4b383a34-b9d4-4d42-b830-4b032f5b01af",
+  "model": "sonar-pro",
+  "created": 1752337721,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/SAPIDO",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SAPIDO_RB-1232",
+    "https://www.manualslib.com/manual/889367/Sapido-Rb-1232.html",
+    "https://device.report/sapido"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/SAPIDO",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/SAPIDO",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SAPIDO RB-1232 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SAPIDO_RB-1232",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SAPIDO RB-1232 USER MANUAL Pdf Download | ManualsLib",
+      "url": "https://www.manualslib.com/manual/889367/Sapido-Rb-1232.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sapido Technology Inc. Device Database",
+      "url": "https://device.report/sapido",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for SAPIDO RB-1232[3].\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

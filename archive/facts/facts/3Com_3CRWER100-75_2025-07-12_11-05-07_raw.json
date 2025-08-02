@@ -1,0 +1,65 @@
+{
+  "id": "76e9e4bc-9430-495c-9ba9-00af22a3ac56",
+  "model": "sonar-pro",
+  "created": 1752332707,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWER100-75",
+    "https://fcc.report/company/3com-Corp",
+    "https://www.newegg.com/3com-3crwer100-75-ieee-802-3-3u-ieee-802-11b-g/p/N82E16833105029",
+    "https://fccid.io/ANATEL/01364-08-02880/Manual/190FBE47-998B-4347-87DE-4F2A9029E466",
+    "https://deviwiki.com/wiki/3Com_OfficeConnect_3CRWER200-75"
+  ],
+  "search_results": [
+    {
+      "title": "3Com 3CRWER100-75 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWER100-75",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3Com Corporation FCC Filings",
+      "url": "https://fcc.report/company/3com-Corp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3com 3CRWER100-75 OfficeConnect Wireless Cable/DSL ...",
+      "url": "https://www.newegg.com/3com-3crwer100-75-ieee-802-3-3u-ieee-802-11b-g/p/N82E16833105029",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Manual Manual 3CREVF100-73, 3Com Corporation - FCC ID",
+      "url": "https://fccid.io/ANATEL/01364-08-02880/Manual/190FBE47-998B-4347-87DE-4F2A9029E466",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3Com OfficeConnect 3CRWER200-75",
+      "url": "https://deviwiki.com/wiki/3Com_OfficeConnect_3CRWER200-75",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O9C-WL537  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "042953a6-7f82-47a4-b0e6-605cf2b73a5c",
+  "model": "sonar-pro",
+  "created": 1752337664,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://router-network.com/phicomm/fd-364n-a2-0",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TrendChip",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://www.192-168-0-1login.org/router/phicomm/fd-364n/6987/"
+  ],
+  "search_results": [
+    {
+      "title": "PHICOMM - FD-364N A2.0 Default Login and Password",
+      "url": "https://router-network.com/phicomm/fd-364n-a2-0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TrendChip - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TrendChip",
+      "date": "2013-06-16",
+      "last_updated": "2025-02-16"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Phicomm FD-364N - default username/password and default router IP",
+      "url": "https://www.192-168-0-1login.org/router/phicomm/fd-364n/6987/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YJYDS204WA  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

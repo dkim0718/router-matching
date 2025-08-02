@@ -1,0 +1,65 @@
+{
+  "id": "235e32f2-3f83-49ab-98b4-3d35422b4ddd",
+  "model": "sonar-pro",
+  "created": 1752343370,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 24,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/OSZ39300A/354534.pdf",
+    "https://fcc.report/FCC-ID/osz39300a/354534.pdf",
+    "https://www.192-168-1-1-ip.co/manuals/2081.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Intersil_ISL39300A"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] OSZ39300A - FCC Report",
+      "url": "https://fcc.report/FCC-ID/OSZ39300A/354534.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] OSZ39300A - FCC Report",
+      "url": "https://fcc.report/FCC-ID/osz39300a/354534.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Intersil ISL39300A IEEE 802.11a/g WLAN Access Point User ...",
+      "url": "https://www.192-168-1-1-ip.co/manuals/2081.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Intersil ISL39300A - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intersil_ISL39300A",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: OSZ39300A; RGS39300A  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

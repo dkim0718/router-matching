@@ -1,0 +1,65 @@
+{
+  "id": "704087e3-2154-4775-8a81-afe617ed3517",
+  "model": "sonar-pro",
+  "created": 1752335561,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.192-168-0-1login.org/manual_8639_zxdsl_931vii_netvigator.pdf",
+    "https://en.ipshu.com/router/13931",
+    "https://techinfodepot.shoutwiki.com/wiki/ZTE_ZXDSL_931WII_V1"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZTE",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZXDSL 931WII",
+      "url": "https://www.192-168-0-1login.org/manual_8639_zxdsl_931vii_netvigator.pdf",
+      "date": null,
+      "last_updated": "2024-12-08"
+    },
+    {
+      "title": "ZTE ZXDSL-931WII-V1 Login Page Username Password - IPshu",
+      "url": "https://en.ipshu.com/router/13931",
+      "date": "2022-08-17",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "ZTE ZXDSL 931WII V1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZTE_ZXDSL_931WII_V1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q78-ZXDSL931WII  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

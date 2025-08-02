@@ -1,0 +1,65 @@
+{
+  "id": "9790362e-7ad5-47e5-bec3-bee24e821b09",
+  "model": "sonar-pro",
+  "created": 1752335536,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TE7EAP225/3108239.pdf",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fcc.report/FCC-ID/TE7EAP225",
+    "https://deviwiki.com/wiki/TP-LINK_EAP225_v1.x",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_eap225-outdoor_v1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RF Exposure Evaluation Declaration - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TE7EAP225/3108239.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TE7EAP225 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7EAP225",
+      "date": "2016-08-24",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "TP-LINK EAP225 v1.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_EAP225_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link EAP225-Outdoor v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_eap225-outdoor_v1",
+      "date": "2025-03-19",
+      "last_updated": "2025-03-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7EAP225  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

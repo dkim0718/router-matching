@@ -1,0 +1,65 @@
+{
+  "id": "282a87cb-2404-4e0f-9831-7c88534c7128",
+  "model": "sonar-pro",
+  "created": 1752333262,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DSL-2750U_rev_U1",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2750U",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2750B_rev_B1",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+    "https://deviwiki.com/wiki/D-Link_DSL-2750U_rev_C1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2750U rev U1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2750U_rev_U1",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "D-Link DSL-2750U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2750U",
+      "date": "2020-08-24",
+      "last_updated": "2025-01-12"
+    },
+    {
+      "title": "D-Link DSL-2750B rev B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2750B_rev_B1",
+      "date": "2020-09-29",
+      "last_updated": "2024-12-19"
+    },
+    {
+      "title": "D-Link DSL-2640 series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2750U rev C1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2750U_rev_C1",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DSL-2750U  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

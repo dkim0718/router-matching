@@ -1,0 +1,65 @@
+{
+  "id": "207b89de-eabe-4ed3-8db0-446f3869aea3",
+  "model": "sonar-pro",
+  "created": 1752337814,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 46,
+    "total_tokens": 106,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/HN2MPCI3A-20/Test-Report/FCC-Authorization-for-WA21-and-WA22-Access-Points-264060",
+    "https://fcc.report/FCC-ID/HN2MPCI3A-20/264060.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Intermec_WA21",
+    "https://sps-support.honeywell.com/s/article/Where-to-find-the-Harmonized-Tariff-Code-Country-of-Origin-or-the-FCC-ID-for-Intermec-Devices",
+    "https://fcc.report/FCC-ID/HN21555-900"
+  ],
+  "search_results": [
+    {
+      "title": "Intermec Technologies MPCI3A-20 - FCC ID",
+      "url": "https://fccid.io/HN2MPCI3A-20/Test-Report/FCC-Authorization-for-WA21-and-WA22-Access-Points-264060",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Exhibit S: FCC Authorization for WA21 & WA22 Access Points FCC ID",
+      "url": "https://fcc.report/FCC-ID/HN2MPCI3A-20/264060.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intermec WA21 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intermec_WA21",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Where to find the Harmonized Tariff Code, Country of Origin or the ...",
+      "url": "https://sps-support.honeywell.com/s/article/Where-to-find-the-Harmonized-Tariff-Code-Country-of-Origin-or-the-FCC-ID-for-Intermec-Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HN21555-900 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/HN21555-900",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HN2MPCI3A-20; HN2WAMIG2; HN2WN-5MP01; OSZ38001M\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "319b9e1f-cc07-4876-85f3-932cf64ad84f",
+  "model": "sonar-pro",
+  "created": 1752343315,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://manuals.plus/wp-content/sideloads/motorola-arris-surfboard-sb6121-manual-optimized.pdf",
+    "https://community.surfboard.com/modem-general-40/network-name-and-password-sb6121-2531",
+    "https://www.vmedia.ca/support/documents/Motorola_SB6121_Installation_Guide.pdf",
+    "https://community.surfboard.com/modem-general-40/network-and-password-sb6121-2530",
+    "https://techinfodepot.shoutwiki.com/wiki/Time_Warner"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Motorola SURFboard\u00ae - SB6121 DOCSIS 3.0\u00ae Cable Modem",
+      "url": "https://manuals.plus/wp-content/sideloads/motorola-arris-surfboard-sb6121-manual-optimized.pdf",
+      "date": null,
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "Network Name and Password - SB6121 - SURFboard Community",
+      "url": "https://community.surfboard.com/modem-general-40/network-name-and-password-sb6121-2531",
+      "date": "2024-01-09",
+      "last_updated": "2024-12-09"
+    },
+    {
+      "title": "[PDF] Motorola SURFboard\u00ae - SB6121 DOCSIS 3.0\u00ae Cable Modem",
+      "url": "https://www.vmedia.ca/support/documents/Motorola_SB6121_Installation_Guide.pdf",
+      "date": null,
+      "last_updated": "2024-10-07"
+    },
+    {
+      "title": "Network and Password sb6121 - SURFboard Community - Arris",
+      "url": "https://community.surfboard.com/modem-general-40/network-and-password-sb6121-2530",
+      "date": "2024-01-09",
+      "last_updated": "2024-09-24"
+    },
+    {
+      "title": "Time Warner - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Time_Warner",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDSB6121  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

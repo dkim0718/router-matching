@@ -1,0 +1,58 @@
+{
+  "id": "9b58d250-61a4-4c05-b373-c0145c8288e7",
+  "model": "sonar-pro",
+  "created": 1752341714,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.report/eas/desay-a-v-science-and-technology-co-ltd/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/XJGDS0001/Letter/model-number-differences-1144336.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Desay_DS-B052"
+  ],
+  "search_results": [
+    {
+      "title": "DESAY A & V SCIENCE AND TECHNOLOGY CO.,LTD",
+      "url": "https://fccid.report/eas/desay-a-v-science-and-technology-co-ltd/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Untitled - FCC ID",
+      "url": "https://fccid.io/XJGDS0001/Letter/model-number-differences-1144336.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Desay DS-B052 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Desay_DS-B052",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XJGDS0004\nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

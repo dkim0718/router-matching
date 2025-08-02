@@ -1,0 +1,65 @@
+{
+  "id": "ad54d713-2254-4cf8-9051-220479a313d0",
+  "model": "sonar-pro",
+  "created": 1752331369,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/OEN-EBOX/1746006.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.192-168-1-1-ip.co/manuals/2486.pdf",
+    "https://vdoc.pub/documents/digital-evidence-and-computer-crime-forensic-science-computers-and-the-internet-7nolh2vp8ks0",
+    "https://deviwiki.com/wiki/Rockchip"
+  ],
+  "search_results": [
+    {
+      "title": "OEN-EBOX IC",
+      "url": "https://fcc.report/FCC-ID/OEN-EBOX/1746006.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Make the TV Revolution !",
+      "url": "https://www.192-168-1-1-ip.co/manuals/2486.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Digital Evidence And Computer Crime: Forensic Science ...",
+      "url": "https://vdoc.pub/documents/digital-evidence-and-computer-crime-forensic-science-computers-and-the-internet-7nolh2vp8ks0",
+      "date": null,
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "Rockchip",
+      "url": "https://deviwiki.com/wiki/Rockchip",
+      "date": "2019-02-28",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: OEN-EBOX\nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

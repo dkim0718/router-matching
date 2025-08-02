@@ -1,0 +1,65 @@
+{
+  "id": "2af9a22d-ed44-45b0-812b-0a99ece1b84f",
+  "model": "sonar-pro",
+  "created": 1752332062,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Proxim_Harmony_8550",
+    "https://fcc.report/FCC-ID/IMK-HARDSAP/122258.pdf",
+    "https://fccid.io/IMK-HARDSAP/Test-Report/Processing-Gain-Test-cover-letter-122423.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://cybarcode.com/proxim/wireless/access_point/openair/7550"
+  ],
+  "search_results": [
+    {
+      "title": "Proxim Harmony 8550",
+      "url": "https://wikidevi.wi-cat.ru/Proxim_Harmony_8550",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Not to scale. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/IMK-HARDSAP/122258.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Processing Gain Test 15.247(e) - FCC ID",
+      "url": "https://fccid.io/IMK-HARDSAP/Test-Report/Processing-Gain-Test-cover-letter-122423.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Proxim 7550 | David E. Spence, Inc., DBA Cybarcode",
+      "url": "https://cybarcode.com/proxim/wireless/access_point/openair/7550",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMK-HARDSAP  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

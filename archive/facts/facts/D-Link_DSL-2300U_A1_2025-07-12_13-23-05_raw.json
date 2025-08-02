@@ -1,0 +1,65 @@
+{
+  "id": "433bd949-9068-48d6-b8d8-50ac567007a0",
+  "model": "sonar-pro",
+  "created": 1752340985,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL_series",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.ru/en/products/3/645.html"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL_series",
+      "date": "2024-12-09",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DSL-2300U",
+      "url": "https://www.dlink.ru/en/products/3/645.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

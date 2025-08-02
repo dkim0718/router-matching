@@ -1,0 +1,65 @@
+{
+  "id": "fafb08bf-d9bc-45b7-9583-57f53715723b",
+  "model": "sonar-pro",
+  "created": 1752343771,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://armstrongonewire.com/Content/Documents/SB4100_manual.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://d15yx0mnc9teae.cloudfront.net/sites/default/files/Motorola_SB4101_User_Guide-1415902846.pdf",
+    "https://www.manualslib.com/manual/296846/Motorola-Sb4100.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Arris"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] SB4100 - Armstrong",
+      "url": "https://armstrongonewire.com/Content/Documents/SB4100_manual.pdf",
+      "date": null,
+      "last_updated": "2024-08-24"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Motorola SB4101 User Guide Cable Modem - Cloudfront.net",
+      "url": "https://d15yx0mnc9teae.cloudfront.net/sites/default/files/Motorola_SB4101_User_Guide-1415902846.pdf",
+      "date": null,
+      "last_updated": "2024-10-21"
+    },
+    {
+      "title": "Motorola SB4100 Datasheet - Modem - ManualsLib",
+      "url": "https://www.manualslib.com/manual/296846/Motorola-Sb4100.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arris - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDSB4100\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "33b71777-0217-4c20-b478-789a372cf975",
+  "model": "sonar-pro",
+  "created": 1752335437,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://wikidevi.wi-cat.ru/Edimax_BR-6435nD",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+    "https://deviwiki.com/wiki/Ralink_RT3352",
+    "https://fcc.report/FCC-ID/NDD9562081312"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6435nD - WikiDevi.Wi-Cat.RU",
+      "url": "http://wikidevi.wi-cat.ru/Edimax_BR-6435nD",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "Ralink RT3352 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Ralink_RT3352",
+      "date": "2017-07-14",
+      "last_updated": null
+    },
+    {
+      "title": "NDD9562081312 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9562081312",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564351207  \nsources: ;[1];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

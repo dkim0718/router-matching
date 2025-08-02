@@ -1,0 +1,65 @@
+{
+  "id": "b34dd5f7-8e89-4560-9cf2-05d381202a1c",
+  "model": "sonar-pro",
+  "created": 1752335447,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/HP_Wireless_Printer_Upgrade_USB_Stick_(RSVLD-0604)",
+    "https://techinfodepot.shoutwiki.com/wiki/HP",
+    "https://fccid.io/B94RSVLD0603/User-Manual/User-manual-687576",
+    "http://www.hp.com/ctg/Manual/c00848362.pdf",
+    "https://fccid.io/B94RSVLD0603/Label/Label-information-687569"
+  ],
+  "search_results": [
+    {
+      "title": "HP Wireless Printer Upgrade USB Stick (RSVLD-0604 ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HP_Wireless_Printer_Upgrade_USB_Stick_(RSVLD-0604)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RSVLD0603 HP Wireless Printing Upgrade Kit User Manual Hewlett ...",
+      "url": "https://fccid.io/B94RSVLD0603/User-Manual/User-manual-687576",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] HP Wireless Printing Upgrade Kit",
+      "url": "http://www.hp.com/ctg/Manual/c00848362.pdf",
+      "date": null,
+      "last_updated": "2024-12-28"
+    },
+    {
+      "title": "Hewlett-Packard HP Wireless Printing Upgrade Kit - FCC ID",
+      "url": "https://fccid.io/B94RSVLD0603/Label/Label-information-687569",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: B94RSVLD0603  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

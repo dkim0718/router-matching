@@ -1,0 +1,65 @@
+{
+  "id": "69dadcf8-2184-40aa-82fc-c4fdcdc00fa4",
+  "model": "sonar-pro",
+  "created": 1752340592,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 22,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Huawei",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/company/Huawei-Technologies-Co-L-T-D"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Huawei - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Huawei",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Huawei Technologies Co.,Ltd FCC Filings",
+      "url": "https://fcc.report/company/Huawei-Technologies-Co-L-T-D",
+      "date": "2022-01-26",
+      "last_updated": "2025-02-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Huawei HG655d in available sources.\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

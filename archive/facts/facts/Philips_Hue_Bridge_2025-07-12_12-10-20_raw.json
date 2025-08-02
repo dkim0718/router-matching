@@ -1,0 +1,65 @@
+{
+  "id": "483fb047-fa55-4424-ac36-5c15adf0a4a5",
+  "model": "sonar-pro",
+  "created": 1752336620,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 41,
+    "total_tokens": 99,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/O3M324131201801",
+    "https://device.report/fccid/2agbw3241312018ax",
+    "https://device.report/fccid/o3m324131201801",
+    "https://techinfodepot.shoutwiki.com/wiki/Philips_Hue_Bridge",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID O3M324131201801 Philips HUE bridge 2.0 by Philips ...",
+      "url": "https://fccid.io/O3M324131201801",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Philips HUE Bridge 2.1",
+      "url": "https://device.report/fccid/2agbw3241312018ax",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Philips HUE bridge 2.0",
+      "url": "https://device.report/fccid/o3m324131201801",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Philips Hue Bridge - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Philips_Hue_Bridge",
+      "date": "2012-08-31",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O3M324131201801; 2AGBW3241312018AX; EW780-8913-00  \nsources: [1]; [2]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "95369976-e3b7-4cbe-8dc6-5298dad27c71",
+  "model": "sonar-pro",
+  "created": 1752339057,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 36,
+    "total_tokens": 99,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edimax_PCB_ID",
+    "https://wikidevi.wi-cat.ru/Edimax_BR-6228nS",
+    "https://fccid.io/NDD9562281408/RF-Exposure-Info/FCC-RF-Exposure-Info-2549110.pdf",
+    "https://deviwiki.com/wiki/Edimax_BR-6228nS",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6228ENS"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_PCB_ID",
+      "date": "2021-11-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax BR-6228nS",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_BR-6228nS",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "BTL INC. - FCC ID",
+      "url": "https://fccid.io/NDD9562281408/RF-Exposure-Info/FCC-RF-Exposure-Info-2549110.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6228nS",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6228nS",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6228ENS - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6228ENS",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562281018; NDD9562281408 (for V3)\n\nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

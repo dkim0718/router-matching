@@ -1,0 +1,65 @@
+{
+  "id": "32ed6790-a242-4ac7-b910-8e4047e05f59",
+  "model": "sonar-pro",
+  "created": 1752341275,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://modemly.com/Xiaomi-MiWiFi-R1D-router-setup",
+    "https://deviwiki.com/wiki/Xiaomi_MiWiFi_(R1D)",
+    "https://fccid.io/2AAF5-MWF01HD",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_Xiaomi_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Xiaomi MiWiFi R1D Router Login and Password - Modemly",
+      "url": "https://modemly.com/Xiaomi-MiWiFi-R1D-router-setup",
+      "date": null,
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "Xiaomi MiWiFi (R1D) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Xiaomi_MiWiFi_(R1D)",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "Beijing Xiaomi Technology , Mi Wi-Fi MWF01HD FCC ID 2AAF5 ...",
+      "url": "https://fccid.io/2AAF5-MWF01HD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of Xiaomi Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Xiaomi_Wireless_Devices",
+      "date": "2025-01-24",
+      "last_updated": "2025-02-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AAF5-MWF01HD\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

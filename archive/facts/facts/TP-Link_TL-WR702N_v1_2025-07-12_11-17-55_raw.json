@@ -1,0 +1,65 @@
+{
+  "id": "463c200e-cd73-427e-b948-cb063045ce4c",
+  "model": "sonar-pro",
+  "created": 1752333475,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WR702N/Test-Report/TL-WR702N-FCC-ID-Report-Part1-rev1-1714957",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR702N_v1.0",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://static.tp-link.com/res/down/doc/TL-WR702N_V1_UG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "WR702N 150Mbps Wireless N Nano Router Model No. - FCC ID",
+      "url": "https://fccid.io/TE7WR702N/Test-Report/TL-WR702N-FCC-ID-Report-Part1-rev1-1714957",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK TL-WR702N v1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR702N_v1.0",
+      "date": "2012-06-07",
+      "last_updated": "2025-06-06"
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TL-WR702N 150Mbps Wireless N Nano Router - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WR702N_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-05-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR702N\nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

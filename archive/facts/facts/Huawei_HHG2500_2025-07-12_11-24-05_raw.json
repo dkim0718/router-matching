@@ -1,0 +1,65 @@
+{
+  "id": "de0149d0-525a-43e3-876d-c84d26857002",
+  "model": "sonar-pro",
+  "created": 1752333845,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Huawei_HHG2500",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/2ATEYWS7100",
+    "https://wikidevi.wi-cat.ru/Huawei",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei HHG2500 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei_HHG2500",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-21"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID 2ATEYWS7100",
+      "url": "https://fcc.report/FCC-ID/2ATEYWS7100",
+      "date": null,
+      "last_updated": "2023-11-12"
+    },
+    {
+      "title": "Huawei - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei",
+      "date": "2020-08-26",
+      "last_updated": "2024-09-27"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISHG255E  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

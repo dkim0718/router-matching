@@ -1,0 +1,65 @@
+{
+  "id": "810be75a-4272-4fb6-9391-4da40fe81d8d",
+  "model": "sonar-pro",
+  "created": 1752331732,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 26,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pcliquidations.com/p84625-2wire-homeportal-1000hg-1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Property:FCC_ID",
+    "https://fcc.report/FCC-ID/PGRHPL000W/140751.pdf",
+    "https://www.thatthingyoulove.com/products/new-2wire-homeportal-1000hw-router"
+  ],
+  "search_results": [
+    {
+      "title": "2Wire HomePortal 1000HG 1-Port 10/100 Wireless G Router",
+      "url": "https://www.pcliquidations.com/p84625-2wire-homeportal-1000hg-1",
+      "date": null,
+      "last_updated": "2024-08-13"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Property:FCC ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Property:FCC_ID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ATTACHMENT M",
+      "url": "https://fcc.report/FCC-ID/PGRHPL000W/140751.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NEW 2Wire HomePortal 1000HW Router - ThatThingYouLove",
+      "url": "https://www.thatthingyoulove.com/products/new-2wire-homeportal-1000hw-router",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PGRHPL000W; PGR2WHPLHW\nsources: [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

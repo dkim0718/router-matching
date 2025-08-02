@@ -1,0 +1,65 @@
+{
+  "id": "e09671d6-4f19-4a66-a2f6-27a53766baf7",
+  "model": "sonar-pro",
+  "created": 1752332963,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 34,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Z-Com_XG-1020",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Z-Com",
+    "https://fccid.io/M4Y",
+    "https://deviwiki.com/wiki/ZyXEL_G-570S_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_G-570S_v2"
+  ],
+  "search_results": [
+    {
+      "title": "Z-Com XG-1020 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Z-Com_XG-1020",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Z-Com",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Z-Com",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Z Com Inc FCC ID Applications (M4Y)",
+      "url": "https://fccid.io/M4Y",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL G-570S v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_G-570S_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL G-570S v2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_G-570S_v2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-XG1020V04; I88G570SV2  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

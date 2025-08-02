@@ -1,0 +1,65 @@
+{
+  "id": "6eaab0d4-d841-4f90-939e-14ee183f1a1b",
+  "model": "sonar-pro",
+  "created": 1752335488,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://webresources.ruckuswireless.com/pdf/datasheets/ds-ruckus-7441.pdf",
+    "https://support.ruckuswireless.com/documents/355-zoneflex-7441-quick-setup-guide",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7441",
+    "https://fccid.io/S9GZF7372/User-Manual/User-Manual-1854356",
+    "https://wikidevi.wi-cat.ru/Ruckus_Wireless"
+  ],
+  "search_results": [
+    {
+      "title": "ZoneFlex\u2122 7441",
+      "url": "https://webresources.ruckuswireless.com/pdf/datasheets/ds-ruckus-7441.pdf",
+      "date": null,
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "ZoneFlex 7441 Quick Setup Guide | Technical Documents",
+      "url": "https://support.ruckuswireless.com/documents/355-zoneflex-7441-quick-setup-guide",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless ZoneFlex 7441 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7441",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZF7372 802.11 a/b/g/n Wireless Access Point User Manual Ruckus ...",
+      "url": "https://fccid.io/S9GZF7372/User-Manual/User-Manual-1854356",
+      "date": "2012-12-06",
+      "last_updated": "2024-10-03"
+    },
+    {
+      "title": "Ruckus Wireless",
+      "url": "https://wikidevi.wi-cat.ru/Ruckus_Wireless",
+      "date": "2024-11-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9GZF7441  \nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

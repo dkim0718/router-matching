@@ -1,0 +1,65 @@
+{
+  "id": "317e0f04-0fa8-40bf-8e78-b943fc6e056a",
+  "model": "sonar-pro",
+  "created": 1752337595,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7230-4_v7",
+    "https://deviwiki.com/wiki/Belkin_F5D7230-4_v2",
+    "https://fcc.report/FCC-ID/K7SF5D7230-4",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=19374",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v7"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D7230-4 v7 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7230-4_v7",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7230-4 v2",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D7230-4_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID K7SF5D7230-4",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7230-4",
+      "date": "2004-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - Is Belkin F5D7230-4 ver.7000 supported?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=19374",
+      "date": "2007-08-28",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7230-4 v7 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v7",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWG4005G  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

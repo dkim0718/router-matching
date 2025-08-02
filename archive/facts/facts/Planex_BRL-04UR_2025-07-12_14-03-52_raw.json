@@ -1,0 +1,65 @@
+{
+  "id": "944f294e-eb25-4087-b614-b11bf248a462",
+  "model": "sonar-pro",
+  "created": 1752343432,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 73,
+    "total_tokens": 135,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Planex",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.lan.sklep.pl/zalacznik/Instrukcja-obslugi-BRL-04UR-1079.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/2AL2E-PLANEX"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Planex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Planex",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] BRL-04UR - lan.sklep.pl",
+      "url": "https://www.lan.sklep.pl/zalacznik/Instrukcja-obslugi-BRL-04UR-1079.pdf",
+      "date": null,
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID 2AL2E-PLANEX",
+      "url": "https://fcc.report/FCC-ID/2AL2E-PLANEX",
+      "date": "2021-07-28",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\nsources: [1][2][3][5]\n\nThere is no publicly available FCCID for the Planex BRL-04UR found in the provided sources. If you need to confirm FCC certification, you may need to check the physical device label, product manual, or directly search the FCC's official database using additional details."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

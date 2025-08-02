@@ -1,0 +1,65 @@
+{
+  "id": "42214f93-bade-4510-be4d-5b8051f6ab64",
+  "model": "sonar-pro",
+  "created": 1752331427,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 19,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/NeXxT_Solutions",
+    "https://techinfodepot.shoutwiki.com/wiki/NETSCOUT_D1080-Z1",
+    "https://fccid.io/X4YSPRX201W/User-Manual/User-manual-3468923",
+    "https://www.hardreset.info/devices/nexxt-solutions/nexxt-solutions-sparx-201-w-aelel204u2/faq/connect-router/connect-router/",
+    "https://support.nexxtsolutions.com/271643-Sparx200-W-Sparx201-W-Wireless-Security-Settings"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/NeXxT Solutions",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/NeXxT_Solutions",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NETSCOUT D1080-Z1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NETSCOUT_D1080-Z1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SPRX201W Sparx201-W User Manual PW201AV2.0+P200V2.0 ...",
+      "url": "https://fccid.io/X4YSPRX201W/User-Manual/User-manual-3468923",
+      "date": "2017-07-18",
+      "last_updated": null
+    },
+    {
+      "title": "How to connect to Nexxt Solutions Sparx 201-W (AELEL204U2)",
+      "url": "https://www.hardreset.info/devices/nexxt-solutions/nexxt-solutions-sparx-201-w-aelel204u2/faq/connect-router/connect-router/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sparx200-W, Sparx201-W: Wireless Security Settings",
+      "url": "https://support.nexxtsolutions.com/271643-Sparx200-W-Sparx201-W-Wireless-Security-Settings",
+      "date": "2019-11-14",
+      "last_updated": "2024-09-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X4YSPRX201W  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

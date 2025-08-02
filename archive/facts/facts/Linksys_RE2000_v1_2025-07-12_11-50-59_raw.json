@@ -1,0 +1,65 @@
+{
+  "id": "33ac51ef-d162-4f16-b6f0-5d85243936e0",
+  "model": "sonar-pro",
+  "created": 1752335459,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_RE2000_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+    "https://device.report/linksys",
+    "https://wikidevi.wi-cat.ru/List_of_Linksys_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys RE2000 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_RE2000_v1",
+      "date": "2013-01-23",
+      "last_updated": "2025-04-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Linksys - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+      "date": "2022-12-13",
+      "last_updated": "2024-11-03"
+    },
+    {
+      "title": "Linksys, LLC Device Database",
+      "url": "https://device.report/linksys",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Linksys Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Linksys_Wireless_Devices",
+      "date": "2021-04-09",
+      "last_updated": "2025-04-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-RE2000  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b17ee3d1-3f9b-4012-9335-9a4c495bc94b",
+  "model": "sonar-pro",
+  "created": 1752335094,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KA2",
+    "https://wikidevi.wi-cat.ru/D-Link_DW-290",
+    "https://www.dlink.com/uk/en/products/dwl-6000ap-multimode-5ghz-2-4ghz-802-11a-802-11b-dual-band-wireless-access-point",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-764"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "D-Link DW-290 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DW-290",
+      "date": "2013-11-02",
+      "last_updated": null
+    },
+    {
+      "title": "DWL-6000AP Multimode 5GHz/2.4GHz (802.11a/802.11b ... - D-Link",
+      "url": "https://www.dlink.com/uk/en/products/dwl-6000ap-multimode-5ghz-2-4ghz-802-11a-802-11b-dual-band-wireless-access-point",
+      "date": "2006-04-05",
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DI-764 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-764",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA22001120013-1\nsources: [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

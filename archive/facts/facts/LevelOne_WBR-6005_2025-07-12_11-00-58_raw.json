@@ -1,0 +1,65 @@
+{
+  "id": "4f9899d1-6091-43c9-acbf-02b4fdece671",
+  "model": "sonar-pro",
+  "created": 1752332458,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 29,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W505",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6005"
+  ],
+  "search_results": [
+    {
+      "title": "ALFA Network AIP-W505 - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W505",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LevelOne WBR-6005 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6005",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V8YFIU176205T01W  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "616f3412-a0c9-4ba7-95f4-fdb822adf10c",
+  "model": "sonar-pro",
+  "created": 1752343682,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 95,
+    "total_tokens": 158,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Gateworks_Laguna_GW2388-4",
+    "https://openwrt.org/toh/hwdata/gateworks/gateworks_lagunagw2388",
+    "https://techinfodepot.shoutwiki.com/wiki/Gateworks_Laguna_GW2388-4",
+    "https://deviwiki.com/wiki/Cavium",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation"
+  ],
+  "search_results": [
+    {
+      "title": "Gateworks Laguna GW2388-4 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Gateworks_Laguna_GW2388-4",
+      "date": "2020-03-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: Gateworks Laguna GW2388",
+      "url": "https://openwrt.org/toh/hwdata/gateworks/gateworks_lagunagw2388",
+      "date": "2025-05-26",
+      "last_updated": "2024-09-29"
+    },
+    {
+      "title": "Gateworks Laguna GW2388-4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateworks_Laguna_GW2388-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cavium - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Cavium",
+      "date": "2019-09-03",
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-06-26",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]\n\nNone of the provided sources list an explicit FCCID for the Gateworks Laguna GW2388-4. The device appears on technical specification and community hardware compatibility pages, but no FCC certification number is given. If you need the FCCID for regulatory or compliance purposes, it is recommended to contact Gateworks directly or search the FCC ID database using Gateworks as the grantee."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "941555bf-422e-4f14-860c-afec2b5d0e83",
+  "model": "sonar-pro",
+  "created": 1752339856,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 113,
+    "total_tokens": 173,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://fccid.io",
+    "https://fcc.report/FCC-ID/ROJ6282/2082849.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "[PDF] SAILOR 6280/6281 AIS System - Installation manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/ROJ6282/2082849.pdf",
+      "date": null,
+      "last_updated": "2024-11-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found\n\nsources: [1][3][4]\n\nThe search did not return any FCCID for the Connected Data Transporter Sync. This may indicate the device does not include a wireless radio requiring FCC certification, or it is not registered under that name. If the device has wireless capability, the FCCID is typically found printed directly on the product or in its documentation[3]. If you have access to the physical unit, please check for a label. Otherwise, more specific model or manufacturer details may be needed for further lookup."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

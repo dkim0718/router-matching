@@ -1,0 +1,65 @@
+{
+  "id": "f8e24437-848b-4866-8ce3-42f08d58a03e",
+  "model": "sonar-pro",
+  "created": 1752331152,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9578221607",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://fcc.report/FCC-ID/NDD9573361403",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "NDD9578221607 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9578221607",
+      "date": "2016-12-29",
+      "last_updated": "2025-01-31"
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": null,
+      "last_updated": "2024-06-17"
+    },
+    {
+      "title": "FCC ID NDD9573361403",
+      "url": "https://fcc.report/FCC-ID/NDD9573361403",
+      "date": "2016-05-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of Edimax Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9572671115  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

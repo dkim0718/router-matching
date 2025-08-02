@@ -1,0 +1,65 @@
+{
+  "id": "fee9d091-e698-4ad3-a766-617a1b32c60e",
+  "model": "sonar-pro",
+  "created": 1752334822,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.routery.sklep.pl/zalacznik/Instrukcja-obslugi-DrayTek-Vigor-serii-2710e-ne-327.pdf",
+    "https://fccid.io/VGYV2710NE/User-Manual/Users-Manual-1289505",
+    "https://www.roctel.com.au/wp-content/uploads/2014/03/Draytek-Vigor2710-V3.0.pdf",
+    "https://fcc.report/FCC-ID/VGY2765",
+    "https://deviwiki.com/wiki/DrayTek_Vigor_2710ne"
+  ],
+  "search_results": [
+    {
+      "title": "Vigor2710e/ne Series ADSL2/2+ Router User's Guide",
+      "url": "https://www.routery.sklep.pl/zalacznik/Instrukcja-obslugi-DrayTek-Vigor-serii-2710e-ne-327.pdf",
+      "date": null,
+      "last_updated": "2024-03-25"
+    },
+    {
+      "title": "V2710NE ADSL2+ WLAN ROUTER User Manual Draytek - FCC ID",
+      "url": "https://fccid.io/VGYV2710NE/User-Manual/Users-Manual-1289505",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Vigor2710 Series ADSL2/2+ Firewall Router Quick Start ...",
+      "url": "https://www.roctel.com.au/wp-content/uploads/2014/03/Draytek-Vigor2710-V3.0.pdf",
+      "date": null,
+      "last_updated": "2024-08-26"
+    },
+    {
+      "title": "VGY2765 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VGY2765",
+      "date": "2020-04-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DrayTek Vigor 2710ne",
+      "url": "https://deviwiki.com/wiki/DrayTek_Vigor_2710ne",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VGYV2710NE  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

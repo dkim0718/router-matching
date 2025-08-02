@@ -1,0 +1,65 @@
+{
+  "id": "f24bbbc0-6374-42af-97f0-d661b98d461d",
+  "model": "sonar-pro",
+  "created": 1752341717,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Airnet_AWR014G8",
+    "https://techinfodepot.shoutwiki.com/wiki/Cameo_WLG-2207",
+    "https://router-network.com/airnet/awr014g8",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://en.ipshu.com/router/1141"
+  ],
+  "search_results": [
+    {
+      "title": "Airnet AWR014G8 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Airnet_AWR014G8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cameo WLG-2207 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cameo_WLG-2207",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AWR014G8 Default Login and Password - Airnet - Router Network",
+      "url": "https://router-network.com/airnet/awr014g8",
+      "date": null,
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Airnet AWR014G8 Login Page Username Password - ipshu",
+      "url": "https://en.ipshu.com/router/1141",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLG2207  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

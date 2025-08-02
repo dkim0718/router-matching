@@ -1,0 +1,65 @@
+{
+  "id": "63819dfa-c703-41d7-9f14-9579873893f4",
+  "model": "sonar-pro",
+  "created": 1752333969,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 18,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V7TA30",
+    "https://fccid.io/V7TA30/Label/FCC-ID-Label-1707584",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_Tenda_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "V7TA30 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TA30",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A30 300Mbps Wireless Range Extender Label Diagram ID ... - FCC ID",
+      "url": "https://fccid.io/V7TA30/Label/FCC-ID-Label-1707584",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a Tenda device",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of Tenda Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Tenda_Wireless_Devices",
+      "date": "2025-01-25",
+      "last_updated": "2025-02-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TA30  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

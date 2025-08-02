@@ -1,0 +1,65 @@
+{
+  "id": "b2f41164-383c-47f9-a96b-05b8a555353a",
+  "model": "sonar-pro",
+  "created": 1752332274,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_EX6200v2",
+    "https://deviwiki.com/wiki/Netgear_EX6200",
+    "https://wikidevi.wi-cat.ru/Netgear_EX6200",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://www.downloads.netgear.com/files/GDC/EX6200v2/EX6200v2_UM_EN.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear EX6200v2",
+      "url": "https://deviwiki.com/wiki/Netgear_EX6200v2",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-24"
+    },
+    {
+      "title": "Netgear EX6200 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_EX6200",
+      "date": "2019-08-08",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear EX6200",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_EX6200",
+      "date": "2019-08-08",
+      "last_updated": "2024-12-17"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "AC1200 WiFi Range Extender Model EX6200v2",
+      "url": "https://www.downloads.netgear.com/files/GDC/EX6200v2/EX6200v2_UM_EN.pdf",
+      "date": null,
+      "last_updated": "2025-02-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316100335  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

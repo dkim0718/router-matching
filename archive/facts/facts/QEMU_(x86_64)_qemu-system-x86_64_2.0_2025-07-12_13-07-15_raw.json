@@ -1,0 +1,65 @@
+{
+  "id": "9f0b3b2d-beb2-4bcd-a435-530504132827",
+  "model": "sonar-pro",
+  "created": 1752340035,
+  "usage": {
+    "prompt_tokens": 73,
+    "completion_tokens": 125,
+    "total_tokens": 198,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.qemu.org/docs/master/specs/pci-ids.html",
+    "https://ww2.coastal.edu/mmurphy2/oer/qemu/x86_64/",
+    "https://www.qemu.org/docs/master/system/qemu-manpage.html",
+    "https://github.com/lima-vm/lima/issues/543",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "PCI IDs for QEMU \u2014 QEMU documentation",
+      "url": "https://www.qemu.org/docs/master/specs/pci-ids.html",
+      "date": null,
+      "last_updated": "2024-12-16"
+    },
+    {
+      "title": "Using qemu-system-x86_64 - Dr. Mike Murphy",
+      "url": "https://ww2.coastal.edu/mmurphy2/oer/qemu/x86_64/",
+      "date": "2023-01-03",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "QEMU User Documentation",
+      "url": "https://www.qemu.org/docs/master/system/qemu-manpage.html",
+      "date": "2006-06-17",
+      "last_updated": "2025-06-18"
+    },
+    {
+      "title": "qemu-system-x86_64: Unknown Error (Was: `60022 - GitHub",
+      "url": "https://github.com/lima-vm/lima/issues/543",
+      "date": "2022-01-11",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable\n\nsources: [1][2][3][4][5]\n\nQEMU (qemu-system-x86_64) is a **software-based emulator and virtualizer**, not a hardware device. As such, it does not have or require an FCC ID, which is only assigned to physical radio frequency\u2013emitting devices regulated by the FCC[5]. While QEMU may emulate devices with specific PCI IDs (e.g., vendor ID 1af4 or 1b36), these are not FCC IDs and do not correspond to any required FCC certification for QEMU itself[1]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

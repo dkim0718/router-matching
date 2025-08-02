@@ -1,0 +1,65 @@
+{
+  "id": "024dc609-508a-4df1-96c7-594ea3709810",
+  "model": "sonar-pro",
+  "created": 1752334281,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://dl.ubnt.com/guides/NanoStation_M/NanoStation_M_Loco_M_QSG.pdf",
+    "https://community.ui.com/questions/FCC-NanoBeam-Has-International-Firmware-On-It/7c232e53-585f-46f3-858a-e1e97881544a",
+    "https://apps.fcc.gov/edocs_public/attachmatch/DOC-339689A1.pdf",
+    "https://www.ui.com.cn/compliance/",
+    "https://community.ui.com/questions/Help-with-FCC-ID-and-frequency/bbc0ce15-8c18-41b9-84e2-db57bb2cd042"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] NanoStationM/locoM Quick Start Guide - Ubiquiti",
+      "url": "https://dl.ubnt.com/guides/NanoStation_M/NanoStation_M_Loco_M_QSG.pdf",
+      "date": null,
+      "last_updated": "2024-02-03"
+    },
+    {
+      "title": "FCC NanoBeam Has International Firmware On It???",
+      "url": "https://community.ui.com/questions/FCC-NanoBeam-Has-International-Firmware-On-It/7c232e53-585f-46f3-858a-e1e97881544a",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FEDERAL COMMUNICATIONS COMMISSION",
+      "url": "https://apps.fcc.gov/edocs_public/attachmatch/DOC-339689A1.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "\u4f18\u500d\u5feb\u7f51\u7edc\u6280\u672f\u54a8\u8be2\uff08\u4e0a\u6d77\uff09\u6709\u9650\u516c\u53f8 | UI - \u5b89\u89c4",
+      "url": "https://www.ui.com.cn/compliance/",
+      "date": "2025-01-01",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "Help with FCC ID and frequency - Ubiquiti Community",
+      "url": "https://community.ui.com/questions/Help-with-FCC-ID-and-frequency/bbc0ce15-8c18-41b9-84e2-db57bb2cd042",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-NBM2\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

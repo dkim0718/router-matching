@@ -1,0 +1,58 @@
+{
+  "id": "c6150407-fb4b-4a74-a020-c9f67276589e",
+  "model": "sonar-pro",
+  "created": 1752332591,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 18,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Category:Embedded_system/wireless_router",
+    "https://fcc.report/FCC-ID/2ADZRHA030WB/3779897.pdf",
+    "https://fcc.report/company/Alcatel-Lucent-Shanghai-Bell-Co-L-T-D",
+    "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv"
+  ],
+  "search_results": [
+    {
+      "title": "Category:Embedded system/wireless router - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Category:Embedded_system/wireless_router",
+      "date": "2024-05-16",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Alcatel-Lucent Shanghai Bell Co.,Ltd. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2ADZRHA030WB/3779897.pdf",
+      "date": null,
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "Alcatel-Lucent Shanghai Bell Co. Ltd. - FCC Report",
+      "url": "https://fcc.report/company/Alcatel-Lucent-Shanghai-Bell-Co-L-T-D",
+      "date": "2018-01-28",
+      "last_updated": "2024-09-17"
+    },
+    {
+      "title": "openwrt-table-of-hardware.csv - Freifunk",
+      "url": "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

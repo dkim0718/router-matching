@@ -1,0 +1,65 @@
+{
+  "id": "913f6bb7-3f39-46f1-a156-1ed7e16a5166",
+  "model": "sonar-pro",
+  "created": 1752334900,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 29,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/VIZIO/802dot11n",
+    "https://wikidevi.wi-cat.ru/Insignia_NS-WBRDVD_Wireless_Module",
+    "https://fccid.io/ZVASB000021/Label/Label-and-location-4693703",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/VIZIO_VBR210"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/VIZIO/802dot11n ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/VIZIO/802dot11n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Insignia NS-WBRDVD Wireless Module - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Insignia_NS-WBRDVD_Wireless_Module",
+      "date": "2017-03-06",
+      "last_updated": null
+    },
+    {
+      "title": "SB000021 Sound bar System Label Diagram vizio V21-H8 ...",
+      "url": "https://fccid.io/ZVASB000021/Label/Label-and-location-4693703",
+      "date": "2020-04-19",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "VIZIO VBR210 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/VIZIO_VBR210",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XJGDS0001; XJGDS0004  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

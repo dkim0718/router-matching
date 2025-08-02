@@ -1,0 +1,65 @@
+{
+  "id": "2eff6f11-4643-4157-a8db-13b1cd2fb61d",
+  "model": "sonar-pro",
+  "created": 1752339636,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DSM-G600_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks_WMP-G06",
+    "https://www.dlink.com/mk/mk/products/dsm-g600-wireless-network-storage-enclosure",
+    "https://www.hardreset.info/devices/d-link/d-link-dsm-g600-b1/faq/factory-password/router-factory-password/",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSM-G600_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSM-G600 B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSM-G600_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Alpha Networks WMP-G06 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks_WMP-G06",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DSM-G600 Wireless Network Storage Enclosure - D-Link",
+      "url": "https://www.dlink.com/mk/mk/products/dsm-g600-wireless-network-storage-enclosure",
+      "date": "2011-04-22",
+      "last_updated": "2025-01-19"
+    },
+    {
+      "title": "D-LINK DSM-G600 B1 Factory Password, How To",
+      "url": "https://www.hardreset.info/devices/d-link/d-link-dsm-g600-b1/faq/factory-password/router-factory-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSM-G600 A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSM-G600_A1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK20040603056  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "10e02a71-7bc6-4f9c-9218-b41d440eb495",
+  "model": "sonar-pro",
+  "created": 1752336617,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.scribd.com/document/279034233/Pheenet-Wap-654g-and-Wap-654gp-User-Manual-Ver1-1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.solwise.co.uk/routers-wms-208.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186"
+  ],
+  "search_results": [
+    {
+      "title": "Pheenet Wap 654g and Wap 654gp User Manual Ver1.1",
+      "url": "https://www.scribd.com/document/279034233/Pheenet-Wap-654g-and-Wap-654gp-User-Manual-Ver1-1",
+      "date": "2025-06-04",
+      "last_updated": "2025-06-04"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Pheenet WMS-208 Network Access Control Server ...",
+      "url": "https://www.solwise.co.uk/routers-wms-208.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Realtek RTL8186 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+      "date": "2007-02-10",
+      "last_updated": "2025-01-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RIW-ZW-2200  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

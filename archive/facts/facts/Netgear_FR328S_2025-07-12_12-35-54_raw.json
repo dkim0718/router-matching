@@ -1,0 +1,65 @@
+{
+  "id": "8e5fb128-e7f4-46ed-98b0-24ec9b88d402",
+  "model": "sonar-pro",
+  "created": 1752338154,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 97,
+    "total_tokens": 157,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.downloads.netgear.com/files/fr328s_ref_man_v2.pdf",
+    "https://fcc.report/FCC-ID/PY323200598",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FR328S ProSafe Firewall with Dial Back-Up Reference ...",
+      "url": "https://www.downloads.netgear.com/files/fr328s_ref_man_v2.pdf",
+      "date": "2003-10-02",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "PY323200598 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY323200598",
+      "date": "2024-05-08",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear/3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3",
+      "date": "2011-11-06",
+      "last_updated": "2025-04-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The Netgear FR328S does not appear in the available FCC ID listings or PCB ID databases in the search results provided. None of the referenced sources specifically list the FR328S model\u2019s FCC ID[1][2][3]. Based on known Netgear FCC ID conventions, many Netgear devices use FCC IDs beginning with PY3, but this is not definitively confirmed for the FR328S in the results.\n\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c78f06da-d140-4f7a-9679-c19b7a24dbaf",
+  "model": "sonar-pro",
+  "created": 1752334651,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.dlink.com/-/media/consumer_products/dir/dir-605l/manual/dir-605l_revb_man_en_manual.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-605_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-605L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] User Manual - D-Link",
+      "url": "https://www.dlink.com/-/media/consumer_products/dir/dir-605l/manual/dir-605l_revb_man_en_manual.pdf",
+      "date": "2013-02-02",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DIR-605 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-605_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR605LB1  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

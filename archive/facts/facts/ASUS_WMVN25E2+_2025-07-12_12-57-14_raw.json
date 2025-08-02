@@ -1,0 +1,65 @@
+{
+  "id": "b9080038-8db8-4d31-93f3-d442c31dde7c",
+  "model": "sonar-pro",
+  "created": 1752339434,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/MSQ-RTBE7900",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/MSQ-MT7922A22M/RF-Exposure-Info/USSC252088001-FCC-SAR-App-C-8242743",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_WMVN25E2+"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID MSQ-RTBE7900 - ASUSTeK Computer Inc",
+      "url": "https://fccid.io/MSQ-RTBE7900",
+      "date": null,
+      "last_updated": "2024-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "MT7922A22M 2TX 11ax (WiFi6E) BW160 + BT/BLE Combo Card RF ...",
+      "url": "https://fccid.io/MSQ-MT7922A22M/RF-Exposure-Info/USSC252088001-FCC-SAR-App-C-8242743",
+      "date": "2025-04-28",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ASUS WMVN25E2+ - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_WMVN25E2+",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-WMVN25E2  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

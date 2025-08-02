@@ -1,0 +1,65 @@
+{
+  "id": "b65e0d4e-ceb9-45c1-8694-84f34e4e95bc",
+  "model": "sonar-pro",
+  "created": 1752332307,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DI-524_rev_D1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DI-524_series",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DI-524_rev_I1",
+    "https://deviwiki.com/wiki/D-Link_DI-524_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DI-524_rev_B4"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-524 rev D1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-524_rev_D1",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "D-Link DI-524 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DI-524_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-524 rev I1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DI-524_rev_I1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-524 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-524_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-524 rev B4",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-524_rev_B4",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2I524I1  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

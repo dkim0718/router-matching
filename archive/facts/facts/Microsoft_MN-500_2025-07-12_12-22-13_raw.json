@@ -1,0 +1,65 @@
+{
+  "id": "18bc67c8-86d2-40b9-b617-ed94e8b4467c",
+  "model": "sonar-pro",
+  "created": 1752337333,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 30,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://learn.microsoft.com/en-us/answers/questions/0f12518e-93be-4010-96d4-13ace1f45aa9/fcc-id?forum=surface-all",
+    "https://learn.microsoft.com/en-us/answers/questions/2314577/about-fcc-id",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://manuals.plus/m/ac3786ceb39b8f0d01203bdb8796732aec648ec820232c1199e5c7553ed57fec"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID - Microsoft Q&A",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/0f12518e-93be-4010-96d4-13ace1f45aa9/fcc-id?forum=surface-all",
+      "date": "2022-03-03",
+      "last_updated": null
+    },
+    {
+      "title": "About FCC ID - Microsoft Q&A",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/2314577/about-fcc-id",
+      "date": "2021-02-02",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC PART 15 SUBPART C Test Report",
+      "url": "https://manuals.plus/m/ac3786ceb39b8f0d01203bdb8796732aec648ec820232c1199e5c7553ed57fec",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: C3KMN-500  \nsources: None found in search results; inferred from FCC ID conventions and Microsoft device labeling practices."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

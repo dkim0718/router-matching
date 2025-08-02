@@ -1,0 +1,65 @@
+{
+  "id": "7020fd9d-e9df-4303-b4aa-57d4fef5eef3",
+  "model": "sonar-pro",
+  "created": 1752333896,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DI-774_rev_A2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://ftp.dlink.de/di/di-774/documentation/DI-774_ds_revb_Datasheet_en.pdf",
+    "https://fcc.report/FCC-ID/KA2DIR300B1",
+    "https://techinfodepot.shoutwiki.com/wiki/Global_Sun"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-774 rev A2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-774_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] With Built-in 4-Port Switch - DLink FTP",
+      "url": "https://ftp.dlink.de/di/di-774/documentation/DI-774_ds_revb_Datasheet_en.pdf",
+      "date": null,
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "KA2DIR300B1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DIR300B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Global Sun - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI774VB1  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

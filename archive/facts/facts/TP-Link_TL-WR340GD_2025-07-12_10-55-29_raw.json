@@ -1,0 +1,65 @@
+{
+  "id": "897443a4-2f1b-489a-98dd-3124937e4caf",
+  "model": "sonar-pro",
+  "created": 1752332129,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR340_v2.2",
+    "https://fccid.io/TE7WR340G",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR340_v2.3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://static.tp-link.com/resources/document/TL-WR340GD_V4_User_Guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR340 v2.2",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR340_v2.2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "FCC ID TE7WR340G 54M Wireless Router by TP-Link Technologies ...",
+      "url": "https://fccid.io/TE7WR340G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR340 v2.3",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR340_v2.3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TL-WR340G TL-WR340GD 54Mbps Wireless Router - TP-Link",
+      "url": "https://static.tp-link.com/resources/document/TL-WR340GD_V4_User_Guide.pdf",
+      "date": null,
+      "last_updated": "2025-05-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR340G  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

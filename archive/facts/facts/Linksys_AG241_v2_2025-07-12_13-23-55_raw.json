@@ -1,0 +1,65 @@
+{
+  "id": "30083524-1b8d-49db-a676-5de9018c6de6",
+  "model": "sonar-pro",
+  "created": 1752341035,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+    "https://help.getac.com/kb/article/636-finding-fcc-id/",
+    "https://device.report/linksys/wag325n",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys/Linksys Page 3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Finding FCC ID - GVS Support Help Desk",
+      "url": "https://help.getac.com/kb/article/636-finding-fcc-id/",
+      "date": "2025-03-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys, LLC WAG325N - device.report",
+      "url": "https://device.report/linksys/wag325n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources.  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

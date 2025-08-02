@@ -1,0 +1,65 @@
+{
+  "id": "f71d9e27-f8ad-40b3-9a64-4229b8fcaf38",
+  "model": "sonar-pro",
+  "created": 1752332975,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 23,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR840N_v5",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr840n_v6",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR840N_v5",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://fcc.report/FCC-ID/TE7EN020F5/4032147.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR840N v5 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR840N_v5",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "TP-Link TL-WR840N v6 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr840n_v6",
+      "date": "2025-05-16",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TP-LINK TL-WR840N v5 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR840N_v5",
+      "date": "2020-10-23",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "[PDF] Measurement Report - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TE7EN020F5/4032147.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR845NV3  \nsources: ;[1];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

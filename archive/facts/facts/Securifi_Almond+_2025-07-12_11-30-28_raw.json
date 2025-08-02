@@ -1,0 +1,65 @@
+{
+  "id": "83107e06-1bf2-4b42-ac34-79048b492fbc",
+  "model": "sonar-pro",
+  "created": 1752334228,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 13,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/AHL-ALMOND2014",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/securifi-almondplus-reviewed/",
+    "https://fccid.io/AHLAL3",
+    "https://techinfodepot.shoutwiki.com/wiki/Securifi_Almond+",
+    "https://device.report/securifi/almond"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID AHL-ALMOND2014 Almond 2014 (Wireless Router) by ...",
+      "url": "https://fccid.io/AHL-ALMOND2014",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Securifi Almond+ Reviewed - SmallNetBuilder",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/securifi-almondplus-reviewed/",
+      "date": "2015-04-30",
+      "last_updated": "2025-06-23"
+    },
+    {
+      "title": "Securifi . Almond 3 AL3 FCC ID AHLAL3",
+      "url": "https://fccid.io/AHLAL3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Securifi Almond+ - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Securifi_Almond+",
+      "date": null,
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "securifi ALMOND - device.report",
+      "url": "https://device.report/securifi/almond",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: AHLALP  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

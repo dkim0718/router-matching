@@ -1,0 +1,65 @@
+{
+  "id": "deb22509-77bb-45d6-9fb2-01035e827020",
+  "model": "sonar-pro",
+  "created": 1752342708,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 119,
+    "total_tokens": 183,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.olimex.com/Products/SOM/A13/A13-SOM-512/",
+    "https://www.tme.eu/en/details/a13-som-512/single-board-computers/olimex/",
+    "https://wikidevi.wi-cat.ru/Olimex_A13-OLinuXino_WIFI",
+    "https://www.olimex.com/Products/SOM/A13/A13-SOM-512/resources/A13-SOM512_sch.pdf",
+    "https://www.olimex.com/wiki/A13-SOM"
+  ],
+  "search_results": [
+    {
+      "title": "A13-SOM-512 - Olimex",
+      "url": "https://www.olimex.com/Products/SOM/A13/A13-SOM-512/",
+      "date": "2014-11-27",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "A13-SOM-512 OLIMEX - SOM | integrated compute module; Cortex A8",
+      "url": "https://www.tme.eu/en/details/a13-som-512/single-board-computers/olimex/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Olimex A13-OLinuXino WIFI - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Olimex_A13-OLinuXino_WIFI",
+      "date": "2020-06-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] A13-SOM512 - Olimex",
+      "url": "https://www.olimex.com/Products/SOM/A13/A13-SOM-512/resources/A13-SOM512_sch.pdf",
+      "date": null,
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "A13-SOM - Olimex",
+      "url": "https://www.olimex.com/wiki/A13-SOM",
+      "date": "2021-12-07",
+      "last_updated": "2025-01-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available (no FCCID assigned specifically to Olimex A13-SOM-512).  \nsources: [1][2][4][5]\n\n- The official product pages, documentation, and schematics for the Olimex A13-SOM-512 do not list an FCC ID, nor is one found in distribution listings or hardware resources.\n- If used with a Wi-Fi module (such as the RTL8188CU), that module itself may have an FCC ID, but the A13-SOM-512 base module does not include one on its own."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

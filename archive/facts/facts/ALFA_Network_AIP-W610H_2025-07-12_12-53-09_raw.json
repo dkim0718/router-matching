@@ -1,0 +1,65 @@
+{
+  "id": "5decc791-6bfb-470c-a22d-e505facdbad4",
+  "model": "sonar-pro",
+  "created": 1752339189,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 28,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W610",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+    "https://forums.cabling-design.com/wireless/help-wanted-alfa-aip-w610h-router-bridge-setup-59884-.htm",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/ALFA_Network_AIP-W610"
+  ],
+  "search_results": [
+    {
+      "title": "ALFA Network AIP-W610 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W610",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ALFA Network ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "help wanted - alfa aip-w610h router/bridge setup",
+      "url": "https://forums.cabling-design.com/wireless/help-wanted-alfa-aip-w610h-router-bridge-setup-59884-.htm",
+      "date": "2009-01-08",
+      "last_updated": "2024-09-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ALFA Network AIP-W610 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ALFA_Network_AIP-W610",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NOI-W441A; UQ2AIPW610  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

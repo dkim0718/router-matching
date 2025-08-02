@@ -1,0 +1,65 @@
+{
+  "id": "fe7c245b-855c-4dcc-9a99-8a65574024c9",
+  "model": "sonar-pro",
+  "created": 1752334269,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/XU8TEW651BR",
+    "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-651BR_V2.xR",
+    "https://router-network.com/trendnet/tew-651br-v2-xr",
+    "https://fccid.io/XU8TEW651BRV2/Label/Label-1388233.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "XU8TEW651BR - FCC ID",
+      "url": "https://fcc.report/FCC-ID/XU8TEW651BR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-652BRP 1.0R, 1.1R - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+      "date": "2025-05-16",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TRENDnet TEW-651BR V2.xR - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-651BR_V2.xR",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "TRENDnet - TEW-651BR V2.xR Default Login and Password",
+      "url": "https://router-network.com/trendnet/tew-651br-v2-xr",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] TEW-651BR WLN-2219 - FCC ID",
+      "url": "https://fccid.io/XU8TEW651BRV2/Label/Label-1388233.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW651BRV2  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

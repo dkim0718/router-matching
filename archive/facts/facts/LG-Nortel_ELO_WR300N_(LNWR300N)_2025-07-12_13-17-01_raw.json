@@ -1,0 +1,65 @@
+{
+  "id": "746968e2-0b07-48b4-a687-7d4465f671ee",
+  "model": "sonar-pro",
+  "created": 1752340621,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/U-MEDIA_WRT-383U",
+    "https://www.192-168-0-1login.org/router/lg-nortel/elo-wr300n-lnwr300n/4761/",
+    "https://fcc.report/FCC-ID/OYRCF-WR300N",
+    "https://www.hardreset.info/devices/lg-nortel/lg-nortel-elo-wr300n-lnwr300n/faq/default-password/default-password/",
+    "https://router-network.com/lg-nortel/elo-wr300n-lnwr300n"
+  ],
+  "search_results": [
+    {
+      "title": "U-MEDIA WRT-383U - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/U-MEDIA_WRT-383U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LG-Nortel ELO WR300N (LNWR300N) Router Login Information",
+      "url": "https://www.192-168-0-1login.org/router/lg-nortel/elo-wr300n-lnwr300n/4761/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "oyrcf-wr300n - FCC ID",
+      "url": "https://fcc.report/FCC-ID/OYRCF-WR300N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LG-Nortel ELO WR300N (LNWR300N) Default Password, How To",
+      "url": "https://www.hardreset.info/devices/lg-nortel/lg-nortel-elo-wr300n-lnwr300n/faq/default-password/default-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LG-Nortel - ELO WR300N (LNWR300N) Default Login and Password",
+      "url": "https://router-network.com/lg-nortel/elo-wr300n-lnwr300n",
+      "date": null,
+      "last_updated": "2025-03-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SI5WRT383U  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

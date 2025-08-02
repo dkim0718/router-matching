@@ -1,0 +1,65 @@
+{
+  "id": "afc5dcec-dd20-417f-8fc2-0980f874a3d8",
+  "model": "sonar-pro",
+  "created": 1752334697,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-620_rev_B1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DIR-620_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-620_rev_B1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-620_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-620 rev B1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-620_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-620 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-620_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-620 rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-620_rev_B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-620 series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-620_series",
+      "date": "2021-03-07",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed for D-Link DIR-620 D1\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

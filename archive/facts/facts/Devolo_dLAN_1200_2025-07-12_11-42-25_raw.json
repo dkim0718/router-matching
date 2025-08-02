@@ -1,0 +1,65 @@
+{
+  "id": "a23c7b55-82b7-498a-a4e4-db7377afaf5d",
+  "model": "sonar-pro",
+  "created": 1752334945,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Devolo/802dot11ac",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2AXPF03218",
+    "https://www.devolo.co.uk/fileadmin/Web-Content/DE/products/hnw/dlan-1200-plus-wifi-ac-powerline/documents/en/devolo_dLAN_1200__WiFi_ac_0122_en_online.pdf",
+    "https://gzhls.at/blob/ldb/2/1/7/f/03d347ec314b19a96aabfd21c95a21567436.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "DeviWiki:Network/Hardware Specific/Devolo/802dot11ac - DeviWiki ...",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Devolo/802dot11ac",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "2AXPF03218 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AXPF03218",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] devolo dLAN\u00ae1200+ WiFi ac",
+      "url": "https://www.devolo.co.uk/fileadmin/Web-Content/DE/products/hnw/dlan-1200-plus-wifi-ac-powerline/documents/en/devolo_dLAN_1200__WiFi_ac_0122_en_online.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] pro 1200+ WiFi ac devolo dLAN - Geizhals Static Content",
+      "url": "https://gzhls.at/blob/ldb/2/1/7/f/03d347ec314b19a96aabfd21c95a21567436.pdf",
+      "date": null,
+      "last_updated": "2025-05-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9576791401  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

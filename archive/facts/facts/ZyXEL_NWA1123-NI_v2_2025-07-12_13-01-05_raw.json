@@ -1,0 +1,65 @@
+{
+  "id": "064438a6-8e0c-4508-9913-018c1c7e935f",
+  "model": "sonar-pro",
+  "created": 1752339665,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_NWA1123-NI_v2",
+    "https://fcc.report/FCC-ID/I88NWA1123AC",
+    "https://www.zyxelguard.com/NWA1123-NI.asp",
+    "https://deviwiki.com/wiki/ZyXEL_NWA1123-AC",
+    "https://fcc.report/FCC-ID/I88NWA1123AC/2123450.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL NWA1123-NI v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_NWA1123-NI_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "I88NWA1123AC - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88NWA1123AC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zyxel NWA1123-NI | ZyxelGuard.com",
+      "url": "https://www.zyxelguard.com/NWA1123-NI.asp",
+      "date": "2000-01-01",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "ZyXEL NWA1123-AC - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_NWA1123-AC",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] NWA1120 Series User's Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/I88NWA1123AC/2123450.pdf",
+      "date": null,
+      "last_updated": "2025-04-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NWA1123-NI  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

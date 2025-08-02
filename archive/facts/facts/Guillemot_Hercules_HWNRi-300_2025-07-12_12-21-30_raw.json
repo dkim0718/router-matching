@@ -1,0 +1,65 @@
+{
+  "id": "4cd3757e-ad83-46b6-8d25-4b364d2be608",
+  "model": "sonar-pro",
+  "created": 1752337290,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 15,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Guillemot_Hercules_HWNRi-300",
+    "https://www.science.gov/topicpages/v/volume+fraction+phi.html",
+    "https://fccid.io/NAM5090619/User-Manual/User-Manual-1140478",
+    "https://wikidevi.wi-cat.ru/Guillemot_Hercules_HWGUSB2-54V2-AP",
+    "https://ts.hercules.com/download/wifi/manuals/HWNRi-300/01-eng_Hercules_Wireless_N_HWNRi-300.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Guillemot Hercules HWNRi-300 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Guillemot_Hercules_HWNRi-300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "volume fraction phi: Topics by Science.gov",
+      "url": "https://www.science.gov/topicpages/v/volume+fraction+phi.html",
+      "date": "2018-07-01",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "Guillemot SA Hercules Wireless N USB mini - 5090619 - FCC ID",
+      "url": "https://fccid.io/NAM5090619/User-Manual/User-Manual-1140478",
+      "date": null,
+      "last_updated": "2023-10-09"
+    },
+    {
+      "title": "Guillemot Hercules HWGUSB2-54V2-AP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Guillemot_Hercules_HWGUSB2-54V2-AP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Routeur Wifi - Hercules Support",
+      "url": "https://ts.hercules.com/download/wifi/manuals/HWNRi-300/01-eng_Hercules_Wireless_N_HWNRi-300.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NAM5090629\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

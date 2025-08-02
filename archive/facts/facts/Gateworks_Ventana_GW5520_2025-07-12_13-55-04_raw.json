@@ -1,0 +1,65 @@
+{
+  "id": "1c91b2de-cb01-469d-bee0-77f8f0020162",
+  "model": "sonar-pro",
+  "created": 1752342904,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 61,
+    "total_tokens": 123,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.cnx-software.com/2015/02/04/gateworks-gw5520-single-board-computer-features-dual-gigabit-ethernet-ports-two-mini-pcie-slots/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.gateworks.com/new-small-dual-gbe-ethernet-sbc-ventana-gw5520/",
+    "https://techinfodepot.shoutwiki.com/wiki/Freescale",
+    "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5520-single-board-computer/"
+  ],
+  "search_results": [
+    {
+      "title": "Gateworks GW5520 Single Board Computer Features Dual Gigabit ...",
+      "url": "https://www.cnx-software.com/2015/02/04/gateworks-gw5520-single-board-computer-features-dual-gigabit-ethernet-ports-two-mini-pcie-slots/",
+      "date": "2015-02-04",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "New Small Dual GbE Ethernet SBC - Ventana GW5520",
+      "url": "https://www.gateworks.com/new-small-dual-gbe-ethernet-sbc-ventana-gw5520/",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "Freescale - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Freescale",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ventana GW5520 Single Board Computer - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5520-single-board-computer/",
+      "date": null,
+      "last_updated": "2025-05-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (the Gateworks Ventana GW5520 itself does not have a unique FCC ID; FCC IDs are applicable to radio modules installed via the Mini-PCIe slots, not to the SBC as a standalone device)\nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

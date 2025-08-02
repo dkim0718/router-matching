@@ -1,0 +1,65 @@
+{
+  "id": "2a09a567-5f4d-4358-8b7d-2c6faf00d57a",
+  "model": "sonar-pro",
+  "created": 1752337397,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/msqrtachn00/4160191.pdf",
+    "https://deviwiki.com/wiki/ASUS_RT-AC68UF",
+    "https://fcc.report/FCC-ID/MSQ-RTAC68U",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+    "https://deviwiki.com/wiki/ASUS_RT-AC86U"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Model Names Declaration - FCC Report",
+      "url": "https://fcc.report/FCC-ID/msqrtachn00/4160191.pdf",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "ASUS RT-AC68UF",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC68UF",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "MSQ-RTAC68U - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAC68U",
+      "date": null,
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "ASUS PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC86U - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC86U",
+      "date": "2019-08-24",
+      "last_updated": "2024-12-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTACHN00\n\nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

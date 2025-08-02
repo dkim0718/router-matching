@@ -1,0 +1,65 @@
+{
+  "id": "85814850-def9-4b66-ac0b-36b9d9febab4",
+  "model": "sonar-pro",
+  "created": 1752337300,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 93,
+    "total_tokens": 157,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/AsiaRF_AWM003",
+    "https://deviwiki.com/wiki/MediaTek_MT7620",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/AsiaRF",
+    "https://techinfodepot.shoutwiki.com/wiki/AsiaRF_AP7260_MPE-1"
+  ],
+  "search_results": [
+    {
+      "title": "AsiaRF AWM003 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AsiaRF_AWM003",
+      "date": "2017-01-06",
+      "last_updated": "2025-01-20"
+    },
+    {
+      "title": "MediaTek MT7620 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MediaTek_MT7620",
+      "date": "2021-09-24",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AsiaRF",
+      "url": "https://wikidevi.wi-cat.ru/AsiaRF",
+      "date": "2025-01-15",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "AsiaRF AP7260 MPE-1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AsiaRF_AP7260_MPE-1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No specific FCCID for the AsiaRF AP7260 MPE-1 was found in the provided search results. The references discuss the device\u2019s specifications and related models, but do not list an FCCID for the AP7260 MPE-1. For confirmation, you may perform a direct search on the FCC ID database[3][4][2][1].  \nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

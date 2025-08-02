@@ -1,0 +1,65 @@
+{
+  "id": "0378ee30-fdca-4b7e-80e4-f608c65cb132",
+  "model": "sonar-pro",
+  "created": 1752342264,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 34,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DAP-3760_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+    "https://deviwiki.com/wiki/D-Link_DAP-3310_rev_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://dlink-me.com/pdf/DAP-3760.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-3760 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DAP-3760_rev_A1",
+      "date": "2021-01-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-3310 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-3310_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Long Distance Wireless Outdoor Bridge 01 - D-Link",
+      "url": "https://dlink-me.com/pdf/DAP-3760.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DAP3760A1; M4Y-ZC3625-5V04  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

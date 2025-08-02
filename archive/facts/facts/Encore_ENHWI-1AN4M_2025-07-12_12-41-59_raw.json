@@ -1,0 +1,65 @@
+{
+  "id": "b11dab95-35c6-438c-8293-3d0bb9e6e749",
+  "model": "sonar-pro",
+  "created": 1752338519,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Encore",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/ZyXEL_MWR102",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/ZyXEL_MWR102"
+  ],
+  "search_results": [
+    {
+      "title": "Encore - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL MWR102 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_MWR102",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL MWR102 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_MWR102",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZVY-FW152A  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6580763c-4d50-410b-97fd-d39dd1e875bb",
+  "model": "sonar-pro",
+  "created": 1752336278,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/zyxel/nbg5715",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG5715",
+    "https://fcc.report/FCC-ID/I88NBG5715",
+    "https://fcc.report/FCC-ID/I88NBG5715/1542934.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG4615_v1"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] ZyXEL NBG5715",
+      "url": "https://openwrt.org/toh/zyxel/nbg5715",
+      "date": "2024-12-13",
+      "last_updated": "2024-12-20"
+    },
+    {
+      "title": "ZyXEL NBG5715 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG5715",
+      "date": "2011-09-16",
+      "last_updated": "2025-06-13"
+    },
+    {
+      "title": "I88NBG5715 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88NBG5715",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] 0.50mm - FCC Report",
+      "url": "https://fcc.report/FCC-ID/I88NBG5715/1542934.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL NBG4615 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG4615_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NBG5715  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

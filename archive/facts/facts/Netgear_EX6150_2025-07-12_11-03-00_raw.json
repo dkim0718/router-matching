@@ -1,0 +1,65 @@
+{
+  "id": "50c2b93c-fdc5-4512-9716-f32246d4c278",
+  "model": "sonar-pro",
+  "created": 1752332580,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_EX6150v2",
+    "https://openwrt.org/toh/hwdata/netgear/netgear_ex6150_v2",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX6150"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear EX6150v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_EX6150v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NETGEAR EX6150 v2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/netgear/netgear_ex6150_v2",
+      "date": "2025-02-15",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear EX6150 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX6150",
+      "date": "2015-11-30",
+      "last_updated": "2025-02-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316100334\nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

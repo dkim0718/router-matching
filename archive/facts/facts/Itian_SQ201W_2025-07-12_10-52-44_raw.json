@@ -1,0 +1,65 @@
+{
+  "id": "28e42368-473b-4802-adfc-b86d813e577b",
+  "model": "sonar-pro",
+  "created": 1752331964,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 85,
+    "total_tokens": 145,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://www.toyota-4runner.org/3rd-gen-t4rs/135382-2001-4runner-factory-keyless-entry-pn-fcc-id-hope-helpful.html",
+    "https://www.toyota-4runner.org/3rd-gen-t4rs/285457-show-me-your-fcc-ids-back-key-fob.html"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "2001 4Runner Factory Keyless Entry PN and FCC ID",
+      "url": "https://www.toyota-4runner.org/3rd-gen-t4rs/135382-2001-4runner-factory-keyless-entry-pn-fcc-id-hope-helpful.html",
+      "date": "2001-04-14",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "Show me your FCC ID's (on back of key fob) - Toyota 4Runner Forum",
+      "url": "https://www.toyota-4runner.org/3rd-gen-t4rs/285457-show-me-your-fcc-ids-back-key-fob.html",
+      "date": "2020-04-27",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine\n\nsources: [1][2][3]\n\nNo search results provided direct evidence of the FCCID for the Itian SQ201W. Neither the FCC\u2019s database nor general lookup guides referenced this specific model. If you have physical access to the device, check the product label or device documentation for the FCCID. If not, the manufacturer's website or contacting their support may be required."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "5fb6910d-9e57-45e7-b64a-6961626027c8",
+  "model": "sonar-pro",
+  "created": 1752334549,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_T300",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+    "https://fccid.io/S9GT300/User-Manual/User-Manual-2287316",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Ruckus_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Ruckus Wireless ZoneFlex T300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_T300",
+      "date": "2014-06-05",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "Ruckus Wireless - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T300 IEEE 802.11ac Access Point User Manual Ruckus ...",
+      "url": "https://fccid.io/S9GT300/User-Manual/User-Manual-2287316",
+      "date": null,
+      "last_updated": "2024-12-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Ruckus Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Ruckus_Wireless_Devices",
+      "date": "2019-02-04",
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9GT300  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

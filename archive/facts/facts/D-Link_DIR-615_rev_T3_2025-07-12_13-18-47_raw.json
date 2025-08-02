@@ -1,0 +1,65 @@
+{
+  "id": "f9a1fec9-2ea9-441f-b02e-9b15399e5946",
+  "model": "sonar-pro",
+  "created": 1752340727,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-615_rev_E3_/_E4",
+    "https://deviwiki.com/wiki/D-Link_DIR-615_series",
+    "https://deviwiki.com/wiki/D-Link_DIR-615_rev_B2",
+    "https://fccid.io/KA2IR615T3/User-Manual/15-DIR-615-UserMan-r1-3525199",
+    "https://fcc.report/FCC-ID/KA2IR615X1/4454385.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-615 rev E3 / E4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-615_rev_E3_/_E4",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "D-Link DIR-615 series - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-615_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-615 rev B2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-615_rev_B2",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "IR615T3 Wireless N300 Router User Manual 15_DIR-615 UserMan ...",
+      "url": "https://fccid.io/KA2IR615T3/User-Manual/15-DIR-615-UserMan-r1-3525199",
+      "date": "2017-08-24",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2IR615X1/4454385.pdf",
+      "date": "2019-09-04",
+      "last_updated": "2025-07-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR615T3  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

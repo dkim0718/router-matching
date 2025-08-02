@@ -1,0 +1,65 @@
+{
+  "id": "0412c7dd-a6d1-4d3a-a0e2-b1832d00b668",
+  "model": "sonar-pro",
+  "created": 1752333746,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 31,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DI-724U_rev_A1",
+    "https://www.manualslib.com/manual/226046/D-Link-Di-724u.html",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/company/D-Link-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-724U rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-724U_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link Manuals Wireless Router DI-724U",
+      "url": "https://www.manualslib.com/manual/226046/D-Link-Di-724u.html",
+      "date": null,
+      "last_updated": "2023-11-13"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK2005030148-1; KA2DI634MA1\nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

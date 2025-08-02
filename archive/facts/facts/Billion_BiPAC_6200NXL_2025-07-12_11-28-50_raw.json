@@ -1,0 +1,65 @@
+{
+  "id": "c0463d23-65b8-4ff2-af8a-a3a55ca3c083",
+  "model": "sonar-pro",
+  "created": 1752334130,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 24,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://www.techsmart.co.za/hardware/networks_and_wireless/Billion_6200NXL_Broadband_Router.html",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+    "https://techinfodepot.shoutwiki.com/wiki/Billion_BiPAC_6200NXL",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/QI3BIL-6200NXL/Label/Label-Location-1331212.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Review: Billion 6200NXL Broadband Router - TechSmart",
+      "url": "http://www.techsmart.co.za/hardware/networks_and_wireless/Billion_6200NXL_Broadband_Router.html",
+      "date": "2010-10-15",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Billion - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Billion BiPAC 6200NXL - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Billion_BiPAC_6200NXL",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "12.Label location.jpg - FCC ID",
+      "url": "https://fccid.io/QI3BIL-6200NXL/Label/Label-Location-1331212.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3BIL-6200NXL  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "21cd5979-031b-4f18-9593-e8e43140b614",
+  "model": "sonar-pro",
+  "created": 1752341202,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 126,
+    "total_tokens": 189,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Acelink",
+    "https://techinfodepot.shoutwiki.com/wiki/Acelink",
+    "https://techinfodepot.shoutwiki.com/wiki/Acelink_BR-6774AC",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_802.11ad_Hardware"
+  ],
+  "search_results": [
+    {
+      "title": "Acelink - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Acelink",
+      "date": "2024-01-18",
+      "last_updated": "2024-11-17"
+    },
+    {
+      "title": "Acelink - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Acelink",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Acelink BR-6774AC - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Acelink_BR-6774AC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of 802.11ad Hardware - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_802.11ad_Hardware",
+      "date": "2024-02-24",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the search results. However, based on hardware family and manufacturer conventions, the closest related device, the Acelink BR-6774AC, uses FCC ID: TE7C2600[1][2][3]. The search results do not confirm a unique FCCID for the Acelink BR-6774AD. It is possible the BR-6774AD shares the same FCCID as the BR-6774AC or uses a similar format, but this cannot be confirmed explicitly from the given sources.\n\nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

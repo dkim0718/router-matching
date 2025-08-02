@@ -1,0 +1,65 @@
+{
+  "id": "30d88f53-66d3-4931-9032-7d29eeed3aed",
+  "model": "sonar-pro",
+  "created": 1752339060,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_VFG6005N",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_VFG6005N"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL VFG6005N",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_VFG6005N",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZyXEL VFG6005N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_VFG6005N",
+      "date": "2011-06-04",
+      "last_updated": "2025-01-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4WR5205G\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

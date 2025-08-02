@@ -1,0 +1,65 @@
+{
+  "id": "66e4a368-1f2f-480a-8f1f-9bdda3b69d34",
+  "model": "sonar-pro",
+  "created": 1752331463,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/uk/en/business-solutions/support/product/-/media/Consumer_Products/DI/DI%20624/QIG/DI_624_QIG_v102_en_uk.pdf",
+    "https://fccid.io/KA2DI524C1/User-Manual/User-manual-part-1-of-3-447142",
+    "https://fcc.report/FCC-ID/KA2DI624E1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://router-network.com/d-link/di-624-rev-e1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DI-624 - D-Link",
+      "url": "https://www.dlink.com/uk/en/business-solutions/support/product/-/media/Consumer_Products/DI/DI%20624/QIG/DI_624_QIG_v102_en_uk.pdf",
+      "date": null,
+      "last_updated": "2024-07-14"
+    },
+    {
+      "title": "DI524C1 802.11 b/g WLAN Router User Manual DI ... - FCC ID",
+      "url": "https://fccid.io/KA2DI524C1/User-Manual/User-manual-part-1-of-3-447142",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "KA2DI624E1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DI624E1",
+      "date": "2005-12-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link - DI-624 rev E1 Default Login and Password - Router Network",
+      "url": "https://router-network.com/d-link/di-624-rev-e1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI624E1  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "fea7fb83-39fb-46d6-a9c9-3e597f4e273b",
+  "model": "sonar-pro",
+  "created": 1752342615,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 116,
+    "total_tokens": 179,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.unielecinc.com/product/dual-band-gigabit-wi-fi-router-with-one-sim-4g-module_u7621-06/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/3690c4a092e2590a2cd5d06855eb905012dced6b?page=6",
+    "https://techinfodepot.shoutwiki.com/wiki/GGNet_U7615N-L3",
+    "https://aparcar.org/openwrt-devices/devices/unielec_u7621-06_256m_16m/"
+  ],
+  "search_results": [
+    {
+      "title": "Dual Band Gigabit Wi-Fi Router with One Sim 4G ... - Unielec",
+      "url": "https://www.unielecinc.com/product/dual-band-gigabit-wi-fi-router-with-one-sim-4g-module_u7621-06/",
+      "date": "2025-02-27",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "hurricos/openwrt-mirror",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/3690c4a092e2590a2cd5d06855eb905012dced6b?page=6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GGNet U7615N-L3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/GGNet_U7615N-L3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Info about unielec_u7621-06_256m_16m | OpenWrt devices",
+      "url": "https://aparcar.org/openwrt-devices/devices/unielec_u7621-06_256m_16m/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][4][5]\n\nThere is no evidence in the provided search results that the UniElec U7621-06 has an assigned FCCID. None of the available technical or reference sites list an FCCID for this model, and one explicitly notes \"FCCID, none specified\" in a related context[4]. If the device is intended for use in the US and requires FCC certification, you may need to consult directly with UniElec or search the FCC ID database with additional product information[2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

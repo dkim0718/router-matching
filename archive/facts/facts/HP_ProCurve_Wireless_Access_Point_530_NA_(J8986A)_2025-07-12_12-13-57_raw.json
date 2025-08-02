@@ -1,0 +1,65 @@
+{
+  "id": "c0efa202-3d00-421d-9658-ba7f0a82620c",
+  "model": "sonar-pro",
+  "created": 1752336837,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 21,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/HP_ProCurve_Wireless_Access_Point_420_NA_(J8130A)",
+    "https://techinfodepot.shoutwiki.com/wiki/HP",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://support.hpe.com/hpesc/public/docDisplay?docId=c02541256&page=GUID-EF586338-F12E-4731-B5ED-E295041D54E1.html"
+  ],
+  "search_results": [
+    {
+      "title": "HP ProCurve Wireless Access Point 420 NA (J8130A)",
+      "url": "https://wikidevi.wi-cat.ru/HP_ProCurve_Wireless_Access_Point_420_NA_(J8130A)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "HP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/HP",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Base configuration | HP ProCurve 530wl Wireless Access ...",
+      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=c02541256&page=GUID-EF586338-F12E-4731-B5ED-E295041D54E1.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: B94RSVLC-0501  \nsources: [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

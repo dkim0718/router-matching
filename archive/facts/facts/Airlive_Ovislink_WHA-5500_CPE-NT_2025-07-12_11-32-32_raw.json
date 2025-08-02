@@ -1,0 +1,65 @@
+{
+  "id": "3741d6ca-3635-4177-bd4a-b2ba75e7288a",
+  "model": "sonar-pro",
+  "created": 1752334352,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 19,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://fs.airlive.com/manual/AirLive_WHA-5500CPE-NT_Manual.pdf",
+    "https://www.techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_WHA-5500CPE",
+    "https://wiki.dd-wrt.com/wiki/index.php/Talk:Supported_Devices/sortable",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] AirLive WHA-5500CPE-NT User's Manual",
+      "url": "http://fs.airlive.com/manual/AirLive_WHA-5500CPE-NT_Manual.pdf",
+      "date": null,
+      "last_updated": "2024-04-09"
+    },
+    {
+      "title": "OvisLink AirLive WHA-5500CPE - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_WHA-5500CPE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Talk:Supported Devices/sortable - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Talk:Supported_Devices/sortable",
+      "date": "2009-11-26",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-06-26",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified or not found  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

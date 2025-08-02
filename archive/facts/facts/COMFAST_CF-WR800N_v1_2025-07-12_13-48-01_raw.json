@@ -1,0 +1,65 @@
+{
+  "id": "eaa38d60-cefa-4274-aa59-676ebe591be2",
+  "model": "sonar-pro",
+  "created": 1752342481,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/COMFAST_CF-WR800N",
+    "https://wikidevi.wi-cat.ru/MediaTek_MT7620",
+    "https://wikidevi.wi-cat.ru/COMFAST_CF-WR800N",
+    "https://wikidevi.wi-cat.ru/COMFAST",
+    "https://techinfodepot.shoutwiki.com/wiki/COMFAST"
+  ],
+  "search_results": [
+    {
+      "title": "COMFAST CF-WR800N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/COMFAST_CF-WR800N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MediaTek MT7620 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MediaTek_MT7620",
+      "date": "2019-05-05",
+      "last_updated": null
+    },
+    {
+      "title": "COMFAST CF-WR800N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/COMFAST_CF-WR800N",
+      "date": "2019-12-01",
+      "last_updated": null
+    },
+    {
+      "title": "COMFAST - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/COMFAST",
+      "date": "2024-12-07",
+      "last_updated": "2024-12-29"
+    },
+    {
+      "title": "COMFAST - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/COMFAST",
+      "date": null,
+      "last_updated": "2024-09-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

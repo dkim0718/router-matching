@@ -1,0 +1,65 @@
+{
+  "id": "f91bc0a1-1f23-4cc2-9ce4-6cec155f899d",
+  "model": "sonar-pro",
+  "created": 1752333840,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8236-4_v1",
+    "https://fccid.io/K7SF5D8236A/amp",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8236-4_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/K7SF5D8232-4"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D8236-4 v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8236-4_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF5D8236A Belkin N Wireless Router by Belkin ...",
+      "url": "https://fccid.io/K7SF5D8236A/amp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8236-4 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8236-4_v1",
+      "date": "2008-07-09",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID K7SF5D8232-4 N1 Vision Wireless Router by Belkin ...",
+      "url": "https://fccid.io/K7SF5D8232-4",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8236A  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

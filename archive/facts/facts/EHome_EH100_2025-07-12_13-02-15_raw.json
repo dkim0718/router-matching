@@ -1,0 +1,65 @@
+{
+  "id": "99a26ea0-03c0-4208-9453-176d98da1d4f",
+  "model": "sonar-pro",
+  "created": 1752339735,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 18,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/EHome_EH100",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://northcoastkeyless.com/product/infiniti-q50-4-button-smart-key-fob-remote-fcc-kr5txn7-p-n-285e3-6he1a/",
+    "https://www.key4.com/infiniti-m35-m45-smart-prox-key-285e3eh12a"
+  ],
+  "search_results": [
+    {
+      "title": "EHome EH100 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EHome_EH100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "2020-2023 Infiniti Q50 4-Button Smart Key Fob Remote (FCC",
+      "url": "https://northcoastkeyless.com/product/infiniti-q50-4-button-smart-key-fob-remote-fcc-kr5txn7-p-n-285e3-6he1a/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2007-10 Infiniti M35, M45 Smart Proximity Key 285E3-EH12A ... - Key4",
+      "url": "https://www.key4.com/infiniti-m35-m45-smart-prox-key-285e3eh12a",
+      "date": "2007-10-01",
+      "last_updated": "2025-05-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WBR1310B1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

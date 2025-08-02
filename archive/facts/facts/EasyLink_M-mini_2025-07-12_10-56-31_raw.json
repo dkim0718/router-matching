@@ -1,0 +1,65 @@
+{
+  "id": "897f8978-7530-460c-a0b1-9b22e1cf8868",
+  "model": "sonar-pro",
+  "created": 1752332191,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 90,
+    "total_tokens": 149,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://fccid.io",
+    "https://remotesandkeys.com/blogs/directed-electronics-dei/ezsdei467-remote-programming",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "FCC ID EZSDEI467 Programming Instructions - Remotes And Keys",
+      "url": "https://remotesandkeys.com/blogs/directed-electronics-dei/ezsdei467-remote-programming",
+      "date": "2023-04-26",
+      "last_updated": "2024-12-17"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the provided search results.\n\nsources: [1][3][4][5]\n\nThere is no information in the provided search results specifying the FCCID for the EasyLink M-mini. If you have access to the physical device, the FCCID is typically found printed on the label or inside the battery compartment. If you need the FCCID, you may consider searching the FCC database directly or checking the manufacturer's documentation."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

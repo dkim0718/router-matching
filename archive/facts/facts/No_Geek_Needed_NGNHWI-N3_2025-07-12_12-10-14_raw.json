@@ -1,0 +1,65 @@
+{
+  "id": "c3da1fc2-5759-448f-ab60-9635478af56b",
+  "model": "sonar-pro",
+  "created": 1752336614,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://openknowledge.fao.org/server/api/core/bitstreams/6a5184ed-058b-45b6-a5b4-3f8dbefcd67a/content",
+    "https://archive.org/stream/urn-nbn-se-kb-digark-5747447/urn-nbn-se-kb-digark-5747447_djvu.txt",
+    "https://archive.org/stream/jalalayn-commentaries/Ata%20Aeen%20Tafseer%20e%20Jalalain%20Jild%203_djvu.txt"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Forestry Statistics - FAO Knowledge Repository",
+      "url": "https://openknowledge.fao.org/server/api/core/bitstreams/6a5184ed-058b-45b6-a5b4-3f8dbefcd67a/content",
+      "date": null,
+      "last_updated": "2024-07-15"
+    },
+    {
+      "title": "Full text of \"Historia Polonica. Vol. 2\" - Internet Archive",
+      "url": "https://archive.org/stream/urn-nbn-se-kb-digark-5747447/urn-nbn-se-kb-digark-5747447_djvu.txt",
+      "date": "2016-10-23",
+      "last_updated": "2025-06-01"
+    },
+    {
+      "title": "Full text of \"Tafseer Jalalayn and Commentaries\" - Internet Archive",
+      "url": "https://archive.org/stream/jalalayn-commentaries/Ata%20Aeen%20Tafseer%20e%20Jalalain%20Jild%203_djvu.txt",
+      "date": "2016-10-23",
+      "last_updated": "2025-05-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "50cca16d-8cea-4111-a42d-594c6009de88",
+  "model": "sonar-pro",
+  "created": 1752334076,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 25,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/QISAP6610DN-AGN/Letter/4-AP6610DN-AGN-US-Attestation-Statement-5600-5650-Rev1-2274065",
+    "https://fcc.report/FCC-ID/QISAP6610DN-AGN/1824880",
+    "https://www.router-switch.com/ap6610dn-agn-p-21017.html",
+    "https://fccid.io/QISAP6610DN-AGN/User-Manual/19-AP6610DN-AGN-US-User-Manual-1-1824893",
+    "https://www.scribd.com/document/736275683/huawei-ap6510dn-agn-and-ap6610dn-agn-access-points-datasheet"
+  ],
+  "search_results": [
+    {
+      "title": "AP6610DN-AGN Outdoor Wireless LAN Access Point ... - FCC ID",
+      "url": "https://fccid.io/QISAP6610DN-AGN/Letter/4-AP6610DN-AGN-US-Attestation-Statement-5600-5650-Rev1-2274065",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "11. AP6610DN-AGN-US_RF Exposure Info 2.4G - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QISAP6610DN-AGN/1824880",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AP6610DN-AGN",
+      "url": "https://www.router-switch.com/ap6610dn-agn-p-21017.html",
+      "date": "2022-11-15",
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "AP6610DN-AGN Outdoor Wireless LAN Access Point User Manual ...",
+      "url": "https://fccid.io/QISAP6610DN-AGN/User-Manual/19-AP6610DN-AGN-US-User-Manual-1-1824893",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Huawei Ap6510dn Agn and Ap6610dn Agn Access Points ...",
+      "url": "https://www.scribd.com/document/736275683/huawei-ap6510dn-agn-and-ap6610dn-agn-access-points-datasheet",
+      "date": "2025-07-07",
+      "last_updated": "2025-07-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISAP6610DN-AGN  \nsources: [1];[2];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

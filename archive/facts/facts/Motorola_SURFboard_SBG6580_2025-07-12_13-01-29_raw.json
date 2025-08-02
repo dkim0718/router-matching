@@ -1,0 +1,65 @@
+{
+  "id": "ce7d584c-f52d-49bb-9c2c-d6c7da46b76a",
+  "model": "sonar-pro",
+  "created": 1752339689,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 37,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Motorola_SURFboard_SBG6580",
+    "https://arris.my.salesforce-sites.com/consumers/articles/General_FAQs/SBG6580-v8-5-x-Locating-the-HFC-MAC-Address/?l=en_US&fs=RelatedArticle",
+    "https://fcc.report/FCC-ID/W5HSBG6580-G228/1756600.pdf",
+    "https://fcc.report/FCC-ID/W5HSBG6580",
+    "https://fccid.io/W5HSBG6580-G228/User-Manual/User-Manual-1-1756611"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola SURFboard SBG6580 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Motorola_SURFboard_SBG6580",
+      "date": "2010-01-18",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "SBG6580 (v8.5.x): Locating the HFC MAC Address - Salesforce",
+      "url": "https://arris.my.salesforce-sites.com/consumers/articles/General_FAQs/SBG6580-v8-5-x-Locating-the-HFC-MAC-Address/?l=en_US&fs=RelatedArticle",
+      "date": "2024-09-12",
+      "last_updated": "2024-12-09"
+    },
+    {
+      "title": "[PDF] Model: SBG6580-G228 - P/N: 583315-014-00 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/W5HSBG6580-G228/1756600.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "W5HSBG6580 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W5HSBG6580",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SBG6580-G228 DOCSIS 3.0 Wi-Fi Gateway User Manual Motorola ...",
+      "url": "https://fccid.io/W5HSBG6580-G228/User-Manual/User-Manual-1-1756611",
+      "date": null,
+      "last_updated": "2025-01-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: W5HSBG6580; W5HSBG6580A; W5HSBG6580-G228  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

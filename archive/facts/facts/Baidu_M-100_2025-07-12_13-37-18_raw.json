@@ -1,0 +1,65 @@
+{
+  "id": "2682b4e1-5f5c-4b8d-af2c-91836c8595e2",
+  "model": "sonar-pro",
+  "created": 1752341838,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 92,
+    "total_tokens": 152,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://device.report/manual/14979606"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Zhiyunyi X9 Bracket Translation Machine User Manual",
+      "url": "https://device.report/manual/14979606",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Baidu M-100 in the provided search results or in major FCC ID databases as of now.  \nsources: [4][3]\n\nIf you have the device physically, check the label or user manual for the FCC ID, or search the device model using the instructions in sources [2] and [3]. If this is a new or unreleased device, it may not yet be registered with the FCC."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

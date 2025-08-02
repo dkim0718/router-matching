@@ -1,0 +1,65 @@
+{
+  "id": "8b8113d2-48b1-4fe3-8ca0-f7afcc3e6bb4",
+  "model": "sonar-pro",
+  "created": 1752341135,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 29,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2AXJ4AXE300",
+    "https://www.youtube.com/watch?v=hEjmRYLXIfg",
+    "https://fcc.report/FCC-ID/Q3KRW2054/1474347.pdf",
+    "https://fujifilm-dsc.com/en/manual/x-t20/x-t20_omw_en_s_f.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "2AXJ4AXE300 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AXJ4AXE300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to Generate Xhorse Remotes With Correct FCC ID ...",
+      "url": "https://www.youtube.com/watch?v=hEjmRYLXIfg",
+      "date": null,
+      "last_updated": "2024-07-29"
+    },
+    {
+      "title": "Broadband Wireless Transmission System",
+      "url": "https://fcc.report/FCC-ID/Q3KRW2054/1474347.pdf",
+      "date": null,
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "Owner's Manual",
+      "url": "https://fujifilm-dsc.com/en/manual/x-t20/x-t20_omw_en_s_f.pdf",
+      "date": null,
+      "last_updated": "2024-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found for Advanced-X AX-300 in the provided search results.\n\nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

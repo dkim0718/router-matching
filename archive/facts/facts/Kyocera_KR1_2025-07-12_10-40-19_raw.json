@@ -1,0 +1,65 @@
+{
+  "id": "2600ad86-4741-4a73-b58b-1fb8b46cb79b",
+  "model": "sonar-pro",
+  "created": 1752331219,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/OVFTXRTR10012",
+    "https://fcc.report/FCC-ID/V65C6742",
+    "https://techinfodepot.shoutwiki.com/wiki/Kyocera_KR1",
+    "https://fccid.io/OVF",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID OVFTXRTR10012 Kyocera KR2 Mobile Router by Kyocera ...",
+      "url": "https://fccid.io/OVFTXRTR10012",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V65C6742 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V65C6742",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Kyocera KR1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Kyocera_KR1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Kyocera International, Inc FCC ID Applications (OVF)",
+      "url": "https://fccid.io/OVF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI725EVA1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

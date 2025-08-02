@@ -1,0 +1,65 @@
+{
+  "id": "78d49106-6493-4970-a258-53e5da53a97f",
+  "model": "sonar-pro",
+  "created": 1752341673,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 91,
+    "total_tokens": 154,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Trendnet-Inc",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://downloads.trendnet.com/TPL-308E/manuals/EN_UG_TPL-308E_E2K(v1.0R).pdf",
+    "https://www.bhphotovideo.com/c/product/909697-REG/trendnet_tpl_308e_powerline_200_av_nano.html"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDNET, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Trendnet-Inc",
+      "date": "2024-01-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] EN_UG_TPL-308E_E2K(v1.0R).pdf - TRENDnet",
+      "url": "http://downloads.trendnet.com/TPL-308E/manuals/EN_UG_TPL-308E_E2K(v1.0R).pdf",
+      "date": "2012-09-21",
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TPL-308E Powerline 200 AV Nano Adapter",
+      "url": "https://www.bhphotovideo.com/c/product/909697-REG/trendnet_tpl_308e_powerline_200_av_nano.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided sources.\n\nsources: [1][4][5]\n\nNone of the provided search results explicitly list the FCCID for the TRENDnet TPL-308E. The official TRENDnet FCC filings page and available product documentation do not mention or display the FCCID for this specific model. For confirmation, a physical inspection of the device label or a direct search on the FCC\u2019s official database may be necessary."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

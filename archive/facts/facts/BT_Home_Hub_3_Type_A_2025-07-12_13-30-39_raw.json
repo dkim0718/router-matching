@@ -1,0 +1,65 @@
+{
+  "id": "dc1e3d9b-326e-4f0a-b7fe-71e28c4a9cfa",
+  "model": "sonar-pro",
+  "created": 1752341439,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 28,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_A",
+    "https://openwrt.org/toh/bt/homehub_v3a",
+    "https://fccid.io/A3LSMA145F",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/PY316200341"
+  ],
+  "search_results": [
+    {
+      "title": "BT Smart Hub Type A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_A",
+      "date": "2016-08-01",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "[OpenWrt Wiki] BT Home Hub 3.0 Type A",
+      "url": "https://openwrt.org/toh/bt/homehub_v3a",
+      "date": "2024-03-12",
+      "last_updated": "2025-01-20"
+    },
+    {
+      "title": "FCC ID A3LSMA145F",
+      "url": "https://fccid.io/A3LSMA145F",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "PY316200341 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY316200341",
+      "date": "2018-07-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available (the BT Home Hub 3 Type A does not have an FCC ID)  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f69aa7c6-dbe4-4331-868b-dae9c7f7d845",
+  "model": "sonar-pro",
+  "created": 1752335106,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_DGN1000",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=624045",
+    "https://fcc.report/FCC-ID/PY318300430",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_DGN1000",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear DGN1000 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_DGN1000",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - Client Mode / Repeater use of Netgear DGN1000-100NAS",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=624045",
+      "date": "2011-07-20",
+      "last_updated": null
+    },
+    {
+      "title": "PY318300430 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY318300430",
+      "date": "2019-03-15",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Netgear DGN1000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_DGN1000",
+      "date": "2024-11-27",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY309300114  \nsources: [1]; [2]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

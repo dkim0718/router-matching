@@ -1,0 +1,65 @@
+{
+  "id": "8efe587f-5136-4d15-9d32-f696907505ee",
+  "model": "sonar-pro",
+  "created": 1752343974,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V7TAC6-V5",
+    "https://fcc.report/FCC-ID/V7TAC6-V2",
+    "https://fccid.io/V7TA6/Block-Diagram/Block-Diagram-1759478",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "V7TAC6-V5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TAC6-V5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V7TAC6-V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TAC6-V2",
+      "date": "2017-12-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "A6 Wireless N 150 Mini AP/Router Block Diagram A6V1.0 ...",
+      "url": "https://fccid.io/V7TA6/Block-Diagram/Block-Diagram-1759478",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a ...",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TA6  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

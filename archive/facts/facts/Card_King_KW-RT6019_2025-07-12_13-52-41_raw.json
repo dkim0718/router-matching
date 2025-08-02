@@ -1,0 +1,65 @@
+{
+  "id": "de862082-5aa4-475a-b414-89462ebd4eae",
+  "model": "sonar-pro",
+  "created": 1752342761,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 28,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Card_King_KW-RT6019",
+    "https://techinfodepot.shoutwiki.com/wiki/WISE_TIGER_WT-RT8501_v1.2",
+    "https://deviwiki.com/wiki/EDUPLINK_EPLINK-9001",
+    "https://wikidevi.wi-cat.ru/WISE_TIGER_WT-RT8501_v1.0",
+    "https://wikidevi.wi-cat.ru/EDUP_EP-2655"
+  ],
+  "search_results": [
+    {
+      "title": "Card King KW-RT6019 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Card_King_KW-RT6019",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WISE TIGER WT-RT8501 v1.2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WISE_TIGER_WT-RT8501_v1.2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EDUPLINK EPLINK-9001 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/EDUPLINK_EPLINK-9001",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WISE TIGER WT-RT8501 v1.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/WISE_TIGER_WT-RT8501_v1.0",
+      "date": "2020-12-08",
+      "last_updated": "2024-11-28"
+    },
+    {
+      "title": "EDUP EP-2655 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/EDUP_EP-2655",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AMG8WT-RT8501  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

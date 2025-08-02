@@ -1,0 +1,65 @@
+{
+  "id": "ab51f6fe-3246-4fcd-b4bb-1dfc990c04bb",
+  "model": "sonar-pro",
+  "created": 1752339740,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 65,
+    "total_tokens": 125,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://up1.wi-cat.ru/MSI_RG54G2_(MS-6848)",
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54GS_(MS-6822)",
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54G2_(MS-6848)",
+    "https://up1.wi-cat.ru/MSI_RG54G3",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM"
+  ],
+  "search_results": [
+    {
+      "title": "MSI RG54G2 (MS-6848) - WikiDevi.Wi-Cat.RU",
+      "url": "http://up1.wi-cat.ru/MSI_RG54G2_(MS-6848)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "MSI RG54GS (MS-6822) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54GS_(MS-6822)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSI RG54G2 (MS-6848) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54G2_(MS-6848)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSI RG54G3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://up1.wi-cat.ru/MSI_RG54G3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: \nSources: [1][2][3][4] do not provide the FCC ID for MSI RG54GS2. The search results mention the MSI RG54GS2 but do not specify its FCC ID. For accurate information, you may need to check the FCC database directly or contact the manufacturer."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

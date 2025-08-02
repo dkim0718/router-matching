@@ -1,0 +1,65 @@
+{
+  "id": "47b8f0b7-8466-479b-a355-6f36fbea0b49",
+  "model": "sonar-pro",
+  "created": 1752335049,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC2632W_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC2662W_v2",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://wikidevi.wi-cat.ru/SMC_SMC2655W_v1"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC2632W v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC2632W_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMC2662W v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC2662W_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC SMC2655W v1",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMC2655W_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LLM0102WA3001A  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

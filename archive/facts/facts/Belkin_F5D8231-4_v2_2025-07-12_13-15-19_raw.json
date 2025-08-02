@@ -1,0 +1,65 @@
+{
+  "id": "de62dd07-e23a-4571-98ff-4f702bf10d35",
+  "model": "sonar-pro",
+  "created": 1752340519,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8231-4_v5",
+    "https://fccid.io/K7SF5D8231-4/Label/Label-655749",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v2",
+    "https://fcc.report/FCC-ID/K7SF5D8231-4B",
+    "https://fcc.report/FCC-ID/K7SF5D82314/655749.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D8231-4 v5 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8231-4_v5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "F5D8231-4 N1 Wireless Router Label Diagram Label Belkin . - FCC ID",
+      "url": "https://fccid.io/K7SF5D8231-4/Label/Label-655749",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8231-4 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "K7SF5D8231-4B - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8231-4B",
+      "date": "2006-10-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] BACK LABEL - BELKIN. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D82314/655749.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8231-4B  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

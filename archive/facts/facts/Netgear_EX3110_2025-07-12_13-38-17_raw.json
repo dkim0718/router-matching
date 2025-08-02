@@ -1,0 +1,65 @@
+{
+  "id": "e1cdf1a7-94d9-430a-8cb9-371c0ef60a47",
+  "model": "sonar-pro",
+  "created": 1752341897,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX3110",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PY316200351",
+    "https://modemly.com/Netgear-EX3110-router-setup"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear EX3110 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX3110",
+      "date": "2017-09-14",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID PY316200351 AC2300 Smart WiFi Router by Netgear ...",
+      "url": "https://fccid.io/PY316200351",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear EX3110 Router Login and Password - Modemly",
+      "url": "https://modemly.com/Netgear-EX3110-router-setup",
+      "date": "2001-01-01",
+      "last_updated": "2024-10-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY317100370  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

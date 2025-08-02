@@ -1,0 +1,65 @@
+{
+  "id": "5dbbf304-792f-46f3-a055-5d804b463ad2",
+  "model": "sonar-pro",
+  "created": 1752333190,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.alliedtelesis.com/sites/default/files/documents/datasheets/tq3600_ds_revd.pdf",
+    "https://device.report/allied-telesis-k",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Allied_Telesis_AT-TQ3600",
+    "https://fccid.io/RSL",
+    "https://fccid.io/RSL-TQ3600/Label/Label-sample-AT-TQ3600-2220064"
+  ],
+  "search_results": [
+    {
+      "title": "AT-TQ3600 Datasheet",
+      "url": "https://www.alliedtelesis.com/sites/default/files/documents/datasheets/tq3600_ds_revd.pdf",
+      "date": null,
+      "last_updated": "2024-07-23"
+    },
+    {
+      "title": "allied telesis k k Device Database",
+      "url": "https://device.report/allied-telesis-k",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Allied Telesis AT-TQ3600 - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Allied_Telesis_AT-TQ3600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Allied Telesis K.K. FCC ID Applications (RSL)",
+      "url": "https://fccid.io/RSL",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TQ3600 Wireless access point with PoE powered device ... - FCC ID",
+      "url": "https://fccid.io/RSL-TQ3600/Label/Label-sample-AT-TQ3600-2220064",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RSL-TQ3600  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

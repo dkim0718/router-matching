@@ -1,0 +1,65 @@
+{
+  "id": "6a0e4e71-ed99-46b0-a0e1-0b369f45acef",
+  "model": "sonar-pro",
+  "created": 1752331860,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TK4WPE72NX/User-Manual/Users-Manual-1617764",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Compex",
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://fccid.io/TK4WPE72NX/Letter/Attestation-Letter-1617751"
+  ],
+  "search_results": [
+    {
+      "title": "Compex Systems Pte WIRELESS 11N INDOOR ACCESS POINT",
+      "url": "https://fccid.io/TK4WPE72NX/User-Manual/Users-Manual-1617764",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Compex",
+      "url": "https://wikidevi.wi-cat.ru/Compex",
+      "date": "2024-10-24",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "WPE72NX WIRELESS 11N INDOOR ACCESS POINT ... - FCC ID",
+      "url": "https://fccid.io/TK4WPE72NX/Letter/Attestation-Letter-1617751",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TK4WPE72NX  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

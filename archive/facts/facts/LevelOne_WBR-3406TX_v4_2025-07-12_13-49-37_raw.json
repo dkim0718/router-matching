@@ -1,0 +1,65 @@
+{
+  "id": "0b928dc1-70b5-4c03-8c48-af1964db355e",
+  "model": "sonar-pro",
+  "created": 1752342577,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/LevelOne_WBR-3406TX_v4",
+    "https://wikidevi.wi-cat.ru/AMIT",
+    "https://deviwiki.com/wiki/LevelOne_WBR-3406TX_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://download.level1.info/datasheet/WBR-3406TX-V5_SPEC_V5.0.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "LevelOne WBR-3406TX v4",
+      "url": "https://deviwiki.com/wiki/LevelOne_WBR-3406TX_v4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AMIT",
+      "url": "https://wikidevi.wi-cat.ru/AMIT",
+      "date": "2017-09-21",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "LevelOne WBR-3406TX v2",
+      "url": "https://deviwiki.com/wiki/LevelOne_WBR-3406TX_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "11g Wireless 1W, 4L Broadband Router",
+      "url": "https://download.level1.info/datasheet/WBR-3406TX-V5_SPEC_V5.0.pdf",
+      "date": null,
+      "last_updated": "2024-05-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ULT540547080301  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

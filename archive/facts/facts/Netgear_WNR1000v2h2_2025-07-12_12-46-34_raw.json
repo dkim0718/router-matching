@@ -1,0 +1,65 @@
+{
+  "id": "b9a67749-1cf7-407a-a8b7-96e1a8378168",
+  "model": "sonar-pro",
+  "created": 1752338794,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_WNR1000v2h2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Netgear_WNR1000v2",
+    "https://deviwiki.com/wiki/List_of_Netgear_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR1000v2h2"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNR1000v2h2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WNR1000v2h2",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNR1000v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WNR1000v2",
+      "date": "2019-07-30",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "List of Netgear Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_Netgear_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNR1000v2h2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR1000v2h2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY310200134  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

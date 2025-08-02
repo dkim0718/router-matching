@@ -1,0 +1,65 @@
+{
+  "id": "6aabc159-ec8b-4092-baaa-94e4b128d6b8",
+  "model": "sonar-pro",
+  "created": 1752336454,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Buffalo_WSR-600DHP",
+    "https://wikidevi.wi-cat.ru/Buffalo_WSR-1166DHP",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WSR-1166DHP",
+    "https://deviwiki.com/wiki/Buffalo_WSR-600DHP"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WSR-600DHP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WSR-600DHP",
+      "date": "2024-09-12",
+      "last_updated": "2024-12-06"
+    },
+    {
+      "title": "Buffalo WSR-1166DHP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WSR-1166DHP",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "Buffalo - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo",
+      "date": "2022-08-10",
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "Buffalo WSR-1166DHP - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WSR-1166DHP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WSR-600DHP - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Buffalo_WSR-600DHP",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI000000029\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

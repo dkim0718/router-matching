@@ -1,0 +1,65 @@
+{
+  "id": "3d4a0eec-e9ce-4c84-955a-6a4dc33a42f6",
+  "model": "sonar-pro",
+  "created": 1752342193,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/avm/avm_fritz_box_fon_wlan_7320",
+    "https://openwrt.org/toh/hwdata/avm/avm_fritz_box_7330",
+    "https://openwrt.org/toh/avm/avm_fritz_box_7320",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://aparcar.org/openwrt-devices/devices/avm_fritz_box_7330/"
+  ],
+  "search_results": [
+    {
+      "title": "AVM FRITZ!Box Fon WLAN 7320 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/avm/avm_fritz_box_fon_wlan_7320",
+      "date": "2025-05-14",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "AVM FRITZ!Box 7330 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/avm/avm_fritz_box_7330",
+      "date": "2025-05-14",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] AVM FRITZ!Box 7320",
+      "url": "https://openwrt.org/toh/avm/avm_fritz_box_7320",
+      "date": null,
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": null
+    },
+    {
+      "title": "Info about avm_fritz_box_7330 | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/avm_fritz_box_7330/",
+      "date": "2018-06-02",
+      "last_updated": "2025-03-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

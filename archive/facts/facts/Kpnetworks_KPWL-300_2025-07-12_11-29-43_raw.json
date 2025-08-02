@@ -1,0 +1,65 @@
+{
+  "id": "f4fdc60c-42b2-4864-a874-393fd48edbd5",
+  "model": "sonar-pro",
+  "created": 1752334183,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 24,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AGR9KPWL0300/RF-Exposure-Info/MPE-Report-3291067",
+    "https://fcc.report/FCC-ID/2AWTP-KP300/4798117.pdf",
+    "https://wikidevi.wi-cat.ru/Kpnetworks_KPWL-300",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Acelink_EW-7955MAC"
+  ],
+  "search_results": [
+    {
+      "title": "KPWL0300 Wireless Lan Access Point RF Exposure Info MPE ...",
+      "url": "https://fccid.io/2AGR9KPWL0300/RF-Exposure-Info/MPE-Report-3291067",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC ID: 2AWTP-KP300",
+      "url": "https://fcc.report/FCC-ID/2AWTP-KP300/4798117.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Kpnetworks KPWL-300 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Kpnetworks_KPWL-300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Acelink EW-7955MAC - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Acelink_EW-7955MAC",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AGR9KPWL0300  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

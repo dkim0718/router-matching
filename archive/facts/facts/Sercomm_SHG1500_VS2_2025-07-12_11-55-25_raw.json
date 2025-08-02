@@ -1,0 +1,65 @@
+{
+  "id": "7cb7a556-8999-4e93-aaf9-c32191d5db3c",
+  "model": "sonar-pro",
+  "created": 1752335725,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 100,
+    "total_tokens": 163,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/SerComm_SHG1500_VS2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+    "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+    "https://openwrt.org/toh/views/toh_admin_antennas"
+  ],
+  "search_results": [
+    {
+      "title": "SerComm SHG1500 VS2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SerComm_SHG1500_VS2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SerComm - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+      "date": "2009-08-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "openwrt-table-of-hardware.csv - Freifunk",
+      "url": "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified in the available sources for Sercomm SHG1500 VS2[1]. There is no direct FCC ID listed for this device in the referenced materials; the primary technical database and related equipment lists indicate \"none specified\" for FCC ID on this model[1]. If required, you may search further using Sercomm's typical grantee code \"P27\" in the FCC database, but no specific FCC ID is confirmed in the current results.\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

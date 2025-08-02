@@ -1,0 +1,65 @@
+{
+  "id": "be31ab61-6112-4973-b2fa-c8ada99dbe46",
+  "model": "sonar-pro",
+  "created": 1752342887,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/MitraStar_DSL-101HN-B1",
+    "https://www.192-168-0-1login.org/router/mitrastar/dsl-101hn-b1/804/",
+    "https://techinfodepot.shoutwiki.com/wiki/MitraStar_DSL-101HN-B1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/ZMYDSL2401HN2E1C"
+  ],
+  "search_results": [
+    {
+      "title": "MitraStar DSL-101HN-B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MitraStar_DSL-101HN-B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MitraStar DSL-101HN-B1 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/mitrastar/dsl-101hn-b1/804/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MitraStar DSL-101HN-B1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MitraStar_DSL-101HN-B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID ZMYDSL2401HN2E1C VDSL VOIP by MitraStar Technology ...",
+      "url": "https://fccid.io/ZMYDSL2401HN2E1C",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88P660HN51  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

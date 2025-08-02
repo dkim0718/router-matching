@@ -1,0 +1,65 @@
+{
+  "id": "63ce9ef5-c2b1-4b23-9615-e17604faca25",
+  "model": "sonar-pro",
+  "created": 1752335711,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DAP-1530_rev_A1",
+    "https://fccid.io/KA2AP1530A1/Label/Label-and-label-location-DAP-1530-3586141",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1250_rev_A1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1530 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1530_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AP1530A1 AC750 Plus WiFi Range Extender, AC1200 ... - FCC ID",
+      "url": "https://fccid.io/KA2AP1530A1/Label/Label-and-label-location-DAP-1530-3586141",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-1250 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1250_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1250A1  \nsources: [3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

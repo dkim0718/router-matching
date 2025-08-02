@@ -1,0 +1,65 @@
+{
+  "id": "a9162209-f8e1-432c-b04d-d51ff16aa19d",
+  "model": "sonar-pro",
+  "created": 1752334665,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 116,
+    "total_tokens": 179,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.ispsupplies.com/MikroTik-RouterBOARD-RB800",
+    "https://infodepot.fandom.com/wiki/Mikrotik_Routerboard_RB-800",
+    "https://forum.mikrotik.com/t/new-routerboard-rb-800-is-coming/33124",
+    "http://www.routerboard.sk/files/pdf/rb800_manual.pdf",
+    "https://mikrotik.com/product/RB800"
+  ],
+  "search_results": [
+    {
+      "title": "Mikrotik RB800 800MHz CPU, 256MB RAM, 3x Gigabit ...",
+      "url": "https://www.ispsupplies.com/MikroTik-RouterBOARD-RB800",
+      "date": "2010-01-01",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "Mikrotik Routerboard RB-800 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Mikrotik_Routerboard_RB-800",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "New Routerboard RB/800 is coming",
+      "url": "https://forum.mikrotik.com/t/new-routerboard-rb-800-is-coming/33124",
+      "date": "2009-11-17",
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "RouterBOARD 800 Series",
+      "url": "http://www.routerboard.sk/files/pdf/rb800_manual.pdf",
+      "date": "2010-01-08",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "MikroTik Routers and Wireless - Products: RB800",
+      "url": "https://mikrotik.com/product/RB800",
+      "date": null,
+      "last_updated": "2025-06-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1]; [2]; [3]; [4]; [5]\n\nNone of the provided sources confirm an FCCID for the Mikrotik Routerboard RB-800. The device's documentation and technical references do not list an FCCID, and at least one source explicitly shows FCC ID as unknown or unlisted[2]. This may indicate that the RB-800 was sold as a board-level product for integration into larger systems, possibly without its own FCC certification, or that the relevant documentation is not available in the provided results."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

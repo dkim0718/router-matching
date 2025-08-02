@@ -1,0 +1,65 @@
+{
+  "id": "3a90b094-39ff-4a79-92e6-0d310e605225",
+  "model": "sonar-pro",
+  "created": 1752342358,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 17,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Cisco_RV320",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Cisco",
+    "https://fcc.report/FCC-ID/LDKTG2050/1779287.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cisco RV320",
+      "url": "https://deviwiki.com/wiki/Cisco_RV320",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Cisco",
+      "url": "https://wikidevi.wi-cat.ru/Cisco",
+      "date": "2024-11-11",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "Cisco Router Guide (PDF)",
+      "url": "https://fcc.report/FCC-ID/LDKTG2050/1779287.pdf",
+      "date": null,
+      "last_updated": "2025-04-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N89-RV320  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

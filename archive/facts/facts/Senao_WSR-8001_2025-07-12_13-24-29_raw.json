@@ -1,0 +1,65 @@
+{
+  "id": "6489b034-a530-4cd9-a642-e2f455fcc501",
+  "model": "sonar-pro",
+  "created": 1752341069,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 28,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/U2M-PCE2311M",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://fcc.report/company/Senao-Networks-Inc",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_MU-MIMO_supported_devices"
+  ],
+  "search_results": [
+    {
+      "title": "U2M-PCE2311M - FCC ID",
+      "url": "https://fcc.report/FCC-ID/U2M-PCE2311M",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "Senao Networks, Inc. - FCC Report",
+      "url": "https://fcc.report/company/Senao-Networks-Inc",
+      "date": "2024-12-02",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of MU-MIMO supported devices - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_MU-MIMO_supported_devices",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Senao WSR-8001 in the provided sources.\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

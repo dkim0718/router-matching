@@ -1,0 +1,65 @@
+{
+  "id": "651c51f9-2b9a-4ac2-8845-5782b684022f",
+  "model": "sonar-pro",
+  "created": 1752343379,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 27,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-713RE",
+    "https://fccid.io/XU8",
+    "https://deviwiki.com/wiki/TRENDnet_TEW-713RE",
+    "https://fcc.report/company/Trendnet-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-714TRU"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-713RE",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-713RE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDNET, Inc. FCC ID Applications (XU8)",
+      "url": "https://fccid.io/XU8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-713RE",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-713RE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDNET, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Trendnet-Inc",
+      "date": "2024-01-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TRENDnet TEW-714TRU - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-714TRU",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW713-714  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "8e9b5073-0e69-4d48-a729-9ea1435471a9",
+  "model": "sonar-pro",
+  "created": 1752339903,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://linux-sunxi.org/Xunlong_Orange_Pi_2",
+    "https://openwrt.org/toh/hwdata/xunlong/xunlong_orangepi_zero2?do=",
+    "https://fcc.report/FCC-ID/2AQ9Y-PLUS2E",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/2AQ9Y-PLUS2E"
+  ],
+  "search_results": [
+    {
+      "title": "Xunlong Orange Pi 2",
+      "url": "https://linux-sunxi.org/Xunlong_Orange_Pi_2",
+      "date": "2018-12-04",
+      "last_updated": "2024-08-02"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: Xunlong Orange Pi Zero2",
+      "url": "https://openwrt.org/toh/hwdata/xunlong/xunlong_orangepi_zero2?do=",
+      "date": "2025-02-16",
+      "last_updated": "2025-04-30"
+    },
+    {
+      "title": "2AQ9Y-PLUS2E - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AQ9Y-PLUS2E",
+      "date": "2018-11-20",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AQ9Y-PLUS2E",
+      "url": "https://fccid.io/2AQ9Y-PLUS2E",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found.\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

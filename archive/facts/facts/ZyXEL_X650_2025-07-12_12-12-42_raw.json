@@ -1,0 +1,65 @@
+{
+  "id": "73d34634-5d48-424c-ad3e-4c6e9ae6bc7a",
+  "model": "sonar-pro",
+  "created": 1752336762,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_X650",
+    "https://deviwiki.com/wiki/ZyXEL_X650",
+    "https://wikidevi.wi-cat.ru/ZyXEL",
+    "https://fcc.report/company/Zyxel-Communications-Corp",
+    "https://fcc.report/FCC-ID/I88WAX650S"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL X650 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_X650",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL X650",
+      "url": "https://deviwiki.com/wiki/ZyXEL_X650",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL",
+      "date": "2025-01-16",
+      "last_updated": "2025-06-01"
+    },
+    {
+      "title": "ZyXEL Communications Corporation FCC Filings",
+      "url": "https://fcc.report/company/Zyxel-Communications-Corp",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID I88WAX650S",
+      "url": "https://fcc.report/FCC-ID/I88WAX650S",
+      "date": "2020-01-31",
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564781213  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "41730c63-9f49-44f2-a988-694e81e87570",
+  "model": "sonar-pro",
+  "created": 1752337160,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/4ipnet_EAP110",
+    "https://fccid.io/VZ9110002/User-Manual/User-Manual-1558175",
+    "https://download.level1.info/manual/EAP-110_UM_V1.0.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/TE7EAP110V4"
+  ],
+  "search_results": [
+    {
+      "title": "4ipnet EAP110 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/4ipnet_EAP110",
+      "date": "2011-10-11",
+      "last_updated": null
+    },
+    {
+      "title": "110002 Access Point User Manual 4IPNET, . - FCC ID",
+      "url": "https://fccid.io/VZ9110002/User-Manual/User-Manual-1558175",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] EAP-110 Enterprise Access Point User Manual - DIGITAL DATA",
+      "url": "https://download.level1.info/manual/EAP-110_UM_V1.0.pdf",
+      "date": null,
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TE7EAP110V4 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7EAP110V4",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VZ9110002\n\nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

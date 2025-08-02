@@ -1,0 +1,65 @@
+{
+  "id": "58a0cc11-f76b-47ae-8176-2497fce8a01b",
+  "model": "sonar-pro",
+  "created": 1752343366,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY305400025/1109992.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://fccid.io/PY320400516",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_CGD24Nv2"
+  ],
+  "search_results": [
+    {
+      "title": "LABEL - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PY305400025/1109992.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY320400516 AX2400 5-Stream WiFi Router by Netgear ...",
+      "url": "https://fccid.io/PY320400516",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear CGD24Nv2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_CGD24Nv2",
+      "date": "2010-02-03",
+      "last_updated": "2024-12-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY309400126  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

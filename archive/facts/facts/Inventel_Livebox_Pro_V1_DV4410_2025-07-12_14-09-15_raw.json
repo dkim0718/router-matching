@@ -1,0 +1,37 @@
+{
+  "id": "dfc373b0-b765-4cb1-bd63-03111d0d90d6",
+  "model": "sonar-pro",
+  "created": 1752343755,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 49,
+    "total_tokens": 114,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The FCCID for the Inventel Livebox Pro V1 DV4410 could not be found in the provided search results. There is no direct match or evidence of certification under this exact model name.\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

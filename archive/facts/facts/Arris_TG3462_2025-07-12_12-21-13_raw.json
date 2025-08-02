@@ -1,0 +1,65 @@
+{
+  "id": "21d007dd-e999-44fe-9aa4-f166c054b0a6",
+  "model": "sonar-pro",
+  "created": 1752337273,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Arris_TG3442",
+    "https://wikidevi.wi-cat.ru/Arris_TG3462",
+    "https://fccid.io/UIDTG3442/User-Manual/User-Manual-4802875",
+    "https://deviwiki.com/wiki/Arris_TG3452",
+    "https://wikidevi.wi-cat.ru/Arris_TG3482ER"
+  ],
+  "search_results": [
+    {
+      "title": "Arris TG3442",
+      "url": "https://deviwiki.com/wiki/Arris_TG3442",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Arris TG3462 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arris_TG3462",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TG3442 Wireless Gateway User Manual User Guide ARRIS",
+      "url": "https://fccid.io/UIDTG3442/User-Manual/User-Manual-4802875",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arris TG3452",
+      "url": "https://deviwiki.com/wiki/Arris_TG3452",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Arris TG3482ER",
+      "url": "https://wikidevi.wi-cat.ru/Arris_TG3482ER",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDTG3482ER  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

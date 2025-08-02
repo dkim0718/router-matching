@@ -1,0 +1,65 @@
+{
+  "id": "2ba446f9-b304-4ce7-bfe8-34ed0c280f0c",
+  "model": "sonar-pro",
+  "created": 1752331308,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 80,
+    "total_tokens": 141,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.archive.openwrt.org/viewtopic.php?id=70647",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=51818",
+    "https://fccid.io/KA2DI-624",
+    "https://deviwiki.com/wiki/D-Link_DI-624_rev_C1",
+    "https://deviwiki.com/wiki/D-Link_DI-624+"
+  ],
+  "search_results": [
+    {
+      "title": "Topic: OpenWrt on DI-624 E1",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=70647",
+      "date": "2017-04-18",
+      "last_updated": "2024-07-14"
+    },
+    {
+      "title": "View topic - Dlink DI-624 REV D - DD-WRT Possible?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=51818",
+      "date": "2009-05-12",
+      "last_updated": "2024-07-14"
+    },
+    {
+      "title": "D-Link Wireless 2.4GHz mini-PCI Mobile Module DI-624 FCC ID ...",
+      "url": "https://fccid.io/KA2DI-624",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-624 rev C1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-624_rev_C1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-624+",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-624+",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The original Global Sun FCC ID of the wireless module has been assigned to this device; however, the specific FCC ID for the D-Link DI-624+ is not explicitly listed in the provided search results. Based on context, the device may use an FCC ID associated with the integrated wireless module rather than a unique D-Link FCC ID[5].\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9e3b5a36-9c8e-4d08-affc-df6ef22ba1d1",
+  "model": "sonar-pro",
+  "created": 1752339051,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Multilaser_RE027_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.hardware.com.br/roteador-multilaser/1199080",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://openwrt.org/toh/multilaser/re027?s%5B%5D=%2Atp%2A&s%5B%5D=%2Alink%2A&s%5B%5D=%2Atl%2A&s%5B%5D=%2Awr741nd%2A"
+  ],
+  "search_results": [
+    {
+      "title": "Multilaser RE027 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Multilaser_RE027_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[Resolvido] Roteador multilaser,firmware TP-link - F\u00f3rum",
+      "url": "https://forum.hardware.com.br/roteador-multilaser/1199080",
+      "date": "2011-12-30",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Multilaser RE027",
+      "url": "https://openwrt.org/toh/multilaser/re027?s%5B%5D=%2Atp%2A&s%5B%5D=%2Alink%2A&s%5B%5D=%2Atl%2A&s%5B%5D=%2Awr741nd%2A",
+      "date": "2024-02-12",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

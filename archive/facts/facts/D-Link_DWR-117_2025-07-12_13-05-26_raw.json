@@ -1,0 +1,65 @@
+{
+  "id": "30a61999-bde6-4fb5-873a-a4a1ace04e0b",
+  "model": "sonar-pro",
+  "created": 1752339926,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2WR710A1/1717770.pdf",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://router-network.com/d-link/dwr-117a1",
+    "https://fccid.io/KA2"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FCC RF Test Report",
+      "url": "https://fcc.report/FCC-ID/KA2WR710A1/1717770.pdf",
+      "date": null,
+      "last_updated": "2024-06-18"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "D-Link - DWR-117A1 Default Login and Password - Router Network",
+      "url": "https://router-network.com/d-link/dwr-117a1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WR117A1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

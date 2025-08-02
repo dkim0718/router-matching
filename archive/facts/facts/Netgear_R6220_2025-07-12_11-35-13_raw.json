@@ -1,0 +1,65 @@
+{
+  "id": "54370bef-b184-4b48-b2ca-00bfb7f13f85",
+  "model": "sonar-pro",
+  "created": 1752334513,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.mbreviews.com/netgear-ac1200-review-r6220/",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_R6220",
+    "https://wdi.rfwel.com/wireless-devices-info/netgear-r6220/"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear AC1200 Review (R6220) - MBReviews",
+      "url": "https://www.mbreviews.com/netgear-ac1200-review-r6220/",
+      "date": "2019-02-08",
+      "last_updated": "2025-03-30"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear R6220 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_R6220",
+      "date": "2014-10-07",
+      "last_updated": "2025-04-04"
+    },
+    {
+      "title": "Netgear R6220 - Wireless Devices - Rfwel Engineering",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/netgear-r6220/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY314200274  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

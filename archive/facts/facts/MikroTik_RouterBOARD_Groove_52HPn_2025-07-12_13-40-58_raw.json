@@ -1,0 +1,65 @@
+{
+  "id": "91fbf8b3-12ff-4047-9a27-160108102f43",
+  "model": "sonar-pro",
+  "created": 1752342058,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 25,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TV7RBGRV-A52HPN",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/MikroTik",
+    "https://deviwiki.com/wiki/MikroTik_RouterBOARD_Groove_52HPn",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/MikroTik",
+    "https://www.getic.com/files/catalogue/1104/usermanualsgrooveseries-6513e9278a4b2.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID TV7RBGRV-A52HPN",
+      "url": "https://fcc.report/FCC-ID/TV7RBGRV-A52HPN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/MikroTik - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/MikroTik",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RouterBOARD Groove 52HPn - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MikroTik_RouterBOARD_Groove_52HPn",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/MikroTik - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/MikroTik",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Manual - Getic",
+      "url": "https://www.getic.com/files/catalogue/1104/usermanualsgrooveseries-6513e9278a4b2.pdf",
+      "date": null,
+      "last_updated": "2024-12-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RBGRV-A52HPN  \nsources: [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

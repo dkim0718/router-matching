@@ -1,0 +1,65 @@
+{
+  "id": "881cad37-9e85-4d39-bc2a-6aed0642ac9f",
+  "model": "sonar-pro",
+  "created": 1752336248,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/MSQ-RTACHN00/Test-Report/Test-Report-15E-Part-1-3453401.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/NCC/CCAH17LP1360T1",
+    "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-AC68U",
+    "https://fcc.report/FCC-ID/msqrtachn00/4160191.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FCC Test Report",
+      "url": "https://fccid.io/MSQ-RTACHN00/Test-Report/Test-Report-15E-Part-1-3453401.pdf",
+      "date": "2018-02-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC86U NCC CCAH17LP1360T1 - FCC ID",
+      "url": "https://fccid.io/NCC/CCAH17LP1360T1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Asus RT-AC68U - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-AC68U",
+      "date": "2025-02-10",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Model Names Declaration - FCC Report",
+      "url": "https://fcc.report/FCC-ID/msqrtachn00/4160191.pdf",
+      "date": null,
+      "last_updated": "2025-07-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTACHN00  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

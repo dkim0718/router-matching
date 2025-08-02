@@ -1,0 +1,65 @@
+{
+  "id": "dea2eb9f-6cf6-43bd-a43b-73cec2441737",
+  "model": "sonar-pro",
+  "created": 1752334070,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 39,
+    "total_tokens": 102,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/A8J-EAP1750H/2274582.pdf",
+    "https://wikidevi.wi-cat.ru/Senao_PCE4553AH",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://fccid.io/A8J-EAP1750H/RF-Exposure-Info/RF-Exposure-Info-MPE-pdf-2724258",
+    "https://fccid.io/A8J-EAP1750H/Letter/Confidentiality-Request-2274545"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius Model Name: EWS360AP",
+      "url": "https://fcc.report/FCC-ID/A8J-EAP1750H/2274582.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao PCE4553AH",
+      "url": "https://wikidevi.wi-cat.ru/Senao_PCE4553AH",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EAP1750H Dual Band AC1750 Access Point RF Exposure ...",
+      "url": "https://fccid.io/A8J-EAP1750H/RF-Exposure-Info/RF-Exposure-Info-MPE-pdf-2724258",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EAP1750H Dual Band AC1750 Access Point Cover Letter ... - FCC ID",
+      "url": "https://fccid.io/A8J-EAP1750H/Letter/Confidentiality-Request-2274545",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-EAP1750H; U2M-PCE4553AH\nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

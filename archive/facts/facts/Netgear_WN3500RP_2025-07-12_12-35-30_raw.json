@@ -1,0 +1,65 @@
+{
+  "id": "2263caf8-9744-4ab3-b92d-930981052b45",
+  "model": "sonar-pro",
+  "created": 1752338129,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_WN3500RP",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/PY321100533",
+    "https://fcc.report/FCC-ID/PY313200233",
+    "https://wikidevi.wi-cat.ru/Netgear"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WN3500RP - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WN3500RP",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "PY321100533 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY321100533",
+      "date": "2021-06-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PY313200233 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313200233",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312300208  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

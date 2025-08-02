@@ -1,0 +1,65 @@
+{
+  "id": "15002ece-0d64-4f46-a50e-7b079b0bbff2",
+  "model": "sonar-pro",
+  "created": 1752342635,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hiwifi/hc5661",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/HiWiFi_HC5861",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://techinfodepot.shoutwiki.com/wiki/HiWiFi_HC5861B"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] HiWiFi/Gee HC5661/HC5761/HC5861",
+      "url": "https://openwrt.org/toh/hiwifi/hc5661",
+      "date": "2024-02-12",
+      "last_updated": "2024-08-08"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "HiWiFi HC5861 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HiWiFi_HC5861",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "HiWiFi HC5861B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HiWiFi_HC5861B",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified for HiWiFi/Gee HC5861\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "27fe5756-1402-4fda-9990-5906f0fcbb16",
+  "model": "sonar-pro",
+  "created": 1752332888,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KA2CS2132LA1/Label/ID-Label-1717219.pdf",
+    "https://fccid.io/KA2CS2132LB1",
+    "https://wikidevi.wi-cat.ru/D-Link_DCS-942L",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/KA2IR842G1"
+  ],
+  "search_results": [
+    {
+      "title": "Label Here DCS-2132L - FCC ID",
+      "url": "https://fccid.io/KA2CS2132LA1/Label/ID-Label-1717219.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link HD Wireless N Cube Network Camera CS2132LB1 ... - FCC ID",
+      "url": "https://fccid.io/KA2CS2132LB1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DCS-942L",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCS-942L",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "KA2IR842G1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2IR842G1",
+      "date": "2020-08-03",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CS2132LA1  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "cc378c10-4a6d-4e51-b07c-022eee242eae",
+  "model": "sonar-pro",
+  "created": 1752331363,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 22,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TwinMOS_73-TMWGA-001_(G-AP-10)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TwinMOS_73-TMWGA-001_(G-AP-10)",
+    "https://deviwiki.com/wiki/Ubicom",
+    "https://fcc.report/FCC-ID/QS3WBSZP1/336921.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TwinMOS 73-TMWGA-001 (G-AP-10)",
+      "url": "https://wikidevi.wi-cat.ru/TwinMOS_73-TMWGA-001_(G-AP-10)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TwinMOS 73-TMWGA-001 (G-AP-10) - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TwinMOS_73-TMWGA-001_(G-AP-10)",
+      "date": "2024-11-08",
+      "last_updated": null
+    },
+    {
+      "title": "Ubicom",
+      "url": "https://deviwiki.com/wiki/Ubicom",
+      "date": "2019-03-01",
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "Company : TwinMOS Technologies Inc. Model: 73-TMWBS ...",
+      "url": "https://fcc.report/FCC-ID/QS3WBSZP1/336921.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QS3WGAIU1  \nsources: [1]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

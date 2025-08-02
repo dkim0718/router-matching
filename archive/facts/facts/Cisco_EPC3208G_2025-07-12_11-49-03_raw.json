@@ -1,0 +1,65 @@
+{
+  "id": "a5d61b9c-1b0c-469e-983a-c25bb9c6f2b6",
+  "model": "sonar-pro",
+  "created": 1752335343,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 130,
+    "total_tokens": 191,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://www.elisa.ee/0000/0000/0001/files/CISCO_EPC3208_ENG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Toll for check FCC ID",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "Cisco - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco",
+      "date": "2019-02-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "Cisco Model DPC3208 and EPC3208 8x4 DOCSIS 3.0 ...",
+      "url": "https://www.elisa.ee/0000/0000/0001/files/CISCO_EPC3208_ENG.pdf",
+      "date": null,
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][5]\n\nThere is no FCC ID publicly listed for the Cisco EPC3208G in the provided sources or in specialized device databases[3]. The closest matching models, Cisco DPC3208 and DPC3008, are listed as cable modems without an FCC ID in the available technical documentation[3][5]. If the device does not have wireless capability, it may not require an FCC ID[2]. If you have the physical device, it is best to check directly on its label for an FCC ID, as it would be printed there if present[2][4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

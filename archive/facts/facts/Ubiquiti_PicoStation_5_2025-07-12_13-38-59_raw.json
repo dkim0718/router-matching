@@ -1,0 +1,65 @@
+{
+  "id": "308264bd-778f-4af4-a1f4-3d98240fb7fe",
+  "model": "sonar-pro",
+  "created": 1752341939,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_PicoStation_5",
+    "https://www.ui.com.cn/compliance/",
+    "https://community.ui.com/questions/How-to-tell-the-difference-between-the-Picostation-M2-and-M2-HP/301ee03b-94bd-459d-8f6f-45cd989a7b62",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/SWX-M5N"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks PicoStation5 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_PicoStation_5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "\u5b89\u89c4 - \u4f18\u500d\u5feb\u7f51\u7edc\u6280\u672f\u54a8\u8be2\uff08\u4e0a\u6d77\uff09\u6709\u9650\u516c\u53f8 | UI",
+      "url": "https://www.ui.com.cn/compliance/",
+      "date": "2025-01-01",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "How to tell the difference between the Picostation M2 and ...",
+      "url": "https://community.ui.com/questions/How-to-tell-the-difference-between-the-Picostation-M2-and-M2-HP/301ee03b-94bd-459d-8f6f-45cd989a7b62",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ubiquiti Networks, . NanoStationM5 M5N FCC ID SWX-M5N",
+      "url": "https://fccid.io/SWX-M5N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-B5  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

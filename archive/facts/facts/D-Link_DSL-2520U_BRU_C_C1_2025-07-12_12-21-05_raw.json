@@ -1,0 +1,65 @@
+{
+  "id": "8d990723-92d3-41f3-a1e2-44bcbc8543de",
+  "model": "sonar-pro",
+  "created": 1752337265,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://dlinkmea.com/index.php/product/details?det=Zzh2T1dZcXM0QTl1bk1WajdkRmV0dz09",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U",
+    "https://www.scribd.com/document/553071781/DSL-2520U-Z3-Manual-v1-00-DIN"
+  ],
+  "search_results": [
+    {
+      "title": "ADSL2+ 1 Port Ethernet / USB Combo Router DSL-2520U",
+      "url": "https://dlinkmea.com/index.php/product/details?det=Zzh2T1dZcXM0QTl1bk1WajdkRmV0dz09",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D-Link DSL-2500U",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+      "date": "2019-05-01",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "D-Link DSL-2500U - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DSL-2520U Z3 Manual v1.00 (DIN) | PDF | Ip Address | I Pv6",
+      "url": "https://www.scribd.com/document/553071781/DSL-2520U-Z3-Manual-v1-00-DIN",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2642B  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

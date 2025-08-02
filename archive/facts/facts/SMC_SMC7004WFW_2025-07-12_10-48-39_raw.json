@@ -1,0 +1,65 @@
+{
+  "id": "4048b121-af15-44c9-8e5b-e26bef7b5156",
+  "model": "sonar-pro",
+  "created": 1752331719,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/HEDACC7004WFW/234479.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://forums.tomshardware.com/threads/need-to-confirm-power-adapter-for-smc-7004awbr.978349/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] SMC7004WFW UL - FCC Report",
+      "url": "https://fcc.report/FCC-ID/HEDACC7004WFW/234479.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Need to Confirm Power Adapter for SMC 7004AWBR",
+      "url": "https://forums.tomshardware.com/threads/need-to-confirm-power-adapter-for-smc-7004awbr.978349/",
+      "date": "2004-12-29",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/SMC - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+      "date": "2020-12-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDACC7004WFW  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

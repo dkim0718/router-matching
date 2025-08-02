@@ -1,0 +1,65 @@
+{
+  "id": "573f355f-4da5-4522-832d-fd38375f0357",
+  "model": "sonar-pro",
+  "created": 1752338562,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 26,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DAP-1530_rev_A1",
+    "https://fccid.io/KA2AP1530A1/User-Manual/Users-Manual-DAP-1610-3747644",
+    "https://files.dlink.com.au/Products/DAP-1530/Manuals/DAP-1530_B1_Manual_v1.00(WW).pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1530 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1530_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AP1530A1 AC750 Plus WiFi Range Extender, AC1200 ... - FCC ID",
+      "url": "https://fccid.io/KA2AP1530A1/User-Manual/Users-Manual-DAP-1610-3747644",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] AC750 Mesh Wi-Fi Range Extender - User Manual - D-Link",
+      "url": "https://files.dlink.com.au/Products/DAP-1530/Manuals/DAP-1530_B1_Manual_v1.00(WW).pdf",
+      "date": "2021-07-20",
+      "last_updated": "2024-04-10"
+    },
+    {
+      "title": "D-Link - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link",
+      "date": "2020-05-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1530A1  \nsources: [1]; [2]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

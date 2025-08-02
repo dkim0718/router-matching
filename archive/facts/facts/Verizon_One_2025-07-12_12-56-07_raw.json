@@ -1,0 +1,65 @@
+{
+  "id": "0536beb0-4480-43ff-a61a-f64d3d4a057d",
+  "model": "sonar-pro",
+  "created": 1752339367,
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 16,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io",
+    "https://www.verizon.com/content/dam/verizon/support/consumer/documents/vzoneuserguide.pdf",
+    "https://fcc.report/company/Verizon-Connect",
+    "https://dl.ui.com/compliance/finding_products_FCC_ID.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "[PDF] Verizon One User Guide",
+      "url": "https://www.verizon.com/content/dam/verizon/support/consumer/documents/vzoneuserguide.pdf",
+      "date": null,
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "Verizon Connect FCC Filings",
+      "url": "https://fcc.report/company/Verizon-Connect",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Finding a Product's FCC ID",
+      "url": "https://dl.ui.com/compliance/finding_products_FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2025-03-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UOE-VOIP850\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

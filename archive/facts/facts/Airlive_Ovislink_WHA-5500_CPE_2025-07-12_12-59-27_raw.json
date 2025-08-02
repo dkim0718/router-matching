@@ -1,0 +1,65 @@
+{
+  "id": "796c45ea-2e2d-417d-9886-d3c91f92a008",
+  "model": "sonar-pro",
+  "created": 1752339567,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 21,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_WHA-5500CPE",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wiki.dd-wrt.com/wiki/index.php/Talk:Supported_Devices/sortable",
+    "https://fcc.report/FCC-ID/ODMCW720IR",
+    "http://fs.airlive.com/manual/AirLive_WHA-5500CPE-NT_Manual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "OvisLink AirLive WHA-5500CPE - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_WHA-5500CPE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Talk:Supported Devices/sortable - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Talk:Supported_Devices/sortable",
+      "date": "2009-11-26",
+      "last_updated": null
+    },
+    {
+      "title": "odmcw720ir - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ODMCW720IR",
+      "date": "2014-12-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AirLive WHA-5500CPE-NT User's Manual",
+      "url": "http://fs.airlive.com/manual/AirLive_WHA-5500CPE-NT_Manual.pdf",
+      "date": null,
+      "last_updated": "2024-04-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided search results.\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

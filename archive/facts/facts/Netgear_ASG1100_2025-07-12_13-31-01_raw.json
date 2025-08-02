@@ -1,0 +1,65 @@
+{
+  "id": "e73c5288-1db6-4604-9762-fc2a43f8102a",
+  "model": "sonar-pro",
+  "created": 1752341461,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_ASG1100",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Netgear_Arlo_Pro_2_(VMC4030P)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PY312300209/User-Manual/User-Manual-1922049"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear ASG1100 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_ASG1100",
+      "date": "2012-11-27",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear Arlo Pro 2 (VMC4030P)",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_Arlo_Pro_2_(VMC4030P)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "User Manual - Netgear orporated Home Security - FCC ID",
+      "url": "https://fccid.io/PY312300209/User-Manual/User-Manual-1922049",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312300209  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

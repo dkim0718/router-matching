@@ -1,0 +1,65 @@
+{
+  "id": "76e082cc-e12b-4f76-a5f3-ed639e2bf3b4",
+  "model": "sonar-pro",
+  "created": 1752337970,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C60_v2.0",
+    "https://fcc.report/FCC-ID/TE7C60V3/4421194.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C60_v2.0",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C_series"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer C60 v2.0",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C60_v2.0",
+      "date": "2021-04-26",
+      "last_updated": "2025-06-08"
+    },
+    {
+      "title": "Power: 12V 1A Default Access: http://tplinkwifi.net",
+      "url": "https://fcc.report/FCC-ID/TE7C60V3/4421194.pdf",
+      "date": null,
+      "last_updated": "2025-05-03"
+    },
+    {
+      "title": "TP-LINK Archer C60 v2.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C60_v2.0",
+      "date": "2023-05-05",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK Archer C series",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C_series",
+      "date": "2021-11-11",
+      "last_updated": "2025-03-31"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C60  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

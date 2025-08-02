@@ -1,0 +1,65 @@
+{
+  "id": "506e2f02-e83f-4666-ae5d-ca4fd7573622",
+  "model": "sonar-pro",
+  "created": 1752334308,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/trendnet/tew632brp?s%5B%5D=lunzn%2A&s%5B%5D=fastrhino%2A&s%5B%5D=r68s%2A",
+    "https://fcc.report/company/Trendnet-Inc",
+    "https://wikidevi.wi-cat.ru/List_of_TRENDnet_Devices_-_Wireless_Router"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-652BRP 1.0R, 1.1R - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+      "date": "2025-05-16",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] TRENDnet TEW-632BRP & TEW-652BRP",
+      "url": "https://openwrt.org/toh/trendnet/tew632brp?s%5B%5D=lunzn%2A&s%5B%5D=fastrhino%2A&s%5B%5D=r68s%2A",
+      "date": "2021-12-05",
+      "last_updated": null
+    },
+    {
+      "title": "TRENDNET, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Trendnet-Inc",
+      "date": "2024-01-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of TRENDnet Devices - Wireless Router - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_TRENDnet_Devices_-_Wireless_Router",
+      "date": "2015-05-01",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTEW652BRP2\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

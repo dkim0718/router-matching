@@ -1,0 +1,65 @@
+{
+  "id": "921d013f-dacf-4138-a9d5-07269a73048f",
+  "model": "sonar-pro",
+  "created": 1752331250,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TE7WR54XGV2",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR541G_v6.x",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TP-LINK",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR541G_v6.x"
+  ],
+  "search_results": [
+    {
+      "title": "TE7WR54XGV2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR54XGV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK TL-WR541G v6.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR541G_v6.x",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/TP-LINK - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TP-LINK",
+      "date": "2024-10-10",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "TP-LINK TL-WR541G v6.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR541G_v6.x",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR54XGV2  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

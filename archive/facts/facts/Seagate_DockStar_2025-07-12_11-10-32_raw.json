@@ -1,0 +1,65 @@
+{
+  "id": "aa191c88-41d4-4424-9a52-71f1a79970bc",
+  "model": "sonar-pro",
+  "created": 1752333032,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 16,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=688185&sid=47a90623073b5d9e8828321bc5ea93a5",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/company/Seagate-Technology",
+    "https://www.seagate.com/content/dam/seagate/migrated-assets/staticfiles/support/docs/FreeAgent%20DockStar%20Network%20Adapter%20User%20Guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ARM926EJ-S proc with ar9287 any device using this? ...",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=688185&sid=47a90623073b5d9e8828321bc5ea93a5",
+      "date": "2012-04-06",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Seagate Technology FCC Filings",
+      "url": "https://fcc.report/company/Seagate-Technology",
+      "date": "2015-01-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FreeAgent DockStar\u2122 Network Adapter User Guide",
+      "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/staticfiles/support/docs/FreeAgent%20DockStar%20Network%20Adapter%20User%20Guide.pdf",
+      "date": null,
+      "last_updated": "2025-04-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQMI424WRI  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

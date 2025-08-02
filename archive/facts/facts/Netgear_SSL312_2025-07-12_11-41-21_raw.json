@@ -1,0 +1,65 @@
+{
+  "id": "79a73b49-b179-4cef-852a-29e01f5fa256",
+  "model": "sonar-pro",
+  "created": 1752334880,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 100,
+    "total_tokens": 159,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Netgear-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://www.downloads.netgear.com/files/SSL312_RMv2.1_20Nov08.pdf",
+    "https://www.downloads.netgear.com/files/GDC/SSL312/SSL312_IG_16JUN06.pdf",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "[PDF] NETGEAR ProSafe SSL VPN Concentrator 25 SSL312 Reference ...",
+      "url": "https://www.downloads.netgear.com/files/SSL312_RMv2.1_20Nov08.pdf",
+      "date": "2008-11-05",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "[PDF] ProSafe SSL VPN Concentrator 25 SSL312 - Netgear",
+      "url": "https://www.downloads.netgear.com/files/GDC/SSL312/SSL312_IG_16JUN06.pdf",
+      "date": null,
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [2][3][4]\n\nNone of the provided search results explicitly list an FCC ID for the Netgear SSL312. Technical resources and manuals for the SSL312 do not mention an FCC ID, and TechInfoDepot lists \"none\" in the FCC ID field for this model[2]. This suggests the Netgear SSL312 does not have an FCC ID, likely because it is a wired-only device and not subject to wireless radio certification requirements."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

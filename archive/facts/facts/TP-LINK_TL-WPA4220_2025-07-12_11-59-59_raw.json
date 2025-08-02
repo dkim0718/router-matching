@@ -1,0 +1,65 @@
+{
+  "id": "a250d6b0-56c8-4f63-b25a-ba8541b685cb",
+  "model": "sonar-pro",
+  "created": 1752335999,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 31,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/tp-link-tl-wpa4220kit-300mbps-wi-fi-range-extender-av500-powerline-edition-reviewed/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/TE7WPA4220V5/Label/TE7WPA4220V5-Label-Location-4932076",
+    "https://fccid.io/TE7TLWPA4220V1",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WPA4220_v4"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WPA4220KIT 300Mbps Wi-Fi Range Extender, AV500 ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/tp-link-tl-wpa4220kit-300mbps-wi-fi-range-extender-av500-powerline-edition-reviewed/",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TP-Link TL-WPA4220 AV600 Powerline Wi-Fi Extender ... - FCC ID",
+      "url": "https://fccid.io/TE7WPA4220V5/Label/TE7WPA4220V5-Label-Location-4932076",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7TLWPA4220V1 300Mbps Wi-Fi Range Extender, AV500 ...",
+      "url": "https://fccid.io/TE7TLWPA4220V1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WPA4220 v4 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WPA4220_v4",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TLWPA4220V1; TE7WPA4220V5  \nsources: [3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

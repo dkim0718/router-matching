@@ -1,0 +1,65 @@
+{
+  "id": "729968d7-9345-4110-aa92-2f28fc8d433f",
+  "model": "sonar-pro",
+  "created": 1752336593,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q87-WAP4410N",
+    "https://fccid.io/Q87-WAP4410N/User-Manual/User-manual-1-of-2-974631",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_WAP4410N",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://www.sws.cz/prod_img/cisco/wap4410nag.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Q87-WAP4410N Wireless-N Access Point with power over ...",
+      "url": "https://fccid.io/Q87-WAP4410N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LINKSYS Wireless-N Access Point with power over ethernet",
+      "url": "https://fccid.io/Q87-WAP4410N/User-Manual/User-manual-1-of-2-974631",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco WAP4410N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_WAP4410N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Cisco WAP4410N Wireless-N Access Point with Power Over ... - SWS",
+      "url": "http://www.sws.cz/prod_img/cisco/wap4410nag.pdf",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WAP4410N  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

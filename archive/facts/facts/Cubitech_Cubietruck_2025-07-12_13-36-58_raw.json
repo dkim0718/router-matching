@@ -1,0 +1,65 @@
+{
+  "id": "746358d6-1cea-4f65-ab38-3e41d3ed12af",
+  "model": "sonar-pro",
+  "created": 1752341818,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 105,
+    "total_tokens": 166,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AN3BVS91A002",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/company/Cubtek-Inc",
+    "https://fccid.io/2AN3BVS91A002",
+    "https://linux-sunxi.org/Cubietech_Cubietruck"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2AN3BVS91A002",
+      "url": "https://fcc.report/FCC-ID/2AN3BVS91A002",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "CUBTEK INC. FCC Filings",
+      "url": "https://fcc.report/company/Cubtek-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AN3BVS91A002 24GHz BSD Radar by CUBTEK INC.",
+      "url": "https://fccid.io/2AN3BVS91A002",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cubietech Cubietruck - linux-sunxi.org",
+      "url": "https://linux-sunxi.org/Cubietech_Cubietruck",
+      "date": "2015-01-01",
+      "last_updated": "2025-01-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5]\n\nThe search did not yield any FCC ID associated with the Cubitech Cubietruck. Available sources, including technical documentation and product specifications, do not list an FCC ID for this device[5]. If the Cubietruck uses wireless modules (such as WiFi or Bluetooth), the FCC ID might be specific to those modules (e.g., Ampak AP6210), but there is no direct FCC record for the Cubietruck as a complete unit."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

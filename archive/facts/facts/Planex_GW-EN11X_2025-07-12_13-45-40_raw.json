@@ -1,0 +1,65 @@
+{
+  "id": "d9dc7034-7adf-4c12-a798-497ef80a0966",
+  "model": "sonar-pro",
+  "created": 1752342340,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Planex_GW-EN11X",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Planex",
+    "https://fcc.report/FCC-ID/2AL2E-PLANEX",
+    "https://deviwiki.com/wiki/Ubicom",
+    "https://wikidevi.wi-cat.ru/Ubicom"
+  ],
+  "search_results": [
+    {
+      "title": "Planex GW-EN11X - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Planex_GW-EN11X",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Planex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Planex",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AL2E-PLANEX",
+      "url": "https://fcc.report/FCC-ID/2AL2E-PLANEX",
+      "date": "2021-07-28",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Ubicom - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Ubicom",
+      "date": "2019-03-01",
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "Ubicom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubicom",
+      "date": "2019-03-01",
+      "last_updated": "2025-06-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N89-WA310A  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6a81a549-6d97-4fe1-a5b6-5890d5e0811b",
+  "model": "sonar-pro",
+  "created": 1752337150,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 29,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/ALFA_Network_AC1200R",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/UQ2036NH",
+    "https://fccid.io/UQ2"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ALFA Network AC1200R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ALFA_Network_AC1200R",
+      "date": "2021-03-03",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "UQ2036NH - FCC ID",
+      "url": "https://fcc.report/FCC-ID/UQ2036NH",
+      "date": "2010-07-19",
+      "last_updated": "2025-01-28"
+    },
+    {
+      "title": "ALFA NETWORK Inc. FCC ID Applications (UQ2)",
+      "url": "https://fccid.io/UQ2",
+      "date": "2006-10-31",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found specifically for ALFA Network AP96 in the provided sources.\n\nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

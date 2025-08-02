@@ -1,0 +1,65 @@
+{
+  "id": "8c64b4c7-25ce-46e3-871a-cad61bffa1bf",
+  "model": "sonar-pro",
+  "created": 1752340027,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/EnGenius_ESR-9753",
+    "https://techinfodepot.shoutwiki.com/wiki/Encore_ENUWI-N3",
+    "https://techinfodepot.shoutwiki.com/wiki/Encore",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Encore_ENHWI-3GN3"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ESR-9753 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/EnGenius_ESR-9753",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Encore ENUWI-N3 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore_ENUWI-N3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Encore - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Encore ENHWI-3GN3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore_ENHWI-3GN3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR97908005  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

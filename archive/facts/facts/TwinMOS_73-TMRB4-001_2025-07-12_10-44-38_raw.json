@@ -1,0 +1,65 @@
+{
+  "id": "73713133-75f6-4efa-8fc7-eab98f474160",
+  "model": "sonar-pro",
+  "created": 1752331478,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TwinMOS_73-TMRB4-001",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Lexra_LX5280",
+    "https://fcc.report/FCC-ID/qs3wbpii1/303560.pdf",
+    "https://fcc.report/FCC-ID/QS3WBSZP1/336923.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TwinMOS 73-TMRB4-001",
+      "url": "https://wikidevi.wi-cat.ru/TwinMOS_73-TMRB4-001",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Lexra LX5280 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Lexra_LX5280",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "73-TMWBP-001 Product : Pure PCI Wireless LAN Card Page: 1 ...",
+      "url": "https://fcc.report/FCC-ID/qs3wbpii1/303560.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Company : TwinMOS Technologies Inc. Model: 73-TMWBS-001 ...",
+      "url": "https://fcc.report/FCC-ID/QS3WBSZP1/336923.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QS3RB4RP1  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "60be70c8-0528-4df8-8998-059506f8b943",
+  "model": "sonar-pro",
+  "created": 1752333621,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9564281409/2549107.pdf",
+    "https://deviwiki.com/wiki/List_of_Edimax_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6428GnS_v2_(%3F%3F)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Edimax_BR-6428HPn"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax Technology Co., Ltd.",
+      "url": "https://fcc.report/FCC-ID/NDD9564281409/2549107.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Edimax Wireless Devices",
+      "url": "https://deviwiki.com/wiki/List_of_Edimax_Wireless_Devices",
+      "date": "2017-07-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax BR-6428GnS v2 (??) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6428GnS_v2_(%3F%3F)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6428HPn",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6428HPn",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564281116  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

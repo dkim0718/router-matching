@@ -1,0 +1,65 @@
+{
+  "id": "2180f7e5-fe27-40c5-a7f2-573ac993c088",
+  "model": "sonar-pro",
+  "created": 1752331475,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/EnGenius_ENH210EXT",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://fcc.report/FCC-ID/A8J-ENH210/1677016.pdf",
+    "https://www.getic.ee/files/catalogue/engenius/user-manual-enh210ext.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ENH210EXT - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/EnGenius_ENH210EXT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] 6710A3673030-ENH210EXT LBL-0410.ai - FCC Report",
+      "url": "https://fcc.report/FCC-ID/A8J-ENH210/1677016.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] WIRELESS ENTERPRISE ACCESS POINT Model: ENH210EXT ...",
+      "url": "https://www.getic.ee/files/catalogue/engenius/user-manual-enh210ext.pdf",
+      "date": null,
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ENH210  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "78b2d716-b33a-413b-8280-91b903a5d60f",
+  "model": "sonar-pro",
+  "created": 1752340076,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://support.usr.com/support/5462/5462-files/5462-ug.pdf",
+    "https://fccid.io/Q87-WRT54G2V1",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=72129&highlight=1MB"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/USRobotics ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] US Robotics 802.11g 54Mbps Router USER GUIDE",
+      "url": "https://support.usr.com/support/5462/5462-files/5462-ug.pdf",
+      "date": null,
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "FCC ID Q87-WRT54G2V1 Wireless-G Broadband Router by ...",
+      "url": "https://fccid.io/Q87-WRT54G2V1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - USRobotics 8054 Compatability? - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=72129&highlight=1MB",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7J-GL2454MP-0T  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

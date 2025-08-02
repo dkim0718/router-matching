@@ -1,0 +1,65 @@
+{
+  "id": "2794f1c0-79ba-4e59-8ad1-b09bc2278061",
+  "model": "sonar-pro",
+  "created": 1752337239,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 111,
+    "total_tokens": 173,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=QW_ea5TaHZg",
+    "https://deviwiki.com/wiki/Seagate_BlackArmor_NAS_110",
+    "https://www.seagate.com/docs/pdf/en-US/blackarmor-nas-110-user-guide-us.pdf",
+    "https://www.manualslib.com/manual/371688/Seagate-Blackarmor-Nas-110.html",
+    "https://www.seagate.com/staticfiles/docs/pdf/datasheet/disc/ds-blackarmor-nas-110-ds1695-1-0909us.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Seagate BlackArmor 3TB NAS-110 Network Drive Unboxing",
+      "url": "https://www.youtube.com/watch?v=QW_ea5TaHZg",
+      "date": "2011-04-21",
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "Seagate BlackArmor NAS 110 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Seagate_BlackArmor_NAS_110",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] BlackArmor\u00ae NAS 110 User Guide | Seagate Technology",
+      "url": "https://www.seagate.com/docs/pdf/en-US/blackarmor-nas-110-user-guide-us.pdf",
+      "date": null,
+      "last_updated": "2024-12-14"
+    },
+    {
+      "title": "Seagate BlackArmor NAS 110 User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/371688/Seagate-Blackarmor-Nas-110.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] BlackArmor NAS 110 Data Sheet - Seagate Technology",
+      "url": "https://www.seagate.com/staticfiles/docs/pdf/datasheet/disc/ds-blackarmor-nas-110-ds1695-1-0909us.pdf",
+      "date": null,
+      "last_updated": "2025-01-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable / not found  \nsources: [2][3][4][5]\n\nThe available documentation and technical references for the Seagate BlackArmor NAS 110 do not list an FCC ID, nor do they describe any integrated wireless or radio-frequency functionality that would require one. As a **network attached storage device**, the BlackArmor NAS 110 connects via Ethernet and does not appear to include any wireless (Wi-Fi, Bluetooth) or radio components that would require FCC certification. Devices without such features typically do not have an FCC ID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

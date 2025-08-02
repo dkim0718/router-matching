@@ -1,0 +1,65 @@
+{
+  "id": "4026f455-f69a-49e9-a756-4511b7b8e7d9",
+  "model": "sonar-pro",
+  "created": 1752338822,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 32,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Senao_SL-2511BG2_PLUS",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/NI3-2511CD-PLUS3/262869.pdf",
+    "https://wikidevi.wi-cat.ru/Senao",
+    "https://techinfodepot.shoutwiki.com/wiki/Senao_SL-2511BG2_PLUS"
+  ],
+  "search_results": [
+    {
+      "title": "Senao SL-2511BG2 PLUS - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao_SL-2511BG2_PLUS",
+      "date": "2021-12-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] NI3-2511CD-PLUS3 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/NI3-2511CD-PLUS3/262869.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Senao - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao",
+      "date": "2024-07-17",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "Senao SL-2511BG2 PLUS - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Senao_SL-2511BG2_PLUS",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-2511BG2PLUS; NI3-2511CD-PLUS3  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

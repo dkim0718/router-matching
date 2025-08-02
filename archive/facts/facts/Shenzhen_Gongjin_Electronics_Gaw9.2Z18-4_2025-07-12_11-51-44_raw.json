@@ -1,0 +1,65 @@
+{
+  "id": "eff9dd98-77ba-4f4a-894f-a7f704bdc465",
+  "model": "sonar-pro",
+  "created": 1752335504,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V4V1SN4IBN",
+    "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_Gongjin_Electronics_Gaw9.2Z18-4",
+    "https://fcc.report/company/Shenzhen-Gongjin-Electronics-Co-L-T-D",
+    "https://fcc.report/FCC-ID/V4VGAW92Z18-4",
+    "https://device.report/shenzhen-gongjin-electronics"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID V4V1SN4IBN",
+      "url": "https://fcc.report/FCC-ID/V4V1SN4IBN",
+      "date": "2023-12-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics Gaw9.2Z18-4 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_Gongjin_Electronics_Gaw9.2Z18-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics Co., Ltd - FCC Report",
+      "url": "https://fcc.report/company/Shenzhen-Gongjin-Electronics-Co-L-T-D",
+      "date": "2023-08-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID V4VGAW92Z18-4",
+      "url": "https://fcc.report/FCC-ID/V4VGAW92Z18-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics Co., Ltd Device Database",
+      "url": "https://device.report/shenzhen-gongjin-electronics",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V4VGAW92Z18-4  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

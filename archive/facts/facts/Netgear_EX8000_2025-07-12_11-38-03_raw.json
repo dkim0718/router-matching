@@ -1,0 +1,65 @@
+{
+  "id": "96379059-6a88-4b38-9207-6981824d23b4",
+  "model": "sonar-pro",
+  "created": 1752334683,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_EX8000",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX8000",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/PY320100478"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear EX8000",
+      "url": "https://deviwiki.com/wiki/Netgear_EX8000",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "Netgear EX8000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX8000",
+      "date": "2017-12-13",
+      "last_updated": "2025-02-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY317100372  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

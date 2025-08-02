@@ -1,0 +1,65 @@
+{
+  "id": "5a3b67ed-062f-44eb-ac66-4f08582df4d2",
+  "model": "sonar-pro",
+  "created": 1752337774,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/I88NWA1123NI",
+    "https://deviwiki.com/wiki/ZyXEL_NWA1123-AC",
+    "https://wikidevi.wi-cat.ru/ZyXEL_NWA1123-AC",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL",
+    "https://www.zyxelguard.com/NWA1123-NI.asp"
+  ],
+  "search_results": [
+    {
+      "title": "I88NWA1123NI - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88NWA1123NI",
+      "date": null,
+      "last_updated": "2024-03-19"
+    },
+    {
+      "title": "ZyXEL NWA1123-AC - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_NWA1123-AC",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL NWA1123-AC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_NWA1123-AC",
+      "date": "2021-04-26",
+      "last_updated": "2024-11-24"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZyXEL",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL",
+      "date": "2024-07-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Zyxel NWA1123-NI | ZyxelGuard.com",
+      "url": "https://www.zyxelguard.com/NWA1123-NI.asp",
+      "date": "2000-01-01",
+      "last_updated": "2025-01-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NWA1123NI  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

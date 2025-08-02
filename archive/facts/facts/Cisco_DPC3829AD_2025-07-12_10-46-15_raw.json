@@ -1,0 +1,65 @@
+{
+  "id": "fd06a7a6-18ed-4a70-aac0-8876b6b47f9b",
+  "model": "sonar-pro",
+  "created": 1752331575,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/VUIDPC3829/Label/FCC-ID-Label-and-Location-2113115.pdf",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://fcc.report/company/Cisco-Systems-Inc",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Cisco",
+    "https://wdi.rfwel.com/wireless-devices-info/cisco-dpc3829ad/"
+  ],
+  "search_results": [
+    {
+      "title": "FCC-ID-Label-and-Location-2113115.pdf",
+      "url": "https://fccid.io/VUIDPC3829/Label/FCC-ID-Label-and-Location-2113115.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "Cisco Systems Inc FCC Filings",
+      "url": "https://fcc.report/company/Cisco-Systems-Inc",
+      "date": "2024-08-16",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Cisco - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Cisco",
+      "date": "2022-12-13",
+      "last_updated": null
+    },
+    {
+      "title": "Cisco DPC3829AD - Wireless Devices - Rfwel Engineering",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/cisco-dpc3829ad/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUIDPC3829\nsources: [1];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

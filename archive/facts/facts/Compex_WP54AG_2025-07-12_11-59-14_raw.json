@@ -1,0 +1,65 @@
+{
+  "id": "1c1fb016-f60a-4dc4-8ebc-8398e9b73e01",
+  "model": "sonar-pro",
+  "created": 1752335954,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 89,
+    "total_tokens": 149,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TK4-WLM54AG",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://manualzz.com/doc/1042983/compex-systems-wpe54g-install-guide",
+    "https://www.danapo.cz/user/related_files/wp54ag1.pdf",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "TK4-WLM54AG - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TK4-WLM54AG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Compex Systems WPE54G Install guide | Manualzz",
+      "url": "https://manualzz.com/doc/1042983/compex-systems-wpe54g-install-guide",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] \u00a9 2003 Compex Systems Pte Ltd - Danapo",
+      "url": "https://www.danapo.cz/user/related_files/wp54ag1.pdf",
+      "date": null,
+      "last_updated": "2024-12-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not definitively found in available results. The DD-WRT Wiki confirms the existence of the Compex WP54AG but does not list a specific FCCID[2]. Related models, such as Compex WLM54AG, have an FCCID (TK4-WLM54AG)[1], but there is no direct evidence that this FCCID applies to the WP54AG.\n\nsources: [1]; [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "8cf7e7ec-ae4f-4cf5-9d91-3b6c040daf4c",
+  "model": "sonar-pro",
+  "created": 1752331490,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-645_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DWA_series",
+    "https://www.dlink.com/-/media/consumer_products/dir/dir-645/manual/dir645manualuk.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.bhphotovideo.com/c/product/832796-REG/D_Link_DIR_645_DIR_645_Whole_Home_Router.html/qa"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-645 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-645_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWA series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWA_series",
+      "date": "2022-08-10",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "[PDF] D-Link DIR-645 User Manual",
+      "url": "https://www.dlink.com/-/media/consumer_products/dir/dir-645/manual/dir645manualuk.pdf",
+      "date": "2011-06-02",
+      "last_updated": "2024-04-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-645 Whole Home Router 1000 - B&H Photo",
+      "url": "https://www.bhphotovideo.com/c/product/832796-REG/D_Link_DIR_645_DIR_645_Whole_Home_Router.html/qa",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR645A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

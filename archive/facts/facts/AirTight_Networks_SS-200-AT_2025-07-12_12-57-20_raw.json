@@ -1,0 +1,65 @@
+{
+  "id": "7692f097-6b7d-45d1-b5e3-1028032339c4",
+  "model": "sonar-pro",
+  "created": 1752339440,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/AirTight_Networks_C-55",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/TORSS-200-AT/Test-Report/Test-Report-2-of-2-598235",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/AirTight_Networks_SS-300-AT-C-55"
+  ],
+  "search_results": [
+    {
+      "title": "AirTight Networks C-55 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AirTight_Networks_C-55",
+      "date": "2021-11-21",
+      "last_updated": "2025-05-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SS-200-AT 802.11a/b/g AP Test Report 50906003-RP1 ... - FCC ID",
+      "url": "https://fccid.io/TORSS-200-AT/Test-Report/Test-Report-2-of-2-598235",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "AirTight Networks SS-300-AT-C-55 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AirTight_Networks_SS-300-AT-C-55",
+      "date": null,
+      "last_updated": "2024-04-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TORSS-200-AT  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

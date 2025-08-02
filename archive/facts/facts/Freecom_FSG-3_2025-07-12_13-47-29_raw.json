@@ -1,0 +1,65 @@
+{
+  "id": "9948e393-3c4a-4f03-bb85-ab936b140cc5",
+  "model": "sonar-pro",
+  "created": 1752342449,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 36,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://archive.org/download/manualsonline-id-9fa20b9f-f8a1-80e4-f982-b1fa948624c2/9fa20b9f-f8a1-80e4-f982-b1fa948624c2.pdf",
+    "https://www.manualslib.com/manual/53569/Freecom-Fsg-3.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Intel/Intel_XScale_Processors"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] freecom fsg-3 storage gateway - Internet Archive",
+      "url": "https://archive.org/download/manualsonline-id-9fa20b9f-f8a1-80e4-f982-b1fa948624c2/9fa20b9f-f8a1-80e4-f982-b1fa948624c2.pdf",
+      "date": null,
+      "last_updated": "2025-04-11"
+    },
+    {
+      "title": "FREECOM FSG-3 USER MANUAL Pdf Download - ManualsLib",
+      "url": "https://www.manualslib.com/manual/53569/Freecom-Fsg-3.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Intel XScale Processors - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intel/Intel_XScale_Processors",
+      "date": "2009-10-02",
+      "last_updated": "2025-04-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK2003060017-1; RRK2003060017-2; RRK2003060017-3  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

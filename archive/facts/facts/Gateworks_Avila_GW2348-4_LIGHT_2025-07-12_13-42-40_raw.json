@@ -1,0 +1,65 @@
+{
+  "id": "8fc270fd-90fd-4738-9f1d-892149597d9c",
+  "model": "sonar-pro",
+  "created": 1752342160,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 74,
+    "total_tokens": 140,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Gateworks_Avila_GW2348-4",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://archive.ph/d4zqj",
+    "https://www.hardreset.info/devices/gateworks/gateworks-avila-gw2348-4/faq/connect-router/connect-router/"
+  ],
+  "search_results": [
+    {
+      "title": "Gateworks Avila GW2348-4",
+      "url": "https://wikidevi.wi-cat.ru/Gateworks_Avila_GW2348-4",
+      "date": "2020-11-13",
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki",
+      "url": "https://archive.ph/d4zqj",
+      "date": "2013-10-15",
+      "last_updated": null
+    },
+    {
+      "title": "Connect to the Gateworks Avila GW2348-4 router, How To",
+      "url": "https://www.hardreset.info/devices/gateworks/gateworks-avila-gw2348-4/faq/connect-router/connect-router/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly found in the provided search results. The available sources do not list an FCCID for the Gateworks Avila GW2348-4 LIGHT. None of the indexed sources display or reference an FCCID associated with this device[1][2][3][4][5].\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

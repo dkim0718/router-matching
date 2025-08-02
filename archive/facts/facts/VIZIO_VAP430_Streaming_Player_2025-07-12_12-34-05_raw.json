@@ -1,0 +1,65 @@
+{
+  "id": "a3fce4d7-53a0-4384-8e15-ce26ba8ba7bd",
+  "model": "sonar-pro",
+  "created": 1752338045,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/VIZIO_VAP430",
+    "http://wikidevi.wi-cat.ru/ASUS_CUBE",
+    "https://cdn.vizio.com/documents/downloads/streaming/VAP430/UM_VAP430.pdf",
+    "https://wikidevi.wi-cat.ru/Sony_NSZ-GS7",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "VIZIO VAP430 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/VIZIO_VAP430",
+      "date": "2012-04-11",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "ASUS CUBE",
+      "url": "http://wikidevi.wi-cat.ru/ASUS_CUBE",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] VAP430 User's Guide - VIZIO",
+      "url": "https://cdn.vizio.com/documents/downloads/streaming/VAP430/UM_VAP430.pdf",
+      "date": null,
+      "last_updated": "2024-04-19"
+    },
+    {
+      "title": "Sony NSZ-GS7",
+      "url": "https://wikidevi.wi-cat.ru/Sony_NSZ-GS7",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NKR-DHSM87B  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

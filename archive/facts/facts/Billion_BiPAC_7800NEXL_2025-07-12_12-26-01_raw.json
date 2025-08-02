@@ -1,0 +1,65 @@
+{
+  "id": "ee06d921-8c31-422b-b284-fe73b9b49bc5",
+  "model": "sonar-pro",
+  "created": 1752337561,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/QI3BIL-7600NX",
+    "https://portforward.com/billion/passwords/",
+    "https://paykobo.com/billion-bipac-7800nxl-triple-wan-adsl2-wifi-router-w-3g-4g-lte-support-300mbps-n-router.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "http://support.billion.com/_Internet/datasheet/BiPAC-7800NXL.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID QI3BIL-7600NX Gigabit Wireless-N VPN ADSL2+ Router by ...",
+      "url": "https://fccid.io/QI3BIL-7600NX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Billion Passwords",
+      "url": "https://portforward.com/billion/passwords/",
+      "date": "2024-11-05",
+      "last_updated": "2024-11-17"
+    },
+    {
+      "title": "Billion BiPAC 7800NXL Triple-WAN ADSL2+ WiFi Router w",
+      "url": "https://paykobo.com/billion-bipac-7800nxl-triple-wan-adsl2-wifi-router-w-3g-4g-lte-support-300mbps-n-router.html",
+      "date": "2025-02-01",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] BiPAC 7800NXL - Billion Electric",
+      "url": "http://support.billion.com/_Internet/datasheet/BiPAC-7800NXL.pdf",
+      "date": null,
+      "last_updated": "2024-05-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in search results\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

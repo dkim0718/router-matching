@@ -1,0 +1,65 @@
+{
+  "id": "d0ebdd06-497e-4e29-a1de-2cd0851ca052",
+  "model": "sonar-pro",
+  "created": 1752334633,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 12,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Zcomax_ZCN-1523H-2-8",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.zcomax.com/zcn-1523h-2-8",
+    "https://fccid.io/M4Y-ZCN1523H516V2/User-Manual/Users-Manual-1326396",
+    "https://fccid.io/Z8H89FT0072"
+  ],
+  "search_results": [
+    {
+      "title": "Zcomax ZCN-1523H-2-8 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zcomax_ZCN-1523H-2-8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZCN-1523H-2-8 - Zcomax",
+      "url": "https://www.zcomax.com/zcn-1523h-2-8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZCN1523H516V2 IEEE 802.11a/n WIRELESS OUTDOOR ...",
+      "url": "https://fccid.io/M4Y-ZCN1523H516V2/User-Manual/Users-Manual-1326396",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cambium Networks . XE5-8 89FT0072 FCC ID Z8H89FT0072",
+      "url": "https://fccid.io/Z8H89FT0072",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9bcd4398-8920-4efa-9cb6-8c1eb5b64994",
+  "model": "sonar-pro",
+  "created": 1752340906,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Atel_Electronics_AT8-4",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.atel-electronics.eu/produkt.php?hash=05375",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/WQ8-DV2141"
+  ],
+  "search_results": [
+    {
+      "title": "Atel Electronics AT8-4 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Atel_Electronics_AT8-4",
+      "date": "2018-04-02",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Wireless Access Point, 2.4/5Ghz, a/b/g (Wistron AT8-4)",
+      "url": "https://www.atel-electronics.eu/produkt.php?hash=05375",
+      "date": "2006-07-17",
+      "last_updated": "2024-11-22"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WQ8-DV2141 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/WQ8-DV2141",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

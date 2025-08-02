@@ -1,0 +1,65 @@
+{
+  "id": "04f50ad0-a121-4191-b3fd-c89e372dee21",
+  "model": "sonar-pro",
+  "created": 1752333166,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Acer-Inc",
+    "https://fccid.io",
+    "https://community.acer.com/en/discussion/685247/driver-search-1995-acer-magic-v1-its-a-mpeg-decoder-card-for-386-and-486-systems",
+    "https://community.acer.com/en/kb/articles/57-locating-your-acer-snid-or-serial-number"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Acer Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Acer-Inc",
+      "date": "2025-04-29",
+      "last_updated": "2025-05-02"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Driver Search : 1995 Acer Magic V1 - Its a MPEG decoder card for ...",
+      "url": "https://community.acer.com/en/discussion/685247/driver-search-1995-acer-magic-v1-its-a-mpeg-decoder-card-for-386-and-486-systems",
+      "date": "2023-05-17",
+      "last_updated": null
+    },
+    {
+      "title": "Locating your Acer SNID or Serial Number",
+      "url": "https://community.acer.com/en/kb/articles/57-locating-your-acer-snid-or-serial-number",
+      "date": "2023-04-06",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

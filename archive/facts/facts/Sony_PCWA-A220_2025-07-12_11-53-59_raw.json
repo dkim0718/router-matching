@@ -1,0 +1,65 @@
+{
+  "id": "a6c2bb7b-2d99-41c8-9767-d73c896df541",
+  "model": "sonar-pro",
+  "created": 1752335639,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Sony-Corp",
+    "https://www.helpowl.com/p/Sony/PCWA-A200/Research/60158?search=sony+sony+pcwa+a200",
+    "https://techinfodepot.shoutwiki.com/wiki/No_Wires_Needed",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Sony Corporation FCC Filings",
+      "url": "https://fcc.report/company/Sony-Corp",
+      "date": "2025-04-29",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "Sony Sony PCWA A200 - Wireless Lan Access Point - Help Owl",
+      "url": "https://www.helpowl.com/p/Sony/PCWA-A200/Research/60158?search=sony+sony+pcwa+a200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "No Wires Needed - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/No_Wires_Needed",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NUSTMW1003S1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

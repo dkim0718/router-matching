@@ -1,0 +1,65 @@
+{
+  "id": "873abbd0-707d-4b00-a280-ad8ceed8aac9",
+  "model": "sonar-pro",
+  "created": 1752343862,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 12,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan_VGV8539JW22",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://wikidevi.wi-cat.ru/083a",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan VGV8539JW22 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan_VGV8539JW22",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Arcadyan - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/083a",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

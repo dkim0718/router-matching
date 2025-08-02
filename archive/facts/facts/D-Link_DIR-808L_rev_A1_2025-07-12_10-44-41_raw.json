@@ -1,0 +1,65 @@
+{
+  "id": "f57ce108-f264-4971-97e4-16d59b07c4c6",
+  "model": "sonar-pro",
+  "created": 1752331481,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://fcc.report/FCC-ID/VUIPDT4330LBNFC/1696183.pdf",
+    "https://fccid.io/KA2IR880LA1/Label/FCC-ID-Label-and-Location-2192283",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/D-Link"
+  ],
+  "search_results": [
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "FCC RF Test Report",
+      "url": "https://fcc.report/FCC-ID/VUIPDT4330LBNFC/1696183.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Wireless AC 1900 Dual Band Gigabit Cloud Router",
+      "url": "https://fccid.io/KA2IR880LA1/Label/FCC-ID-Label-and-Location-2192283",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/D-Link - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/D-Link",
+      "date": "2022-04-16",
+      "last_updated": "2025-06-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR808LA1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

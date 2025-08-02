@@ -1,0 +1,65 @@
+{
+  "id": "5a9fc4a8-eef6-4b0b-a89c-13ab92925cd8",
+  "model": "sonar-pro",
+  "created": 1752340216,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SBG7400AC2-Locating-the-HFC-MAC-Address/?q=Select+Id%2CKnowledgeArticleId%2COwnerId%2CIsDeleted%2CValidationStatus%2CPublishStatus%2CVersionNumber%2CIsLatestVersion%2C%09IsVisibleInApp%2C%09IsVisibleInPkb%2C%09IsVisibleInCsp%2C%09IsVisibleInPrm%2CLanguage%2CTitle%2CUrlName%2C%09CurrencyIsoCode%2C%09ArchivedDate%09%2CArchivedById%2C%09Summary%2C%09ArticleNumber%09%2CFirstPublishedDate%09%2CLastPublishedDate%2C%09ArticleArchivedById%2C%09ArticleArchivedDate%2C%09ArticleCaseAttachCount%2C%09ArticleCreatedById%2C%09ArticleCreatedDate%2C%09ArticleMasterLanguage%2C%09ArticleTotalViewCount%2C%09SourceId%2CAssignedToId%09%2CAssignedById%2C%09AssignmentDate%2C%09AssignmentDueDate%2C%09AssignmentNote%2C%09MigratedToFromArticleVersion%2C%09Answer__c%2C%09Keywords__c%09%2CQuestion__c%2CChat_Answer__c%09%09%0A%0A%0AFROM+Drivers_and_Firmware__kav+WHERE+PublishStatus+%3D+%27Online%27+++AND+Language+%3D+%27en_US%27&l=en_US&fs=RelatedArticle",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Arris_SBG7400-AC2",
+    "https://fccid.io/UIDSBG7400",
+    "https://fccid.io/UIDSBG7400/User-Manual/Manual-3330725"
+  ],
+  "search_results": [
+    {
+      "title": "SBG7400AC2: Locating the HFC MAC Address - Salesforce",
+      "url": "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SBG7400AC2-Locating-the-HFC-MAC-Address/?q=Select+Id%2CKnowledgeArticleId%2COwnerId%2CIsDeleted%2CValidationStatus%2CPublishStatus%2CVersionNumber%2CIsLatestVersion%2C%09IsVisibleInApp%2C%09IsVisibleInPkb%2C%09IsVisibleInCsp%2C%09IsVisibleInPrm%2CLanguage%2CTitle%2CUrlName%2C%09CurrencyIsoCode%2C%09ArchivedDate%09%2CArchivedById%2C%09Summary%2C%09ArticleNumber%09%2CFirstPublishedDate%09%2CLastPublishedDate%2C%09ArticleArchivedById%2C%09ArticleArchivedDate%2C%09ArticleCaseAttachCount%2C%09ArticleCreatedById%2C%09ArticleCreatedDate%2C%09ArticleMasterLanguage%2C%09ArticleTotalViewCount%2C%09SourceId%2CAssignedToId%09%2CAssignedById%2C%09AssignmentDate%2C%09AssignmentDueDate%2C%09AssignmentNote%2C%09MigratedToFromArticleVersion%2C%09Answer__c%2C%09Keywords__c%09%2CQuestion__c%2CChat_Answer__c%09%09%0A%0A%0AFROM+Drivers_and_Firmware__kav+WHERE+PublishStatus+%3D+%27Online%27+++AND+Language+%3D+%27en_US%27&l=en_US&fs=RelatedArticle",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arris SBG7400-AC2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris_SBG7400-AC2",
+      "date": "2017-03-24",
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "ARRIS Wireless Telephony Gateway SBG7400 FCC ID UIDSBG7400",
+      "url": "https://fccid.io/UIDSBG7400",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SBG7400 Wireless Telephony Gateway User Manual SURFboard ...",
+      "url": "https://fccid.io/UIDSBG7400/User-Manual/Manual-3330725",
+      "date": "2017-03-24",
+      "last_updated": "2024-10-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDSBG7400  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

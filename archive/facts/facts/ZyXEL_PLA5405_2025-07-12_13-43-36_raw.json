@@ -1,0 +1,65 @@
+{
+  "id": "3765b4e9-2cfa-4bfb-b632-e0c7eebb5615",
+  "model": "sonar-pro",
+  "created": 1752342216,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 26,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.zyxelguard.com/PLA5405.asp",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+    "https://www.smallnetbuilder.com/lanwan/lanwan-reviews/comtrend-pg-9172-g-hn-powerline-adapter-reviewed/",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://fcc.report/company/Zyxel-Communications-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "Zyxel PLA5405 1300 Mbps MIMO Powerline Gigabit Ethernet Adapter",
+      "url": "https://www.zyxelguard.com/PLA5405.asp",
+      "date": null,
+      "last_updated": "2025-05-04"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZyXEL/ZyXEL Page 2",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend PG-9172 G.hn Powerline Adapter Reviewed",
+      "url": "https://www.smallnetbuilder.com/lanwan/lanwan-reviews/comtrend-pg-9172-g-hn-powerline-adapter-reviewed/",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "ZyXEL Communications Corporation - FCC Report",
+      "url": "https://fcc.report/company/Zyxel-Communications-Corp",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not required (Subpart B device; no FCC ID assigned)\n\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

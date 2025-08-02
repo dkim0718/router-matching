@@ -1,0 +1,65 @@
+{
+  "id": "769ebf9d-a2dc-40a7-8adb-d48d94fd94bd",
+  "model": "sonar-pro",
+  "created": 1752331469,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ODMAP60/User-Manual/User-Manual-1572233",
+    "https://techinfodepot.shoutwiki.com/wiki/AboCom",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/OvisLink",
+    "https://www.hardreset.info/devices/airlive-ovislink/airlive-ovislink-ap60/faq/manual/manual/",
+    "https://fcc.report/FCC-ID/ODMCW720IR"
+  ],
+  "search_results": [
+    {
+      "title": "AP60 Wireless-N PoE Access Point AP60 User Manual AP60-QIG ...",
+      "url": "https://fccid.io/ODMAP60/User-Manual/User-Manual-1572233",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AboCom - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AboCom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/OvisLink - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/OvisLink",
+      "date": "2020-12-24",
+      "last_updated": null
+    },
+    {
+      "title": "How to Find User Guide for Airlive / Ovislink AP60?, How To",
+      "url": "https://www.hardreset.info/devices/airlive-ovislink/airlive-ovislink-ap60/faq/manual/manual/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "odmcw720ir - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ODMCW720IR",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ODMAP60  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

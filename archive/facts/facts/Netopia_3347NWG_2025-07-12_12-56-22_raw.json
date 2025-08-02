@@ -1,0 +1,65 @@
+{
+  "id": "62248a21-bf41-406e-a61f-4430caffe427",
+  "model": "sonar-pro",
+  "created": 1752339382,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/GZ53347/865613.pdf",
+    "https://www.192-168-1-1-ip.co/manuals/8828.pdf",
+    "https://wikidevi.wi-cat.ru/Netopia_3347NWG",
+    "https://motorola.manymanuals.com/networking/2241n-vgx/users-guide-13532",
+    "https://device.report/fccid/gz53347w"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] TEST REPORT - FCC Report",
+      "url": "https://fcc.report/FCC-ID/GZ53347/865613.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Administrator's Handbook for the Motorola 3347",
+      "url": "https://www.192-168-1-1-ip.co/manuals/8828.pdf",
+      "date": null,
+      "last_updated": "2024-04-18"
+    },
+    {
+      "title": "Netopia 3347NWG - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netopia_3347NWG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Motorola 2241N-VGX User's Guide download pdf",
+      "url": "https://motorola.manymanuals.com/networking/2241n-vgx/users-guide-13532",
+      "date": "2020-01-01",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "Wireless ADSL Router - device.report",
+      "url": "https://device.report/fccid/gz53347w",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: GZ53347NWG\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

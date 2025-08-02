@@ -1,0 +1,65 @@
+{
+  "id": "0b3354fe-eafa-442f-98e1-f6a4c8d395de",
+  "model": "sonar-pro",
+  "created": 1752341417,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/zbt/zbt_wg3526_16m",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/ZBT",
+    "https://gist.github.com/bubbadestroy/ab47c478999e573d11fb74c4cfd2f655",
+    "https://www.alibaba.com/product-detail/ZBT-WG3526-High-Power-2-4G_60674075734.html"
+  ],
+  "search_results": [
+    {
+      "title": "ZBT WG3526 16M - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zbt/zbt_wg3526_16m",
+      "date": "2025-02-15",
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ZBT - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZBT",
+      "date": "2018-06-12",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "f for JETSTREAM AC3000 aka ERAC3000 WS-WN536A8, ...",
+      "url": "https://gist.github.com/bubbadestroy/ab47c478999e573d11fb74c4cfd2f655",
+      "date": "2020-09-15",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "ZBT WG3526 High Power AC1200 Dualband Router with 4G Modem",
+      "url": "https://www.alibaba.com/product-detail/ZBT-WG3526-High-Power-2-4G_60674075734.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

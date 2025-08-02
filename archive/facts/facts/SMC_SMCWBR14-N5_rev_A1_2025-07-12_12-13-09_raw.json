@@ -1,0 +1,65 @@
+{
+  "id": "d32f22c6-deb0-4a8b-ad1f-2968e4c0a61a",
+  "model": "sonar-pro",
+  "created": 1752336789,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+    "https://router-network.com/smc/smcwbr14-n5-rev-a1",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-N5_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14S-N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMCWBR14-GM - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+      "date": "2019-12-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC - SMCWBR14-N5 rev A1 Default Login and Password",
+      "url": "https://router-network.com/smc/smcwbr14-n5-rev-a1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14-N5 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-N5_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YZKSMCWBR14N5  \nsources: [5][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

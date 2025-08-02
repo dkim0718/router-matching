@@ -1,0 +1,65 @@
+{
+  "id": "f1c36214-e593-4c22-8ce8-1cbea36cb62e",
+  "model": "sonar-pro",
+  "created": 1752342065,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 25,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-1-1-ip.co/manuals/18306.pdf",
+    "https://wikidevi.wi-cat.ru/Texas_Instruments_TI-Navigator_Access_Point_(AP-201A)",
+    "https://techinfodepot.shoutwiki.com/wiki/Texas_Instruments_TI-Navigator_Access_Point_(AP-201A)",
+    "https://education.ti.com/en/product-resources/find-product-id",
+    "https://fccid.io/V7R-TINAVAP3/Letter/V7R-TINAVAP3-Authorization-Letter-1991907"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Setting up the TI-Nspire\u2122 Navigator\u2122 Teacher Software",
+      "url": "https://www.192-168-1-1-ip.co/manuals/18306.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Texas Instruments TI-Navigator Access Point (AP-201A) - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Texas_Instruments_TI-Navigator_Access_Point_(AP-201A)",
+      "date": "2020-12-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Texas Instruments TI-Navigator Access Point (AP-201A)",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Texas_Instruments_TI-Navigator_Access_Point_(AP-201A)",
+      "date": "2006-07-27",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Locating Your TI Product ID - TI Education - Texas Instruments",
+      "url": "https://education.ti.com/en/product-resources/find-product-id",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TINAVAP3 TI-Nspire CX Navigator Access Point Cover Letter Texas ...",
+      "url": "https://fccid.io/V7R-TINAVAP3/Letter/V7R-TINAVAP3-Authorization-Letter-1991907",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: POTAP-201A; M4Y-0XI330  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

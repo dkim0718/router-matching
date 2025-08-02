@@ -1,0 +1,65 @@
+{
+  "id": "d2264106-6a57-4fef-9ee0-969035b3c31e",
+  "model": "sonar-pro",
+  "created": 1752333531,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 26,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/trendnet-tew-692gr-450mbps-concurrent-dual-band-wireless-n-router-reviewed/",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://wikidevi.wi-cat.ru/List_of_TRENDnet_Devices_-_Wireless_Router",
+    "https://wikidevi.wi-cat.ru/List_of_Three_Stream_Hardware",
+    "https://fcc.report/FCC-ID/XU8TEW692GR"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-692GR 450Mbps Concurrent Dual Band Wireless ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/trendnet-tew-692gr-450mbps-concurrent-dual-band-wireless-n-router-reviewed/",
+      "date": null,
+      "last_updated": "2024-09-24"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "List of TRENDnet Devices - Wireless Router - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_TRENDnet_Devices_-_Wireless_Router",
+      "date": "2015-05-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Three Stream Hardware - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Three_Stream_Hardware",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID XU8TEW692GR - FCC Report",
+      "url": "https://fcc.report/FCC-ID/XU8TEW692GR",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW692GR  \nsources: [2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

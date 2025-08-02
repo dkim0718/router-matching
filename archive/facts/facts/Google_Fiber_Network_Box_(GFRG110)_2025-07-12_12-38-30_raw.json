@@ -1,0 +1,65 @@
+{
+  "id": "04e4f9d3-fd96-419b-a912-2ca125ac1eae",
+  "model": "sonar-pro",
+  "created": 1752338310,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 115,
+    "total_tokens": 179,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.sourcifychina.com/google-fiber-network-box-guide-in-depth/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Google_Fiber_Network_Box_Mini_(GFMN100)",
+    "https://gfiber.com/support/en/answer/1972/",
+    "https://wikidevi.wi-cat.ru/Google_Fiber_Network_Box_(GFRG200)"
+  ],
+  "search_results": [
+    {
+      "title": "Understanding the Google Fiber Network Box: Features and Benefits",
+      "url": "https://www.sourcifychina.com/google-fiber-network-box-guide-in-depth/",
+      "date": "2025-01-18",
+      "last_updated": "2025-01-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Google Fiber Network Box Mini (GFMN100) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Google_Fiber_Network_Box_Mini_(GFMN100)",
+      "date": "2022-12-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Network Box product info (GFRG100, GFRG110)",
+      "url": "https://gfiber.com/support/en/answer/1972/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Google Fiber Network Box (GFRG200) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Google_Fiber_Network_Box_(GFRG200)",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided sources.\n\nsources: [1], [4]\n\nNone of the provided search results list the specific FCCID for the Google Fiber Network Box (GFRG110). While the sources offer detailed product descriptions and ancillary information for the GFRG110[1][4], the FCCID is not explicitly mentioned in these materials. If you require the FCCID, it may be found by checking the physical label on the device or performing an advanced search on the FCC's certification database as described in the FCC's instructions[2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

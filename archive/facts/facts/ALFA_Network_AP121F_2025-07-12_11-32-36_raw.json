@@ -1,0 +1,65 @@
+{
+  "id": "9d00d6e1-cd66-4beb-bdac-deee7b7639fd",
+  "model": "sonar-pro",
+  "created": 1752334356,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 30,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AP121FE",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/RRK2005010121-1",
+    "https://wikidevi.wi-cat.ru/Atheros_AR9331",
+    "https://git.openwrt.org/?p=openwrt%2Fstaging%2Fpepe2k.git%3Ba%3Dlog%3Bh%3Dfc20c75a6c360b97a62228246f2545532abe89a2"
+  ],
+  "search_results": [
+    {
+      "title": "ALFA Network AP121FE - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AP121FE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "RRK2005010121-1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RRK2005010121-1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Atheros AR9331",
+      "url": "https://wikidevi.wi-cat.ru/Atheros_AR9331",
+      "date": "2021-03-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "openwrt/staging/pepe2k.git/log - git.openwrt.org Git",
+      "url": "https://git.openwrt.org/?p=openwrt%2Fstaging%2Fpepe2k.git%3Ba%3Dlog%3Bh%3Dfc20c75a6c360b97a62228246f2545532abe89a2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found; no FCCID specified for ALFA Network AP121F in the search results.\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

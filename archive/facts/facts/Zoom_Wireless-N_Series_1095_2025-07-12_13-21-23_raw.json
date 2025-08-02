@@ -1,0 +1,65 @@
+{
+  "id": "118acf4a-33fd-42a1-ab64-083d316f2fd9",
+  "model": "sonar-pro",
+  "created": 1752340883,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Zoom_Wireless-N_Series_1095",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/document.php?id=1539992",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://fccid.io/BDN"
+  ],
+  "search_results": [
+    {
+      "title": "Zoom Wireless-N Series 1095 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zoom_Wireless-N_Series_1095",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WL1095 Zoom 4 Port Router with Wireless N Label ... - FCC ID",
+      "url": "https://fccid.io/document.php?id=1539992",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Zoom Telephonics, Inc FCC ID Applications (BDN)",
+      "url": "https://fccid.io/BDN",
+      "date": "2010-02-03",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDNWL1095  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

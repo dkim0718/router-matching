@@ -1,0 +1,65 @@
+{
+  "id": "7938a861-2971-4cd9-9e93-7bf61d4a70dc",
+  "model": "sonar-pro",
+  "created": 1752334951,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 33,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AB5EGS-OOLITE",
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/a74fd570a23f2226afcf63f92f22bcb9df37beee/target?page=3",
+    "https://fccid.io/2AB5EOOLITE/User-Manual/Users-manual-3992086",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2AB5EGS-OOLITE/2239159.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "2ab5egs-oolite - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AB5EGS-OOLITE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "hurricos/openwrt-mirror - Git your Tea @ LaboratoryB",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/a74fd570a23f2226afcf63f92f22bcb9df37beee/target?page=3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OOLITE WiFi Module User Manual Users manual Gainstrong Industry",
+      "url": "https://fccid.io/2AB5EOOLITE/User-Manual/Users-manual-3992086",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Oolite-V1 wireless routing module Spec - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2AB5EGS-OOLITE/2239159.pdf",
+      "date": null,
+      "last_updated": "2025-06-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AB5EGS-OOLITE; 2AB5EOOLITE  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

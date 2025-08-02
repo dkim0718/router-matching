@@ -1,0 +1,65 @@
+{
+  "id": "c1752b30-088e-4347-bc3c-647ea9f858a6",
+  "model": "sonar-pro",
+  "created": 1752339875,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 16,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AHW7G5",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "2AHW7G5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AHW7G5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Help me compile all the Fanatec Wheelbase windows ...",
+      "url": "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+      "date": "2024-05-29",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "19861c35-648b-48b6-bbbf-7511b76c9f69",
+  "model": "sonar-pro",
+  "created": 1752340541,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/SWX-NSM5D/1642312.pdf",
+    "https://dl.ubnt.com/guides/NanoStation_M/NanoStation_M_Loco_M_QSG.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_NanoStationM5_XM",
+    "https://community.ui.com/questions/Nanostation-M5-XW-and-XM-hardware-version-/1f2f6442-77fb-44f8-8487-19464705d1e2",
+    "https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_nanostation_m5_xm"
+  ],
+  "search_results": [
+    {
+      "title": "M/N: NanoStationM5 FCC ID: SWX-NSM5D",
+      "url": "https://fcc.report/FCC-ID/SWX-NSM5D/1642312.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NanoStationM/locoM Quick Start Guide",
+      "url": "https://dl.ubnt.com/guides/NanoStation_M/NanoStation_M_Loco_M_QSG.pdf",
+      "date": null,
+      "last_updated": "2024-02-03"
+    },
+    {
+      "title": "Ubiquiti Networks NanoStationM5 XM - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_NanoStationM5_XM",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Nanostation M5 XW and XM hardware version.",
+      "url": "https://community.ui.com/questions/Nanostation-M5-XW-and-XM-hardware-version-/1f2f6442-77fb-44f8-8487-19464705d1e2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: Ubiquiti NanoStation M5 xm",
+      "url": "https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_nanostation_m5_xm",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-M5N; SWX-NSM5D\nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

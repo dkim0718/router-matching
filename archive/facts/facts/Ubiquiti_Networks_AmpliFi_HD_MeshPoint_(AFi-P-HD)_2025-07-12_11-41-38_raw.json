@@ -1,0 +1,65 @@
+{
+  "id": "92c170d0-7c6b-4d07-921b-30cb6b84d42e",
+  "model": "sonar-pro",
+  "created": 1752334898,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 22,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_AmpliFi_HD_MeshPoint_(AFi-P-HD)",
+    "https://comptek.ru/catalog/files/3/afi_p_hd_qsg.pdf",
+    "https://deviwiki.com/wiki/Ubiquiti_Networks_AmpliFi_HD_MeshPoint_(AFi-P-HD)",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_AmpliFi_Router_(AFi-R)",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_AmpliFi_Router_(AFi-R)"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks AmpliFi HD MeshPoint (AFi-P-HD) - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_AmpliFi_HD_MeshPoint_(AFi-P-HD)",
+      "date": "2019-07-08",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "AmpliFi Mesh Point Quick Start Guide",
+      "url": "https://comptek.ru/catalog/files/3/afi_p_hd_qsg.pdf",
+      "date": null,
+      "last_updated": "2023-11-10"
+    },
+    {
+      "title": "Ubiquiti Networks AmpliFi HD MeshPoint (AFi-P-HD) - DeviWiki (ex ...",
+      "url": "https://deviwiki.com/wiki/Ubiquiti_Networks_AmpliFi_HD_MeshPoint_(AFi-P-HD)",
+      "date": "2019-07-08",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "Ubiquiti Networks AmpliFi Router (AFi-R) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_AmpliFi_Router_(AFi-R)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks AmpliFi Router (AFi-R) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_AmpliFi_Router_(AFi-R)",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-AFPHD  \nsources: [1]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "1885fa49-affc-42e5-a48f-17ed9bac8acc",
+  "model": "sonar-pro",
+  "created": 1752334083,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP11_v2.2",
+    "https://fccid.io/Q87-WAP11V28/User-Manual/Users-Manual-Revised-345245",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP11_v2.8",
+    "https://device.report/cisco-linksys/wap54g",
+    "https://fccid.io/Q87-WAP11V28/Letter/POA-345231"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WAP11 v2.2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP11_v2.2",
+      "date": "2002-04-11",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "WAP11V28 Wireless-B Access Point User Manual WAP11_V2 ...",
+      "url": "https://fccid.io/Q87-WAP11V28/User-Manual/Users-Manual-Revised-345245",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WAP11 v2.8 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP11_v2.8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WAP54G - Cisco-Linksys, LLC",
+      "url": "https://device.report/cisco-linksys/wap54g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WAP11V28 Wireless-B Access Point Cover Letter POA ... - FCC ID",
+      "url": "https://fccid.io/Q87-WAP11V28/Letter/POA-345231",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WAP11V28  \nsources: [2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

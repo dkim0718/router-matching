@@ -1,0 +1,65 @@
+{
+  "id": "02e4c7e8-fd48-48ce-86ba-d8b81d088136",
+  "model": "sonar-pro",
+  "created": 1752340957,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/bt/homehub_v2b",
+    "https://fcc.report/FCC-ID/2A2BT-2BOOM-HPBT290",
+    "https://openwrt.org/toh/hwdata/bt/bt_homehub_2a",
+    "https://www.bt.com/help/broadband/getting-set-up/user-guides-and-manuals-for-bt-hubs",
+    "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_B"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] BT Home Hub 2.0 Type B",
+      "url": "https://openwrt.org/toh/bt/homehub_v2b",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "2A2BT-2BOOM-HPBT290 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2A2BT-2BOOM-HPBT290",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BT Home Hub 2 Type A - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/bt/bt_homehub_2a",
+      "date": "2025-05-27",
+      "last_updated": "2024-10-05"
+    },
+    {
+      "title": "User guides and regulatory information for BT Hubs | BT Help",
+      "url": "https://www.bt.com/help/broadband/getting-set-up/user-guides-and-manuals-for-bt-hubs",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BT Smart Hub Type B - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_B",
+      "date": "2000-01-01",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

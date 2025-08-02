@@ -1,0 +1,65 @@
+{
+  "id": "21442204-54bd-4ed7-914f-b7ddc03d9b0b",
+  "model": "sonar-pro",
+  "created": 1752342081,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY3DG834GV2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/PY314200267",
+    "https://www.downloads.netgear.com/files/GDC/DG834v1/dg834_reference_manual_2.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_DG834Gv1"
+  ],
+  "search_results": [
+    {
+      "title": "PY3DG834GV2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY3DG834GV2",
+      "date": "2004-07-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PY314200267 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY314200267",
+      "date": "2014-06-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Reference Manual for the Model DG834 ADSL Firewall Router",
+      "url": "https://www.downloads.netgear.com/files/GDC/DG834v1/dg834_reference_manual_2.pdf",
+      "date": "2004-05-01",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "Netgear DG834Gv1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_DG834Gv1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3DG834GV2\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

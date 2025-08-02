@@ -1,0 +1,65 @@
+{
+  "id": "d8ba67d8-9585-424f-b7f9-15354e38a7f8",
+  "model": "sonar-pro",
+  "created": 1752336447,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DAP-1655_rev_A1",
+    "https://fccid.io/KA2AP1665B1/Letter/DOC-3259675",
+    "https://deviwiki.com/wiki/D-Link_DAP-1650_rev_A1",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/D-Link",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1655_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1655 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1655_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AP1665B1 Wireless AC1200 Dual Band Access Point Cover Letter ...",
+      "url": "https://fccid.io/KA2AP1665B1/Letter/DOC-3259675",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-1650 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1650_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/D-Link - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/D-Link",
+      "date": "2022-04-16",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "D-Link DAP-1655 rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1655_rev_A1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1655A1  \nsources: [1]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "5875158c-c11a-4861-b3d5-4090497ecb12",
+  "model": "sonar-pro",
+  "created": 1752335453,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_EA6300_v0.1",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1242830&sid=6f5ae30c26ae743e0f1f64fab9799006",
+    "https://deviwiki.com/wiki/Linksys_EA6300_v1",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_EA6300_v1"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys EA6300 v0.1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_EA6300_v0.1",
+      "date": "2013-07-01",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "DD-WRT :: View topic - EA6300 - Speed reduced to half",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1242830&sid=6f5ae30c26ae743e0f1f64fab9799006",
+      "date": "2021-08-07",
+      "last_updated": null
+    },
+    {
+      "title": "Linksys EA6300 v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_EA6300_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Linksys - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys EA6300 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_EA6300_v1",
+      "date": "2021-02-02",
+      "last_updated": "2025-06-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-EA6300  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

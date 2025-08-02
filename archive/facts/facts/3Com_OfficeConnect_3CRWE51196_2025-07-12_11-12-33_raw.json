@@ -1,0 +1,65 @@
+{
+  "id": "42379268-90b2-4dea-a33d-2292890a61e5",
+  "model": "sonar-pro",
+  "created": 1752333153,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 28,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://compliancetesting.com/fcc-certification-process/",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://blog.clevercompliance.io/electrical-product-compliance/do-i-need-fcc-certification/",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/company/3com-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "FCC Certification Requirements & Process",
+      "url": "https://compliancetesting.com/fcc-certification-process/",
+      "date": "2025-03-12",
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Do I Need FCC Certification",
+      "url": "https://blog.clevercompliance.io/electrical-product-compliance/do-i-need-fcc-certification/",
+      "date": "2021-12-21",
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3Com Corporation FCC Filings",
+      "url": "https://fcc.report/company/3com-Corp",
+      "date": "2002-12-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: DF6-WL306B; DF6-WL-308; DF6WL308  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

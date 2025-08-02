@@ -1,0 +1,65 @@
+{
+  "id": "10be84e3-e039-456d-9d9a-584100755d63",
+  "model": "sonar-pro",
+  "created": 1752338772,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 21,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.bhphotovideo.com/c/product/1009704-REG/freedom_pop_fpburst_4g_home_modem.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://ott.freedompop.com/devices/freedom-hub-burst",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "FreedomPoP Freedom Hub Burst - B&H",
+      "url": "https://www.bhphotovideo.com/c/product/1009704-REG/freedom_pop_fpburst_4g_home_modem.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Free Freedom Hub Burst Service - FreedomPop",
+      "url": "https://ott.freedompop.com/devices/freedom-hub-burst",
+      "date": "2001-08-02",
+      "last_updated": "2024-11-11"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RSE-USB306; RSE-USB307  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

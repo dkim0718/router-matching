@@ -1,0 +1,65 @@
+{
+  "id": "89bd28b6-6a0f-4c66-a7d1-65df026728f5",
+  "model": "sonar-pro",
+  "created": 1752332705,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/EDUP_WAR-54M-01",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/LNQGT701",
+    "https://device.report/actiontec-electronics/gt701",
+    "https://device.report/actiontec-electronics"
+  ],
+  "search_results": [
+    {
+      "title": "EDUP WAR-54M-01 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EDUP_WAR-54M-01",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID LNQGT701 54Mbps Wireless Gateway and Access Point by ...",
+      "url": "https://fccid.io/LNQGT701",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GT701 - Actiontec Electronics Inc - device.report",
+      "url": "https://device.report/actiontec-electronics/gt701",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Actiontec Electronics Device Database",
+      "url": "https://device.report/actiontec-electronics",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQGT701  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

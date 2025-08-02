@@ -1,0 +1,51 @@
+{
+  "id": "850c5e9c-8ac7-4d6a-a33f-d72e9793c4d4",
+  "model": "sonar-pro",
+  "created": 1752332789,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/MMC_Technology_WaveCast_MW411AP_plus-23_QUERYb8465f535d5eda49d5088d2e33de1e61",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.hardreset.info/devices/mmc-technology/mmc-technology-wavecast-mw411ap-plus/faq/vpn-setup/vpn-setup-router/"
+  ],
+  "search_results": [
+    {
+      "title": "MMC Technology WaveCast MW411AP plus - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/MMC_Technology_WaveCast_MW411AP_plus-23_QUERYb8465f535d5eda49d5088d2e33de1e61",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Configure VPN on MMC Technology WaveCast MW411AP plus ...",
+      "url": "https://www.hardreset.info/devices/mmc-technology/mmc-technology-wavecast-mw411ap-plus/faq/vpn-setup/vpn-setup-router/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "61291047-2804-427e-a61e-311e33628051",
+  "model": "sonar-pro",
+  "created": 1752334757,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=549424",
+    "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ECB-3220",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+    "http://www.telephonestuff.com/catalog/model_ECB-3220.htm"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - Any hope for EnGenius ECB-3220 - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=549424",
+      "date": "2011-03-25",
+      "last_updated": null
+    },
+    {
+      "title": "Realtek RTL8186 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+      "date": "2007-02-10",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "EnGenius ECB-3220 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ECB-3220",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "EnGenius Wireless Indoor Access Point/Client Bridge/Router",
+      "url": "http://www.telephonestuff.com/catalog/model_ECB-3220.htm",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-CB32106001  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

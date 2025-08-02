@@ -1,0 +1,65 @@
+{
+  "id": "94b6f60e-b22a-4a96-9f41-7a6f925b025e",
+  "model": "sonar-pro",
+  "created": 1752337090,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_Bullet2HP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_Bullet2HP",
+    "https://fccid.io/SWX-M2BW/User-Manual/User-Manual-BulletM2-HP-3730761",
+    "https://community.ui.com/questions/FCC-IC-Certification/2528cec5-d986-45db-a4bb-5e22568be66b"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks Bullet2HP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_Bullet2HP",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ubiquiti Networks Bullet2HP - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_Bullet2HP",
+      "date": "2010-12-17",
+      "last_updated": "2025-06-19"
+    },
+    {
+      "title": "M2BW BULLET M2 User Manual BulletM2-HP Quick Start ...",
+      "url": "https://fccid.io/SWX-M2BW/User-Manual/User-Manual-BulletM2-HP-3730761",
+      "date": "2018-01-26",
+      "last_updated": "2024-09-25"
+    },
+    {
+      "title": "FCC/IC Certification? - Ubiquiti Community",
+      "url": "https://community.ui.com/questions/FCC-IC-Certification/2528cec5-d986-45db-a4bb-5e22568be66b",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-B2  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

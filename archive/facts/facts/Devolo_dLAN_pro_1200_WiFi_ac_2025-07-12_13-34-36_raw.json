@@ -1,0 +1,65 @@
+{
+  "id": "e2353fcb-91c0-4bd2-b311-bcaaaaa69e40",
+  "model": "sonar-pro",
+  "created": 1752341676,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 15,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://gzhls.at/blob/ldb/2/1/7/f/03d347ec314b19a96aabfd21c95a21567436.pdf",
+    "https://www.devolo.global/fileadmin/Web-Content/DE/products/eol/wifi-pro-1200e/documents/en/devolo_WiFi_pro_1200e_0416_onlineen.pdf",
+    "https://up1.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Devolo/802dot11ac",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Devolo_dLAN_pro_1200_WiFi_ac"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] pro 1200+ WiFi ac devolo dLAN - Geizhals Static Content",
+      "url": "https://gzhls.at/blob/ldb/2/1/7/f/03d347ec314b19a96aabfd21c95a21567436.pdf",
+      "date": null,
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "WiFi pro 1200e",
+      "url": "https://www.devolo.global/fileadmin/Web-Content/DE/products/eol/wifi-pro-1200e/documents/en/devolo_WiFi_pro_1200e_0416_onlineen.pdf",
+      "date": null,
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Devolo/802dot11ac ...",
+      "url": "https://up1.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Devolo/802dot11ac",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "devolo dLAN pro 1200 WiFi ac - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Devolo_dLAN_pro_1200_WiFi_ac",
+      "date": "2009-01-01",
+      "last_updated": "2025-01-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\n\nsources: [3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

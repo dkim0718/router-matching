@@ -1,0 +1,65 @@
+{
+  "id": "e09688b3-06bf-4004-9719-cff603e9d535",
+  "model": "sonar-pro",
+  "created": 1752334398,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=1303575&sid=b1e42897cf4723dbdde7de5d6af524f8",
+    "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20825/Manual/DIR825C1manual11301130EN.pdf",
+    "https://deviwiki.com/wiki/D-Link_DIR-825_rev_E1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-825_rev_D1"
+  ],
+  "search_results": [
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "View topic - How to identify DIR-825 revision - DD-WRT Forum",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=1303575&sid=b1e42897cf4723dbdde7de5d6af524f8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-825 User Manual",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20825/Manual/DIR825C1manual11301130EN.pdf",
+      "date": "2011-11-30",
+      "last_updated": "2024-04-06"
+    },
+    {
+      "title": "D-Link DIR-825 rev E1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-825_rev_E1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-825 rev D1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-825_rev_D1",
+      "date": "2013-08-28",
+      "last_updated": "2025-05-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR825D1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

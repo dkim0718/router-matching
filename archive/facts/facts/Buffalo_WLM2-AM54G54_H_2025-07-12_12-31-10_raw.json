@@ -1,0 +1,65 @@
+{
+  "id": "a6622b21-158f-4869-921d-f75b79e48cd3",
+  "model": "sonar-pro",
+  "created": 1752337870,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 82,
+    "total_tokens": 147,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+    "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+    "https://fccid.io/FDI-09101540-0",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Buffalo_WLM2-AM54G54/H"
+  ],
+  "search_results": [
+    {
+      "title": "Default SSID (2.4GHz) - FC MODEL: WHR-HP-G54",
+      "url": "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User:Omega/List of Wireless Modules Devices",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BUFFALO . Wireless Access Point 09101540-0 FCC ID FDI ...",
+      "url": "https://fccid.io/FDI-09101540-0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Buffalo WLM2-AM54G54/H - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Buffalo_WLM2-AM54G54/H",
+      "date": "2024-11-24",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not definitively found in the provided sources. The closest reference is a listing of the Buffalo WLM2-AM54G54/H as an access point but does not include an FCC ID[2][5]. Additionally, one source explicitly states \"Has FCC ID. No,\" suggesting there may be no FCC ID for this specific model[5].\n\nsources: [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4d201893-71c7-4072-9d93-bcecf63bf350",
+  "model": "sonar-pro",
+  "created": 1752335506,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Tenda_FH303_v1",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://fcc.report/FCC-ID/V7TFH303",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_FH303_v1"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda FH303 v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Tenda_FH303_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a Tenda device",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "V7TFH303 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TFH303",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Tenda FH303 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_FH303_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TFH303  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

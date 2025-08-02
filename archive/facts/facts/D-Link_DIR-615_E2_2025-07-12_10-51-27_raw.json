@@ -1,0 +1,65 @@
+{
+  "id": "848a3051-bb13-419e-af1c-e5b561bf0e6c",
+  "model": "sonar-pro",
+  "created": 1752331887,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-615_rev_T1",
+    "https://openwrt.org/toh/d-link/dir-615",
+    "https://fcc.report/FCC-ID/KA2IR615X1/4454385.pdf",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://deviwiki.com/wiki/D-Link_DIR-615_rev_D"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-615 rev T1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-615_rev_T1",
+      "date": "2021-03-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DIR-615",
+      "url": "https://openwrt.org/toh/d-link/dir-615",
+      "date": "2025-03-11",
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "[PDF] User Manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2IR615X1/4454385.pdf",
+      "date": "2019-09-04",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-615 rev D - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-615_rev_D",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR615E2  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

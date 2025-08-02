@@ -1,0 +1,65 @@
+{
+  "id": "eeeeeaba-ca96-44f1-8122-c5dd02d2e9bd",
+  "model": "sonar-pro",
+  "created": 1752342116,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.westerndigital.com/en-se/support/product-security/wdc-21008-recommended-security-measures-wd-mybooklive-wd-mybookliveduo",
+    "https://www.manua.ls/western-digital/my-book-live-duo/manual",
+    "https://openwrt.org/toh/hwdata/westerndigital/westerndigital_mybook_live_single",
+    "https://www.disctech.com/Western-Digital-My-Book-Live-WDBACG0010HCH-NAS-Server",
+    "https://www.westerndigital.com/content/store/en-us/support/store/my-book-live/trade-in-offer"
+  ],
+  "search_results": [
+    {
+      "title": "Recommended Security Measures for WD My Book Live ...",
+      "url": "https://www.westerndigital.com/en-se/support/product-security/wdc-21008-recommended-security-measures-wd-mybooklive-wd-mybookliveduo",
+      "date": "2021-06-24",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "User manual Western Digital My Book Live Duo (English - 146 pages)",
+      "url": "https://www.manua.ls/western-digital/my-book-live-duo/manual",
+      "date": "2022-10-29",
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "Western Digital MyBook Live Single",
+      "url": "https://openwrt.org/toh/hwdata/westerndigital/westerndigital_mybook_live_single",
+      "date": "2025-06-28",
+      "last_updated": null
+    },
+    {
+      "title": "Western Digital My Book Live WDBACG0010HCH NAS Server",
+      "url": "https://www.disctech.com/Western-Digital-My-Book-Live-WDBACG0010HCH-NAS-Server",
+      "date": "2015-01-01",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "My Book Live and My Book Live Duo Trade-In Offer",
+      "url": "https://www.westerndigital.com/content/store/en-us/support/store/my-book-live/trade-in-offer",
+      "date": "2021-09-30",
+      "last_updated": "2025-07-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

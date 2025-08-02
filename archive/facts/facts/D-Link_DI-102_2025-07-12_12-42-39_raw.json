@@ -1,0 +1,65 @@
+{
+  "id": "db36c31c-f52e-4b77-a0f1-42172f5519b0",
+  "model": "sonar-pro",
+  "created": 1752338559,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.digi.com/support/knowledge-base/how-to-access-fcc-test-reports",
+    "https://fccid.io/KA2",
+    "https://fccid.io",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/Wired"
+  ],
+  "search_results": [
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to access FCC test reports | Digi International",
+      "url": "https://www.digi.com/support/knowledge-base/how-to-access-fcc-test-reports",
+      "date": "2024-01-01",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/D-Link/Wired",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/Wired",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI102  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9e94349e-c479-4a91-be54-1201ad9efb4d",
+  "model": "sonar-pro",
+  "created": 1752337502,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/BF2TXM3401E1",
+    "https://fccid.io",
+    "https://fcc.report/FCC-ID/LMZ-GC1000/3564615.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Toshiba_TY-GC1000"
+  ],
+  "search_results": [
+    {
+      "title": "BF2TXM3401E1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/BF2TXM3401E1",
+      "date": "2025-01-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "[PDF] A Test Lab Techno Corp. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/LMZ-GC1000/3564615.pdf",
+      "date": null,
+      "last_updated": "2025-06-08"
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Toshiba TY-GC1000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Toshiba_TY-GC1000",
+      "date": "2017-09-16",
+      "last_updated": "2024-12-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LMZ-GC1000  \nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

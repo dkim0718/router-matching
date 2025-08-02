@@ -1,0 +1,65 @@
+{
+  "id": "7acda3ce-5ffb-4328-ae92-0452afd4bf9d",
+  "model": "sonar-pro",
+  "created": 1752334034,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Planex_BRC-W108G",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8630-4",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Planex",
+    "https://wikidevi.wi-cat.ru/17cb",
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Planex/802dot11g"
+  ],
+  "search_results": [
+    {
+      "title": "Planex BRC-W108G - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Planex_BRC-W108G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8630-4 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8630-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Planex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Planex",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Airgo Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/17cb",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DeviWiki:Network/Hardware Specific/Planex/802dot11g - DeviWiki ...",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Planex/802dot11g",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SA3-AGN1223AR0300  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

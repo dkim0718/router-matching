@@ -1,0 +1,65 @@
+{
+  "id": "c25779e0-8932-4f71-8217-9354e3d6e707",
+  "model": "sonar-pro",
+  "created": 1752333392,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 29,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8197D-11AC_Reference_Design",
+    "https://wikidevi.wi-cat.ru/Realtek_reference_design",
+    "https://fccid.io/TX2-RTL8197D-11AC/User-Manual/user-manual-1873072",
+    "https://router-network.com/realtek/rtl8197d-11ac-reference-design",
+    "https://fccid.io/TX2-RTL8197D-11AC"
+  ],
+  "search_results": [
+    {
+      "title": "Realtek RTL8197D-11AC Reference Design",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8197D-11AC_Reference_Design",
+      "date": "2019-07-05",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "Realtek reference design - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_reference_design",
+      "date": "2024-10-02",
+      "last_updated": null
+    },
+    {
+      "title": "RTL8197D-11AC 802.11a/b/g/n/ac RTL8197D+ ... - FCC ID",
+      "url": "https://fccid.io/TX2-RTL8197D-11AC/User-Manual/user-manual-1873072",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RTL8197D-11AC Reference Design Default Login and Password",
+      "url": "https://router-network.com/realtek/rtl8197d-11ac-reference-design",
+      "date": null,
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "FCC ID TX2-RTL8197D-11AC",
+      "url": "https://fccid.io/TX2-RTL8197D-11AC",
+      "date": "2013-01-03",
+      "last_updated": "2024-10-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TX2-RTL8197D-11AC  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "8487d0f8-9490-4fc9-b76d-7803d0209243",
+  "model": "sonar-pro",
+  "created": 1752333708,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 22,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-AC750",
+    "https://fccid.io/MSQ-RTDV00",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC750",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC750 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC750",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "FCC ID MSQ-RTDV00 - ASUSTeK Computer Inc",
+      "url": "https://fccid.io/MSQ-RTDV00",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC750 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC750",
+      "date": "2017-01-30",
+      "last_updated": "2025-06-26"
+    },
+    {
+      "title": "List of Asus routers - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTDV00  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

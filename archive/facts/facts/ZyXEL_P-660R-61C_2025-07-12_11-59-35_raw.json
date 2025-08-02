@@ -1,0 +1,65 @@
+{
+  "id": "6ec4d8f9-daaf-4239-9937-4e615058102c",
+  "model": "sonar-pro",
+  "created": 1752335975,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_P-660R-61C",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+    "https://wikidevi.wi-cat.ru/ZyXEL_P660_series",
+    "https://fcc.report/company/Zyxel-Communications-Corp",
+    "https://www.manualslib.com/manual/800857/Zyxel-Communications-P-660r-F1-Series.html"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL P-660R-61C - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P-660R-61C",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZyXEL/ZyXEL Page 2",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL P660 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P660_series",
+      "date": "2019-02-10",
+      "last_updated": "2024-09-21"
+    },
+    {
+      "title": "ZyXEL Communications Corporation - FCC Report",
+      "url": "https://fcc.report/company/Zyxel-Communications-Corp",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL Communications P-660R-F1 series User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/800857/Zyxel-Communications-P-660r-F1-Series.html",
+      "date": "2014-11-06",
+      "last_updated": "2025-05-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88P660R61  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

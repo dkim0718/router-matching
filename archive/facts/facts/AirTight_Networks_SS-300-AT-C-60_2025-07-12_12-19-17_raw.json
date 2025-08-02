@@ -1,0 +1,65 @@
+{
+  "id": "81f8c02c-1fb6-44cb-bafc-fe0ba052fdb4",
+  "model": "sonar-pro",
+  "created": 1752337157,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 33,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TOR-SS300ATC60/User-Manual/SS-300AT-C-60-UserMan-Part4-2140658",
+    "https://fcc.report/company/Airtight-Networks-Inc",
+    "https://fccid.io/TOR-SS300AT60/User-Manual/user-manual-1842951",
+    "https://techinfodepot.shoutwiki.com/wiki/AirTight_Networks_SS-300-AT-C-55",
+    "https://fcc.report/FCC-ID/TOR-SS300AT60/1842957.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "SS300ATC60 SpectraGuard Access Point / Sensor User Manual (SS ...",
+      "url": "https://fccid.io/TOR-SS300ATC60/User-Manual/SS-300AT-C-60-UserMan-Part4-2140658",
+      "date": null,
+      "last_updated": "2024-06-09"
+    },
+    {
+      "title": "AirTight Networks, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Airtight-Networks-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Access Point User Manual AirTight Networks - SS300AT60 - FCC ID",
+      "url": "https://fccid.io/TOR-SS300AT60/User-Manual/user-manual-1842951",
+      "date": null,
+      "last_updated": "2024-06-09"
+    },
+    {
+      "title": "AirTight Networks SS-300-AT-C-55 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AirTight_Networks_SS-300-AT-C-55",
+      "date": null,
+      "last_updated": "2024-04-25"
+    },
+    {
+      "title": "[PDF] RF Exposure Evaluation declaration - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TOR-SS300AT60/1842957.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TOR-SS300ATC60; TOR-SS300AT60  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

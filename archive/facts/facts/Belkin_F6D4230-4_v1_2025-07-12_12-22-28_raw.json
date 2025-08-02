@@ -1,0 +1,65 @@
+{
+  "id": "f0c6f8f2-b6b1-4d17-8109-2c029c42d741",
+  "model": "sonar-pro",
+  "created": 1752337348,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 25,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F6D4230-4_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Belkin_F6D4230-4_v3",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+    "https://fcc.report/FCC-ID/K7SF6D4230V1"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F6D4230-4 v1",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F6D4230-4_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Belkin F6D4230-4 v3",
+      "url": "https://deviwiki.com/wiki/Belkin_F6D4230-4_v3",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Belkin",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7SF6D4230V1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF6D4230V1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF6D4230V1  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

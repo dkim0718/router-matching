@@ -1,0 +1,65 @@
+{
+  "id": "e7519fa1-6221-4f68-b447-0a36497c9caa",
+  "model": "sonar-pro",
+  "created": 1752337487,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/UIDG54",
+    "https://www.manualslib.com/manual/219638/Buffalo-Wli-Tx1-G54.html?page=5",
+    "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://device.report/buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID UIDG54",
+      "url": "https://fcc.report/FCC-ID/UIDG54",
+      "date": "2023-07-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Buffalo WLI-TX1-G54 Quick Setup Manual [Page 5] | ManualsLib",
+      "url": "https://www.manualslib.com/manual/219638/Buffalo-Wli-Tx1-G54.html?page=5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo AirStation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+      "date": "2007-12-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "BUFFALO Device Database",
+      "url": "https://device.report/buffalo",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QDS-BRCM1005\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

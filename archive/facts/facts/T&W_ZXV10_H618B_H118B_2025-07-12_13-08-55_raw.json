@@ -1,0 +1,65 @@
+{
+  "id": "981da243-f341-45e8-81e4-ef55d34ff118",
+  "model": "sonar-pro",
+  "created": 1752340135,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 12,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ZTE_ZXV10_H618B",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/Q78-ZXV10B866V2",
+    "https://techinfodepot.shoutwiki.com/wiki/ZTE",
+    "https://infodepot.fandom.com/wiki/T&W_DI-524SU_E5"
+  ],
+  "search_results": [
+    {
+      "title": "ZTE ZXV10 H618B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZTE_ZXV10_H618B",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Q78-ZXV10B866V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q78-ZXV10B866V2",
+      "date": "2021-05-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZTE - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZTE",
+      "date": "2022-10-07",
+      "last_updated": "2025-05-29"
+    },
+    {
+      "title": "T&W DI-524SU E5 | InfoDepot Wiki | Fandom",
+      "url": "https://infodepot.fandom.com/wiki/T&W_DI-524SU_E5",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b27a95a2-aec0-44f3-b18c-1de0d7e7a787",
+  "model": "sonar-pro",
+  "created": 1752332311,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_2011_(RB2011UiAS-2HnD-IN)_r2",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_2011_(RB2011UAS-2HnD)",
+    "https://wikidevi.wi-cat.ru/MikroTik_RouterBOARD_2011_(RB2011UiAS-2HnD-IN)",
+    "https://cdn.mikrotik.com/web-assets/product_files/rb2011-qg_230338.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik RouterBOARD 2011 (RB2011UiAS-2HnD-IN) r2",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_2011_(RB2011UiAS-2HnD-IN)_r2",
+      "date": "2025-05-08",
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik/FCC ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "MikroTik RouterBOARD 2011 (RB2011UAS-2HnD) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_2011_(RB2011UAS-2HnD)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RouterBOARD 2011 (RB2011UiAS-2HnD-IN) - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik_RouterBOARD_2011_(RB2011UiAS-2HnD-IN)",
+      "date": "2024-07-17",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "[PDF] RB2011 series - MikroTik",
+      "url": "https://cdn.mikrotik.com/web-assets/product_files/rb2011-qg_230338.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB2011-2HND  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

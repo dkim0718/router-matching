@@ -1,0 +1,65 @@
+{
+  "id": "53f8315e-0769-4bff-b952-37d88f74b2c7",
+  "model": "sonar-pro",
+  "created": 1752334811,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 37,
+    "total_tokens": 102,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr4900_v1",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR4900_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WDR4900_v1"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-WDR4900 1.0, 1.3 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr4900_v1",
+      "date": "2025-05-26",
+      "last_updated": "2025-03-02"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK TL-WDR4900 v2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR4900_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TP-LINK TL-WDR4900 v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WDR4900_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified for TL-WDR4900 v2; only v1 is listed as TE7WDR4900\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

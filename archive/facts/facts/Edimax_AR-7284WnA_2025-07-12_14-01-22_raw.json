@@ -1,0 +1,65 @@
+{
+  "id": "eb963798-e3b6-4281-8a3c-497f392cdc37",
+  "model": "sonar-pro",
+  "created": 1752343282,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9562281408",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://docs.rs-online.com/fa6a/0900766b810c82c0.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_AR-7284WnA"
+  ],
+  "search_results": [
+    {
+      "title": "NDD9562281408 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9562281408",
+      "date": "2015-03-16",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Wireless 150Mbps ADSL2/2+ Modem Router",
+      "url": "https://docs.rs-online.com/fa6a/0900766b810c82c0.pdf",
+      "date": null,
+      "last_updated": "2024-05-22"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Edimax AR-7284WnA - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_AR-7284WnA",
+      "date": null,
+      "last_updated": "2024-05-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562281408  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

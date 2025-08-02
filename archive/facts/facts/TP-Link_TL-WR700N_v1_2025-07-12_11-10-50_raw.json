@@ -1,0 +1,65 @@
+{
+  "id": "b2a70277-d10a-4ad2-9998-154b67f41bb8",
+  "model": "sonar-pro",
+  "created": 1752333050,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TE7WR700N",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fccid.io/TE7WR700N",
+    "https://fcc.report/FCC-ID/TE7WR700N/1581797",
+    "https://static.tp-link.com/resources/document/TL-WR700N_V1_User_Gudie_1910010524.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TE7WR700N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR700N",
+      "date": "2011-11-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "FCC ID TE7WR700N 150Mbps Wireless N Mini Pocket Router by TP ...",
+      "url": "https://fccid.io/TE7WR700N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TL-WR700N Intphoto TE7WR700N Internal Photos",
+      "url": "https://fcc.report/FCC-ID/TE7WR700N/1581797",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] TL-WR700N 150Mbps Wireless N Mini Pocket Router - TP-Link",
+      "url": "https://static.tp-link.com/resources/document/TL-WR700N_V1_User_Gudie_1910010524.pdf",
+      "date": null,
+      "last_updated": "2024-06-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR700N  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

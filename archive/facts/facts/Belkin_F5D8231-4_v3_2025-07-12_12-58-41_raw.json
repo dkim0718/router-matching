@@ -1,0 +1,65 @@
+{
+  "id": "ed812885-c777-40fc-ade0-5b14fc2117ac",
+  "model": "sonar-pro",
+  "created": 1752339521,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D82314/655749.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8231-4_v4",
+    "https://dd-wrt.com/phpBB2/viewtopic.php?p=188900",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8231-4_v5"
+  ],
+  "search_results": [
+    {
+      "title": "D:\\WORK\\CANDY\\990-400-0029R-P1-back-0.dwg Model (1)",
+      "url": "https://fcc.report/FCC-ID/K7SF5D82314/655749.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Belkin F5D8231-4 v4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8231-4_v4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Belkin F5D8233 supported? - DD-WRT",
+      "url": "https://dd-wrt.com/phpBB2/viewtopic.php?p=188900",
+      "date": "2008-07-03",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8231-4 v5 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8231-4_v5",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8231-4  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

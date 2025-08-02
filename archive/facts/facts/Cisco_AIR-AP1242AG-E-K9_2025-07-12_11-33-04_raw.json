@@ -1,0 +1,65 @@
+{
+  "id": "e90d3d64-3cf8-46cd-831c-872cf7430319",
+  "model": "sonar-pro",
+  "created": 1752334384,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/A3LWCK730B/2893672.pdf",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://www.plchardware.com/Products/CS-AIR-AP1242AG-A-K9.aspx",
+    "https://fcc.report/FCC-ID/AJK8222210/734734.pdf",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Cisco_AIR-AP1242AG-E-K9"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] pdf - FCC Report",
+      "url": "https://fcc.report/FCC-ID/A3LWCK730B/2893672.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "AIR-AP1242AG-A-K9 - Cisco - PLC Hardware",
+      "url": "https://www.plchardware.com/Products/CS-AIR-AP1242AG-A-K9.aspx",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Cisco Aironet 1240AG Series Access Point Hardware Installation ...",
+      "url": "https://fcc.report/FCC-ID/AJK8222210/734734.pdf",
+      "date": null,
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "Cisco AIR-AP1242AG-E-K9 - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Cisco_AIR-AP1242AG-E-K9",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102056  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

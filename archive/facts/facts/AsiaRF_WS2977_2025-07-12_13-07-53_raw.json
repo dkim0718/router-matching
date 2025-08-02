@@ -1,0 +1,65 @@
+{
+  "id": "6d3c2ce0-aece-4b6f-bcbe-a5b878b52064",
+  "model": "sonar-pro",
+  "created": 1752340073,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://wikidevi.wi-cat.ru/AsiaRF",
+    "https://techinfodepot.shoutwiki.com/wiki/AsiaRF_WS2977"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AsiaRF",
+      "url": "https://wikidevi.wi-cat.ru/AsiaRF",
+      "date": "2025-01-15",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "AsiaRF WS2977 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AsiaRF_WS2977",
+      "date": "2016-02-08",
+      "last_updated": "2025-03-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TKZWS2977  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

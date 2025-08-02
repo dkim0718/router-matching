@@ -1,0 +1,65 @@
+{
+  "id": "446e8b15-2291-49b1-aa75-43603de289f0",
+  "model": "sonar-pro",
+  "created": 1752333356,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Livestream_Mevo_Plus_(A20201A)",
+    "https://fccid.io/2AHGTA20201A/Letter/15B-DoC-Letter-3578747",
+    "https://www.provideocoalition.com/vimeo-livestream-launch-mevo-plus/",
+    "https://fccid.io/2AHGTA20201A/User-Manual/User-Manual-3578734",
+    "https://deviwiki.com/wiki/List_of_Camera_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Livestream Mevo Plus (A20201A) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Livestream_Mevo_Plus_(A20201A)",
+      "date": "2017-09-26",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "A20201A MEVO PLUS Cover Letter Cover Letter Livestream,",
+      "url": "https://fccid.io/2AHGTA20201A/Letter/15B-DoC-Letter-3578747",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Vimeo and Livestream launch Mevo Plus - ProVideo Coalition",
+      "url": "https://www.provideocoalition.com/vimeo-livestream-launch-mevo-plus/",
+      "date": "2017-10-24",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "A20201A MEVO PLUS User Manual Mevo Livestream, - FCC ID",
+      "url": "https://fccid.io/2AHGTA20201A/User-Manual/User-Manual-3578734",
+      "date": "2017-09-25",
+      "last_updated": "2024-11-10"
+    },
+    {
+      "title": "List of Camera Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_Camera_Devices",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AHGTA20201A  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

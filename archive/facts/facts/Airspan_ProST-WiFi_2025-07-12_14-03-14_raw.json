@@ -1,0 +1,65 @@
+{
+  "id": "dd59139d-d6dc-4c77-93f0-f7f488331df6",
+  "model": "sonar-pro",
+  "created": 1752343394,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.scribd.com/document/237729861/Airspan-WiMAX-ProST-Specification-SR-6-5-Revision-B",
+    "https://fcc.report/company/Airspan-Networks-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/Intersil_ISL3893",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.scribd.com/document/268053100/Manual-Radio-Airspan"
+  ],
+  "search_results": [
+    {
+      "title": "Airspan WiMAX ProST Specification - SR 6.5 Revision B - Scribd",
+      "url": "https://www.scribd.com/document/237729861/Airspan-WiMAX-ProST-Specification-SR-6-5-Revision-B",
+      "date": "2025-05-02",
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "Airspan Networks Inc - FCC Report",
+      "url": "https://fcc.report/company/Airspan-Networks-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intersil ISL3893 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intersil_ISL3893",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Manual Radio Airspan | PDF | Wireless Lan | Wi Max - Scribd",
+      "url": "https://www.scribd.com/document/268053100/Manual-Radio-Airspan",
+      "date": "2025-05-12",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PD5TYPEIII  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

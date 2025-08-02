@@ -1,0 +1,65 @@
+{
+  "id": "4cd78c19-a8d0-4b94-bcf8-dc1faa327d46",
+  "model": "sonar-pro",
+  "created": 1752336511,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 24,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TD-W8151N_v3",
+    "https://fccid.io/TE7TDW8151N",
+    "https://fccid.io/TE7TDW8151NV3/User-Manual/TD-W8151N-User-Manual-REV1-1825604",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TD-W8151N_v3"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TD-W8151N v3",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TD-W8151N_v3",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7TDW8151N 150Mbps Wireless N ADSL2+Modem ...",
+      "url": "https://fccid.io/TE7TDW8151N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TDW8151NV3 150Mbps Wireless N ADSL2 + Modem Router ...",
+      "url": "https://fccid.io/TE7TDW8151NV3/User-Manual/TD-W8151N-User-Manual-REV1-1825604",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TP-LINK TD-W8151N v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TD-W8151N_v3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW8151NV3  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

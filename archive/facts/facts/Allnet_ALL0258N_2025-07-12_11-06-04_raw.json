@@ -1,0 +1,65 @@
+{
+  "id": "40e6b3b9-b2fd-4729-bc86-583f0774a5f7",
+  "model": "sonar-pro",
+  "created": 1752332764,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.allnet.de/ftp-downloads/allnet/wireless/all0258n/Allnet_ALL0258N_UM_EN.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ENH200",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.manualslib.com/manual/1084835/Allnet-All0258n.html"
+  ],
+  "search_results": [
+    {
+      "title": "ALL0258N",
+      "url": "https://www.allnet.de/ftp-downloads/allnet/wireless/all0258n/Allnet_ALL0258N_UM_EN.pdf",
+      "date": null,
+      "last_updated": "2025-03-06"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EnGenius ENH200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ENH200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ALLNET ALL0258N USER MANUAL Pdf Download",
+      "url": "https://www.manualslib.com/manual/1084835/Allnet-All0258n.html",
+      "date": "2016-05-24",
+      "last_updated": "2025-04-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S2Y-ENH200  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

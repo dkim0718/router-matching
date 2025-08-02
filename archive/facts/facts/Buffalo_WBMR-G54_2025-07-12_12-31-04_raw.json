@@ -1,0 +1,65 @@
+{
+  "id": "7d07fc8d-194b-4c41-94ad-0f0039426300",
+  "model": "sonar-pro",
+  "created": 1752337863,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Buffalo_WHR-HP-G54",
+    "https://openwrt.org/toh/buffalo/wbmr-g54?s%5B%5D=link%2A&s%5B%5D=dir%2A&s%5B%5D=825%2A",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://infodepot.fandom.com/wiki/Buffalo_WBR2-G54",
+    "https://fccid.io/FDI-09101577-0/User-Manual/Manual-4-569043"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WHR-HP-G54",
+      "url": "https://deviwiki.com/wiki/Buffalo_WHR-HP-G54",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Buffalo WBMR-G54",
+      "url": "https://openwrt.org/toh/buffalo/wbmr-g54?s%5B%5D=link%2A&s%5B%5D=dir%2A&s%5B%5D=825%2A",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "Buffalo WBR2-G54 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Buffalo_WBR2-G54",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BUFFALO . Air Station (High Power Wireless Router) - FCC ID",
+      "url": "https://fccid.io/FDI-09101577-0/User-Manual/Manual-4-569043",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the provided search results.\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

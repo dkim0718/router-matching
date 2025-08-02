@@ -1,0 +1,65 @@
+{
+  "id": "0c8638f8-ce40-4122-af4e-34b338478698",
+  "model": "sonar-pro",
+  "created": 1752334708,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 98,
+    "total_tokens": 159,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://manuals.plus/m/e4a3ef20114e4d72fd4638aa4e775bfaf201f06be0b43fbdc30303e6db155b12",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://wikidevi.wi-cat.ru/COMFAST"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Model Difference - Manuals.plus",
+      "url": "https://manuals.plus/m/e4a3ef20114e4d72fd4638aa4e775bfaf201f06be0b43fbdc30303e6db155b12",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "COMFAST - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/COMFAST",
+      "date": "2024-12-07",
+      "last_updated": "2024-12-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the search results for COMFAST CF-E355AC. However, related COMFAST models such as the CF-E380AC use FCC IDs like OYRCF-E380AC, and the CF-E355AC is grouped closely with these in technical references and product directories, suggesting its FCCID may follow a similar pattern[5][1]. Direct confirmation or label inspection on the device is recommended for absolute certainty.\n\nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

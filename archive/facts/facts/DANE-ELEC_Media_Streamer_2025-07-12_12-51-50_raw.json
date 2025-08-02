@@ -1,0 +1,65 @@
+{
+  "id": "8f92c4bd-2c62-43e7-b9f3-f9b70cc6bf1f",
+  "model": "sonar-pro",
+  "created": 1752339110,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manuals.ca/dane-elec/mediastreamer/manual",
+    "https://wikidevi.wi-cat.ru/List_of_Media_Players",
+    "https://fccid.io",
+    "https://www.libble.eu/dane-elec-mediastreamer/online-manual-598713/?page=0003"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Dane-Elec MediaStreamer user manual (English - 11 pages)",
+      "url": "https://www.manuals.ca/dane-elec/mediastreamer/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Media Players - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Media_Players",
+      "date": "2019-04-23",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Manual Dane elec MediaStreamer (page 3 of 11) (English) - Libble.eu",
+      "url": "https://www.libble.eu/dane-elec-mediastreamer/online-manual-598713/?page=0003",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PLE-WD2501  \nsources: [2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

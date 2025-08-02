@@ -1,0 +1,65 @@
+{
+  "id": "56274a0d-b01c-4813-bb7d-b061e523c83d",
+  "model": "sonar-pro",
+  "created": 1752341995,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 20,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_v4_A1_(Mobile)",
+    "https://techinfodepot.shoutwiki.com/wiki/Oxford_Semiconductor",
+    "https://wikidevi.wi-cat.ru/PLX_Technology",
+    "https://www.hardreset.info/devices/cloud-engines/cloud-engines-pogoplug-v3-pogo-p21/faq/setup-router/setup-router/"
+  ],
+  "search_results": [
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2020-11-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Cloud Engines Pogoplug v4 A1 (Mobile) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_v4_A1_(Mobile)",
+      "date": "2012-01-01",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "PLX Technology - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Oxford_Semiconductor",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PLX Technology",
+      "url": "https://wikidevi.wi-cat.ru/PLX_Technology",
+      "date": "2021-07-07",
+      "last_updated": "2024-10-10"
+    },
+    {
+      "title": "How to setup Cloud Engines Pogoplug V3 (POGO-P21)? , How To",
+      "url": "https://www.hardreset.info/devices/cloud-engines/cloud-engines-pogoplug-v3-pogo-p21/faq/setup-router/setup-router/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUIPOGOPLUG  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

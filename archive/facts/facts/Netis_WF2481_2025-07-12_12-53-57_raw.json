@@ -1,0 +1,65 @@
+{
+  "id": "525d3b3c-8bec-442f-82b9-f0c74197d520",
+  "model": "sonar-pro",
+  "created": 1752339237,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netis",
+    "https://wikidevi.wi-cat.ru/Netis",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis",
+    "https://fcc.report/FCC-ID/T58WF2411R",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Netis - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netis",
+      "date": "2018-03-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netis - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netis",
+      "date": "2018-03-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netis - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T58WF2411R - FCC ID",
+      "url": "https://fcc.report/FCC-ID/T58WF2411R",
+      "date": "2012-01-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

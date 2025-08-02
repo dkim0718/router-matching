@@ -1,0 +1,65 @@
+{
+  "id": "058dd017-d5d6-40fb-9fd7-6dca8424fb7a",
+  "model": "sonar-pro",
+  "created": 1752339403,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY314200267",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/PY311100159/1740152.pdf",
+    "https://fcc.report/FCC-ID/PY314100257",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_MBR1515"
+  ],
+  "search_results": [
+    {
+      "title": "PY314200267 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY314200267",
+      "date": "2014-06-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "[PDF] Optional Aux Antenna - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PY311100159/1740152.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY314100257 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY314100257",
+      "date": "2014-05-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear MBR1515 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_MBR1515",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY314200267\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

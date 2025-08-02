@@ -1,0 +1,65 @@
+{
+  "id": "cb92a206-ae41-4505-8bfd-d2d57b1d5de6",
+  "model": "sonar-pro",
+  "created": 1752331524,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V7TW311R/1153401.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.archive.openwrt.org/viewtopic.php?id=33166",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Tenda_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_W311R_v2"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] EXHIBIT 1- PRODUCT LABELING - FCC Report",
+      "url": "https://fcc.report/FCC-ID/V7TW311R/1153401.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Topic: Tenda W311R+ - OpenWrt Forum Archive",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=33166",
+      "date": "2011-11-25",
+      "last_updated": null
+    },
+    {
+      "title": "List of Tenda Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Tenda_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Tenda W311R v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_W311R_v2",
+      "date": "2009-02-09",
+      "last_updated": "2025-05-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TW311R  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

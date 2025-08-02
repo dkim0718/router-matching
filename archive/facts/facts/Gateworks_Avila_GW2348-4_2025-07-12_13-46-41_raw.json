@@ -1,0 +1,65 @@
+{
+  "id": "39e61b1c-d240-41fa-9562-17b9a7779c72",
+  "model": "sonar-pro",
+  "created": 1752342401,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wiki.dd-wrt.com/wiki/index.php/Gateworks_Avila_Network_Processor_GW2348",
+    "https://wikidevi.wi-cat.ru/List_of_DD-WRT_firmware_supported_devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Intel/Intel_XScale_Processors"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Gateworks Avila/Cambria Installation - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Gateworks_Avila_Network_Processor_GW2348",
+      "date": "2010-04-30",
+      "last_updated": "2024-11-08"
+    },
+    {
+      "title": "List of DD-WRT firmware supported devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_DD-WRT_firmware_supported_devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intel XScale Processors - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intel/Intel_XScale_Processors",
+      "date": "2009-10-02",
+      "last_updated": "2025-04-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8231-4  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

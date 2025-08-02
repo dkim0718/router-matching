@@ -1,0 +1,65 @@
+{
+  "id": "c73d6c0c-5a7c-4dcd-8e3a-03e8786cd200",
+  "model": "sonar-pro",
+  "created": 1752331395,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 141,
+    "total_tokens": 201,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_RV082_v3",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_RV082_v3",
+    "https://deviwiki.com/wiki/Cisco_RV082_(Linksys)",
+    "https://www.router-reset.com/info/Cisco/RV082-v3",
+    "https://deviwiki.com/wiki/Cisco_RV220W"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco RV082 v3",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_RV082_v3",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Cisco RV082 v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_RV082_v3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco RV082 (Linksys)",
+      "url": "https://deviwiki.com/wiki/Cisco_RV082_(Linksys)",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-05"
+    },
+    {
+      "title": "Cisco RV082 v3 Default Password & Login, and ... - RouterReset",
+      "url": "https://www.router-reset.com/info/Cisco/RV082-v3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco RV220W",
+      "url": "https://deviwiki.com/wiki/Cisco_RV220W",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed in available sources  \nsources: [1][2][3][4]\n\nThe provided search results do not contain an FCC ID for the Cisco RV082 v3 router. This is expected, as the RV082 v3 is a wired VPN router without wireless functionality, and such devices are often not individually listed in the FCC database under an FCC ID. If you require an FCC ID for regulatory purposes, you may need to consult Cisco's documentation or contact Cisco directly. The closest reference in the search results is for the RV220W, a wireless model, with FCC ID: P27RV220W[5], but this does not apply to the RV082 v3."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

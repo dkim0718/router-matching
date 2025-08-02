@@ -1,0 +1,65 @@
+{
+  "id": "f341aba9-97b6-424e-a377-69a592cde6cc",
+  "model": "sonar-pro",
+  "created": 1752334369,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 30,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Arris_TG1682G",
+    "https://fccid.io/UIDTG1682-3/Label/Label-2849415",
+    "https://fccid.io/UIDTG1682-3",
+    "https://fcc.report/FCC-ID/UIDTG1682-2/2457289.pdf",
+    "https://fccid.io/UIDTG1682"
+  ],
+  "search_results": [
+    {
+      "title": "Arris TG1682G - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arris_TG1682G",
+      "date": "2024-04-12",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "TG1682-3 TG1682G/CT is a 4-port DOCSIS 3.0 Gateway Label ...",
+      "url": "https://fccid.io/UIDTG1682-3/Label/Label-2849415",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID UIDTG1682-3 TG1682G/CT is a 4-port DOCSIS 3.0 ...",
+      "url": "https://fccid.io/UIDTG1682-3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Xfinity TG1682 Telephony Gateway User's Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/UIDTG1682-2/2457289.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ARRIS 4-port DOCSIS 3.0 Gateway TG1682 FCC ID UIDTG1682",
+      "url": "https://fccid.io/UIDTG1682",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDTG1682; UIDTG1682-3  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4fdfcd4f-2bd7-46f7-861c-267d8e512d54",
+  "model": "sonar-pro",
+  "created": 1752338528,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/CenturyLink_EQ-660HW",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/CenturyLink_EQ-660HW",
+    "https://router-network.com/centurylink/eq-660hw",
+    "https://wikidevi.wi-cat.ru/ZyXEL_P-660HW-D1"
+  ],
+  "search_results": [
+    {
+      "title": "CenturyLink EQ-660HW - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/CenturyLink_EQ-660HW",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "CenturyLink EQ-660HW - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/CenturyLink_EQ-660HW",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CenturyLink - EQ-660HW Default Login and Password",
+      "url": "https://router-network.com/centurylink/eq-660hw",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL P-660HW-D1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P-660HW-D1",
+      "date": "2020-05-12",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88P660HWDXV2  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

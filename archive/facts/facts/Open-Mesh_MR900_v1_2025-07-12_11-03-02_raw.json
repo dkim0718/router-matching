@@ -1,0 +1,65 @@
+{
+  "id": "38ac46a1-f96f-4e53-bf9a-67219c3dcfe1",
+  "model": "sonar-pro",
+  "created": 1752332582,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Open-Mesh",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Open-Mesh_MR900_v1",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/WT8-MR900/User-Manual/User-Manual-pdf-2074099"
+  ],
+  "search_results": [
+    {
+      "title": "Open-Mesh - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Open-Mesh",
+      "date": "2024-07-15",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Open-Mesh MR900 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Open-Mesh_MR900_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "MR900 Wireless-N 450 + 450Mbps Ceiling Mount Dual Concurrent ...",
+      "url": "https://fccid.io/WT8-MR900/User-Manual/User-Manual-pdf-2074099",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WT8-MR900  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

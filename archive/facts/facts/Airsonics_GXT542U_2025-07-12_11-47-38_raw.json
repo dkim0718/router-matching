@@ -1,0 +1,65 @@
+{
+  "id": "f3604f84-24e5-432f-8221-0c6acc0ebb26",
+  "model": "sonar-pro",
+  "created": 1752335258,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Airsonics_GXT542U",
+    "https://deviwiki.com/wiki/Echostar_Wireless_Joey_Access_Point",
+    "https://techinfodepot.shoutwiki.com/wiki/Echostar_Wireless_Joey_Access_Point_2",
+    "https://bnaarealestate.com/shopdetail/20289920/",
+    "https://deviwiki.com/wiki/List_of_802.11ac_Hardware/Wireless_Bridges"
+  ],
+  "search_results": [
+    {
+      "title": "Airsonics GXT542U - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Airsonics_GXT542U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Echostar Wireless Joey Access Point",
+      "url": "https://deviwiki.com/wiki/Echostar_Wireless_Joey_Access_Point",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Echostar Wireless Joey Access Point 2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Echostar_Wireless_Joey_Access_Point_2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Airsonics GXT542U Ethernet Wireless Router With Power ...",
+      "url": "https://bnaarealestate.com/shopdetail/20289920/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of 802.11ac Hardware/Wireless Bridges",
+      "url": "https://deviwiki.com/wiki/List_of_802.11ac_Hardware/Wireless_Bridges",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWA8001BAC  \nsources: [1];[2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

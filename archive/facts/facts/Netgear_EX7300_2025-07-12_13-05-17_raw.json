@@ -1,0 +1,65 @@
+{
+  "id": "ee18ca69-f44f-48ec-bcdf-e49bcc0761ea",
+  "model": "sonar-pro",
+  "created": 1752339917,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 22,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/netgear/netgear_ex7300_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX7300",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX7300v2",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://fcc.report/FCC-ID/PY315200317/2954322.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "NETGEAR EX7300 v2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/netgear/netgear_ex7300_v2",
+      "date": "2025-05-22",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "Netgear EX7300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX7300",
+      "date": "2017-08-18",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "Netgear EX7300v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX7300v2",
+      "date": "2019-01-20",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] PDF - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PY315200317/2954322.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY315200317; PY318300422  \nsources: [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

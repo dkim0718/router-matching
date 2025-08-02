@@ -1,0 +1,65 @@
+{
+  "id": "7cb0fadc-70df-42bc-a631-30b8fe6f3cd4",
+  "model": "sonar-pro",
+  "created": 1752333652,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DSL-2640R_rev_B1",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+    "https://www.dlink.com/-/media/Consumer_Products/DSL/DSL%202640R/manual/DSL_2640R_manual_revB1_EN_UK.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640R_rev_A1",
+    "https://www.dlink.com/uk/en/products/dsl-2640r-wireless-g-adsl2plus-modem-router"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2640R rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2640R_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSL-2640 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] FCC Notices - D-Link",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DSL/DSL%202640R/manual/DSL_2640R_manual_revB1_EN_UK.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2640R rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640R_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DSL-2640R Wireless G ADSL2+ Modem Router | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dsl-2640r-wireless-g-adsl2plus-modem-router",
+      "date": "2015-10-02",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2640RB1  \nsources: [1]; [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "03982edb-125a-4537-ba3f-70f52b3982ec",
+  "model": "sonar-pro",
+  "created": 1752337760,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TK4WLE600VX",
+    "https://fcc.report/FCC-ID/TK4-WLM200N2-26",
+    "https://fcc.report/FCC-ID/TK4WLE7002E25",
+    "https://fccid.io/2AXTFMMS1200",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "TK4WLE600VX - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TK4WLE600VX",
+      "date": "2023-11-14",
+      "last_updated": "2025-05-27"
+    },
+    {
+      "title": "TK4-WLM200N2-26 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TK4-WLM200N2-26",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TK4WLE7002E25 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TK4WLE7002E25",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AXTFMMS1200 Medical Grade Mobile Tablet PC by ...",
+      "url": "https://fccid.io/2AXTFMMS1200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

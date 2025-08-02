@@ -1,0 +1,65 @@
+{
+  "id": "071c0211-7dd6-44aa-a1d5-18a818cae1c9",
+  "model": "sonar-pro",
+  "created": 1752336812,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 15,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Proxim",
+    "https://cybarcode.com/proxim/wireless/access_point/802_11a/4040",
+    "https://deviwiki.com/wiki/List_of_MU-MIMO_supported_devices",
+    "https://fcc.report/FCC-ID/2APDM-X40ZI",
+    "https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=6f54267739396a9459c55791d89870483b32bc50"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Proxim - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Proxim",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Proxim 4040 | David E. Spence, Inc., DBA Cybarcode",
+      "url": "https://cybarcode.com/proxim/wireless/access_point/802_11a/4040",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of MU-MIMO supported devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_MU-MIMO_supported_devices",
+      "date": "2019-05-07",
+      "last_updated": "2025-02-20"
+    },
+    {
+      "title": "2APDM-X40ZI - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2APDM-X40ZI",
+      "date": "2024-12-03",
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "[PDF] Linux Hardware Compatibility HOWTO - CiteSeerX",
+      "url": "https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=6f54267739396a9459c55791d89870483b32bc50",
+      "date": "2004-10-27",
+      "last_updated": "2025-03-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMK-AP5  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

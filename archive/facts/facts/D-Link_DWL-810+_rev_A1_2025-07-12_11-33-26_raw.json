@@ -1,0 +1,65 @@
+{
+  "id": "e011af79-9828-453b-b601-438d0071e3e3",
+  "model": "sonar-pro",
+  "created": 1752334406,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-810+_rev_A1",
+    "https://support.dlink.com/emulators/dwl810+/",
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-G810_rev_A1",
+    "https://wiki.dd-wrt.com/wiki/index.php/D-Link_DIR-810L",
+    "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-810+ rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-810+_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DWL-810+ - D-Link Support",
+      "url": "https://support.dlink.com/emulators/dwl810+/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-G810 rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-G810_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-810L - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/D-Link_DIR-810L",
+      "date": "2024-12-31",
+      "last_updated": "2024-08-16"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": "2016-02-27",
+      "last_updated": "2025-05-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWL-800APPLUS  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

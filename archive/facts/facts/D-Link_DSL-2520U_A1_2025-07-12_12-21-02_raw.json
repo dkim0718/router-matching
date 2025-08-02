@@ -1,0 +1,65 @@
+{
+  "id": "8d407055-e8b7-4b42-bce3-bc3863fc48ef",
+  "model": "sonar-pro",
+  "created": 1752337262,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 127,
+    "total_tokens": 192,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.ru/mn/products/3/1545.html",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://ftp.dlink.ru/pub/ADSL/DSL-2520U/Description/DSL-2520U_QIG_EN.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2500U",
+    "https://deviwiki.com/wiki/D-Link_DSL-2500U"
+  ],
+  "search_results": [
+    {
+      "title": "DSL-2520U - D-Link",
+      "url": "https://www.dlink.ru/mn/products/3/1545.html",
+      "date": null,
+      "last_updated": "2024-08-08"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] DSL-2520U - FTP Directory Listing",
+      "url": "https://ftp.dlink.ru/pub/ADSL/DSL-2520U/Description/DSL-2520U_QIG_EN.pdf",
+      "date": null,
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "D-Link DSL-2500U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2500U",
+      "date": "2020-08-25",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2500U - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+      "date": "2019-05-01",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][4][5]\n\nNone of the provided search results lists an FCCID for the D-Link DSL-2520U A1. WikiDevi and DeviWiki reference FCCIDs for related models (such as the DSL-2500U and DSL-2640U) but do not provide an FCCID specific to the DSL-2520U A1 revision. If you have physical access to the device, the FCCID may be printed on its label. Otherwise, further investigation through the FCC database or D-Link's official documentation would be required."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

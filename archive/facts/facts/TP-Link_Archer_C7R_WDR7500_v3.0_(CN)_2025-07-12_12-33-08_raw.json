@@ -1,0 +1,65 @@
+{
+  "id": "f2a26a98-a209-420f-aaf9-81bbcbfee9bb",
+  "model": "sonar-pro",
+  "created": 1752337988,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 12,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7r_wdr7500_v5.0",
+    "https://aparcar.org/openwrt-devices/devices/tp-link_archer_c7r_wdr7500_v3_cn/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C7_v3.x",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C7R_WDR7500_v3.0_(CN)"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Archer C7R WDR7500 v5.0 (CN) - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7r_wdr7500_v5.0",
+      "date": "2025-05-13",
+      "last_updated": "2024-12-05"
+    },
+    {
+      "title": "Info about tp-link_archer_c7r_wdr7500_v3_cn | OpenWrt devices",
+      "url": "https://aparcar.org/openwrt-devices/devices/tp-link_archer_c7r_wdr7500_v3_cn/",
+      "date": "2018-06-02",
+      "last_updated": "2024-12-05"
+    },
+    {
+      "title": "TP-LINK Archer C7 v3.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C7_v3.x",
+      "date": "2015-03-03",
+      "last_updated": "2025-06-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer C7R WDR7500 v3.0 (CN) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C7R_WDR7500_v3.0_(CN)",
+      "date": "2009-01-01",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9c34d540-f3c8-4ea0-9cd0-f48841c7c13a",
+  "model": "sonar-pro",
+  "created": 1752332202,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/SerComm_PS801Hv2",
+    "https://fcc.report/FCC-ID/P27RC8061",
+    "https://fcc.report/company/Sercomm-Corp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/SerComm"
+  ],
+  "search_results": [
+    {
+      "title": "SerComm PS801Hv2 - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/SerComm_PS801Hv2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "P27RC8061 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/P27RC8061",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sercomm Corporation - FCC Report",
+      "url": "https://fcc.report/company/Sercomm-Corp",
+      "date": "2024-07-26",
+      "last_updated": "2024-10-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SerComm - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SerComm",
+      "date": "2020-08-27",
+      "last_updated": "2025-05-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P270NT00  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

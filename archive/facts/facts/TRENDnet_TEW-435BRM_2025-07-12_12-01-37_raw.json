@@ -1,0 +1,65 @@
+{
+  "id": "26bb038c-5b80-4060-bfee-2da032087624",
+  "model": "sonar-pro",
+  "created": 1752336097,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://downloads.trendnet.com/DataSheets_EN/Spec_TEW-435BRM.pdf",
+    "https://www.trendnet.com/support/support-detail.asp?prod=100_TEW-435BRM",
+    "https://www.trendnet.com/products/proddetail?prod=170_TEW-435BRM",
+    "https://downloads.trendnet.com/TEW-435BRM_d1_1/manual/RU_Web_QIG_TEW-435BRM(vD1.1R).pdf",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-435BRM"
+  ],
+  "search_results": [
+    {
+      "title": "TEW-435BRM - TRENDnet",
+      "url": "https://downloads.trendnet.com/DataSheets_EN/Spec_TEW-435BRM.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "54Mbps Wireless G ADSL Modem Router - TRENDnet TEW-435BRM",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=100_TEW-435BRM",
+      "date": "2006-05-09",
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "Wireless G ADSL Firewall Modem Router",
+      "url": "https://www.trendnet.com/products/proddetail?prod=170_TEW-435BRM",
+      "date": "2000-01-01",
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "[PDF] RU_Web_QIG_TEW-435BRM(vD1.1R) - TRENDnet",
+      "url": "https://downloads.trendnet.com/TEW-435BRM_d1_1/manual/RU_Web_QIG_TEW-435BRM(vD1.1R).pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-435BRM - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-435BRM",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the provided sources  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "28364ae0-eba3-439a-a375-e8f2b0e5c105",
+  "model": "sonar-pro",
+  "created": 1752339914,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 92,
+    "total_tokens": 162,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://github.com/qemu/qemu/blob/master/hw/arm/realview.c",
+    "https://www.qemu.org/docs/master/system/arm/realview.html",
+    "https://github.com/puhitaku/listconfig/blob/master/examples/listconfig_linux_arm_imx28",
+    "https://git.openwrt.org/?p=openwrt%2Fstaging%2Faparcar.git%3Ba%3Dlog%3Bh%3D720b99215da295a2e7b4acdef30b58bec6acedc2",
+    "https://git.cs.umu.se/cklein/qemu/-/blob/aef553fdcabbea8760cd4647ab14859095300023/hw/arm/realview.c"
+  ],
+  "search_results": [
+    {
+      "title": "qemu/hw/arm/realview.c at master",
+      "url": "https://github.com/qemu/qemu/blob/master/hw/arm/realview.c",
+      "date": "2012-08-11",
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "Arm Realview boards",
+      "url": "https://www.qemu.org/docs/master/system/arm/realview.html",
+      "date": null,
+      "last_updated": "2024-10-09"
+    },
+    {
+      "title": "listconfig/examples/listconfig_linux_arm_imx28 at master",
+      "url": "https://github.com/puhitaku/listconfig/blob/master/examples/listconfig_linux_arm_imx28",
+      "date": "2021-03-20",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "openwrt/staging/aparcar.git/log - git.openwrt.org Git",
+      "url": "https://git.openwrt.org/?p=openwrt%2Fstaging%2Faparcar.git%3Ba%3Dlog%3Bh%3D720b99215da295a2e7b4acdef30b58bec6acedc2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "hw/arm/realview.c - qemu",
+      "url": "https://git.cs.umu.se/cklein/qemu/-/blob/aef553fdcabbea8760cd4647ab14859095300023/hw/arm/realview.c",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QEMU (as a software emulator, does not have an FCCID)\n\nsources: [1][2][5]\n\nQEMU\u2019s realview system, including qemu-system-arm 0.12.5, is a software-based hardware emulator and not a physical wireless device. Only hardware devices that emit radio frequency and are sold in the US require an FCCID. There is no FCCID assigned to QEMU or its emulated boards."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

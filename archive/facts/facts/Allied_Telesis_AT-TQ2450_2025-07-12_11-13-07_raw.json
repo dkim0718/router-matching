@@ -1,0 +1,65 @@
+{
+  "id": "06df2680-bf8f-4c3f-8a6a-3b17e5e20d4a",
+  "model": "sonar-pro",
+  "created": 1752333187,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.alliedtelesis.com/sites/default/files/documents/datasheets/at-tq2450_revb.pdf",
+    "https://fcc.report/FCC-ID/RSL-TQ2402GEN2",
+    "https://fcc.report/FCC-ID/RSL-TQ2450/2109370.pdf",
+    "https://fcc.report/company/Allied-Telesis-K-K",
+    "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] AT-TQ2450 Datasheet - Allied Telesis",
+      "url": "https://www.alliedtelesis.com/sites/default/files/documents/datasheets/at-tq2450_revb.pdf",
+      "date": null,
+      "last_updated": "2024-09-26"
+    },
+    {
+      "title": "RSL-TQ2402GEN2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RSL-TQ2402GEN2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3264073600_SPEC LABEL-AW_09 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RSL-TQ2450/2109370.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Allied Telesis K.K. FCC Filings",
+      "url": "https://fcc.report/company/Allied-Telesis-K-K",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fix Me/Fix/Embedded System - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RSL-TQ2450  \nsources: [3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

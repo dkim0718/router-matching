@@ -1,0 +1,65 @@
+{
+  "id": "4cef5cde-7d0f-4bf8-a18c-204fa0861e82",
+  "model": "sonar-pro",
+  "created": 1752337078,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 32,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wdi.rfwel.com/wireless-devices-info/manufacturers/asus/asus-tm-ac1900.html/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/MSQ-RTAC68UV2/Letter/POA-2946238.pdf",
+    "https://deviwiki.com/wiki/ASUS_TM-AC1900",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_TM-AC1900"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS TM-AC1900 - Wireless Devices - Rfwel Engineering",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/manufacturers/asus/asus-tm-ac1900.html/",
+      "date": null,
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Untitled - FCC ID",
+      "url": "https://fccid.io/MSQ-RTAC68UV2/Letter/POA-2946238.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS TM-AC1900 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_TM-AC1900",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS TM-AC1900 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_TM-AC1900",
+      "date": "2014-06-01",
+      "last_updated": "2025-04-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTAC68UV2; MSQ-RTAC68U\nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "507084d0-748d-4f2d-a249-93a1f4584a72",
+  "model": "sonar-pro",
+  "created": 1752334498,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 28,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/NEC_Aterm_WB45RL",
+    "https://wikidevi.wi-cat.ru/NEC_Aterm_WB45RL",
+    "https://wikidevi.wi-cat.ru/NEC",
+    "https://deviwiki.com/wiki/ORiNOCO_PC_Card",
+    "https://techinfodepot.shoutwiki.com/wiki/Enterasys_CSIBD-AA-128"
+  ],
+  "search_results": [
+    {
+      "title": "NEC Aterm WB45RL - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/NEC_Aterm_WB45RL",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NEC Aterm WB45RL - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/NEC_Aterm_WB45RL",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NEC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/NEC",
+      "date": "2019-04-08",
+      "last_updated": "2024-09-17"
+    },
+    {
+      "title": "ORiNOCO PC Card - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ORiNOCO_PC_Card",
+      "date": "2019-06-30",
+      "last_updated": "2024-11-18"
+    },
+    {
+      "title": "Enterasys CSIBD-AA-128 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Enterasys_CSIBD-AA-128",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMRWLPCE24H  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

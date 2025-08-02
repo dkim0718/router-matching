@@ -1,0 +1,65 @@
+{
+  "id": "c9b87f1a-180d-4394-ab35-23da5206d7d9",
+  "model": "sonar-pro",
+  "created": 1752337855,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 31,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/MSQ-RTAC56U/1948226.pdf",
+    "https://openwrt.org/toh/hwdata/asus/asus_rt-ac56u",
+    "https://deviwiki.com/wiki/ASUS_RT-AC56U",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC56U",
+    "https://fcc.report/FCC-ID/MSQ-RTAC56UA/2080030.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "4F, No.150, Li-Te Rd., Peitou, Taipei, Taiwan",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAC56U/1948226.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC56U - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/asus/asus_rt-ac56u",
+      "date": "2025-02-15",
+      "last_updated": "2025-03-06"
+    },
+    {
+      "title": "ASUS RT-AC56U",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC56U",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-17"
+    },
+    {
+      "title": "ASUS RT-AC56U - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC56U",
+      "date": "2014-07-13",
+      "last_updated": "2025-06-04"
+    },
+    {
+      "title": "4F, No.150, Li-Te Rd., Peitou, Taipei, Taiwan",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAC56UA/2080030.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTAC56U; MSQ-RTAC56UA\nsources: [2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

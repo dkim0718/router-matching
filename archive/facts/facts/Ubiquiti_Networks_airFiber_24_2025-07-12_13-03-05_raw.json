@@ -1,0 +1,65 @@
+{
+  "id": "dac80728-4b5d-437f-8a34-4c6ec6f534ac",
+  "model": "sonar-pro",
+  "created": 1752339785,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 24,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://dl.ubnt.com/guides/airfiber/airFiber_AF-24HD_QSG.pdf",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks",
+    "https://fccid.io/SWX-AF24/Label/Id-label-1707241.pdf",
+    "https://fccid.io/SWX",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_airFiber_24"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] airFiber AF-24HD Quick Start Guide - Ubiquiti",
+      "url": "https://dl.ubnt.com/guides/airfiber/airFiber_AF-24HD_QSG.pdf",
+      "date": null,
+      "last_updated": "2024-04-28"
+    },
+    {
+      "title": "Ubiquiti Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks",
+      "date": "2024-04-08",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "[PDF] Full page photo - FCC ID",
+      "url": "https://fccid.io/SWX-AF24/Label/Id-label-1707241.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Inc. FCC ID Applications (SWX)",
+      "url": "https://fccid.io/SWX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks airFiber 24 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks_airFiber_24",
+      "date": "2024-10-31",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-AF24  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

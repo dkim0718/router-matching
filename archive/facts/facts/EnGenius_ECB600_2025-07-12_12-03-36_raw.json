@@ -1,0 +1,65 @@
+{
+  "id": "59930999-9d49-4aae-99b0-c52f419c8c07",
+  "model": "sonar-pro",
+  "created": 1752336216,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/A8J-ECB600",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ECB600",
+    "https://fcc.report/company/Engenius-Technologies",
+    "https://fccid.io/A8J",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "A8J-ECB600 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-ECB600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ECB600 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ECB600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Technologies FCC Filings",
+      "url": "https://fcc.report/company/Engenius-Technologies",
+      "date": "2024-05-21",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "EnGenius Technologies FCC ID Applications (A8J)",
+      "url": "https://fccid.io/A8J",
+      "date": "2012-01-11",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ECB600  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

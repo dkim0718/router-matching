@@ -1,0 +1,65 @@
+{
+  "id": "ded79a74-6f1b-49fe-b9d3-0caa24fef3a0",
+  "model": "sonar-pro",
+  "created": 1752339400,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7P5",
+    "https://fccid.io/TE7P5/Letter/Touch-P5-FCC-POA-3026254",
+    "https://fcc.report/FCC-ID/TE7WR1043NV5",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Touch_P5"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID TE7P5 AC1900 Touch Screen Wi-Fi Gigabit Router by TP ...",
+      "url": "https://fccid.io/TE7P5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "P5 AC1900 Touch Screen Wi-Fi Gigabit Router Cover Letter ...",
+      "url": "https://fccid.io/TE7P5/Letter/Touch-P5-FCC-POA-3026254",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TE7WR1043NV5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR1043NV5",
+      "date": "2016-11-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TP-LINK Touch P5 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Touch_P5",
+      "date": null,
+      "last_updated": "2024-08-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7P5  \nsources: [1][2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

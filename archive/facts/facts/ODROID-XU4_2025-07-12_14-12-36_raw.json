@@ -1,0 +1,65 @@
+{
+  "id": "c1034f19-3086-49b3-9952-14dd09e0d636",
+  "model": "sonar-pro",
+  "created": 1752343955,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://esys.ir/images/img_Item/1230/Files/odroid-xu4-user-manual.pdf",
+    "https://wiki.odroid.com/odroid-hc4/application_note/misc/board_identity",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "ODROID-XU4 USER MANUAL",
+      "url": "https://esys.ir/images/img_Item/1230/Files/odroid-xu4-user-manual.pdf",
+      "date": null,
+      "last_updated": "2024-02-27"
+    },
+    {
+      "title": "How to check board identity",
+      "url": "https://wiki.odroid.com/odroid-hc4/application_note/misc/board_identity",
+      "date": "2020-03-19",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

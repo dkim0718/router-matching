@@ -1,0 +1,65 @@
+{
+  "id": "c479d0bb-32c7-496f-b31b-131c319b90b7",
+  "model": "sonar-pro",
+  "created": 1752333059,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ubee_EVW3200",
+    "http://www.refmech.com/wp-content/uploads/2016/11/Ubee_DDW3611_Wireless_Config_and_Troubleshooting_Guide_071111.pdf",
+    "https://device.report/fccid/xcnddw36c",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Ubee"
+  ],
+  "search_results": [
+    {
+      "title": "Ubee EVW3200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubee_EVW3200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Ubee DDW3611 Wireless Cable Modem/Advanced Wireless Gateway",
+      "url": "http://www.refmech.com/wp-content/uploads/2016/11/Ubee_DDW3611_Wireless_Config_and_Troubleshooting_Guide_071111.pdf",
+      "date": null,
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "Wireless Cable Modem - device.report",
+      "url": "https://device.report/fccid/xcnddw36c",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Ubee - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubee",
+      "date": "2019-05-10",
+      "last_updated": "2024-09-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XCNC2104001\nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

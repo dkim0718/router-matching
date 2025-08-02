@@ -1,0 +1,65 @@
+{
+  "id": "33a8d8d9-2117-4b63-bec6-51226df2d51f",
+  "model": "sonar-pro",
+  "created": 1752333689,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_FWG114Pv1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.downloads.netgear.com/files/fwg114p_manualv2.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear FWG114Pv1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_FWG114Pv1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Reference Manual for the ProSafe Wireless 802.11g Firewall/Print ...",
+      "url": "https://www.downloads.netgear.com/files/fwg114p_manualv2.pdf",
+      "date": "2004-03-01",
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3FWG114P  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

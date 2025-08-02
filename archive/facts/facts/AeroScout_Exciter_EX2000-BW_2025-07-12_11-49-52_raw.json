@@ -1,0 +1,65 @@
+{
+  "id": "4170a48b-f9a6-478d-8fe8-c713635adcc5",
+  "model": "sonar-pro",
+  "created": 1752335392,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/AeroScout_Exciter_EX2000-BW",
+    "https://www.manualslib.com/manual/1554631/Aeroscout-Aeroscout-Exciter-Ex2000bw.html",
+    "https://wikidevi.wi-cat.ru/AeroScout_Exciter_EX2000-BW",
+    "https://fccid.io/ANATEL/02670-08-05038/Manual/7915C2D6-0783-4E4A-BA5B-1C99F34AAAD3",
+    "https://fccid.io/Q3HEX2000BW/User-Manual/Users-Manual-1053549"
+  ],
+  "search_results": [
+    {
+      "title": "AeroScout Exciter EX2000-BW",
+      "url": "https://deviwiki.com/wiki/AeroScout_Exciter_EX2000-BW",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "AeroScout Exciter EX2000BW User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/1554631/Aeroscout-Aeroscout-Exciter-Ex2000bw.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AeroScout Exciter EX2000-BW",
+      "url": "https://wikidevi.wi-cat.ru/AeroScout_Exciter_EX2000-BW",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Manual Manual EX2000, AeroScout Ltd. - FCC ID",
+      "url": "https://fccid.io/ANATEL/02670-08-05038/Manual/7915C2D6-0783-4E4A-BA5B-1C99F34AAAD3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EX2000BW EXCITER User Manual AeroScout ... - FCC ID",
+      "url": "https://fccid.io/Q3HEX2000BW/User-Manual/Users-Manual-1053549",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q3HEX2000BW  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

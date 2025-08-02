@@ -1,0 +1,65 @@
+{
+  "id": "598c2e04-a5f4-4fd9-a393-0b5802d6c45a",
+  "model": "sonar-pro",
+  "created": 1752341442,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 81,
+    "total_tokens": 152,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.datasheets.com/part-details/db-mv784mp-gp-marvell-semiconductor-69053395",
+    "https://techinfodepot.shoutwiki.com/wiki/Marvell_RD-MV784MP-GP",
+    "https://www.scribd.com/document/754399478/821111677061588marvell-psg"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DB-MV784MP-GP - Datasheet PDF & Tech Specs",
+      "url": "https://www.datasheets.com/part-details/db-mv784mp-gp-marvell-semiconductor-69053395",
+      "date": "2025-03-04",
+      "last_updated": null
+    },
+    {
+      "title": "Marvell RD-MV784MP-GP - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Marvell_RD-MV784MP-GP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "821111677061588marvell PSG | PDF | Computer Hardware",
+      "url": "https://www.scribd.com/document/754399478/821111677061588marvell-psg",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][4]\n\nThere is no FCC ID listed or available in the referenced materials for the Marvell RD-MV784MP-GP evaluation board. Evaluation or unbranded development boards like this often do not have a certified FCCID, especially if not intended for direct retail sale or deployment as end-user equipment[3][4][1]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

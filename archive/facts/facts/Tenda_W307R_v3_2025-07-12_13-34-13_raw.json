@@ -1,0 +1,65 @@
+{
+  "id": "acc2b2c9-5a15-47bb-9ec5-197b231be494",
+  "model": "sonar-pro",
+  "created": 1752341653,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Tenda_Wireless_Devices",
+    "https://fcc.report/FCC-ID/V7TAC23",
+    "https://fcc.report/FCC-ID/V7TN3",
+    "https://fccid.io/V7TW307R/User-Manual/Users-Manual-1155029",
+    "https://wikidevi.wi-cat.ru/List_of_Tenda_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "List of Tenda Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Tenda_Wireless_Devices",
+      "date": null,
+      "last_updated": "2024-07-03"
+    },
+    {
+      "title": "V7TAC23 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TAC23",
+      "date": "2020-03-10",
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "V7TN3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TN3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "W307R WIRELESS-N BROADBAND ROUTER User Manual ...",
+      "url": "https://fccid.io/V7TW307R/User-Manual/Users-Manual-1155029",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Tenda Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Tenda_Wireless_Devices",
+      "date": "2025-01-25",
+      "last_updated": "2025-02-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TW307R  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

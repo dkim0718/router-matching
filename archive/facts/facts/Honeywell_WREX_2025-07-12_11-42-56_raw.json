@@ -1,0 +1,65 @@
+{
+  "id": "30afdc67-338b-4f14-b53e-10293f51ca01",
+  "model": "sonar-pro",
+  "created": 1752334976,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Honeywell-International-Inc",
+    "https://www.honeywellhome.com/us/en/support/how-do-i-find-my-thermostat-mac-id-crc-model-number-serial-number-date-code/",
+    "https://sps-support.honeywell.com/s/article/What-is-the-FCC-Certification-ID-Number-of-the-tetheredcorded-scanners",
+    "https://fccid.io/HS9-TH6320WF01",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup"
+  ],
+  "search_results": [
+    {
+      "title": "Honeywell International Inc. FCC Filings",
+      "url": "https://fcc.report/company/Honeywell-International-Inc",
+      "date": null,
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "Thermostat CRC/MAC ID, Date Code, Model Number",
+      "url": "https://www.honeywellhome.com/us/en/support/how-do-i-find-my-thermostat-mac-id-crc-model-number-serial-number-date-code/",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "What is the FCC Certification ID Number of the tethered/corded ...",
+      "url": "https://sps-support.honeywell.com/s/article/What-is-the-FCC-Certification-ID-Number-of-the-tetheredcorded-scanners",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID HS9-TH6320WF01",
+      "url": "https://fccid.io/HS9-TH6320WF01",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "533fd45e-2321-43b1-b8eb-8597352dcab2",
+  "model": "sonar-pro",
+  "created": 1752339469,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=288403&sid=c5b833c140ea7fa05675242a3aa1fb57",
+    "https://wikidevi.wi-cat.ru/Netgear_WGR614v9",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://wikidevi.wi-cat.ru/Netgear_WGR614v8"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] netgear - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Netgear WGR614 v9 HELP - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=288403&sid=c5b833c140ea7fa05675242a3aa1fb57",
+      "date": "2009-04-14",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WGR614v9 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WGR614v9",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Netgear WGR614v8 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WGR614v8",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY306400057  \nsources: [2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

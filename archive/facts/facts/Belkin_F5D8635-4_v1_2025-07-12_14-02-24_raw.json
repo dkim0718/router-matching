@@ -1,0 +1,65 @@
+{
+  "id": "91176446-88fc-49f4-bbb5-2e5536450b79",
+  "model": "sonar-pro",
+  "created": 1752343344,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 29,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D8635-4A/998878.pdf",
+    "https://fcc.report/FCC-ID/K7SF5D8635-4A",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8633-4",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+    "https://fcc.report/FCC-ID/K7SF5D8635-4A/998879.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RF EXPOSURE REPORT - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8635-4A/998878.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7SF5D8635-4A - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8635-4A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8633-4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8633-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Belkin",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+      "date": "2010-03-16",
+      "last_updated": "2025-05-31"
+    },
+    {
+      "title": "[PDF] Belkin International, Inc. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8635-4A/998879.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8635-4A  \nsources: [1]; [2]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

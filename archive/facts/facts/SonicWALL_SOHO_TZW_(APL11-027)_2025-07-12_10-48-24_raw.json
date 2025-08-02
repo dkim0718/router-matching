@@ -1,0 +1,65 @@
+{
+  "id": "3ade792a-a0a2-47ee-a6b2-0976f0a237f0",
+  "model": "sonar-pro",
+  "created": 1752331704,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 17,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/SonicWALL_SOHO_TZW_(APL11-027)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.smallnetbuilder.com/lanwan/lanwan-reviews/sonicwallsohotzwreviewed/",
+    "https://www.techinfodepot.shoutwiki.com/wiki/SonicWALL_SOHO_TZW_(APL11-031)",
+    "https://fcc.report/FCC-ID/QWU-027/321351.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "SonicWALL SOHO TZW (APL11-027) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SonicWALL_SOHO_TZW_(APL11-027)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Sonicwall SOHO TZW Reviewed - SmallNetBuilder",
+      "url": "https://www.smallnetbuilder.com/lanwan/lanwan-reviews/sonicwallsohotzwreviewed/",
+      "date": null,
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "SonicWALL SOHO TZW (APL11-031) - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/SonicWALL_SOHO_TZW_(APL11-031)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] 3 Configuring Wireless on the SOHO TZW - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QWU-027/321351.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QWU-027  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

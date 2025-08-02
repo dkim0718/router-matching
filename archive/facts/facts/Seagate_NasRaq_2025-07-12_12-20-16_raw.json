@@ -1,0 +1,65 @@
+{
+  "id": "38aab42b-06ce-405a-9bb1-afa2f9fe695a",
+  "model": "sonar-pro",
+  "created": 1752337216,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 60,
+    "total_tokens": 120,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Seagate-Technology",
+    "https://www.seagate.com/support/warranty-and-replacements/find-model-number/",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Seagate_HDD",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Seagate Technology FCC Filings",
+      "url": "https://fcc.report/company/Seagate-Technology",
+      "date": "2015-01-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Find Your Model and Serial Numbers | Seagate US",
+      "url": "https://www.seagate.com/support/warranty-and-replacements/find-model-number/",
+      "date": "2025-01-01",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Seagate - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Seagate_HDD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None (the Seagate NASRaQ does not have an FCC ID; it was built by Cobalt Networks as the \"Cobalt RaQ\" and repackaged by Seagate, but sources confirm \"none\" for FCC ID)[3].\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

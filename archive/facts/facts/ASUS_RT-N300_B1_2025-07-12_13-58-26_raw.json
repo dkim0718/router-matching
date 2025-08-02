@@ -1,0 +1,65 @@
+{
+  "id": "424812cd-76a2-4b55-8e0f-2bbc636f8942",
+  "model": "sonar-pro",
+  "created": 1752343106,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://up1.wi-cat.ru/ASUS_RT-N300_B1",
+    "https://openwrt.org/toh/hwdata/asus/asus_rt-n12plus_b1",
+    "https://www.shi.com/product/33216672/ASUS-RT-N300-B1-Wireless-router",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N300",
+    "https://device.report/fccid/MSQRT1P00"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N300 B1",
+      "url": "https://up1.wi-cat.ru/ASUS_RT-N300_B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: ASUS RT-N12+ B1",
+      "url": "https://openwrt.org/toh/hwdata/asus/asus_rt-n12plus_b1",
+      "date": "2025-05-27",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "ASUS RT-N300 B1 - Wireless router",
+      "url": "https://www.shi.com/product/33216672/ASUS-RT-N300-B1-Wireless-router",
+      "date": "2020-01-01",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ASUS RT-N300",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N300",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "Wireless-N Router",
+      "url": "https://device.report/fccid/MSQRT1P00",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RT1P00\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

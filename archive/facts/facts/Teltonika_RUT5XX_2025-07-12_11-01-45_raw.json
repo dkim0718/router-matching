@@ -1,0 +1,65 @@
+{
+  "id": "c63bb885-0a7b-40ca-a05a-47439457794d",
+  "model": "sonar-pro",
+  "created": 1752332505,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 41,
+    "total_tokens": 103,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.teltonika-networks.com/view/RUTM50_FCC",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wiki.teltonika-networks.com/view/RUT955_FCC",
+    "https://fccid.io/2AET4RUTM54",
+    "https://fccid.io/2AET4RUT955AF"
+  ],
+  "search_results": [
+    {
+      "title": "RUTM50 FCC - Teltonika Networks Wiki",
+      "url": "https://wiki.teltonika-networks.com/view/RUTM50_FCC",
+      "date": "2024-10-01",
+      "last_updated": "2024-12-24"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "RUT955 FCC - Teltonika Networks Wiki",
+      "url": "https://wiki.teltonika-networks.com/view/RUT955_FCC",
+      "date": "2018-10-30",
+      "last_updated": "2025-02-21"
+    },
+    {
+      "title": "FCC ID 2AET4RUTM54 5G Router by UAB Teltonika Networks",
+      "url": "https://fccid.io/2AET4RUTM54",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AET4RUT955AF LTE Router by UAB Teltonika Networks",
+      "url": "https://fccid.io/2AET4RUT955AF",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AET4RUT955AF; 2AET4RUT955A; 2AET4RUT955V  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

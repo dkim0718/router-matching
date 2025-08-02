@@ -1,0 +1,65 @@
+{
+  "id": "558f9d95-55ef-440e-8367-df5f02a949c3",
+  "model": "sonar-pro",
+  "created": 1752336487,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/netgear/ac779s",
+    "https://wikidevi.wi-cat.ru/Netgear_JNR1010v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+    "https://modemly.com/NetGear-JNR1010v2-router-setup",
+    "https://fcc.report/FCC-ID/PY318300421/4018303.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear AC779S - device.report",
+      "url": "https://device.report/netgear/ac779s",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear JNR1010v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_JNR1010v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+      "date": "2017-10-22",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "NetGear JNR1010v2 Router Login and Password - Modemly",
+      "url": "https://modemly.com/NetGear-JNR1010v2-router-setup",
+      "date": "2001-01-01",
+      "last_updated": "2025-04-04"
+    },
+    {
+      "title": "[PDF] Notification of Compliance - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PY318300421/4018303.pdf",
+      "date": null,
+      "last_updated": "2024-11-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY314200269  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

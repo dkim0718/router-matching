@@ -1,0 +1,65 @@
+{
+  "id": "8d99f10f-3836-457f-ab87-d4dc6506fd69",
+  "model": "sonar-pro",
+  "created": 1752332235,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Actiontec_V1000H_(Telus)",
+    "https://keithbalomben.wordpress.com/2012/03/29/telus-actiontec-v1000h-hacks-and-information/",
+    "https://wikidevi.wi-cat.ru/Actiontec_Q1000_(Qwest)",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "http://www.actiontec.com/wp-content/uploads/2017/01/ActiontecV1000Hncsdatasheet.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec V1000H (Telus) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Actiontec_V1000H_(Telus)",
+      "date": "2019-07-05",
+      "last_updated": "2024-10-27"
+    },
+    {
+      "title": "Telus Actiontec V1000H Hacks and Information",
+      "url": "https://keithbalomben.wordpress.com/2012/03/29/telus-actiontec-v1000h-hacks-and-information/",
+      "date": "2012-03-29",
+      "last_updated": "2025-04-11"
+    },
+    {
+      "title": "Actiontec Q1000 (Qwest) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Actiontec_Q1000_(Qwest)",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Actiontec V1000H Wireless N VDSL Modem Router Product Datasheet",
+      "url": "http://www.actiontec.com/wp-content/uploads/2017/01/ActiontecV1000Hncsdatasheet.pdf",
+      "date": null,
+      "last_updated": "2025-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQ802MBN  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

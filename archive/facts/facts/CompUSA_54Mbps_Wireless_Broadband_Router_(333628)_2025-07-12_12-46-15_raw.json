@@ -1,0 +1,65 @@
+{
+  "id": "2a12d74f-aae4-4eb5-800c-fb75abecdc9b",
+  "model": "sonar-pro",
+  "created": 1752338775,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.scribd.com/document/436254516/Advantek-Networks-Network-Router-Wireless-LAN-802-11g-b-54Mbps-2-pdf",
+    "https://www.192-168-0-1login.org/router/compusa/54mbps-wireless-broadband-router-333628/3809/",
+    "https://fcc.report/FCC-ID/2AYHE-2404A/7418203.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186"
+  ],
+  "search_results": [
+    {
+      "title": "Advantek Networks Network Router Wireless LAN 802.11g - 2 PDF",
+      "url": "https://www.scribd.com/document/436254516/Advantek-Networks-Network-Router-Wireless-LAN-802-11g-b-54Mbps-2-pdf",
+      "date": "2025-04-23",
+      "last_updated": "2025-04-30"
+    },
+    {
+      "title": "CompUSA 54Mbps Wireless Broadband Router (333628)",
+      "url": "https://www.192-168-0-1login.org/router/compusa/54mbps-wireless-broadband-router-333628/3809/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] PRODUCT SPECIFICATION - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2AYHE-2404A/7418203.pdf",
+      "date": "2021-03-05",
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Realtek RTL8186 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+      "date": "2007-02-10",
+      "last_updated": "2025-01-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562040507  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "02d446e2-e445-4e61-9272-9d57727b3f8d",
+  "model": "sonar-pro",
+  "created": 1752335298,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/03f3",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Adaptec",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://techinfodepot.shoutwiki.com/wiki/Adaptec_AWN-8084"
+  ],
+  "search_results": [
+    {
+      "title": "Adaptec - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/03f3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Adaptec - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Adaptec",
+      "date": "2021-03-20",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Adaptec AWN-8084 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Adaptec_AWN-8084",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O6M-WG314  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

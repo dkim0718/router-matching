@@ -1,0 +1,65 @@
+{
+  "id": "c5c00eed-387f-446c-904d-4c774996842f",
+  "model": "sonar-pro",
+  "created": 1752332391,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 15,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.ru/pub/ADSL/DSL-2500U/Description/DSL-2500U_D4_User%20Manual_v.1.0_EN.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U/BRU/DB",
+    "https://deviwiki.com/wiki/D-Link_DSL-2500U/BRU/D_D1",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+    "https://deviwiki.com/wiki/D-Link_DSL-2500U"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DSL-2500U - FTP Directory Listing",
+      "url": "https://ftp.dlink.ru/pub/ADSL/DSL-2500U/Description/DSL-2500U_D4_User%20Manual_v.1.0_EN.pdf",
+      "date": null,
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DSL-2500U/BRU/DB - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U/BRU/DB",
+      "date": "2012-03-18",
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "D-Link DSL-2500U/BRU/D D1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2500U/BRU/D_D1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2640 series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "D-Link DSL-2500U - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+      "date": "2019-05-01",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in available sources  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

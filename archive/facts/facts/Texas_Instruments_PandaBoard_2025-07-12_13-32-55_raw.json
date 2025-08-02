@@ -1,0 +1,65 @@
+{
+  "id": "8a884318-7489-4fae-b035-41e512e13e5f",
+  "model": "sonar-pro",
+  "created": 1752341575,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 20,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Panda_Board_ES",
+    "https://fcc.report/company/Texa-S-P-A",
+    "https://fcc.report/company/Texas-Instruments-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Panda_Board"
+  ],
+  "search_results": [
+    {
+      "title": "Panda Board ES - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Panda_Board_ES",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Texas Instruments Incorporated - FCC Report",
+      "url": "https://fcc.report/company/Texa-S-P-A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Texas Instruments Inc FCC Filings",
+      "url": "https://fcc.report/company/Texas-Instruments-Inc",
+      "date": "2024-05-20",
+      "last_updated": "2025-01-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Panda Board - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Panda_Board",
+      "date": "2022-03-07",
+      "last_updated": "2025-01-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TFB-TIWI1-01  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

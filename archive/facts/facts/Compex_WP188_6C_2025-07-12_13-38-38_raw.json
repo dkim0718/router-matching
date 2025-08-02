@@ -1,0 +1,65 @@
+{
+  "id": "b0b2f728-04f1-482e-809a-b2322ae2c7d1",
+  "model": "sonar-pro",
+  "created": 1752341918,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 152,
+    "total_tokens": 214,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TK4WLE3002HX",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/compex-systems-pte",
+    "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID TK4WLE3002HX",
+      "url": "https://fcc.report/FCC-ID/TK4WLE3002HX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Compex Systems Pte Ltd Device Database",
+      "url": "https://device.report/compex-systems-pte",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Compex Systems Pte Ltd FCC Filings",
+      "url": "https://fcc.report/company/Compex-Systems-Pte-L-T-D",
+      "date": "2025-03-24",
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The FCC ID for the Compex WP188 6C is not explicitly listed in the available search results. However, devices from Compex Systems Pte Ltd commonly have FCC IDs starting with \"TK4\", as seen in their recent filings[4]. The DD-WRT Wiki references the \"CPX WP188-6C board\" but does not provide an FCC ID[5]. For 2025 filings by Compex, FCC IDs include examples like TK4WLW518H25 and TK4WL7002E56, suggesting the WP188 6C may follow a similar pattern, but without explicit confirmation, the exact FCC ID cannot be definitively stated based on current search results.\n\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "0d1bd963-1dd8-4fbb-a13f-fbab97478716",
+  "model": "sonar-pro",
+  "created": 1752343865,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Senao",
+    "https://www.192-168-0-1login.org/router/senao/sl-3054ap3-aries2/1547/",
+    "https://fcc.report/company/Senao-Networks-Inc",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Senao - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao",
+      "date": "2024-07-17",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "Senao SL-3054AP3 Aries2 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/senao/sl-3054ap3-aries2/1547/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao Networks, Inc. - FCC Report",
+      "url": "https://fcc.report/company/Senao-Networks-Inc",
+      "date": "2024-12-02",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-AT30V321  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

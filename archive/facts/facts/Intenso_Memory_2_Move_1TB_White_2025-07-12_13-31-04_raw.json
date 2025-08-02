@@ -1,0 +1,65 @@
+{
+  "id": "8c72ee11-b0df-4ebe-9853-ee1f114b89fa",
+  "model": "sonar-pro",
+  "created": 1752341464,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.intenso.de/en/products/hard-drives/memory-center/",
+    "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_500GB_Black",
+    "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_250GB_White",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_1TB_Black"
+  ],
+  "search_results": [
+    {
+      "title": "Memory Center",
+      "url": "https://www.intenso.de/en/products/hard-drives/memory-center/",
+      "date": "2024-12-11",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "Intenso Memory 2 Move 500GB Black - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_500GB_Black",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intenso Memory 2 Move 250GB White - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_250GB_White",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intenso Memory 2 Move 1TB Black - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_1TB_Black",
+      "date": "2022-03-07",
+      "last_updated": "2025-06-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

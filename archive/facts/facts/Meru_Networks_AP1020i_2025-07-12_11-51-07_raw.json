@@ -1,0 +1,65 @@
+{
+  "id": "d031135e-0653-4467-8bf4-45290402847e",
+  "model": "sonar-pro",
+  "created": 1752335467,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/meru-networks/ap1020",
+    "https://fccid.io/RE7-AP1020/Operational-Description/Antenna-Specification-1649477",
+    "https://device.report/fccid/re7ap1020",
+    "https://deviwiki.com/wiki/USI",
+    "https://fcc.report/FCC-ID/RE7-AP1020/1626229.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "AP1020i - Meru Networks Inc. - device.report",
+      "url": "https://device.report/meru-networks/ap1020",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Meru Networks . Dual Radio Access Point AP1000 - AP1020 - FCC ID",
+      "url": "https://fccid.io/RE7-AP1020/Operational-Description/Antenna-Specification-1649477",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Dual Radio Access Point AP1000 - device.report",
+      "url": "https://device.report/fccid/re7ap1020",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USI - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/USI",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Label, Regulatory, AP1020i - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RE7-AP1020/1626229.pdf",
+      "date": "2011-02-24",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RE7-AP1020  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

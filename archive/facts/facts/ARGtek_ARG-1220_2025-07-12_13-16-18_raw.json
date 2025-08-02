@@ -1,0 +1,65 @@
+{
+  "id": "b5c81bb8-dee3-4b8a-9b94-9edf74855d80",
+  "model": "sonar-pro",
+  "created": 1752340578,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/ARGtek",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/User:Dave",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/VYXWIFI-011/User-Manual/User-Manual-1613269"
+  ],
+  "search_results": [
+    {
+      "title": "ARGtek - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/ARGtek",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "User:Dave - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/User:Dave",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WIFI-011 802.11a/b/g/n 300Mbps AP Router User Manual ARG ...",
+      "url": "https://fccid.io/VYXWIFI-011/User-Manual/User-Manual-1613269",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VYXWIFI-011  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

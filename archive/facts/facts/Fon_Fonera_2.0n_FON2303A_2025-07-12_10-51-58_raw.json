@@ -1,0 +1,51 @@
+{
+  "id": "cd52945f-7e57-4c7b-876d-3a76f932efa2",
+  "model": "sonar-pro",
+  "created": 1752331918,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 52,
+    "total_tokens": 120,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Fon_Wireless",
+    "https://techinfodepot.shoutwiki.com/wiki/Fon_Fonera_2.0n_FON2303A",
+    "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Fon Wireless",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Fon_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fonera 2.0n (FON2303A) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fon_Fonera_2.0n_FON2303A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "openwrt-table-of-hardware.csv - Freifunk",
+      "url": "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for Fonera 2.0n FON2303A[2]. Only the FON2303B model has an FCC ID (NDD9564250816)[1].  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "15596a8c-8b3e-4ff3-832a-0560d35cbdb8",
+  "model": "sonar-pro",
+  "created": 1752340067,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 37,
+    "total_tokens": 101,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7230-4_v6",
+    "https://device.report/belkin/f5d6051",
+    "https://fcc.report/FCC-ID/K7SF5D7230-4",
+    "https://fcc.report/company/Belkin-I-N-T-Inc",
+    "https://fcc.report/FCC-ID/K7SF5D7230E/902460.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D7230-4 v6 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7230-4_v6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "F5D6051 - Belkin International, Inc.",
+      "url": "https://device.report/belkin/f5d6051",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF5D7230-4",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7230-4",
+      "date": "2004-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin International, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Belkin-I-N-T-Inc",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] F5D7230-4 v9000 ID label(ol).ai - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7230E/902460.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Belkin F5D5230-4 in the provided search results.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

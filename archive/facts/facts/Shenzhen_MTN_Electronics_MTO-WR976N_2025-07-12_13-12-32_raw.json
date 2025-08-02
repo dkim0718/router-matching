@@ -1,0 +1,65 @@
+{
+  "id": "ce5dbcc9-6983-4025-bcc5-74ea04861ab5",
+  "model": "sonar-pro",
+  "created": 1752340352,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/ZBXMTO-WN820NM",
+    "https://fcc.report/FCC-ID/ZBXMTO-WN711SND",
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WUA-1610",
+    "https://fccid.io/ZBXMTO-WA718N-A1/Label/Label-Location-1486197",
+    "https://fcc.report/FCC-ID/ZBXMT-WN713NM"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID ZBXMTO-WN820NM",
+      "url": "https://fcc.report/FCC-ID/ZBXMTO-WN820NM",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID ZBXMTO-WN711SND",
+      "url": "https://fcc.report/FCC-ID/ZBXMTO-WN711SND",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LevelOne WUA-1610 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WUA-1610",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "shenzhen mtn electronics . wireless ap - MTO-WA718N-A1 - FCC ID",
+      "url": "https://fccid.io/ZBXMTO-WA718N-A1/Label/Label-Location-1486197",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "zbxmt-wn713nm - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ZBXMT-WN713NM",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

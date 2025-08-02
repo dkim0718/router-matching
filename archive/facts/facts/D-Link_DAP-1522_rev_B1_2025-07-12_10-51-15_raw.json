@@ -1,0 +1,65 @@
+{
+  "id": "6473a323-6a0a-416b-9c00-3bd7e9980e9a",
+  "model": "sonar-pro",
+  "created": 1752331874,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DAP-1522_rev_A1",
+    "https://device.report/d-link/dap-1350",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1522_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1522 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DAP-1522_rev_A1",
+      "date": "2024-11-24",
+      "last_updated": "2025-06-04"
+    },
+    {
+      "title": "d-link DAP 1350 - device.report",
+      "url": "https://device.report/d-link/dap-1350",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-1522 rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1522_rev_B1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1522B1  \nsources: [3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

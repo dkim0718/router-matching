@@ -1,0 +1,65 @@
+{
+  "id": "c1288c2d-7e81-4376-9e7c-3b7cada517a8",
+  "model": "sonar-pro",
+  "created": 1752331776,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 93,
+    "total_tokens": 153,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://techinfodepot.shoutwiki.com/wiki/Beeline_SmartBox_Turbo",
+    "https://techinfodepot.shoutwiki.com/wiki/Beeline_SmartBox_Pro"
+  ],
+  "search_results": [
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Beeline SmartBox Turbo - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Beeline_SmartBox_Turbo",
+      "date": "2019-03-17",
+      "last_updated": "2025-06-19"
+    },
+    {
+      "title": "Beeline SmartBox Pro - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Beeline_SmartBox_Pro",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4][2][3]\n\nThere is no publicly available FCCID for the Beeline SmartBox Pro in the provided search results or major FCC databases. If you have the physical device, the FCCID can sometimes be found on its label, or you may try searching with related manufacturer information. The closest related device in the search results is the Beeline SmartBox Turbo, which also does not reveal an FCCID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

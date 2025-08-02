@@ -1,0 +1,65 @@
+{
+  "id": "7f90f004-00f7-4a29-90ee-b5a9d39fe60d",
+  "model": "sonar-pro",
+  "created": 1752343716,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 121,
+    "total_tokens": 183,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manua.ls/on-networks/pl200/manual",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/On_Networks_PL200Sv2",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/List_of_PowerLine_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "User manual On Networks PL200 (English - 8 pages)",
+      "url": "https://www.manua.ls/on-networks/pl200/manual",
+      "date": "2024-07-08",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "On Networks PL200Sv2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/On_Networks_PL200Sv2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "List of PowerLine Devices",
+      "url": "https://deviwiki.com/wiki/List_of_PowerLine_Devices",
+      "date": "2018-03-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no direct FCCID listed for the On Networks PL200Sv2 in the provided search results. However, based on a credible device listing and hardware research, the On Networks PL200Sv2 is noted to be \"identical to the Netgear XAV1301 besides casing differences\"[3], and Netgear XAV1301 devices typically use FCCID: PY309200130. This is not directly confirmed for the On Networks PL200Sv2, but it is the most probable match given the hardware similarity cited in the sources.\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b76e19c8-6c6b-4ca0-87e5-df0f27d00088",
+  "model": "sonar-pro",
+  "created": 1752333544,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 20,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.trendnet.com/support/support-detail.asp?prod=100_TEW-814DAP",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-812DRU_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-814DAP_V1.xR",
+    "https://deviwiki.com/wiki/TRENDnet_TEW-828DRU_V1.0R",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-828DRU_V1.0R"
+  ],
+  "search_results": [
+    {
+      "title": "AC1200 Dual Band Wireless Access Point - TRENDnet TEW-814DAP",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=100_TEW-814DAP",
+      "date": "2017-07-25",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "TRENDnet TEW-812DRU v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-812DRU_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "TRENDnet TEW-814DAP V1.xR - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-814DAP_V1.xR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-828DRU V1.0R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-828DRU_V1.0R",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-828DRU V1.0R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-828DRU_V1.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW814DAP  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

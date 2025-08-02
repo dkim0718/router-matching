@@ -1,0 +1,65 @@
+{
+  "id": "f9e3de34-a71e-49c5-ad73-e8ce18ca9675",
+  "model": "sonar-pro",
+  "created": 1752338423,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/1b75",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://fs.airlive.com/manual/AirLive_GW-300NAS_QIG.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+    "https://device.report/ovislink"
+  ],
+  "search_results": [
+    {
+      "title": "OvisLink - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/1b75",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] AirLive GW-300NAS",
+      "url": "http://fs.airlive.com/manual/AirLive_GW-300NAS_QIG.pdf",
+      "date": null,
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "OvisLink Corp. Device Database",
+      "url": "https://device.report/ovislink",
+      "date": null,
+      "last_updated": "2023-10-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ODMGW300R-NAS; PBLCDE570AM  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

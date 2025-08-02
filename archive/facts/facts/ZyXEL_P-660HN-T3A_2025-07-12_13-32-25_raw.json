@@ -1,0 +1,65 @@
+{
+  "id": "d184ba91-52d9-48a2-b89d-1a9a52d4fad9",
+  "model": "sonar-pro",
+  "created": 1752341545,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 105,
+    "total_tokens": 170,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ZyXEL_P-660HN-T1A",
+    "https://wikidevi.wi-cat.ru/ZyXEL_P-660HN-T1A",
+    "https://www.fcc.report/FCC-ID/I88P660HNT1A/1316488.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-660HN-T1A",
+    "https://wikidevi.wi-cat.ru/ZyXEL_AMG1202-T10A"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL P-660HN-T1A - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_P-660HN-T1A",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-16"
+    },
+    {
+      "title": "ZyXEL P-660HN-T1A - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P-660HN-T1A",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "[PDF] ZyXEL Communications Corporation - FCC Report",
+      "url": "https://www.fcc.report/FCC-ID/I88P660HNT1A/1316488.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL P-660HN-T1A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-660HN-T1A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL AMG1202-T10A - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_AMG1202-T10A",
+      "date": "2020-10-17",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No definitive FCC ID for ZyXEL P-660HN-T3A could be confirmed in the provided search results. However, closely related models such as the P-660HN-T1A use FCCIDs I88P660HNT1A and I88P660HNT1, and some sources list the T3A alongside these models, suggesting it may use a similar or the same FCCID[1][2][4].  \n\nsources: [1]; [2]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

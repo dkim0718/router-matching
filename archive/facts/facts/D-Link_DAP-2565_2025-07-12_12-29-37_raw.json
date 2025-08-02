@@ -1,0 +1,65 @@
+{
+  "id": "828704f0-93b7-4fd5-b8e4-6bf4b5f7a2d9",
+  "model": "sonar-pro",
+  "created": 1752337777,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/D-Link-Corp",
+    "https://fccid.io/KA2AP1665B1/Letter/DOC-3259675",
+    "https://fcc.report/FCC-ID/KA2APX2850A1",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/Access_Points"
+  ],
+  "search_results": [
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AP1665B1 Wireless AC1200 Dual Band Access Point Cover Letter ...",
+      "url": "https://fccid.io/KA2AP1665B1/Letter/DOC-3259675",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "KA2APX2850A1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2APX2850A1",
+      "date": "2020-12-29",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices/Access Points - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/Access_Points",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP2565A1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

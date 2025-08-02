@@ -1,0 +1,65 @@
+{
+  "id": "9246b13e-70b7-4522-a681-42c78d1037bd",
+  "model": "sonar-pro",
+  "created": 1752342816,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 68,
+    "total_tokens": 128,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/OWI",
+    "https://fccid.io/OWI-KW58293/User-Manual/Users-Manual-2352534",
+    "https://wikidevi.wi-cat.ru/Kasda_KA1750",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Kasda_KA1750"
+  ],
+  "search_results": [
+    {
+      "title": "Kasda Networks inc FCC ID Applications (OWI)",
+      "url": "https://fccid.io/OWI",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "KW58293 ADSL Wireless Router User Manual Kasda Networks",
+      "url": "https://fccid.io/OWI-KW58293/User-Manual/Users-Manual-2352534",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Kasda KA1750 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Kasda_KA1750",
+      "date": "2020-09-10",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Kasda KA1750 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Kasda_KA1750",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found. No FCCID for Kasda KA1900 was located in the available sources. Closely related models such as the Kasda KA1750 use FCCID: OWI-KA1750, but there is no direct evidence confirming this for the KA1900.\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

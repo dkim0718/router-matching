@@ -1,0 +1,65 @@
+{
+  "id": "21183379-a313-4933-b6f3-d14022a0184e",
+  "model": "sonar-pro",
+  "created": 1752334600,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WR841NXV9/Test-Report/TL-WR841N-FCC-ID-Report-Part2-2192214",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR841N_v11.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v9.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v11.x",
+    "https://fcc.report/FCC-ID/TE7WR841NXV7"
+  ],
+  "search_results": [
+    {
+      "title": "WR841NXV9 300Mbps Wireless N Router Test Report TP-Link ...",
+      "url": "https://fccid.io/TE7WR841NXV9/Test-Report/TL-WR841N-FCC-ID-Report-Part2-2192214",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR841N v11.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR841N_v11.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "TP-LINK TL-WR841N v9.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v9.x",
+      "date": "2023-07-26",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "TP-LINK TL-WR841N v11.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v11.x",
+      "date": "2019-10-05",
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "FCC ID TE7WR841NXV7",
+      "url": "https://fcc.report/FCC-ID/TE7WR841NXV7",
+      "date": "2010-09-13",
+      "last_updated": "2025-03-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR841NXV11  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

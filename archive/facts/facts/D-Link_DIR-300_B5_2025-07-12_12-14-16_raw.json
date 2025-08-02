@@ -1,0 +1,65 @@
+{
+  "id": "0400b21c-06a9-4c30-a361-230ccda65645",
+  "model": "sonar-pro",
+  "created": 1752336856,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20300/Manual/DIR_300_Manual_v_2_00_en_uk.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_rev_B1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-300"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-600 rev B1/B2",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-300 User Manual Table of Contents",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20300/Manual/DIR_300_Manual_v_2_00_en_uk.pdf",
+      "date": null,
+      "last_updated": "2024-05-02"
+    },
+    {
+      "title": "D-Link DIR-600 rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_rev_B1",
+      "date": "2010-07-19",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "D-Link DIR-300",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-300",
+      "date": "2019-10-08",
+      "last_updated": "2024-11-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR300B1  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

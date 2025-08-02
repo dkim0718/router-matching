@@ -1,0 +1,65 @@
+{
+  "id": "435495dc-3a1b-4cec-96d9-958dc1492ec7",
+  "model": "sonar-pro",
+  "created": 1752336260,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/IGNITION_Design_Labs_Portal_SAP001",
+    "https://fcc.report/company/Ignition-Design-Labs-Us-L-L-C",
+    "https://device.report/m/e769b19c9eca53abd84ab8b2896fe9cbddfe795413b526fa333c60b16b7a6cb6.pdf",
+    "https://fcc.report/FCC-ID/2AFZUSAP102",
+    "https://device.report/ignition-design-labs-us/sap001"
+  ],
+  "search_results": [
+    {
+      "title": "IGNITION Design Labs Portal SAP001 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/IGNITION_Design_Labs_Portal_SAP001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ignition Design Labs (US) LLC - FCC Report",
+      "url": "https://fcc.report/company/Ignition-Design-Labs-Us-L-L-C",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RF Exposure Evaluation Report - device.report",
+      "url": "https://device.report/m/e769b19c9eca53abd84ab8b2896fe9cbddfe795413b526fa333c60b16b7a6cb6.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AFZUSAP102",
+      "url": "https://fcc.report/FCC-ID/2AFZUSAP102",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ignition Design Labs (US) LLC SAP001 - device.report",
+      "url": "https://device.report/ignition-design-labs-us/sap001",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AFZUSAP001  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

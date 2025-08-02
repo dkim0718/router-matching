@@ -1,0 +1,65 @@
+{
+  "id": "9864d22f-c269-49af-9254-f32b7cd72434",
+  "model": "sonar-pro",
+  "created": 1752331347,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DAP-1353_rev_B1",
+    "https://www.192-168-1-1-ip.co/router/d-link/DAP-1353%20rev%20B1/23620/",
+    "https://ftp.dlink.de/dap/dap-1353/documentation/DAP-1353_man_reva_Manual_en.pdf",
+    "https://deviwiki.com/wiki/D-Link_DAP-1353_rev_B1",
+    "https://www.dlinktw.com.tw/temp/dk2support_guide/430/DAP-1353_B1_Manual_v3.10(WW).pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1353 rev B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DAP-1353_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "D-Link DAP-1353 rev B1 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/d-link/DAP-1353%20rev%20B1/23620/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] D-Link DAP-1353 User Manual Table of Contents - DLink FTP",
+      "url": "https://ftp.dlink.de/dap/dap-1353/documentation/DAP-1353_man_reva_Manual_en.pdf",
+      "date": null,
+      "last_updated": "2025-01-13"
+    },
+    {
+      "title": "D-Link DAP-1353 rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1353_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] D-Link DAP-1353 User Manual",
+      "url": "https://www.dlinktw.com.tw/temp/dk2support_guide/430/DAP-1353_B1_Manual_v3.10(WW).pdf",
+      "date": null,
+      "last_updated": "2024-09-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1353B1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

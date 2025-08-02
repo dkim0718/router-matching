@@ -1,0 +1,65 @@
+{
+  "id": "52347c0a-c524-4f61-8774-e61c00eb7d77",
+  "model": "sonar-pro",
+  "created": 1752333029,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.teltonika-networks.com/view/RUTM50_FCC",
+    "https://techinfodepot.shoutwiki.com/wiki/Teltonika_RUT500",
+    "https://fcc.report/FCC-ID/2AET4RUTX11",
+    "https://wiki.teltonika-networks.com/view/RUTX11_FCC",
+    "https://wiki.teltonika-networks.com/view/RUT950_FCC"
+  ],
+  "search_results": [
+    {
+      "title": "RUTM50 FCC - Teltonika Networks Wiki",
+      "url": "https://wiki.teltonika-networks.com/view/RUTM50_FCC",
+      "date": "2024-10-01",
+      "last_updated": "2024-12-24"
+    },
+    {
+      "title": "Teltonika RUT500 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Teltonika_RUT500",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2AET4RUTX11 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AET4RUTX11",
+      "date": "2020-03-03",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "RUTX11 FCC",
+      "url": "https://wiki.teltonika-networks.com/view/RUTX11_FCC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RUT950 FCC - Teltonika Networks Wiki",
+      "url": "https://wiki.teltonika-networks.com/view/RUT950_FCC",
+      "date": "2022-01-01",
+      "last_updated": "2025-02-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

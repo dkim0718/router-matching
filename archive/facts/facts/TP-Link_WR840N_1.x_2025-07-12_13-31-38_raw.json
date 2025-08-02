@@ -1,0 +1,65 @@
+{
+  "id": "e28e1730-a874-49bf-9baf-0bd632ed6afd",
+  "model": "sonar-pro",
+  "created": 1752341498,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 15,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://static.tp-link.com/res/down/doc/TL-WR840N_V2_UG.pdf",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr840n_v6",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR840N_v6",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v9.x",
+    "https://static.tp-link.com/res/down/doc/TL-WR840N_V1_UG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TL-WR840N 300Mbps Wireless N Router - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WR840N_V2_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "TP-Link TL-WR840N v6 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr840n_v6",
+      "date": "2025-05-16",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TP-LINK TL-WR840N v6",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR840N_v6",
+      "date": "2021-04-24",
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "TP-LINK TL-WR841N v9.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v9.x",
+      "date": "2023-07-26",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "TL-WR840N 300Mbps Wireless N Router - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WR840N_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR840N\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

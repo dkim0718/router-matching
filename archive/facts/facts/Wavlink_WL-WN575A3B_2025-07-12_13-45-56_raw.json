@@ -1,0 +1,65 @@
+{
+  "id": "a5fedf8a-f029-45ca-96d9-9dd80b9923df",
+  "model": "sonar-pro",
+  "created": 1752342356,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/WAVLINK_WL-WN575A3B",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.wavlink.com/en_us/product/WL-WN575A3.html",
+    "https://device.report/manual/11850440",
+    "https://device.report/manual/4614700"
+  ],
+  "search_results": [
+    {
+      "title": "WAVLINK WL-WN575A3B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WAVLINK_WL-WN575A3B",
+      "date": "2009-01-01",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AC1200 Dual-band Wireless AP/Range Extender/Router",
+      "url": "https://www.wavlink.com/en_us/product/WL-WN575A3.html",
+      "date": "2022-05-12",
+      "last_updated": "2024-12-16"
+    },
+    {
+      "title": "WAVLINK WL-WN575A2 Wi-Fi Range Extender User Guide",
+      "url": "https://device.report/manual/11850440",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WAVLINK AC1200 High Power Outdoor Gigabit WiFi ...",
+      "url": "https://device.report/manual/4614700",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T58WF2190PROR  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

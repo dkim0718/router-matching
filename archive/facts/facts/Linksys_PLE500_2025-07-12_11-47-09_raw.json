@@ -1,0 +1,65 @@
+{
+  "id": "b4d17a1e-4368-471b-acad-8cf258aeb9e8",
+  "model": "sonar-pro",
+  "created": 1752335229,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/Linksys/001092756_an_01_en_LINKSYS_PLEK500_POWERLINE_PLUG_KIT1446022108050.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/13b1",
+    "https://fcc.report/company/Linksys-L-L-C",
+    "https://fccid.io/Q87-E1500"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Linksys PLEK500 Powerline Networking Adapter",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/Linksys/001092756_an_01_en_LINKSYS_PLEK500_POWERLINE_PLUG_KIT1446022108050.pdf",
+      "date": null,
+      "last_updated": "2023-10-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Linksys - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/13b1",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "LINKSYS LLC FCC Filings",
+      "url": "https://fcc.report/company/Linksys-L-L-C",
+      "date": "2020-08-12",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Q87-E1500 Wireless-N Router by LINKSYS LLC",
+      "url": "https://fccid.io/Q87-E1500",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-PLE500  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

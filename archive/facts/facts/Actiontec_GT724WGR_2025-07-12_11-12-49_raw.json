@@ -1,0 +1,65 @@
+{
+  "id": "2c9fd6e5-4013-464d-bf9d-c70adc827163",
+  "model": "sonar-pro",
+  "created": 1752333169,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Actiontec_GT724WGR",
+    "https://techinfodepot.shoutwiki.com/wiki/Texas_Instruments_TNETD7200",
+    "http://www.actiontec.com/wp-content/uploads/2017/02/GT724WGR-Wireless-DSL-Modem-Datasheet-1s-1.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.bhphotovideo.com/c/product/684294-REG/Actiontec_GS583AD3B_01_GT724WGR_54Mbps_Wireless_DSL.html"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec GT724WGR - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Actiontec_GT724WGR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Texas Instruments TNETD7200 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Texas_Instruments_TNETD7200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Actiontec GT724WGR Wireless DSL Modem Product Datasheet",
+      "url": "http://www.actiontec.com/wp-content/uploads/2017/02/GT724WGR-Wireless-DSL-Modem-Datasheet-1s-1.pdf",
+      "date": null,
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Actiontec GT724WGR 54Mbps Wireless DSL Modem - B&H",
+      "url": "https://www.bhphotovideo.com/c/product/684294-REG/Actiontec_GS583AD3B_01_GT724WGR_54Mbps_Wireless_DSL.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQGT724WG  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

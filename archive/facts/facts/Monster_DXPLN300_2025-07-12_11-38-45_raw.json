@@ -1,0 +1,65 @@
+{
+  "id": "e37053f0-dd41-4cff-8369-398b5644101f",
+  "model": "sonar-pro",
+  "created": 1752334725,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RJE190396-00",
+    "https://fcc.report/FCC-ID/RJE191323",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://mtc-product-specification-store-production.s3.amazonaws.com/1735839186790_primus_tower_catalog_3rd_ed.pdf",
+    "https://www.adiglobaldistribution.pr/product/ga-373110us"
+  ],
+  "search_results": [
+    {
+      "title": "RJE190396-00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RJE190396-00",
+      "date": "2011-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "RJE191323 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RJE191323",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Catalog - AWS",
+      "url": "https://mtc-product-specification-store-production.s3.amazonaws.com/1735839186790_primus_tower_catalog_3rd_ed.pdf",
+      "date": null,
+      "last_updated": "2025-01-28"
+    },
+    {
+      "title": "Paxton P75 PROXIMITY Reader for Net2 or Switch2 - ADI Global",
+      "url": "https://www.adiglobaldistribution.pr/product/ga-373110us",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RJE190396-00  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

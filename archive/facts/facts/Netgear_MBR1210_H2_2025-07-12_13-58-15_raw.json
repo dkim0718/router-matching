@@ -1,0 +1,65 @@
+{
+  "id": "2184c898-5672-4a4f-98c1-63fb14c68239",
+  "model": "sonar-pro",
+  "created": 1752343095,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_MVBR1210C",
+    "https://techinfodepot.shoutwiki.com/wiki/NetComm_3G22WV",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_MBR1210_H2",
+    "https://fcc.report/FCC-ID/PY310100130",
+    "https://fcc.report/FCC-ID/PY320100478"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear MVBR1210C",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_MVBR1210C",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NetComm 3G22WV - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NetComm_3G22WV",
+      "date": "2012-10-02",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear MBR1210 H2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_MBR1210_H2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY310100130 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY310100130",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY311200165; N7NMC8705  \nsources: [2][3][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

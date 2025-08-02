@@ -1,0 +1,65 @@
+{
+  "id": "a778a9f9-5a63-41d7-80b8-d97d582734b8",
+  "model": "sonar-pro",
+  "created": 1752338506,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 28,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N11P",
+    "https://deviwiki.com/wiki/ASUS_RT-N11P_B1",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N11P - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N11P",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "ASUS RT-N11P B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N11P_B1",
+      "date": "2019-07-05",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ASUS PCB ID - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+      "date": "2021-02-17",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RT1901; MSQ-RT1P00  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

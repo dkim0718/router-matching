@@ -1,0 +1,65 @@
+{
+  "id": "e024965b-fbdc-47d4-b6f7-4951001c6dae",
+  "model": "sonar-pro",
+  "created": 1752336416,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 27,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Senao_CAP4200AG",
+    "https://en.techinfodepot.shoutwiki.com/wiki/PowerCloud_Systems_CAP324",
+    "https://techinfodepot.shoutwiki.com/wiki/Senao_CAP4200AG",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/U2M-CAP4200AG"
+  ],
+  "search_results": [
+    {
+      "title": "Senao CAP4200AG - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao_CAP4200AG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PowerCloud Systems CAP324 - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/PowerCloud_Systems_CAP324",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao CAP4200AG - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Senao_CAP4200AG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID U2M-CAP4200AG - Senao Networks, Inc.",
+      "url": "https://fccid.io/U2M-CAP4200AG",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-CAP4200AG  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

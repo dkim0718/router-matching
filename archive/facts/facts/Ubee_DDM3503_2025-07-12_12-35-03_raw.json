@@ -1,0 +1,65 @@
+{
+  "id": "3be3b530-8e14-4cc9-8f36-9e0df594305c",
+  "model": "sonar-pro",
+  "created": 1752338103,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 87,
+    "total_tokens": 148,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/XCNDDW3600/Label/label-1205480",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://storage.googleapis.com/play_public/supported_devices.html",
+    "https://wikidevi.wi-cat.ru/Ubee"
+  ],
+  "search_results": [
+    {
+      "title": "DDW3600 TI 4830 Wireless Cable Modem Label Diagram ...",
+      "url": "https://fccid.io/XCNDDW3600/Label/label-1205480",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported devices - Google Play Help - Googleapis.com",
+      "url": "https://storage.googleapis.com/play_public/supported_devices.html",
+      "date": "2025-03-06",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "Ubee - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubee",
+      "date": "2019-05-10",
+      "last_updated": "2024-09-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly found in the provided sources.  \nsources: [5]\n\nThe search results mention the Ubee DDM3503 as a cable modem but do not provide a specific FCC ID for this model[5]. If you need the official FCC ID, you may need to check the physical label on the device or consult the FCC\u2019s official ID search portal as per the guidance in the results[2][3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

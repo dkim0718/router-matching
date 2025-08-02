@@ -1,0 +1,65 @@
+{
+  "id": "f0d59d46-16ac-4cef-a0b4-95a92d04b20e",
+  "model": "sonar-pro",
+  "created": 1752334141,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.connectixcablingsystems.com/2312-d-link-dap-2360-wlan-access-point-0790069346132.html",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://fccid.io/KA2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/KA2AP2360B1/2270938.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-2360 | D-Link Wireless - Connectix Cabling Systems",
+      "url": "https://www.connectixcablingsystems.com/2312-d-link-dap-2360-wlan-access-point-0790069346132.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] 2 D-Link DAP-2360 User Manual Table of Contents - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2AP2360B1/2270938.pdf",
+      "date": null,
+      "last_updated": "2025-07-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP2360B1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

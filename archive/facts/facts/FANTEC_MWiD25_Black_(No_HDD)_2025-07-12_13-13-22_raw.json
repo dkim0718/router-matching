@@ -1,0 +1,58 @@
+{
+  "id": "5db2a2fa-d52e-4410-ac5f-6c1d70d0ceb9",
+  "model": "sonar-pro",
+  "created": 1752340402,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 12,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/FANTEC_MWiD25_1TB_Black",
+    "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935"
+  ],
+  "search_results": [
+    {
+      "title": "FANTEC MWiD25 1TB Black - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/FANTEC_MWiD25_1TB_Black",
+      "date": null,
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "Help me compile all the Fanatec Wheelbase windows device names ...",
+      "url": "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+      "date": "2024-05-29",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

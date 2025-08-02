@@ -1,0 +1,65 @@
+{
+  "id": "deb0fbfd-7dee-484f-aeac-3a1e7d481e8a",
+  "model": "sonar-pro",
+  "created": 1752341963,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 143,
+    "total_tokens": 207,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pcengines.ch/wrap1e103.htm",
+    "https://www.pcengines.ch/pdf/wrap1c.pdf",
+    "https://wikidevi.wi-cat.ru/AMD",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.smallnetbuilder.com/everything-else/other-reviews/pcengineswirelessrouterapplicationplatformwrap1d2/"
+  ],
+  "search_results": [
+    {
+      "title": "PC Engines wrap1e103 product file",
+      "url": "https://www.pcengines.ch/wrap1e103.htm",
+      "date": null,
+      "last_updated": "2024-09-10"
+    },
+    {
+      "title": "[PDF] PC Engines WRAP router platform",
+      "url": "https://www.pcengines.ch/pdf/wrap1c.pdf",
+      "date": null,
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "AMD",
+      "url": "https://wikidevi.wi-cat.ru/AMD",
+      "date": "2025-02-07",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PC Engines Wireless Router Application Platform (WRAP) ...",
+      "url": "https://www.smallnetbuilder.com/everything-else/other-reviews/pcengineswirelessrouterapplicationplatformwrap1d2/",
+      "date": null,
+      "last_updated": "2025-07-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in provided sources.\n\nsources: [1][2][3][4][5]\n\nThe available documentation and product pages for the PC-Engines Wrap wrap1e103 do not provide a specific FCC ID. According to the PC Engines documentation, WRAP boards are tested for FCC compliance as CPU boards installed in enclosures, but no direct FCC ID is disclosed within the information provided[2]. The FCC database and related Wikidevi entries also do not include a confirmed FCC ID for this model[3][4].\n\nIf an FCC ID is required, further direct inquiry with the manufacturer or a search of the official FCC ID database using possible importer or manufacturer details may be necessary."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c0656b68-9d7a-444a-b387-6820930198fe",
+  "model": "sonar-pro",
+  "created": 1752331508,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 24,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-637AP_V3.xR",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://wikidevi.wi-cat.ru/U-MEDIA",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.trendnet.com/products/product-detail?prod=145_tew-637ap"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-637AP V3.xR - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-637AP_V3.xR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "U-MEDIA - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/U-MEDIA",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "N300 Wireless Easy-N-Upgrader - TRENDnet TEW-637AP",
+      "url": "https://www.trendnet.com/products/product-detail?prod=145_tew-637ap",
+      "date": "2003-01-01",
+      "last_updated": "2024-10-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW637V3  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

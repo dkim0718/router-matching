@@ -1,0 +1,65 @@
+{
+  "id": "1b934413-ba79-437d-bcba-a9d5ee77d4d6",
+  "model": "sonar-pro",
+  "created": 1752342029,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://router-network.com/sitecom/wl-351-v1-002",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+    "https://wikidevi.wi-cat.ru/List_of_Sitecom_Wireless_Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-351_v1_002"
+  ],
+  "search_results": [
+    {
+      "title": "Sitecom - WL-351 v1 002 Default Login and Password",
+      "url": "https://router-network.com/sitecom/wl-351-v1-002",
+      "date": null,
+      "last_updated": "2024-08-26"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Sitecom",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Sitecom Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Sitecom_Wireless_Devices",
+      "date": "2016-06-15",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Sitecom WL-351 v1 002 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-351_v1_002",
+      "date": "2009-01-01",
+      "last_updated": "2025-03-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-WBR5200MGN\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

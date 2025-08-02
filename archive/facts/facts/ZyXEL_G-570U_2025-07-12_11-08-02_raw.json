@@ -1,0 +1,65 @@
+{
+  "id": "a187342d-1ef0-4c73-8c98-07fb8f61039f",
+  "model": "sonar-pro",
+  "created": 1752332882,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/I88PK5000Z",
+    "https://fcc.report/FCC-ID/I88NBG6716",
+    "https://fcc.report/FCC-ID/I88G570S/",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL",
+    "https://deviwiki.com/wiki/ZyXEL_ZyAIR_AG-620"
+  ],
+  "search_results": [
+    {
+      "title": "I88PK5000Z - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88PK5000Z",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID I88NBG6716",
+      "url": "https://fcc.report/FCC-ID/I88NBG6716",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I88G570S - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88G570S/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL",
+      "date": "2017-06-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL ZyAIR AG-620 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_ZyAIR_AG-620",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88AG620  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

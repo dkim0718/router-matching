@@ -1,0 +1,65 @@
+{
+  "id": "758193a5-b67f-41b6-bfa5-09e5ce6ee96c",
+  "model": "sonar-pro",
+  "created": 1752336079,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/RDC",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://picclick.com/Computers-Tablets-Networking/Computer-Components-Parts/Interface-Add-On-Cards/Modem-Cards/",
+    "https://picclick.com.au/Computers-Tablets-Networking/Computer-Components-Parts/Interface-Add-On-Cards/Network-Cards/",
+    "https://wikidevi.wi-cat.ru/RDC"
+  ],
+  "search_results": [
+    {
+      "title": "RDC - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/RDC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Modem Cards, Interface/Add-On Cards, Computer ...",
+      "url": "https://picclick.com/Computers-Tablets-Networking/Computer-Components-Parts/Interface-Add-On-Cards/Modem-Cards/",
+      "date": "1998-03-02",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "Network Cards, Interface/Add-On Cards, Computer ...",
+      "url": "https://picclick.com.au/Computers-Tablets-Networking/Computer-Components-Parts/Interface-Add-On-Cards/Network-Cards/",
+      "date": "2020-01-01",
+      "last_updated": "2025-04-13"
+    },
+    {
+      "title": "RDC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/RDC",
+      "date": "2019-12-30",
+      "last_updated": "2025-07-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-R940711G\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

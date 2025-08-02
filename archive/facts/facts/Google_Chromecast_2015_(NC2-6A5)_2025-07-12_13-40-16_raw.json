@@ -1,0 +1,65 @@
+{
+  "id": "f2e67929-54cf-4041-a01d-516146ad94e4",
+  "model": "sonar-pro",
+  "created": 1752342015,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 23,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/google/nc2-6a5-d",
+    "https://9to5google.com/2018/05/04/google-re-certifies-2nd-generation-chromecast-with-fcc-to-enable-bluetooth/",
+    "https://needhamlibrary.org/wp-content/uploads/2022/10/LoT-user-guide-GoogleChromecast.pdf",
+    "https://www.droid-life.com/2018/05/07/chromecast-2015-hits-fcc-again-with-bluetooth-enabled/",
+    "https://support.google.com/product-documentation/answer/4541589"
+  ],
+  "search_results": [
+    {
+      "title": "GOOGLE NC2 6A5 D - device.report",
+      "url": "https://device.report/google/nc2-6a5-d",
+      "date": null,
+      "last_updated": "2023-11-21"
+    },
+    {
+      "title": "Google re-certifies 2nd-generation Chromecast with FCC to enable ...",
+      "url": "https://9to5google.com/2018/05/04/google-re-certifies-2nd-generation-chromecast-with-fcc-to-enable-bluetooth/",
+      "date": "2018-05-04",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "[PDF] CHROMECAST MODEL NC2-6A5 1 - Needham Public Library",
+      "url": "https://needhamlibrary.org/wp-content/uploads/2022/10/LoT-user-guide-GoogleChromecast.pdf",
+      "date": null,
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "Chromecast (2015) Hits FCC Again With Bluetooth Enabled",
+      "url": "https://www.droid-life.com/2018/05/07/chromecast-2015-hits-fcc-again-with-bluetooth-enabled/",
+      "date": "2018-05-07",
+      "last_updated": "2024-12-16"
+    },
+    {
+      "title": "Chromecast safety, regulatory and warranty information - Google Help",
+      "url": "https://support.google.com/product-documentation/answer/4541589",
+      "date": "2023-11-16",
+      "last_updated": "2025-05-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A4RNC2-6A5\n\nsources: , [2], [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

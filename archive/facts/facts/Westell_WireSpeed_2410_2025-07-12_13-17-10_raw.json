@@ -1,0 +1,65 @@
+{
+  "id": "7880c490-756d-4d28-a4bd-bb0816dabee2",
+  "model": "sonar-pro",
+  "created": 1752340630,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/DYY2410",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Westell",
+    "https://fccid.io/2410-20",
+    "https://fccid.io/CH8727827"
+  ],
+  "search_results": [
+    {
+      "title": "Codan 2410 ManPack HF Transceiver 2410 FCC ID DYY2410",
+      "url": "https://fccid.io/DYY2410",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Westell - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Westell",
+      "date": "2020-12-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID 2410-20 [results]",
+      "url": "https://fccid.io/2410-20",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Westell DAS 727827 FCC ID CH8727827",
+      "url": "https://fccid.io/CH8727827",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: CH8D90327WXXX-06  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

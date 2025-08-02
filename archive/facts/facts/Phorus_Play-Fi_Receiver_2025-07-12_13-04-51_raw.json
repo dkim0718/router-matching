@@ -1,0 +1,65 @@
+{
+  "id": "dda813ce-ed9a-4085-b305-f5d557a9b613",
+  "model": "sonar-pro",
+  "created": 1752339891,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 25,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/phorus",
+    "https://fcc.report/FCC-ID/2AAWQ-CAPRICA2L/2746602.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_Wireless_Speaker_Systems",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://manuals.plus/fa/phorus/caprica-5uxl-2-play-fi-wireless-module-manual"
+  ],
+  "search_results": [
+    {
+      "title": "phorus Device Database",
+      "url": "https://device.report/phorus",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Caprica 2L Play-Fi Wireless Module Design Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2AAWQ-CAPRICA2L/2746602.pdf",
+      "date": "2015-04-20",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Wireless Speaker Systems - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Wireless_Speaker_Systems",
+      "date": "2021-03-25",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PHORUS Caprica 5UXL-2 Play-Fi Wireless Module User Manual",
+      "url": "https://manuals.plus/fa/phorus/caprica-5uxl-2-play-fi-wireless-module-manual",
+      "date": "2025-06-17",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PPQ-PLAYFIR1; PPQ-PLAYFIP1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

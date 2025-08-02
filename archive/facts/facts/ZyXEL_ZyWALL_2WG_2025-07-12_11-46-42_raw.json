@@ -1,0 +1,65 @@
+{
+  "id": "9d34d27a-c9d0-4836-9dc3-9d07435c4517",
+  "model": "sonar-pro",
+  "created": 1752335202,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.zyxelguard.com/datasheets/USG-Flex-Datasheet.pdf",
+    "https://fcc.report/company/Zyxel-Communications-Corp",
+    "https://www.zyxelguard.com/datasheets/firewall/USG2200-VPN_DS.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.zyxel.com/us/en-us/products/next-gen-firewall/usg-flex-firewall-usg-flex-100/license-and-spec"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] ZyWALL USG FLEX 100/100AX/100W/200/500/700 - ZyxelGuard.com",
+      "url": "https://www.zyxelguard.com/datasheets/USG-Flex-Datasheet.pdf",
+      "date": null,
+      "last_updated": "2025-01-22"
+    },
+    {
+      "title": "ZyXEL Communications Corporation - FCC Report",
+      "url": "https://fcc.report/company/Zyxel-Communications-Corp",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] ZyWALL USG2200-VPN - ZyxelGuard.com",
+      "url": "https://www.zyxelguard.com/datasheets/firewall/USG2200-VPN_DS.pdf",
+      "date": null,
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USG FLEX Firewall - License & Spec | Zyxel Networks",
+      "url": "https://www.zyxel.com/us/en-us/products/next-gen-firewall/usg-flex-firewall-usg-flex-100/license-and-spec",
+      "date": "2010-08-04",
+      "last_updated": "2025-03-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88ZYWALL2WG  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

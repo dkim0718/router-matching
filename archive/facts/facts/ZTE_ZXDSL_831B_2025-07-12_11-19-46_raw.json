@@ -1,0 +1,65 @@
+{
+  "id": "5fb2fb8e-03c9-45c9-9300-387916102844",
+  "model": "sonar-pro",
+  "created": 1752333586,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZTE_ZXDSL_831II",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/ZTE_ZXDSL_831B",
+    "https://wikidevi.wi-cat.ru/ZTE",
+    "https://wikidevi.wi-cat.ru/ZTE_ZXDSL_831CII"
+  ],
+  "search_results": [
+    {
+      "title": "ZTE ZXDSL 831II - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZTE_ZXDSL_831II",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZTE ZXDSL 831B - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZTE_ZXDSL_831B",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ZTE - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZTE",
+      "date": "2024-08-26",
+      "last_updated": "2025-01-19"
+    },
+    {
+      "title": "ZTE ZXDSL 831CII - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZTE_ZXDSL_831CII",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q78-ZXDSL831  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f01e1d5e-725e-499a-81f6-94f2d1d99396",
+  "model": "sonar-pro",
+  "created": 1752332102,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Technicolor_TG582n_DANT-1",
+    "https://fccid.io/RSE-TG582N/Label/Label-Location-1492451",
+    "https://openwrt.org/toh/hwdata/technicolor/technicolor_tg582n",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://ahmedfarazch.blogspot.com/2016/01/technicolor-tg582n-info-configuration.html"
+  ],
+  "search_results": [
+    {
+      "title": "Technicolor TG582n DANT-1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Technicolor_TG582n_DANT-1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TG582N ADSL MODEM Label Diagram Label Location Technicolor ...",
+      "url": "https://fccid.io/RSE-TG582N/Label/Label-Location-1492451",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Technicolor TG582n DANT-1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/technicolor/technicolor_tg582n",
+      "date": "2025-05-27",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Technicolor TG582n: Info, Configuration and Usage Options",
+      "url": "https://ahmedfarazch.blogspot.com/2016/01/technicolor-tg582n-info-configuration.html",
+      "date": "2016-01-13",
+      "last_updated": "2024-11-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RSE-TG582N\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

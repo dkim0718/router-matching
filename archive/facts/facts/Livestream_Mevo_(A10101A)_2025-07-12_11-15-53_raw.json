@@ -1,0 +1,65 @@
+{
+  "id": "d4f83ca4-0922-425a-9fac-faa785918faf",
+  "model": "sonar-pro",
+  "created": 1752333353,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AHGTA10101A",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Livestream_Mevo_Plus_(A20201A)",
+    "https://fcc.report/company/Mevo-Inc",
+    "https://fccid.io/2AHGTA10101A/User-Manual/User-Manual-3051627"
+  ],
+  "search_results": [
+    {
+      "title": "Livestream, Mevo A10101A FCC ID 2AHGTA10101A",
+      "url": "https://fccid.io/2AHGTA10101A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Livestream Mevo Plus (A20201A) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Livestream_Mevo_Plus_(A20201A)",
+      "date": "2017-09-26",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "Mevo, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Mevo-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A10101A Mevo User Manual PTX_QSG_Back_Mech_040616 ...",
+      "url": "https://fccid.io/2AHGTA10101A/User-Manual/User-Manual-3051627",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AHGTA10101A  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

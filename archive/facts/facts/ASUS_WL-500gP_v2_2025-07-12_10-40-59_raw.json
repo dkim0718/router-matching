@@ -1,0 +1,65 @@
+{
+  "id": "954ac3c1-1939-4e8a-97a7-e82b918d0108",
+  "model": "sonar-pro",
+  "created": 1752331259,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/MSQWL500GPV2",
+    "https://fccid.io/MSQWL500GPV2/RF-Exposure-Info/rf-exposure-791566",
+    "https://wikidevi.wi-cat.ru/ASUS_WL-500gP_v1",
+    "https://fcc.report/FCC-ID/MSQWL500GPV2/",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=23564"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID MSQWL500GPV2 ASUS WIRELESS ROUTER by ...",
+      "url": "https://fccid.io/MSQWL500GPV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WL500GPV2 ASUS WIRELESS ROUTER RF Exposure Info WL ...",
+      "url": "https://fccid.io/MSQWL500GPV2/RF-Exposure-Info/rf-exposure-791566",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS WL-500gP v1",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_WL-500gP_v1",
+      "date": "2022-09-17",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "msqwl500gpv2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQWL500GPV2/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - WL-500GP v2?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=23564",
+      "date": "2007-11-27",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQWL500GPV2\nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

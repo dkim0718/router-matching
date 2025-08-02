@@ -1,0 +1,65 @@
+{
+  "id": "de58da7c-a4ad-434c-902f-8382a383fe23",
+  "model": "sonar-pro",
+  "created": 1752342478,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 113,
+    "total_tokens": 173,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://emanual.robotis.com/docs/en/parts/controller/openrb-150/",
+    "https://store.geniecompany.com/products/3-button-dual-frequency-315-390-mhz-transmitter"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "OpenRB-150",
+      "url": "https://emanual.robotis.com/docs/en/parts/controller/openrb-150/",
+      "date": "2012-10-08",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Genie 3-Button Garage Door Opener Remote (Model G3T-R )",
+      "url": "https://store.geniecompany.com/products/3-button-dual-frequency-315-390-mhz-transmitter",
+      "date": "2025-06-13",
+      "last_updated": "2025-06-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][4]\n\nNo direct FCCID for the OpenRB OpenRB Light was found in the search results. Source [1] references OpenRB devices but does not list an FCCID for the OpenRB Light model. Source [4] gives technical details on an OpenRB-150 controller, but does not include any FCCID information. Without an explicit FCCID in the provided sources or publicly available documentation, it appears that the FCCID for the OpenRB OpenRB Light cannot be determined from current search results."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

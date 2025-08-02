@@ -1,0 +1,65 @@
+{
+  "id": "f31b42ac-dc73-4c55-91a7-38c992fb01b7",
+  "model": "sonar-pro",
+  "created": 1752343531,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/AMD",
+    "https://www.pcengines.ch/wrap2e1.htm",
+    "https://store.develooper.com/collections/pc-engines-wrap-boards",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.smallnetbuilder.com/everything-else/other-reviews/pcengineswirelessrouterapplicationplatformwrap1d2/"
+  ],
+  "search_results": [
+    {
+      "title": "AMD - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AMD",
+      "date": "2025-02-07",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "PC Engines wrap2e1 product file",
+      "url": "https://www.pcengines.ch/wrap2e1.htm",
+      "date": "2021-01-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PC Engines WRAP Boards - Develooper",
+      "url": "https://store.develooper.com/collections/pc-engines-wrap-boards",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PC Engines Wireless Router Application Platform (WRAP) reviewed",
+      "url": "https://www.smallnetbuilder.com/everything-else/other-reviews/pcengineswirelessrouterapplicationplatformwrap1d2/",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

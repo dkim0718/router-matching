@@ -1,0 +1,65 @@
+{
+  "id": "4cc9a40a-da73-4a76-b9b8-8d3479bd7781",
+  "model": "sonar-pro",
+  "created": 1752333942,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C7_series",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C7_v5.x",
+    "https://fccid.io/TE7",
+    "https://wikidevi.wi-cat.ru/2357",
+    "https://fccid.io/TE7C7V3/Label/FCC-ID-Label-2545150"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer C7 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C7_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer C7 v5.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C7_v5.x",
+      "date": "2020-04-04",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TP-Link Technologies Co., Ltd. FCC ID Applications (TE7)",
+      "url": "https://fccid.io/TE7",
+      "date": "2005-06-22",
+      "last_updated": "2025-01-02"
+    },
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/2357",
+      "date": "2023-01-23",
+      "last_updated": null
+    },
+    {
+      "title": "C7V3 AC1750 Wireless Dual Band Gigabit Router Label ... - FCC ID",
+      "url": "https://fccid.io/TE7C7V3/Label/FCC-ID-Label-2545150",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C7V3  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

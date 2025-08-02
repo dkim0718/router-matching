@@ -1,0 +1,65 @@
+{
+  "id": "48b0aa0f-c326-44f4-8f22-cf182bf5caac",
+  "model": "sonar-pro",
+  "created": 1752339935,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://d15yx0mnc9teae.cloudfront.net/sites/default/files/Motorola_SB6120_manual.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/Motorola_SURFboard_SB6120",
+    "http://gditechnology.com/manuals/Motorola-sb6120_data_sheet.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Arris"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] SB6120 - SURFboard\u00ae DOCSIS\u00ae 3.0 Cable Modem - Cloudfront.net",
+      "url": "https://d15yx0mnc9teae.cloudfront.net/sites/default/files/Motorola_SB6120_manual.pdf",
+      "date": null,
+      "last_updated": "2024-07-21"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Motorola SURFboard SB6120 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Motorola_SURFboard_SB6120",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-28"
+    },
+    {
+      "title": "[PDF] SURFboard SB6120 Cable Modem Data Sheet - GDI Technology, Inc.",
+      "url": "http://gditechnology.com/manuals/Motorola-sb6120_data_sheet.pdf",
+      "date": null,
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "Arris - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ACQSB6120\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

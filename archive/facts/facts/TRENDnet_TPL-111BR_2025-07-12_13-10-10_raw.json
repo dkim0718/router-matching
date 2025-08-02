@@ -1,0 +1,65 @@
+{
+  "id": "5627fc2d-69cd-49f4-a0a5-ac8b73a7d8b0",
+  "model": "sonar-pro",
+  "created": 1752340210,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 27,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Gemtek_WHRTC-100GW",
+    "https://techinfodepot.shoutwiki.com/wiki/Gemtek_WHRTC-100GW",
+    "https://fcc.report/company/Trendnet-Inc",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.trendnet.com/products/proddetail?prod=125_TPL-111BR"
+  ],
+  "search_results": [
+    {
+      "title": "Gemtek WHRTC-100GW",
+      "url": "https://deviwiki.com/wiki/Gemtek_WHRTC-100GW",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek WHRTC-100GW - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gemtek_WHRTC-100GW",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDNET, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Trendnet-Inc",
+      "date": "2024-01-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Wireless Powerline Router - TRENDnet TPL-111BR",
+      "url": "https://www.trendnet.com/products/proddetail?prod=125_TPL-111BR",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RYK-WHRB100; MXF-HR930819G  \nsources: [1];[2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

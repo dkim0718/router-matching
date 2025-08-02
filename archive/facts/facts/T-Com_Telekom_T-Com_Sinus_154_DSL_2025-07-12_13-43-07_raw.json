@@ -1,0 +1,65 @@
+{
+  "id": "318fece7-db0e-4c44-9ca0-2bc3c5b5a8ba",
+  "model": "sonar-pro",
+  "created": 1752342187,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 99,
+    "total_tokens": 168,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Tecom",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Sinus_154_data",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Sinus_154_data_II",
+    "https://www.manualslib.com/manual/2625682/T-Mobile-Syncup-Tracker.html?page=28"
+  ],
+  "search_results": [
+    {
+      "title": "Tecom - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tecom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "T-Com Sinus 154 data - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Sinus_154_data",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T-Com Sinus 154 data II - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Sinus_154_data_II",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Regulatory Notices And Cautions - T-Mobile SyncUP TRACKER ...",
+      "url": "https://www.manualslib.com/manual/2625682/T-Mobile-Syncup-Tracker.html?page=28",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No definitive FCCID found in provided sources for the T-Com / Telekom T-Com Sinus 154 DSL. The search results reference similar or related devices (such as T-Com Sinus 154 stick, T-Sinus 154data, and derivatives), but do not list a specific FCCID for the Sinus 154 DSL model itself[1][3][4][5].\n\nsources: [1]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

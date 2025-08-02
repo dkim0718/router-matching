@@ -1,0 +1,65 @@
+{
+  "id": "ed77e2c8-62af-4690-a481-bd49c2c7f4ad",
+  "model": "sonar-pro",
+  "created": 1752331337,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/W6RRNX-N150RT",
+    "https://fcc.report/company/Rosewill-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/Loopcomm_LP-8616",
+    "https://fccid.io/w6rrnxac600ubv2",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Rosewill"
+  ],
+  "search_results": [
+    {
+      "title": "W6RRNX-N150RT - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W6RRNX-N150RT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Rosewill Inc. FCC Filings",
+      "url": "https://fcc.report/company/Rosewill-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Loopcomm LP-8616 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Loopcomm_LP-8616",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID W6RRNX-AC600UBV2 AC600 Wireless Dual Band ...",
+      "url": "https://fccid.io/w6rrnxac600ubv2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Rosewill - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Rosewill",
+      "date": "2020-12-24",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VYTLP-8616  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

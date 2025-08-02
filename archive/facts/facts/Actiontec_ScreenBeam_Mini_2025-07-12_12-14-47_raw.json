@@ -1,0 +1,65 @@
+{
+  "id": "50b1f356-2639-44a1-95f1-9c93fe90b83e",
+  "model": "sonar-pro",
+  "created": 1752336887,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://supportsite.screenbeam.com/wp-content/documents/mini_2/ncs/screenbeam_mini_2_ncs_user_manual_v1.pdf",
+    "https://fccid.io/LNQ",
+    "https://fccid.io/LNQSBWD60A/User-Manual/Users-Manual-2346584",
+    "https://www.sharetechnote.com/html/Electronics_FCC_Search.html",
+    "https://fcc.report/FCC-ID/2APN5-ZBMINI"
+  ],
+  "search_results": [
+    {
+      "title": "ScreenBeam Mini 2 Wireless Display Receiver User Manual",
+      "url": "https://supportsite.screenbeam.com/wp-content/documents/mini_2/ncs/screenbeam_mini_2_ncs_user_manual_v1.pdf",
+      "date": null,
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "Actiontec Electronics Inc FCC ID Applications (LNQ)",
+      "url": "https://fccid.io/LNQ",
+      "date": "2001-12-04",
+      "last_updated": null
+    },
+    {
+      "title": "SBWD60A ScreenBeam Mini2 Wireless Display Receiver ...",
+      "url": "https://fccid.io/LNQSBWD60A/User-Manual/Users-Manual-2346584",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Electronics",
+      "url": "https://www.sharetechnote.com/html/Electronics_FCC_Search.html",
+      "date": null,
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "FCC ID 2APN5-ZBMINI",
+      "url": "https://fcc.report/FCC-ID/2APN5-ZBMINI",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQSBWD60A  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

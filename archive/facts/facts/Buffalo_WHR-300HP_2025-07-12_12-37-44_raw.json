@@ -1,0 +1,65 @@
+{
+  "id": "25ac282b-b221-4c4a-87c7-ee2c541be8b2",
+  "model": "sonar-pro",
+  "created": 1752338264,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Buffalo_WHR-300HP2",
+    "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+    "https://deviwiki.com/wiki/Buffalo",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WHR-300HP",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WHR-300HP2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WHR-300HP2",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "Default SSID (2.4GHz) - FC MODEL: WHR-HP-G54",
+      "url": "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Buffalo",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WHR-300HP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WHR-300HP",
+      "date": "2017-06-01",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101621-0  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

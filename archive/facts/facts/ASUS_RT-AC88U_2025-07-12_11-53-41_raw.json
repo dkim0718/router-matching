@@ -1,0 +1,65 @@
+{
+  "id": "7757b96d-fd57-4820-8ed3-bab304d92190",
+  "model": "sonar-pro",
+  "created": 1752335621,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/MSQ-RTGW00/Label/Label-Info-2624126.pdf",
+    "https://fccid.io/NCC/CCAF18LP1530T1/bQ0A25Xvq38=",
+    "https://fccid.io/NCC/CCAF15LP1580T2",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=316345",
+    "https://deviwiki.com/wiki/ASUS_RT-AC88U"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Untitled - FCC ID",
+      "url": "https://fccid.io/MSQ-RTGW00/Label/Label-Info-2624126.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Certificate RT-AX88U E - FCC ID",
+      "url": "https://fccid.io/NCC/CCAF18LP1530T1/bQ0A25Xvq38=",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC88U NCC CCAF15LP1580T2 - FCC ID",
+      "url": "https://fccid.io/NCC/CCAF15LP1580T2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Asus DSL-AC88U (Annex B)",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=316345",
+      "date": "2018-08-18",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC88U - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC88U",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTGW00  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

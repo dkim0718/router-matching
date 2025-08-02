@@ -1,0 +1,65 @@
+{
+  "id": "e22df1a3-0409-4c82-87dc-a2ac123a5849",
+  "model": "sonar-pro",
+  "created": 1752335109,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/NetComm_NB6Plus4W",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Dynalink_RTA1025W",
+    "https://deviwiki.com/wiki/Askey_RTA1435VW",
+    "https://www.tpg.com.au/helpdesk/pppoe/Dynalink_RTA1025W.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "NetComm NB6Plus4W",
+      "url": "https://wikidevi.wi-cat.ru/NetComm_NB6Plus4W",
+      "date": "2024-04-30",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Dynalink RTA1025W - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Dynalink_RTA1025W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Askey RTA1435VW",
+      "url": "https://deviwiki.com/wiki/Askey_RTA1435VW",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Dynalink RTA1025W",
+      "url": "https://www.tpg.com.au/helpdesk/pppoe/Dynalink_RTA1025W.pdf",
+      "date": null,
+      "last_updated": "2025-06-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XIA-N; H8N-RTA103XW  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

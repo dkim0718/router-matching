@@ -1,0 +1,65 @@
+{
+  "id": "620f142b-43d0-4722-8050-db4d511941b5",
+  "model": "sonar-pro",
+  "created": 1752343024,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Senao-Networks-Inc",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://fccid.io/2AXJ4EAP660HD",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR7161"
+  ],
+  "search_results": [
+    {
+      "title": "Senao Networks, Inc. - FCC Report",
+      "url": "https://fcc.report/company/Senao-Networks-Inc",
+      "date": "2024-12-02",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "FCC ID 2AXJ4EAP660HD AX3600 Wireless Dual-Band Multi ...",
+      "url": "https://fccid.io/2AXJ4EAP660HD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Atheros AR7161 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR7161",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NKR-DNMA-92  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

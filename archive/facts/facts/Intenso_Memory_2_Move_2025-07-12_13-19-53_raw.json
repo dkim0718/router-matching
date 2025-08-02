@@ -1,0 +1,65 @@
+{
+  "id": "3573a224-f379-4e9a-90f7-5feee601c2b5",
+  "model": "sonar-pro",
+  "created": 1752340793,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=SzVmMgBkn68",
+    "https://asset.conrad.com/media10/add/160267/c1/-/gl/000631907ML01/mode-demploi-631907-lecteur-de-donnees-wi-fi-intenso-memory2move-max.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_500GB_Black",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_1TB_Black"
+  ],
+  "search_results": [
+    {
+      "title": "Intenso Memory 2 Move - External hard drive with Wi-Fi function",
+      "url": "https://www.youtube.com/watch?v=SzVmMgBkn68",
+      "date": "2013-02-14",
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "[PDF] Memory 2 Move MAX - Conrad Electronic",
+      "url": "https://asset.conrad.com/media10/add/160267/c1/-/gl/000631907ML01/mode-demploi-631907-lecteur-de-donnees-wi-fi-intenso-memory2move-max.pdf",
+      "date": null,
+      "last_updated": "2024-03-13"
+    },
+    {
+      "title": "Intenso Memory 2 Move 500GB Black - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_500GB_Black",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Intenso Memory 2 Move 1TB Black - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_1TB_Black",
+      "date": "2022-03-07",
+      "last_updated": "2025-06-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

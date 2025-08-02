@@ -1,0 +1,65 @@
+{
+  "id": "554a9913-d5d9-4584-9c76-3434caaebf60",
+  "model": "sonar-pro",
+  "created": 1752336498,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 22,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_WAC_series",
+    "https://deviwiki.com/wiki/Netgear_WAC510",
+    "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Netgear_WAC730-23Skyworks_SKY85712-2D11-3BSKY11-2C_85712-2C_510WX-3B",
+    "https://www.downloads.netgear.com/files/GDC/WAC720/WAC720_730_RM_EN.pdf",
+    "https://device.report/m/e7893e6d4d2633a92498c53ab40c30a16f2067f7f4316d487f5c0c46a7e4b575.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WAC series",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WAC_series",
+      "date": "2022-08-03",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WAC510",
+      "url": "https://deviwiki.com/wiki/Netgear_WAC510",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WAC730 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Netgear_WAC730-23Skyworks_SKY85712-2D11-3BSKY11-2C_85712-2C_510WX-3B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ProSAFE Dual-Band Wireless AC Access Point WAC720 and ...",
+      "url": "https://www.downloads.netgear.com/files/GDC/WAC720/WAC720_730_RM_EN.pdf",
+      "date": "2016-02-02",
+      "last_updated": "2025-01-28"
+    },
+    {
+      "title": "ProSAFE Dual-Band Wireless AC Access Points WAC720 ...",
+      "url": "https://device.report/m/e7893e6d4d2633a92498c53ab40c30a16f2067f7f4316d487f5c0c46a7e4b575.pdf",
+      "date": "2016-03-04",
+      "last_updated": "2025-03-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY315300321\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

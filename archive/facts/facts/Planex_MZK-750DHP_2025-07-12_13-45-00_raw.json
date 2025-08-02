@@ -1,0 +1,65 @@
+{
+  "id": "ce5519b4-07ae-4be8-b773-335c7ecb37b8",
+  "model": "sonar-pro",
+  "created": 1752342300,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 97,
+    "total_tokens": 161,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Planex",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://lists.infradead.org/pipermail/openwrt-devel/2020-May/029308.html",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://gist.github.com/hkwi/e55b0454caa4c4a9477c"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Planex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Planex",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt-Devel] [PATCH v4] ramips: add support for TRENDnet ...",
+      "url": "http://lists.infradead.org/pipermail/openwrt-devel/2020-May/029308.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "planex MZK-750DHP boot sequence - GitHub Gist",
+      "url": "https://gist.github.com/hkwi/e55b0454caa4c4a9477c",
+      "date": "2015-08-29",
+      "last_updated": "2025-05-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [1][3][5]\n\nNo FCCID for the Planex MZK-750DHP was identified in the provided search results. None of the sources list an explicit FCCID for this model. Source [1] lists FCCIDs for other Planex devices, but not for the MZK-750DHP itself. If the device was not officially certified for the US market, it may not have an FCCID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "380a4c82-e4ed-4980-91c9-1bd90123a477",
+  "model": "sonar-pro",
+  "created": 1752338097,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 120,
+    "total_tokens": 183,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AZD4-WEHEAR1",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/2AZD4-64510D10",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/2AZD4-WEHEAR2"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2AZD4-WEHEAR1",
+      "url": "https://fcc.report/FCC-ID/2AZD4-WEHEAR1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID 2AZD4-64510D10 - Loewe Technology GmbH",
+      "url": "https://fccid.io/2AZD4-64510D10",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "fcc id 2azd4-wehear2 - Loewe Technology GmbH",
+      "url": "https://fccid.io/2AZD4-WEHEAR2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nThere is no direct match for Loewe WMDR-143N in the provided FCC databases or results. The closest matches are other Loewe wireless products (such as WEHEAR1, WEHEAR2, and WE.BEAM), all with grantee code 2AZD4, but none match the specific model \"WMDR-143N.\" If you have access to the device, check its label for an FCC ID or try searching for alternative names or model numbers associated with this product."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

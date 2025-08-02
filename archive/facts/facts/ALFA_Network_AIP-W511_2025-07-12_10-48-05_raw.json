@@ -1,0 +1,65 @@
+{
+  "id": "daf9c7fa-22f6-4dd4-b90d-55de3e539d10",
+  "model": "sonar-pro",
+  "created": 1752331685,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.wifi-stock.com/details/alfa-network-802-11n-standard-wireless-travel-router-aip-w511.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/ALFA_Network_AIP-W511",
+    "https://wikidevi.wi-cat.ru/List_of_ALFA_Network_Wireless_Devices",
+    "https://www.manualslib.com/manual/1338160/Alfa-Network-Aip-W511.html"
+  ],
+  "search_results": [
+    {
+      "title": "ALFA NETWORK 802.11n standard 5 in 1 Wireless Travel ...",
+      "url": "https://www.wifi-stock.com/details/alfa-network-802-11n-standard-wireless-travel-router-aip-w511.html",
+      "date": "2024-01-01",
+      "last_updated": "2024-10-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ALFA Network AIP-W511",
+      "url": "https://wikidevi.wi-cat.ru/ALFA_Network_AIP-W511",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "List of ALFA Network Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ALFA_Network_Wireless_Devices",
+      "date": "2020-12-16",
+      "last_updated": null
+    },
+    {
+      "title": "Alfa Network AIP-W511 Quick Installation Manual",
+      "url": "https://www.manualslib.com/manual/1338160/Alfa-Network-Aip-W511.html",
+      "date": "2018-01-06",
+      "last_updated": "2025-06-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AB87511  \nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

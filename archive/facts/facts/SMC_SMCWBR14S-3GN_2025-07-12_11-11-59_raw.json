@@ -1,0 +1,65 @@
+{
+  "id": "bb104465-40e9-458c-a2b7-837f8676c07a",
+  "model": "sonar-pro",
+  "created": 1752333119,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V8YSMCWBR14SN3",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCWBR14S-N3",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14S-N3",
+    "https://www.cleancss.com/router-default/SMC/SMCWBR14S-3GN",
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID V8YSMCWBR14SN3",
+      "url": "https://fcc.report/FCC-ID/V8YSMCWBR14SN3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14S-N3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCWBR14S-N3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14S-N3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14S-N3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC SMCWBR14S-3GN Default Router Login and Password",
+      "url": "https://www.cleancss.com/router-default/SMC/SMCWBR14S-3GN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14S-N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V8YSMCWBR14SN3  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

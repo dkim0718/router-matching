@@ -1,0 +1,65 @@
+{
+  "id": "f194ea3d-d19a-4cd2-96a6-bf2d39001da7",
+  "model": "sonar-pro",
+  "created": 1752338681,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 16,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Adtran_Bluesocket_BSAP-1925",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/HDCWLAN192XF1/1930163.pdf",
+    "https://fcc.report/FCC-ID/HDCBSAP6040V1",
+    "https://wikidevi.wi-cat.ru/Adtran_Bluesocket_BSAP-1930"
+  ],
+  "search_results": [
+    {
+      "title": "Adtran Bluesocket BSAP-1925 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Adtran_Bluesocket_BSAP-1925",
+      "date": null,
+      "last_updated": "2024-07-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "6710A4353040-BSAP-1925 LABEL-o.ai",
+      "url": "https://fcc.report/FCC-ID/HDCWLAN192XF1/1930163.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "hdcbsap6040v1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/HDCBSAP6040V1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Adtran Bluesocket BSAP-1930",
+      "url": "https://wikidevi.wi-cat.ru/Adtran_Bluesocket_BSAP-1930",
+      "date": "2021-01-15",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HDCWLAN192XF1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

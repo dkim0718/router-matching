@@ -1,0 +1,65 @@
+{
+  "id": "37dcf81e-726d-44fe-9868-493592449058",
+  "model": "sonar-pro",
+  "created": 1752333534,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.trendnet.com/support/support-detail.asp?prod=235_TEW-712BR",
+    "https://modemly.com/TRENDnet-TEW-712BR-router-setup",
+    "https://downloads.trendnet.com/TEW-712BR/manuals/UG_TEW-712BR(1.01).pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://archive.org/details/manualsbase-id-240184"
+  ],
+  "search_results": [
+    {
+      "title": "N150 Wireless Router - TRENDnet TEW-712BR",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=235_TEW-712BR",
+      "date": "2017-07-28",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "TRENDnet TEW-712BR Router Login and Password",
+      "url": "https://modemly.com/TRENDnet-TEW-712BR-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] TRENDnet User's Guide Table of Contents",
+      "url": "https://downloads.trendnet.com/TEW-712BR/manuals/UG_TEW-712BR(1.01).pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TRENDnet Trendnet Tew-712br Wireless Router TEW712BR user ...",
+      "url": "https://archive.org/details/manualsbase-id-240184",
+      "date": "2020-08-13",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTEW712BR  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

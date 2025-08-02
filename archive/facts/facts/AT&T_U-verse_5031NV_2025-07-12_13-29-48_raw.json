@@ -1,0 +1,65 @@
+{
+  "id": "aa0c5dca-d1db-445d-ab4b-a6618a4aa918",
+  "model": "sonar-pro",
+  "created": 1752341388,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/AT&T_U-verse_5031NV",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://router-network.com/at-t/u-verse-5031nv",
+    "https://www.att.com/support/article/u-verse-high-speed-internet/KM1010361/",
+    "https://techinfodepot.shoutwiki.com/wiki/AT&T"
+  ],
+  "search_results": [
+    {
+      "title": "AT&T U-verse 5031NV - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AT&T_U-verse_5031NV",
+      "date": "2009-01-01",
+      "last_updated": "2024-12-31"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AT&T - U-verse 5031NV Default Login and Password",
+      "url": "https://router-network.com/at-t/u-verse-5031nv",
+      "date": null,
+      "last_updated": "2025-01-21"
+    },
+    {
+      "title": "Restart your Wi-Fi gateway or modem",
+      "url": "https://www.att.com/support/article/u-verse-high-speed-internet/KM1010361/",
+      "date": "2025-04-02",
+      "last_updated": null
+    },
+    {
+      "title": "AT&T - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AT&T",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified[1]\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

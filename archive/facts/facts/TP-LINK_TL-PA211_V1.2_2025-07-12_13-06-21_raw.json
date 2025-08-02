@@ -1,0 +1,65 @@
+{
+  "id": "50a0da8e-f73c-477b-bd39-96853a0c74a5",
+  "model": "sonar-pro",
+  "created": 1752339981,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/us/support/download/tl-pa211/",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fccid.io/2AXJ4EAP211BRG",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=m4EaW_iqqVc"
+  ],
+  "search_results": [
+    {
+      "title": "Download for TL-PA211 V2 - TP-Link",
+      "url": "https://www.tp-link.com/us/support/download/tl-pa211/",
+      "date": "2025-05-29",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "FCC ID 2AXJ4EAP211BRG 5GHz 867Mbps Indoor/Outdoor Access ...",
+      "url": "https://fccid.io/2AXJ4EAP211BRG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TL-PA211KIT HomePlug Introduction - YouTube",
+      "url": "https://www.youtube.com/watch?v=m4EaW_iqqVc",
+      "date": "2012-07-04",
+      "last_updated": "2025-01-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "03928b87-5038-4f25-8681-51d81f75d086",
+  "model": "sonar-pro",
+  "created": 1752333415,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/JI5D3GN301",
+    "https://wikidevi.wi-cat.ru/SMC_SMCD3GNV3",
+    "https://fccid.io/2ATPY-SMC-V3",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCD3GNV3",
+    "https://fccid.io/JI5D3GN301"
+  ],
+  "search_results": [
+    {
+      "title": "JI5D3GN301 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/JI5D3GN301",
+      "date": "2012-03-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC SMCD3GNV3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCD3GNV3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AXIOMTEK SMC Series SMC-V3 FCC ID 2ATPY-SMC-V3",
+      "url": "https://fccid.io/2ATPY-SMC-V3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCD3GNV3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCD3GNV3",
+      "date": "2012-11-26",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "FCC ID JI5D3GN301 DOCSIS 3.0 Wireless Cable Modem Gateway ...",
+      "url": "https://fccid.io/JI5D3GN301",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JI5-D3GNV3  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

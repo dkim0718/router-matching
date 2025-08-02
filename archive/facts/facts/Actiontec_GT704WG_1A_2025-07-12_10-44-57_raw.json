@@ -1,0 +1,65 @@
+{
+  "id": "7a6b9d07-a29c-4eb2-862d-d5418facb7be",
+  "model": "sonar-pro",
+  "created": 1752331497,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Actiontec_GT704WG",
+    "https://fcc.report/FCC-ID/LNQGT704WGRV",
+    "https://fcc.report/FCC-ID/LNQGT704",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Actiontec_GT704WG_Rev._B"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec GT704WG - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Actiontec_GT704WG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID LNQGT704WGRV",
+      "url": "https://fcc.report/FCC-ID/LNQGT704WGRV",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "lnqgt704 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/LNQGT704",
+      "date": "2004-03-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Actiontec GT704WG Rev. B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Actiontec_GT704WG_Rev._B",
+      "date": "2008-07-11",
+      "last_updated": "2025-03-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQGT704  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "bab83778-b169-450d-acf7-01231877e804",
+  "model": "sonar-pro",
+  "created": 1752339722,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 111,
+    "total_tokens": 172,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://linux-sunxi.org/Cubietech_Cubieboard2",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "http://www.cubietech.com/product-detail/cubieboard2/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Cubietech Cubieboard2 - linux-sunxi.org",
+      "url": "https://linux-sunxi.org/Cubietech_Cubieboard2",
+      "date": "2021-12-28",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "CubieBoard2 - CubieTech",
+      "url": "http://www.cubietech.com/product-detail/cubieboard2/",
+      "date": null,
+      "last_updated": "2025-06-08"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3]\n\nNo FCC ID could be identified for the Cubitech Cubieboard2 in the available information. The product appears to be primarily marketed as an open-source development board, and there is no evidence in the search results that it has been certified with an FCC ID. If the device is used with wireless modules (e.g., WiFi dongles), those modules themselves may carry an FCC ID, but the base Cubieboard2 does not have a unique FCC ID listed in the provided sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d808a05d-96ca-434b-8dc1-d78c8342c6d7",
+  "model": "sonar-pro",
+  "created": 1752338267,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Scientific_Atlanta_DPR362",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://wikidevi.wi-cat.ru/Askey",
+    "https://deviwiki.com/wiki/Askey"
+  ],
+  "search_results": [
+    {
+      "title": "Scientific Atlanta DPR362 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Scientific_Atlanta_DPR362",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Askey",
+      "url": "https://wikidevi.wi-cat.ru/Askey",
+      "date": "2019-05-08",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Askey",
+      "url": "https://deviwiki.com/wiki/Askey",
+      "date": "2019-05-08",
+      "last_updated": "2025-03-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8N-BTM850W  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

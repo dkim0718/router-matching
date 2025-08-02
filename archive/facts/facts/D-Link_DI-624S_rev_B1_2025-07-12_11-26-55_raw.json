@@ -1,0 +1,65 @@
+{
+  "id": "0210422a-3cac-4560-b11c-2b1ea464d00e",
+  "model": "sonar-pro",
+  "created": 1752334014,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 24,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DI-624S_rev_B1",
+    "https://fcc.report/FCC-ID/KA2DI624E1",
+    "https://deviwiki.com/wiki/D-Link_DGL-4300_rev_A2",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "http://legacyfiles.us.dlink.com/DI-624S/REVA/DI-624S_DATASHEET_1.00_EN.PDF"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-624S rev B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-624S_rev_B1",
+      "date": "2021-12-21",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "KA2DI624E1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DI624E1",
+      "date": "2005-12-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DGL-4300 rev A2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DGL-4300_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "[PDF] DI-624S Wireless 108G USB Storage Router - D-Link",
+      "url": "http://legacyfiles.us.dlink.com/DI-624S/REVA/DI-624S_DATASHEET_1.00_EN.PDF",
+      "date": null,
+      "last_updated": "2024-01-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK2005030148-1  \nsources: [1]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

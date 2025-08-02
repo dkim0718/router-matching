@@ -1,0 +1,65 @@
+{
+  "id": "fb1fc430-0c8c-4b9d-b1ca-dc3c87ad6fd0",
+  "model": "sonar-pro",
+  "created": 1752340176,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q87-08177",
+    "https://fccid.io/Q87-EA8300",
+    "https://wiki.dd-wrt.com/wiki/index.php/Linksys_EA8250",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_EA8250",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Q87-08177 LINKSYS MAX-STREAM AC2600 MU-MIMO ...",
+      "url": "https://fccid.io/Q87-08177",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q87-EA8300 Linksys Tri-Band Wireless-AC Router by ...",
+      "url": "https://fccid.io/Q87-EA8300",
+      "date": "2018-09-04",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "Linksys EA8250 - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Linksys_EA8250",
+      "date": "2024-09-15",
+      "last_updated": "2024-11-10"
+    },
+    {
+      "title": "Linksys EA8250 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_EA8250",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-EA8300  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

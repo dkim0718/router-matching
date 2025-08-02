@@ -1,0 +1,65 @@
+{
+  "id": "774cdf9d-d5b1-4ba4-b807-31c465c25a36",
+  "model": "sonar-pro",
+  "created": 1752338216,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 32,
+    "total_tokens": 99,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_LWC-L10_v1.0R",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.trendnet.com/langru/support/support-detail.asp?prod=110_TWC-L10",
+    "https://deviwiki.com/wiki/List_of_Camera_Devices",
+    "https://wikidevi.wi-cat.ru/List_of_Camera_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet LWC-L10 v1.0R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_LWC-L10_v1.0R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Indoor HD WiFi Light Bulb Surveillance Camera",
+      "url": "https://www.trendnet.com/langru/support/support-detail.asp?prod=110_TWC-L10",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Camera Devices",
+      "url": "https://deviwiki.com/wiki/List_of_Camera_Devices",
+      "date": "2018-02-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Camera Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Camera_Devices",
+      "date": "2024-11-17",
+      "last_updated": "2025-04-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TWCL10; 2AF8P-WB101U  \nsources: [1]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

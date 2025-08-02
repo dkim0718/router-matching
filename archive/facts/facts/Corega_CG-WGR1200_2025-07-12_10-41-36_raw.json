@@ -1,0 +1,65 @@
+{
+  "id": "87fcd557-f0f2-424f-80c1-38b8821ece45",
+  "model": "sonar-pro",
+  "created": 1752331296,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 93,
+    "total_tokens": 155,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WGR1200",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/allied-telesis",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Elecom"
+  ],
+  "search_results": [
+    {
+      "title": "Corega CG-WGR1200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WGR1200",
+      "date": "2013-01-01",
+      "last_updated": "2025-01-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Allied Telesis Holdings KK - device.report",
+      "url": "https://device.report/allied-telesis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Elecom - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Elecom",
+      "date": "2020-12-29",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][5]\n\nNo definitive FCC ID for the Corega CG-WGR1200 was found in the available sources. The search results reference the device and its technical specifications but do not list an actual FCC ID. It is possible that this device was not released in the US market or was certified under a different branding or manufacturer, which may explain the absence of an FCC ID in public databases."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

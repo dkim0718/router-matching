@@ -1,0 +1,65 @@
+{
+  "id": "9d9c01d9-aa46-40a1-993d-a960b8fc5d36",
+  "model": "sonar-pro",
+  "created": 1752343174,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-1-1-ip.co/manuals/615.pdf",
+    "https://alchemydynamix.com/sonicwall-tz-105w-wireless-apl22-09c-security-firewall-sino-american-adapter-U1pWWV1ZTVxOXFhe",
+    "https://wikidevi.wi-cat.ru/SonicWALL",
+    "https://www.192-168-1-1-ip.co/router/sonicwall/tz-105w-apl22-09c/615/",
+    "https://fcc.report/FCC-ID/QWU-027/321350.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Check Package Contents Connect Devices Run the Setup Wizard ...",
+      "url": "https://www.192-168-1-1-ip.co/manuals/615.pdf",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "Sonicwall TZ 105W Wireless APL22-09C Security Firewall & Sino ...",
+      "url": "https://alchemydynamix.com/sonicwall-tz-105w-wireless-apl22-09c-security-firewall-sino-american-adapter-U1pWWV1ZTVxOXFhe",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SonicWALL - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SonicWALL",
+      "date": "2021-06-22",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "SonicWALL TZ 105W (APL22-09C) Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/sonicwall/tz-105w-apl22-09c/615/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] SonicWALL Internet Security Appliance - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QWU-027/321350.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QWU-09C  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

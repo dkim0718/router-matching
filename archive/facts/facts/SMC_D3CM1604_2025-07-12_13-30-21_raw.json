@@ -1,0 +1,65 @@
+{
+  "id": "d4d14b71-1198-4f8b-a558-07672a9e8d31",
+  "model": "sonar-pro",
+  "created": 1752341421,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Time_Warner",
+    "https://modemly.com/SMC-D3CM1604-router-setup",
+    "https://www.cox.com/content/dam/cox/residential/support/internet/print_media/SMCD3CM1604_UserGuide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Time Warner - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Time_Warner",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC D3CM1604 Router Login and Password - Modemly",
+      "url": "https://modemly.com/SMC-D3CM1604-router-setup",
+      "date": null,
+      "last_updated": "2023-11-14"
+    },
+    {
+      "title": "[PDF] D3CM1604 DOCSIS 3.0 Cable Modem Administrator Manual - Cox",
+      "url": "https://www.cox.com/content/dam/cox/residential/support/internet/print_media/SMCD3CM1604_UserGuide.pdf",
+      "date": null,
+      "last_updated": "2025-04-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

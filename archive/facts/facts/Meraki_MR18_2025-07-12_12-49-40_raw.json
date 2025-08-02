@@ -1,0 +1,65 @@
+{
+  "id": "3a405bd0-0cd9-461f-b0a7-7bc739ff3e1a",
+  "model": "sonar-pro",
+  "created": 1752338980,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 18,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_Meraki_MR18",
+    "https://openwrt.org/toh/hwdata/meraki/meraki_mr18",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/UDX-60099010/User-Manual/User-Manual-4580900",
+    "https://fcc.report/FCC-ID/YNGMR18-8008/1863756.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco Meraki MR18 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_Meraki_MR18",
+      "date": "2022-05-20",
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "Meraki MR18 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/meraki/meraki_mr18",
+      "date": "2025-05-14",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Meraki MR36-HW 60099010 Wi-Fi 6 Access Point User Manual ...",
+      "url": "https://fccid.io/UDX-60099010/User-Manual/User-Manual-4580900",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] MR18 User Manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/YNGMR18-8008/1863756.pdf",
+      "date": null,
+      "last_updated": "2024-08-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UDX-60026010  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

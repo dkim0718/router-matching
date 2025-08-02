@@ -1,0 +1,65 @@
+{
+  "id": "3093943e-efa9-4693-99df-7b0167902b47",
+  "model": "sonar-pro",
+  "created": 1752334612,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/SWX-AMGPRO",
+    "https://www.ui.com.cn/compliance/",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_airGateway",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/SWX-AMGPRO/2611868.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks, . airGateway PRO AMGPRO FCC ID SWX ...",
+      "url": "https://fccid.io/SWX-AMGPRO",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "\u4f18\u500d\u5feb\u7f51\u7edc\u6280\u672f\u54a8\u8be2\uff08\u4e0a\u6d77\uff09\u6709\u9650\u516c\u53f8 | UI - \u5b89\u89c4",
+      "url": "https://www.ui.com.cn/compliance/",
+      "date": "2025-01-01",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "Ubiquiti Networks airGateway - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_airGateway",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] AMG-PRO Label - v05 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/SWX-AMGPRO/2611868.pdf",
+      "date": "2014-10-27",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-AMGPRO  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ea01a0b5-c442-446e-9384-c751993ec869",
+  "model": "sonar-pro",
+  "created": 1752341349,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.alliedtelesis.com/sites/default/files/documents/datasheets/wr2304n_ds.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Encore_ENHWI-2AN3",
+    "https://fcc.report/FCC-ID/RSL-WR2304N/2451554.pdf",
+    "https://www.manua.ls/allied-telesis/at-wr2304n/manual",
+    "https://device.report/fccid/rslwr2304n"
+  ],
+  "search_results": [
+    {
+      "title": "AT-WR2304N",
+      "url": "https://www.alliedtelesis.com/sites/default/files/documents/datasheets/wr2304n_ds.pdf",
+      "date": null,
+      "last_updated": "2023-11-13"
+    },
+    {
+      "title": "Encore ENHWI-2AN3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore_ENHWI-2AN3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RF EXPOSURE REPORT",
+      "url": "https://fcc.report/FCC-ID/RSL-WR2304N/2451554.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User manual Allied Telesis AT-WR2304N (English - routers",
+      "url": "https://www.manua.ls/allied-telesis/at-wr2304n/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wireless Router",
+      "url": "https://device.report/fccid/rslwr2304n",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RSL-WR2304N  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

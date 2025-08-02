@@ -1,0 +1,65 @@
+{
+  "id": "bccfaa21-9afd-4640-a60f-50f5bb5dd22f",
+  "model": "sonar-pro",
+  "created": 1752333214,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 21,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/K7SF7D6301V3/Label/label-1345971",
+    "https://deviwiki.com/wiki/Belkin_F7D2301",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F7D6301_v1",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=523607",
+    "https://fcc.report/FCC-ID/K7SF7D6301V4/1357682.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "F7D6301V3 Surf N300 Wireless N Router Label Diagram A4 Belkin .",
+      "url": "https://fccid.io/K7SF7D6301V3/Label/label-1345971",
+      "date": "2010-09-20",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F7D2301 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F7D2301",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F7D6301 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F7D6301_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Belkin F7D6301 v1 DD-Wrt Support?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=523607",
+      "date": "2011-01-09",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Belkin International, Inc. Power of Attorney - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF7D6301V4/1357682.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF7D2301V1\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

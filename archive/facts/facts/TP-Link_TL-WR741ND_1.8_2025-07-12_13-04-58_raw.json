@@ -1,0 +1,65 @@
+{
+  "id": "7e31458a-a717-4f5e-b4fe-34d3204386db",
+  "model": "sonar-pro",
+  "created": 1752339898,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 17,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v4.3",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=671793",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR741ND_v1.9",
+    "https://fccid.io/ANATEL/02362-09-03177/Manual-do-usuario/D78AA4F9-1D80-4046-8FEA-EF7915DCD5D9",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v1.6"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR741ND v4.3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v4.3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "View topic - TP-Link WR741ND Firmware. - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=671793",
+      "date": "2012-02-28",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR741ND v1.9 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR741ND_v1.9",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "TL-WR741ND, TP-LINK Technologies Co., Ltd. - FCC ID",
+      "url": "https://fccid.io/ANATEL/02362-09-03177/Manual-do-usuario/D78AA4F9-1D80-4046-8FEA-EF7915DCD5D9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR741ND v1.6 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v1.6",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR741NX  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "bfa15a7b-068a-4dbb-9465-1aba1c928631",
+  "model": "sonar-pro",
+  "created": 1752339142,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 81,
+    "total_tokens": 143,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Huawei_EchoLife_HG612_v1",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://kitz.co.uk/routers/hg612unlock.htm",
+    "https://kitz.co.uk/routers/hg612hacking.htm",
+    "https://support.aa.net.uk/Router_-_EchoLife_HG612"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei EchoLife HG612 v1",
+      "url": "https://deviwiki.com/wiki/Huawei_EchoLife_HG612_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Huawei HG612 FTTC Modem & Line Stats",
+      "url": "https://kitz.co.uk/routers/hg612unlock.htm",
+      "date": null,
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "Unlocking the Huawei HG612 - Kitz",
+      "url": "https://kitz.co.uk/routers/hg612hacking.htm",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Router - EchoLife HG612 - AAISP Support Site",
+      "url": "https://support.aa.net.uk/Router_-_EchoLife_HG612",
+      "date": "2021-11-11",
+      "last_updated": "2025-06-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources  \nsources: [1][3][5]\n\nNone of the provided search results list the FCCID for the Huawei EchoLife HG612 v1. If the FCCID is physically present, it can typically be found on a label on the bottom of the device. Otherwise, it might not have an FCCID if it was manufactured specifically for non-US markets."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

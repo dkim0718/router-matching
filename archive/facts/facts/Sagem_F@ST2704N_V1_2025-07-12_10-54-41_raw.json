@@ -1,0 +1,65 @@
+{
+  "id": "766a8ac9-4193-4e3c-8e10-dfde9d2c7f5f",
+  "model": "sonar-pro",
+  "created": 1752332081,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_2804_V5",
+    "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_2804_V7",
+    "https://openwrt.org/toh/hwdata/sagem/sagem_fast2704_v2",
+    "https://fccid.io/VW3FAST2704N/User-Manual/User-Manual-2145943",
+    "https://aparcar.org/openwrt-devices/devices/sagem_fast2704n_v1/"
+  ],
+  "search_results": [
+    {
+      "title": "Sagemcom F@ST 2804 V5 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_2804_V5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sagemcom F@ST 2804 V7 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_2804_V7",
+      "date": "2022-05-15",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: Sagem F@ST2704 V2",
+      "url": "https://openwrt.org/toh/hwdata/sagem/sagem_fast2704_v2",
+      "date": "2025-05-27",
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "FAST2704N WIRELESS ADSL ROUTER User Manual QIG ...",
+      "url": "https://fccid.io/VW3FAST2704N/User-Manual/User-Manual-2145943",
+      "date": "2013-12-18",
+      "last_updated": "2024-12-29"
+    },
+    {
+      "title": "Info about sagem_fast2704n_v1 | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/sagem_fast2704n_v1/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VW3FAST2704N  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

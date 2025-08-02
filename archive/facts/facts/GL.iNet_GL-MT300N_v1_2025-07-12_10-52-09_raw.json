@@ -1,0 +1,65 @@
+{
+  "id": "cf9fd67c-3da7-41fb-8e05-c0da2d27d9f9",
+  "model": "sonar-pro",
+  "created": 1752331929,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/gl.inet/gl.inet_gl-mt300n_v2",
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/GL.iNet_GL-MT300N-V3_(VIXMINI)",
+    "https://fcc.report/FCC-ID/2AFIW-MT300N",
+    "https://docs.gl-inet.com/router/en/4/faq/where_to_find_the_device_id_mac_sn/",
+    "https://wikidevi.wi-cat.ru/GL.iNet"
+  ],
+  "search_results": [
+    {
+      "title": "GL.iNet GL-MT300N v2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/gl.inet/gl.inet_gl-mt300n_v2",
+      "date": "2025-05-28",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "GL.iNet GL-MT300N-V3 (VIXMINI) - TechInfoDepot",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/GL.iNet_GL-MT300N-V3_(VIXMINI)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2AFIW-MT300N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AFIW-MT300N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Find device info - GL.iNet Router Docs 4",
+      "url": "https://docs.gl-inet.com/router/en/4/faq/where_to_find_the_device_id_mac_sn/",
+      "date": "2000-01-01",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "GL.iNet - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/GL.iNet",
+      "date": "2024-07-13",
+      "last_updated": "2025-06-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AFIW-MT300N  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

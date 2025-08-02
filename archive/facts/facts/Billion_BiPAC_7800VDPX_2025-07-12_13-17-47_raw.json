@@ -1,0 +1,65 @@
+{
+  "id": "fdbc0762-ef17-472d-8cf7-f299d187a39e",
+  "model": "sonar-pro",
+  "created": 1752340667,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pccasegear.com/products/21780/billion-7800vdpx-wireless-n-adsl2-voip-modem-router",
+    "https://fccid.io/QI3BIL-7800NEX/Label/ID-Label-Location-Info-1394697",
+    "https://archive.org/stream/manualzz-id-814479/814479_djvu.txt",
+    "https://fccid.io/QI3BIL-7800NEX",
+    "https://www.manualslib.com/manual/820912/Billion-Bipac-7800vdpox.html"
+  ],
+  "search_results": [
+    {
+      "title": "Billion 7800VDPX Wireless-N ADSL2+ VoIP Modem Router",
+      "url": "https://www.pccasegear.com/products/21780/billion-7800vdpx-wireless-n-adsl2-voip-modem-router",
+      "date": "2020-02-02",
+      "last_updated": "2024-12-05"
+    },
+    {
+      "title": "Billion Electric 3G/Wireless-N Dual WAN ADSL2+ Firewall Router",
+      "url": "https://fccid.io/QI3BIL-7800NEX/Label/ID-Label-Location-Info-1394697",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Full text of \"Billion BiPAC 7800VDPX User manual\"",
+      "url": "https://archive.org/stream/manualzz-id-814479/814479_djvu.txt",
+      "date": "2007-12-04",
+      "last_updated": "2024-11-11"
+    },
+    {
+      "title": "FCC ID QI3BIL-7800NEX 3G/Wireless-N Dual WAN ADSL2+ ...",
+      "url": "https://fccid.io/QI3BIL-7800NEX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Billion BiPAC 7800VDPOX User Manual",
+      "url": "https://www.manualslib.com/manual/820912/Billion-Bipac-7800vdpox.html",
+      "date": "2014-12-18",
+      "last_updated": "2025-06-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3BIL-7800NEX  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

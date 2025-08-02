@@ -1,0 +1,65 @@
+{
+  "id": "fb45e6d8-98d4-4697-8229-19041420b814",
+  "model": "sonar-pro",
+  "created": 1752338807,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 21,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/K7SF5D7230D",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7330_v1",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://device.report/belkin/f5d7050"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin , . Wireless G Router F5D7230D FCC ID K7SF5D7230D",
+      "url": "https://fccid.io/K7SF5D7230D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices - DD-WRT | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "Belkin F5D7330 v1",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7330_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7050 - Wireless G USB Network Adaptor",
+      "url": "https://device.report/belkin/f5d7050",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7130A  \nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

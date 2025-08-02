@@ -1,0 +1,65 @@
+{
+  "id": "90f9ebb8-ed99-4272-aa3c-2b25c98a9caa",
+  "model": "sonar-pro",
+  "created": 1752340978,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 14,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.ccsleeds.co.uk/kb/routers/zoom-adsl-x4-5551-userguide.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://itinstock.com/zoom-5551-series-1011-ethernet-usb-adsl-x4-modem-with-ac-power-adapter-38771-p.asp",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/BDN"
+  ],
+  "search_results": [
+    {
+      "title": "ADSL Modem X4",
+      "url": "https://www.ccsleeds.co.uk/kb/routers/zoom-adsl-x4-5551-userguide.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Zoom 5551 Series 1011 Ethernet USB ADSL x4 Modem ...",
+      "url": "https://itinstock.com/zoom-5551-series-1011-ethernet-usb-adsl-x4-modem-with-ac-power-adapter-38771-p.asp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Zoom Telephonics, Inc FCC ID Applications (BDN)",
+      "url": "https://fccid.io/BDN",
+      "date": "2010-02-03",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDN5551  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

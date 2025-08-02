@@ -1,0 +1,65 @@
+{
+  "id": "d75a9a40-0025-4e32-b241-8de5c77e1aba",
+  "model": "sonar-pro",
+  "created": 1752341942,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_DSL-N12U_rev_B1",
+    "https://deviwiki.com/wiki/ASUS_DSL-N14U",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N12U_rev_B1",
+    "https://router-network.com/asus/dsl-n12u-rev-b1",
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/ASUS/802dot11n"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS DSL-N12U rev B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_DSL-N12U_rev_B1",
+      "date": "2020-01-15",
+      "last_updated": "2025-03-02"
+    },
+    {
+      "title": "ASUS DSL-N14U - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_DSL-N14U",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ASUS DSL-N12U rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N12U_rev_B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS - DSL-N12U rev B1 Default Login and Password",
+      "url": "https://router-network.com/asus/dsl-n12u-rev-b1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DeviWiki:Network/Hardware Specific/ASUS/802dot11n - DeviWiki ...",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/ASUS/802dot11n",
+      "date": "2016-06-13",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQDSLN12UB1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

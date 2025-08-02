@@ -1,0 +1,65 @@
+{
+  "id": "006408e8-1e3a-414f-8221-bc7fb18f8260",
+  "model": "sonar-pro",
+  "created": 1752342935,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Belkin_F5D7234-4_v4",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=77291&sid=563c2e91043959881e71265a65aabd74",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7234-4_v3",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+    "https://fcc.report/FCC-ID/K7SF5D7234-4A/982350.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D7234-4 v4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D7234-4_v4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - Belkin F5D7234-4 v1 Possible? - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=77291&sid=563c2e91043959881e71265a65aabd74",
+      "date": "2010-08-15",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7234-4 v3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7234-4_v3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Belkin",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+      "date": "2010-03-16",
+      "last_updated": "2025-05-31"
+    },
+    {
+      "title": "[PDF] Declaration of Conformity - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7234-4A/982350.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7234-4A  \nsources: [2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

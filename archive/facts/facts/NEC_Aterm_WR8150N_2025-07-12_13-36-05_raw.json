@@ -1,0 +1,58 @@
+{
+  "id": "2b7aabb1-d3b0-4b99-9435-960107237a95",
+  "model": "sonar-pro",
+  "created": 1752341765,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/NEC_Aterm_WR8150N",
+    "https://wikidevi.wi-cat.ru/NEC",
+    "https://techinfodepot.shoutwiki.com/wiki/NEC_Aterm_WR9500N",
+    "https://techinfodepot.shoutwiki.com/wiki/NEC_Aterm_WR8150N"
+  ],
+  "search_results": [
+    {
+      "title": "NEC Aterm WR8150N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/NEC_Aterm_WR8150N",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-19"
+    },
+    {
+      "title": "NEC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/NEC",
+      "date": "2019-04-08",
+      "last_updated": "2024-09-17"
+    },
+    {
+      "title": "NEC Aterm WR9500N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NEC_Aterm_WR9500N",
+      "date": "2011-06-10",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "NEC Aterm WR8150N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NEC_Aterm_WR8150N",
+      "date": null,
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified or none found  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

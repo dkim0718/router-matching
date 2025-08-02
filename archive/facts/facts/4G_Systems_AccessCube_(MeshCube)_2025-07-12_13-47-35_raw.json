@@ -1,0 +1,65 @@
+{
+  "id": "e49b9b5f-cc4c-461c-a95d-a684d0858aba",
+  "model": "sonar-pro",
+  "created": 1752342455,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 12,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/4G_Systems_AccessCube",
+    "https://fccid.io/2AP3S-CUBEGPS",
+    "https://fcc.report/FCC-ID/QISE5180S-517/2407283.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.tp-link.com/ph/home-networking/deco/deco-m4/"
+  ],
+  "search_results": [
+    {
+      "title": "4G Systems AccessCube - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/4G_Systems_AccessCube",
+      "date": "2006-01-01",
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "Cube Tracker Cube GPS Tracker CUBEGPS FCC ID 2AP3S ...",
+      "url": "https://fccid.io/2AP3S-CUBEGPS",
+      "date": "2020-10-30",
+      "last_updated": "2024-11-11"
+    },
+    {
+      "title": "[PDF] Quick Start - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QISE5180S-517/2407283.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Deco M4 | AC1200 Deco Whole Home Mesh WiFi System - TP-Link",
+      "url": "https://www.tp-link.com/ph/home-networking/deco/deco-m4/",
+      "date": "2025-07-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "255daf85-94f1-464b-8153-d0e9c8118d3d",
+  "model": "sonar-pro",
+  "created": 1752332893,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tomshardware.com/reviews/netgear-xav5101-powerline-networking-adapter,4433.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.netgear.com/support/product/xavb5101/"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear XAV5101 Powerline Networking Adapter Review",
+      "url": "https://www.tomshardware.com/reviews/netgear-xav5101-powerline-networking-adapter,4433.html",
+      "date": "2016-03-19",
+      "last_updated": "2025-05-11"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-05-02",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "XAVB5101 \u2013 Powerline Nano 500 Set - Netgear",
+      "url": "https://www.netgear.com/support/product/xavb5101/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3XAV5101\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

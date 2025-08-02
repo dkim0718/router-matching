@@ -1,0 +1,65 @@
+{
+  "id": "2a854009-eb68-49a6-b5f1-21f198bde97f",
+  "model": "sonar-pro",
+  "created": 1752332254,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://vesuviustreamline.com/userfiles/product_files_shared/NanoStation_M_Loco_M_QSG.pdf",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://dl.ubnt.com/guides/NanoStation_M/NanoStation_M_Loco_M_QSG.pdf",
+    "https://www.arednmesh.org/taxonomy/term/30?page=25",
+    "https://fcc.report/FCC-ID/SWX-M5LB"
+  ],
+  "search_results": [
+    {
+      "title": "NanoStation/NanoStationLoco Quick Start Guide",
+      "url": "https://vesuviustreamline.com/userfiles/product_files_shared/NanoStation_M_Loco_M_QSG.pdf",
+      "date": null,
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "NanoStationM/locoM Quick Start Guide",
+      "url": "https://dl.ubnt.com/guides/NanoStation_M/NanoStation_M_Loco_M_QSG.pdf",
+      "date": null,
+      "last_updated": "2024-02-03"
+    },
+    {
+      "title": "Nodes | Amateur Radio Emergency Data Network",
+      "url": "https://www.arednmesh.org/taxonomy/term/30?page=25",
+      "date": "2020-08-03",
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "SWX-M5LB - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-M5LB",
+      "date": "2016-08-30",
+      "last_updated": "2025-05-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-M3\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

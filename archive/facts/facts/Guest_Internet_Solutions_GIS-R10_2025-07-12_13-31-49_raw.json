@@ -1,0 +1,65 @@
+{
+  "id": "21548439-5f36-4abe-b34b-ab25a1c61088",
+  "model": "sonar-pro",
+  "created": 1752341509,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.guest-internet.com/GIS-R10_product_page.php",
+    "https://www.4gon.co.uk/documents/gis-r10_data_sheet.pdf",
+    "https://www.guest-internet.com/pdfs/GIS_product_manual_(English)_1.1.21.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.guest-internet.com/docs/en/setup/quickstart/gis-r10"
+  ],
+  "search_results": [
+    {
+      "title": "GIS-R10 Managed WiFi Hotspot Gateway",
+      "url": "https://www.guest-internet.com/GIS-R10_product_page.php",
+      "date": null,
+      "last_updated": "2024-12-24"
+    },
+    {
+      "title": "[PDF] GIS-R10: | 4Gon",
+      "url": "https://www.4gon.co.uk/documents/gis-r10_data_sheet.pdf",
+      "date": "2011-07-21",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "Guest Internet Product Documentation",
+      "url": "https://www.guest-internet.com/pdfs/GIS_product_manual_(English)_1.1.21.pdf",
+      "date": null,
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "GIS-R10",
+      "url": "https://www.guest-internet.com/docs/en/setup/quickstart/gis-r10",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found in the provided sources.\nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

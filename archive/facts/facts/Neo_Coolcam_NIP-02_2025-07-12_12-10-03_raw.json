@@ -1,0 +1,65 @@
+{
+  "id": "bb135d05-f4c3-4342-820f-89ed4ef4adca",
+  "model": "sonar-pro",
+  "created": 1752336603,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 29,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Neo_Coolcam_NIP-02",
+    "https://www.cleancss.com/router-default/Neo/Coolcam_NIP-02",
+    "http://bustoautomatika.lt/wp-content/uploads/NIP_32L2JW3R1_Vidaus-steb%C4%97jimo-kamera-NEO-Coolcam-NIP-32_I_EN.pdf",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://device.report/shenzhen-neo-electronics"
+  ],
+  "search_results": [
+    {
+      "title": "Neo Coolcam NIP-02 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Neo_Coolcam_NIP-02",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Neo Coolcam NIP-02 Default Router Login and Password",
+      "url": "https://www.cleancss.com/router-default/Neo/Coolcam_NIP-02",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] IP CameraUser Manual",
+      "url": "http://bustoautomatika.lt/wp-content/uploads/NIP_32L2JW3R1_Vidaus-steb%C4%97jimo-kamera-NEO-Coolcam-NIP-32_I_EN.pdf",
+      "date": null,
+      "last_updated": "2024-05-26"
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "Shenzhen NEO Electronics Co ., Ltd - device.report",
+      "url": "https://device.report/shenzhen-neo-electronics",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available (The Neo Coolcam NIP-02 does not have an FCC ID)[1].\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f7542b9e-2c28-46c5-9df9-3447d5d915cc",
+  "model": "sonar-pro",
+  "created": 1752341526,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://legacyfiles.us.dlink.com/DSM-510/REVA/DSM-510_DATASHEET_1.00_EN.PDF",
+    "https://www.192-168-1-1-ip.co/router/d-link/dsm-510-rev-a3/2764/",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://fcc.report/FCC-ID/KA2DWL-510A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSM_series"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DSM-510 | D-Link",
+      "url": "http://legacyfiles.us.dlink.com/DSM-510/REVA/DSM-510_DATASHEET_1.00_EN.PDF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSM-510 rev A3 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/d-link/dsm-510-rev-a3/2764/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "KA2DWL-510A1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DWL-510A1",
+      "date": "2003-07-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSM series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSM_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DSM510A3  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

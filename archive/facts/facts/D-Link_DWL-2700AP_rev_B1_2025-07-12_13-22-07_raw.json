@@ -1,0 +1,65 @@
+{
+  "id": "a67659c2-bf47-4463-a919-77d989149976",
+  "model": "sonar-pro",
+  "created": 1752340927,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 18,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/uk/en/products/dwl-2700ap-wireless-g-outdoor-access-point-router",
+    "https://www.dlink.com/hu/hu/-/media/business_products/dwl/dwl-2700ap/manual/dwl-2700ap_cli_manual_revb_en_uk.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-2700AP_rev_B1",
+    "https://www.192-168-0-1login.org/router/d-link/dwl-2700ap-rev-b1/3314/",
+    "http://legacyfiles.us.dlink.com/DWL-2700AP/REVA/DWL-2700AP_QIG_1.03_EN.PDF"
+  ],
+  "search_results": [
+    {
+      "title": "DWL-2700AP Wireless-G Outdoor Access Point/Router | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dwl-2700ap-wireless-g-outdoor-access-point-router",
+      "date": "2016-07-16",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "[PDF] DWL-2700AP - D-Link",
+      "url": "https://www.dlink.com/hu/hu/-/media/business_products/dwl/dwl-2700ap/manual/dwl-2700ap_cli_manual_revb_en_uk.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-2700AP rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-2700AP_rev_B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-2700AP rev B1 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/d-link/dwl-2700ap-rev-b1/3314/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] DWL-2700AP - D-Link",
+      "url": "http://legacyfiles.us.dlink.com/DWL-2700AP/REVA/DWL-2700AP_QIG_1.03_EN.PDF",
+      "date": null,
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WL2700APB1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

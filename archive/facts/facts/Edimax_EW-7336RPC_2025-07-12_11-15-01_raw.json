@@ -1,0 +1,65 @@
+{
+  "id": "c1b8b1fe-8fee-48ea-bd5e-6b1db70ee94e",
+  "model": "sonar-pro",
+  "created": 1752333301,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/edimax-technology/9573361403",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/NDD9578221026",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/NDD9573361403/2986117.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax Technology Co Ltd 9573361403 - device.report",
+      "url": "https://device.report/edimax-technology/9573361403",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID NDD9578221026 300N Wireless LAN USB Adapter by ...",
+      "url": "https://fccid.io/NDD9578221026",
+      "date": "2011-02-25",
+      "last_updated": "2025-01-31"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": null
+    },
+    {
+      "title": "Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/NDD9573361403/2986117.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9573361403  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

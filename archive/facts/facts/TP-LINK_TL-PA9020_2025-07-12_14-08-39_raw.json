@@ -1,0 +1,65 @@
+{
+  "id": "df47313a-6372-4655-be92-fdabf6a2ec70",
+  "model": "sonar-pro",
+  "created": 1752343719,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/us/home-networking/powerline/tl-pa9020p-kit/",
+    "https://www.manua.ls/tp-link/tl-pa9020-kit/manual",
+    "https://www.tp-link.com/us/home-networking/powerline/tl-pa9020-kit/",
+    "https://static.tp-link.com/res/down/doc/TL-PA9020P_KIT(US)_V1_UG.pdf",
+    "https://fcc.report/FCC-ID/V5PA920PRO"
+  ],
+  "search_results": [
+    {
+      "title": "AV2000 2-Port Gigabit Passthrough Powerline Starter Kit",
+      "url": "https://www.tp-link.com/us/home-networking/powerline/tl-pa9020p-kit/",
+      "date": "2025-06-09",
+      "last_updated": "2025-06-12"
+    },
+    {
+      "title": "User manual TP-Link TL-PA9020 KIT (English - 75 pages)",
+      "url": "https://www.manua.ls/tp-link/tl-pa9020-kit/manual",
+      "date": "2024-07-08",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "TL-PA9020 KIT | AV2000 2-port Gigabit Powerline Starter Kit",
+      "url": "https://www.tp-link.com/us/home-networking/powerline/tl-pa9020-kit/",
+      "date": "2025-06-09",
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "TL-PA9020P - User Guide - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-PA9020P_KIT(US)_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "V5PA920PRO - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V5PA920PRO",
+      "date": "2020-07-09",
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7PA9020P  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

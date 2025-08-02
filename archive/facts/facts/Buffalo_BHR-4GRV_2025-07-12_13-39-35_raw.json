@@ -1,0 +1,65 @@
+{
+  "id": "7ea30a92-bbf0-4e34-8ce8-527b02a2d263",
+  "model": "sonar-pro",
+  "created": 1752341975,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 102,
+    "total_tokens": 164,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Buffalo",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo",
+    "https://fcc.report/FCC-ID/Y92-BF0001",
+    "https://fccid.io/ANATEL/00980-14-08174/5094_MANUAL/FA21E065-4D3C-4871-AE37-7D284390D671",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo",
+      "date": "2022-12-03",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "Buffalo - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo",
+      "date": "2022-08-10",
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "Y92-BF0001 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Y92-BF0001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "5094_MANUAL Manual BHR-4GRV-U , Buffalo INC - FCC ID",
+      "url": "https://fccid.io/ANATEL/00980-14-08174/5094_MANUAL/FA21E065-4D3C-4871-AE37-7D284390D671",
+      "date": "2014-03-31",
+      "last_updated": "2025-01-01"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to confirm a specific FCCID for Buffalo BHR-4GRV based on available sources. However, Buffalo typically uses the FCC grantee code **FDI**, and some related Buffalo devices have FCC IDs in the format FDI-xxxxxxxx-x[1][2][5]. No direct FCCID for BHR-4GRV is listed in the search results. For further confirmation, consult the device label or Buffalo documentation.\n\nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

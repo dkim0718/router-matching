@@ -1,0 +1,65 @@
+{
+  "id": "7a5f5c90-a68d-4683-a659-aa8565f6358b",
+  "model": "sonar-pro",
+  "created": 1752331688,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR11S-3GN",
+    "https://manualsdump.com/en/manuals/smc_networks-smcwbr11s-3gn/136503/6",
+    "https://deviwiki.com/wiki/SMC_SMCWBR11S-3GN",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/smc/r"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR11S-3GN - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR11S-3GN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "IC Statement | SMC Networks SMCWBR11S-3GN instruction",
+      "url": "https://manualsdump.com/en/manuals/smc_networks-smcwbr11s-3gn/136503/6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR11S-3GN - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR11S-3GN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "smc_networks R - device.report",
+      "url": "https://device.report/smc/r",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V8YFIU816202T00W  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

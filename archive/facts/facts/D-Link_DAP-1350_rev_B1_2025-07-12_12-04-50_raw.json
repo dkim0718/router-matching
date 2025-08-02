@@ -1,0 +1,65 @@
+{
+  "id": "f180e0b6-79f9-4cac-acf1-c6c5ac083d07",
+  "model": "sonar-pro",
+  "created": 1752336290,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/uk/en/products/dap-1350-wireless-n-pocket-router-and-access-point",
+    "https://wikidevi.wi-cat.ru/Ralink_RT3352",
+    "https://openwrt.org/toh/d-link/dap-1350",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series"
+  ],
+  "search_results": [
+    {
+      "title": "DAP-1350 Wireless N Pocket Router & Access Point | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dap-1350-wireless-n-pocket-router-and-access-point",
+      "date": "2016-05-24",
+      "last_updated": "2025-01-21"
+    },
+    {
+      "title": "Ralink RT3352",
+      "url": "https://wikidevi.wi-cat.ru/Ralink_RT3352",
+      "date": "2017-07-14",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DAP-1350",
+      "url": "https://openwrt.org/toh/d-link/dap-1350",
+      "date": "2024-02-12",
+      "last_updated": "2024-12-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1350B1  \nsources: [2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

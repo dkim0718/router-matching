@@ -1,0 +1,65 @@
+{
+  "id": "9d5939b4-a98f-4ab3-bdbf-b48d510d05cc",
+  "model": "sonar-pro",
+  "created": 1752334564,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.intesiscon.com/ficheros/manuales-tecnicos/6-9668801a.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Symbol_AP-5131_(dual_radio)",
+    "https://fccid.io/H9PAP5131D/Test-Report/Test-Report-15E-1277887.pdf",
+    "https://device.report/american/50-24000-050"
+  ],
+  "search_results": [
+    {
+      "title": "AP-5131 Access Point",
+      "url": "https://www.intesiscon.com/ficheros/manuales-tecnicos/6-9668801a.pdf",
+      "date": null,
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Symbol AP-5131 (dual radio) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Symbol_AP-5131_(dual_radio)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] RF940816H02H-4 _15.407_-revised - FCC ID",
+      "url": "https://fccid.io/H9PAP5131D/Test-Report/Test-Report-15E-1277887.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "American 50 24000 050",
+      "url": "https://device.report/american/50-24000-050",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H9PAP5131D\n\nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

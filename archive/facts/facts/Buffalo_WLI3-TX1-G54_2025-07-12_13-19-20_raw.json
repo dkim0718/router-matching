@@ -1,0 +1,65 @@
+{
+  "id": "926e3575-c356-49b6-8c89-93d0ab3d37d9",
+  "model": "sonar-pro",
+  "created": 1752340759,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Buffalo_WLI3-TX1-G54",
+    "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+    "https://device.report/m/b9c4b7544dbecb3645315537dafcabd413f03717a72fe9701bef5e24b2d0501d.pdf",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://fcc.report/FCC-ID/fdi091016690/501302.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WLI3-TX1-G54",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WLI3-TX1-G54",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo AirStation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+      "date": "2007-12-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "PANTONE Cool Gray 10C - Size: 10X58 R1.2 (Left)",
+      "url": "https://device.report/m/b9c4b7544dbecb3645315537dafcabd413f03717a72fe9701bef5e24b2d0501d.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "(\u682a) \u30d0\u30c3\u30d5\u30a1\u30ed\u30fc",
+      "url": "https://fcc.report/FCC-ID/fdi091016690/501302.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101669-0  \nsources: ;[1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

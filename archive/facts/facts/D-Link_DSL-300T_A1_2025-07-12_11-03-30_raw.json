@@ -1,0 +1,65 @@
+{
+  "id": "968b3fea-dd59-4395-8dfd-8b33ce2db4e6",
+  "model": "sonar-pro",
+  "created": 1752332610,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 85,
+    "total_tokens": 149,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-300_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://ftp.dlink.ru/pub/ADSL/DSL-300T/Description/DSL-300T%20Manual-100.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-300 rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-300_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "D-Link - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link",
+      "date": "2020-05-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DSL-300T ADSL Modem User's Manual",
+      "url": "https://ftp.dlink.ru/pub/ADSL/DSL-300T/Description/DSL-300T%20Manual-100.pdf",
+      "date": null,
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5][4][3]\n\nNo FCC ID could be verified for the D-Link DSL-300T A1 from the available sources. The official user manual and referenced wireless device lists do not contain an FCC ID for this specific model and revision. If you require the FCC ID for regulatory purposes, consulting the label on the physical device or the original packaging may be necessary."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a38579ba-fe8e-4e27-b7e2-6556bf51ba92",
+  "model": "sonar-pro",
+  "created": 1752332075,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7372",
+    "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+    "https://fccid.io/S9GZF7372/User-Manual/User-Manual-1854356",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+    "https://fccid.io/S9GZF7372/User-Manual/Datasheet-1834690"
+  ],
+  "search_results": [
+    {
+      "title": "Ruckus Wireless ZoneFlex 7372 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7372",
+      "date": "2022-03-03",
+      "last_updated": "2025-06-19"
+    },
+    {
+      "title": "List of Ruckus Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+      "date": "2020-05-04",
+      "last_updated": "2024-11-24"
+    },
+    {
+      "title": "ZF7372 802.11 a/b/g/n Wireless Access Point User Manual ...",
+      "url": "https://fccid.io/S9GZF7372/User-Manual/User-Manual-1854356",
+      "date": "2012-12-06",
+      "last_updated": "2024-10-03"
+    },
+    {
+      "title": "Ruckus Wireless - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZF7372 802.11 a/b/g/n Wireless Access Point User Manual ...",
+      "url": "https://fccid.io/S9GZF7372/User-Manual/Datasheet-1834690",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9GZF7372  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

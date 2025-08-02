@@ -1,0 +1,65 @@
+{
+  "id": "53fb10a7-2c64-44eb-9e87-f2e077f14901",
+  "model": "sonar-pro",
+  "created": 1752341747,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 12,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.nxp.com/docs/en/fact-sheet/P1020RDBFS.pdf",
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://techinfodepot.shoutwiki.com/wiki/Evaluation_boards_/_unbranded_boards_Freescale_P1020EWLAN",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Freescale"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] P1020RDB Fact Sheet - NXP Semiconductors",
+      "url": "https://www.nxp.com/docs/en/fact-sheet/P1020RDBFS.pdf",
+      "date": null,
+      "last_updated": "2024-12-11"
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Evaluation boards / unbranded boards Freescale P1020EWLAN ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Evaluation_boards_/_unbranded_boards_Freescale_P1020EWLAN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Freescale - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Freescale",
+      "date": "2018-05-14",
+      "last_updated": "2025-04-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

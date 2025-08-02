@@ -1,0 +1,65 @@
+{
+  "id": "782054c8-0c40-42c3-a2e9-264fae75f3c1",
+  "model": "sonar-pro",
+  "created": 1752335859,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 27,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_td-w8970_v1",
+    "https://fccid.io/TE7TDW8970V1/Label/TD-W8970-Label-Lable-Location-1886451",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_td-w8970_v1?do=",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fccid.io/TE7TDW8970V1/User-Manual/TD-W8970-User-Guide-1886457"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TD-W8970 v1, v1.2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_td-w8970_v1",
+      "date": "2025-05-27",
+      "last_updated": "2024-11-28"
+    },
+    {
+      "title": "TDW8970V1 300Mbps Wireless N Gigabit ADSL2+Modem ...",
+      "url": "https://fccid.io/TE7TDW8970V1/Label/TD-W8970-Label-Lable-Location-1886451",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link TD-W8970 v1, v1.2",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_td-w8970_v1?do=",
+      "date": "2025-05-27",
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-Link Technologies 300Mbps Wireless N Gigabit ADSL2+Modem ...",
+      "url": "https://fccid.io/TE7TDW8970V1/User-Manual/TD-W8970-User-Guide-1886457",
+      "date": null,
+      "last_updated": "2024-08-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW8970V1  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

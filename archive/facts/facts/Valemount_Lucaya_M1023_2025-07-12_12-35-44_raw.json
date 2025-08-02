@@ -1,0 +1,65 @@
+{
+  "id": "6e88f2cd-615f-48e3-8d03-7c4824b8cecd",
+  "model": "sonar-pro",
+  "created": 1752338144,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_M1020",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+    "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_M1208"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Valemount Lucaya M1020 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_M1020",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices - DD-WRT | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "Valemount Lucaya M1208 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_M1208",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified or unavailable  \nsources: [3][5][1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "8a91aeef-3c4e-41d6-877e-d0f7482da64d",
+  "model": "sonar-pro",
+  "created": 1752336066,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 34,
+    "total_tokens": 101,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AXJ4BE800",
+    "https://fcc.report/FCC-ID/TE7WR841NV13",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-mr13u_v1",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TP-LINK"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2AXJ4BE800 BE19000 Tri-Band Wi-Fi 7 Router by TP-Link ...",
+      "url": "https://fccid.io/2AXJ4BE800",
+      "date": "2023-04-21",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "TE7WR841NV13 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR841NV13",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TL-MR13U v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-mr13u_v1",
+      "date": "2025-05-16",
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TP-LINK",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TP-LINK",
+      "date": "2018-12-04",
+      "last_updated": "2025-05-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the provided sources for TP-Link TL-MR13U 1.0.\n\nsources: [3], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

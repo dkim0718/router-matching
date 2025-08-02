@@ -1,0 +1,65 @@
+{
+  "id": "a90af71a-5c14-4fcf-bac8-b287b9dd9d4c",
+  "model": "sonar-pro",
+  "created": 1752334772,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 88,
+    "total_tokens": 151,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WN3000RPv1",
+    "https://wikidevi.wi-cat.ru/Netgear_WN3000RPv1",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WN3000RPv2",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WN3000RPv3",
+    "https://fcc.report/FCC-ID/PY318300421/4018303.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WN3000RPv1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WN3000RPv1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WN3000RPv1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WN3000RPv1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear WN3000RPv2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WN3000RPv2",
+      "date": "2014-01-24",
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "Netgear WN3000RPv3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WN3000RPv3",
+      "date": "2022-03-07",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "Notification of Compliance",
+      "url": "https://fcc.report/FCC-ID/PY318300421/4018303.pdf",
+      "date": null,
+      "last_updated": "2024-11-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\nsources: [3]\n\nNone of the provided search results give the FCCID for the Netgear WN3000RPv2. The third source references board numbers and Wi-Fi certification but does not list an FCCID. If you need an exact FCCID for this device, I recommend checking the product label on the device itself or searching the FCC's equipment authorization database using the model number."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

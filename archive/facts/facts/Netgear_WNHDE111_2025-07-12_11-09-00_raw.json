@@ -1,0 +1,65 @@
+{
+  "id": "faf9484b-ec20-444e-93ea-40ee3728f5ff",
+  "model": "sonar-pro",
+  "created": 1752332940,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY310400153",
+    "https://fcc.report/FCC-ID/PY321100533",
+    "https://fcc.report/FCC-ID/PY306400057",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/netgear-wnhde111-5-ghz-wireless-n-access-pointbridge-review/"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID PY310400153",
+      "url": "https://fcc.report/FCC-ID/PY310400153",
+      "date": "2011-07-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PY321100533 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY321100533",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY306400057 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY306400057",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear WNHDE111 5 GHz Wireless-N Access Point ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/netgear-wnhde111-5-ghz-wireless-n-access-pointbridge-review/",
+      "date": "2008-03-06",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY310400153  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

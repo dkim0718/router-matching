@@ -1,0 +1,65 @@
+{
+  "id": "bca5bea0-5e2c-4efa-bdf7-9b84aa95cc9b",
+  "model": "sonar-pro",
+  "created": 1752342945,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 111,
+    "total_tokens": 179,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.lan.sklep.pl/zalacznik/Instrukcja-obslugi-WLA-9000AP-PCBA-1074.pdf",
+    "https://fccid.io/ODMNPOWER/User-Manual/user-manual-1877386",
+    "http://fs.airlive.com/airlive_fileserver/uploads/QIG/AirLive_WLA-9000AP_QSG.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/1b75"
+  ],
+  "search_results": [
+    {
+      "title": "AirLive WLA-9000AP User's Manual - lan.sklep.pl",
+      "url": "https://www.lan.sklep.pl/zalacznik/Instrukcja-obslugi-WLA-9000AP-PCBA-1074.pdf",
+      "date": "2007-11-28",
+      "last_updated": "2024-12-20"
+    },
+    {
+      "title": "NPOWER Hi-Power Wireless-N PoE AP Router User Manual AirLive ...",
+      "url": "https://fccid.io/ODMNPOWER/User-Manual/user-manual-1877386",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AirLive WLA-9000AP",
+      "url": "http://fs.airlive.com/airlive_fileserver/uploads/QIG/AirLive_WLA-9000AP_QSG.pdf",
+      "date": "2007-11-28",
+      "last_updated": "2024-12-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "OvisLink - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/1b75",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to definitively identify the FCCID for Airlive / Ovislink WLA-9000 AP from the provided sources. No source confirms a specific FCCID for this model. Ovislink devices often use the grantee code \"ODM\" (e.g., ODMWMU-6500FS for WMU-6500FS), but there is no explicit listing or documentation in the search results that confirms the FCCID for the WLA-9000AP.\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

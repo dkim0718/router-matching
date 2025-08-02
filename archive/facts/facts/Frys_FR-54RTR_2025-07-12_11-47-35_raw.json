@@ -1,0 +1,65 @@
+{
+  "id": "1bbbca82-73ec-45af-89a3-f27590768638",
+  "model": "sonar-pro",
+  "created": 1752335255,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Fry's_Electronics_FR-300RTR_rev_A1",
+    "https://fccid.io/2BDFF-FR5404",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://forums.tomshardware.com/threads/how-to-install-a-frys-fr-54-rtr-g-router.970876/"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Fry's Electronics FR-300RTR rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fry's_Electronics_FR-300RTR_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2BDFF-FR5404 UHF RFID Reader by Anyid ...",
+      "url": "https://fccid.io/2BDFF-FR5404",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to install a frys fr-54 rtr G router????",
+      "url": "https://forums.tomshardware.com/threads/how-to-install-a-frys-fr-54-rtr-g-router.970876/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from available sources.\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

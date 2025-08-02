@@ -1,0 +1,65 @@
+{
+  "id": "4f45912b-4582-4e9a-a24b-6850daef1720",
+  "model": "sonar-pro",
+  "created": 1752334731,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 29,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/LevelOne_WBR-6002",
+    "https://wikidevi.wi-cat.ru/OvisLink_AirLive_WN-200R",
+    "https://www.cablingplus.com/products/levelone-wbr-6002-150mbps-wireless-router",
+    "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=886546"
+  ],
+  "search_results": [
+    {
+      "title": "LevelOne WBR-6002",
+      "url": "https://wikidevi.wi-cat.ru/LevelOne_WBR-6002",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OvisLink AirLive WN-200R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/OvisLink_AirLive_WN-200R",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "WBR-6002 - LevelOne 150Mbps Wireless Router",
+      "url": "https://www.cablingplus.com/products/levelone-wbr-6002-150mbps-wireless-router",
+      "date": "2025-01-01",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "SerComm - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - LevelOne wbr-6002",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=886546",
+      "date": "2011-05-19",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27IP1006SR; P27IP1006R  \nsources: [1]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

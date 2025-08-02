@@ -1,0 +1,65 @@
+{
+  "id": "6922df9c-1ceb-4b1a-82ec-d1346068508a",
+  "model": "sonar-pro",
+  "created": 1752342380,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D7230-4",
+    "https://fcc.report/company/Belkin-I-N-T-Inc",
+    "https://fcc.report/FCC-ID/K7S-F5D7234V3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/K7S-F5D7234V3"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID K7SF5D7230-4",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7230-4",
+      "date": "2004-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin International, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Belkin-I-N-T-Inc",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "K7S-F5D7234V3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7S-F5D7234V3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Belkin , . Belkin G Wireless Router F5D7234V3 FCC ID K7S ...",
+      "url": "https://fccid.io/K7S-F5D7234V3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

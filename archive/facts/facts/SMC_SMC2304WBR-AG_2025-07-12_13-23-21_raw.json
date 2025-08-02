@@ -1,0 +1,65 @@
+{
+  "id": "9fddeacf-86a5-494e-835b-f8a43b4bdb3c",
+  "model": "sonar-pro",
+  "created": 1752341001,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 32,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RAXWG6005AARC/383541.pdf",
+    "https://forum.dd-wrt.com/forum/search.php?search_author=yonro&sid=c390cd9c43266666bce660d781cf2d85",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=697659&sid=aaac60992c190752ae444dce8a0f216c"
+  ],
+  "search_results": [
+    {
+      "title": "\u6a19\u7c64\u6587\u5b57\u5f0f\u6a23\u63cf\u8ff0\u898f\u683c\u5716- WG6005A-17",
+      "url": "https://fcc.report/FCC-ID/RAXWG6005AARC/383541.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Search - DD-WRT",
+      "url": "https://forum.dd-wrt.com/forum/search.php?search_author=yonro&sid=c390cd9c43266666bce660d781cf2d85",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14-GM",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+      "date": "2019-12-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "View topic - DD-WRT para SMC",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=697659&sid=aaac60992c190752ae444dce8a0f216c",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWG6005AARC; SWX-M2; SWX-M2B  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

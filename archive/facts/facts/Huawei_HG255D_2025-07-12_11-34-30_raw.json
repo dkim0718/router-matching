@@ -1,0 +1,65 @@
+{
+  "id": "c03d10fe-3871-45ec-af6c-0fce8cbe3eec",
+  "model": "sonar-pro",
+  "created": 1752334470,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 16,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/QISD-01G",
+    "https://wikidevi.wi-cat.ru/Huawei_HG255s",
+    "https://openwrt.org/toh/hwdata/huawei/huawei_hg255d",
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG255s",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup"
+  ],
+  "search_results": [
+    {
+      "title": "QISD-01G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/QISD-01G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Huawei HG255s - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei_HG255s",
+      "date": "2021-02-08",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "Huawei HG255D - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/huawei/huawei_hg255d",
+      "date": "2025-05-17",
+      "last_updated": "2024-09-08"
+    },
+    {
+      "title": "Huawei HG255s - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG255s",
+      "date": "2018-02-11",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

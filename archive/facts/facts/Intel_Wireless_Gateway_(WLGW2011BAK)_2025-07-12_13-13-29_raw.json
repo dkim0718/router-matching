@@ -1,0 +1,65 @@
+{
+  "id": "9d6a7adc-f50f-4f33-8dc6-3103be520729",
+  "model": "sonar-pro",
+  "created": 1752340409,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PD9-R900531/162846.pdf",
+    "https://fcc.report/FCC-ID/MSQAX210D2/5242176.pdf",
+    "https://deviwiki.com/wiki/Intel_Wireless_Gateway_(WLGW2011BAK)",
+    "https://fcc.report/FCC-ID/PD9AX211NG",
+    "https://fccid.io/PD9AX210D2"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/PD9-R900531/162846.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Intel(R) WiFi Adapter Information Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/MSQAX210D2/5242176.pdf",
+      "date": null,
+      "last_updated": "2025-06-26"
+    },
+    {
+      "title": "Intel Wireless Gateway (WLGW2011BAK) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Intel_Wireless_Gateway_(WLGW2011BAK)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PD9AX211NG - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PD9AX211NG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intel Intel Wi-Fi 6E AX210 AX210D2 FCC ID PD9AX210D2",
+      "url": "https://fccid.io/PD9AX210D2",
+      "date": "2024-05-02",
+      "last_updated": "2024-12-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PD9-R900531; MXF-C900525  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

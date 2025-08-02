@@ -1,0 +1,65 @@
+{
+  "id": "252b5633-b6d6-494d-a1a6-a5c84c3a75d4",
+  "model": "sonar-pro",
+  "created": 1752337506,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AQEO-1007",
+    "https://fcc.report/company/Eagle-Eye-Networks-B-V",
+    "https://techinfodepot.shoutwiki.com/wiki/GlobespanVirata",
+    "https://wikidevi.wi-cat.ru/Inprocomm",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "2AQEO-1007 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AQEO-1007",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Eagle Eye Networks B.V. FCC Filings",
+      "url": "https://fcc.report/company/Eagle-Eye-Networks-B-V",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GlobespanVirata - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/GlobespanVirata",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Inprocomm - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Inprocomm",
+      "date": "2024-09-01",
+      "last_updated": "2024-10-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I4L-MS6855A  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

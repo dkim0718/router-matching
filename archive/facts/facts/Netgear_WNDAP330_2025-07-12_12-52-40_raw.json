@@ -1,0 +1,65 @@
+{
+  "id": "fa20df7d-937c-410e-a011-1261e90e8408",
+  "model": "sonar-pro",
+  "created": 1752339160,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/PY308300092",
+    "https://fccid.io/PY324300638",
+    "https://www.downloads.netgear.com/files/WNDAP330_RM_22May08.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PY308300092 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY308300092",
+      "date": "2011-05-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID PY324300638 NIGHTHAWK BE3600 WiFi 7 Router by ...",
+      "url": "https://fccid.io/PY324300638",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] NETGEAR WNDAP330 ProSafe 802.11n Dual Band Wireless ...",
+      "url": "https://www.downloads.netgear.com/files/WNDAP330_RM_22May08.pdf",
+      "date": "2008-05-01",
+      "last_updated": "2025-02-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY308300092  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

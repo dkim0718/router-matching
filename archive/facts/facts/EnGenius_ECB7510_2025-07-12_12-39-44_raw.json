@@ -1,0 +1,65 @@
+{
+  "id": "0e8f74b8-856b-4e16-805c-b03619c9b6d1",
+  "model": "sonar-pro",
+  "created": 1752338384,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/U2M-CB7510/1580584.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/A8J-EAP1750H",
+    "https://fcc.report/company/Engenius-Technologies",
+    "https://fccid.io/I88NBG7510"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] SA110817C02 _Senao AP ABGN abg 1T1R n2T2R 247_",
+      "url": "https://fcc.report/FCC-ID/U2M-CB7510/1580584.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "A8J-EAP1750H - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-EAP1750H",
+      "date": "2015-08-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EnGenius Technologies FCC Filings",
+      "url": "https://fcc.report/company/Engenius-Technologies",
+      "date": "2024-05-21",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "FCC ID I88NBG7510 AX1800 Dual-Band WiFi 6 Router by ZyXEL ...",
+      "url": "https://fccid.io/I88NBG7510",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-CB7510\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

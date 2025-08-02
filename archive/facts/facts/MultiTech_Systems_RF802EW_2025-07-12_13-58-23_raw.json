@@ -1,0 +1,65 @@
+{
+  "id": "9bbee826-bf65-41dc-a684-4306e3b8dad8",
+  "model": "sonar-pro",
+  "created": 1752343103,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Multi-Tech",
+    "https://fcc.report/FCC-ID/AU792U23B16873",
+    "https://fccid.io/AU792U13A16857",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/MultiTech_Systems_RF802EW"
+  ],
+  "search_results": [
+    {
+      "title": "Multi Tech Systems Inc FCC Filings",
+      "url": "https://fcc.report/company/Multi-Tech",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID AU792U23B16873",
+      "url": "https://fcc.report/FCC-ID/AU792U23B16873",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Multi Tech Systems Inc MTDOT-915 92U13A16857 - FCC ID",
+      "url": "https://fccid.io/AU792U13A16857",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MultiTech Systems RF802EW - TechInfoDepot",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/MultiTech_Systems_RF802EW",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: AU792U01E04510  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

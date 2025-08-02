@@ -1,0 +1,65 @@
+{
+  "id": "e3bab427-937f-41ef-9410-c3b908f0b942",
+  "model": "sonar-pro",
+  "created": 1752343726,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/LNQ",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/LNQWXB6X40Q",
+    "https://fccid.io/LNQPK5000/User-Manual/User-Manual-1046725"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec Electronics Inc FCC ID Applications (LNQ)",
+      "url": "https://fccid.io/LNQ",
+      "date": "2001-12-04",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID LNQWXB6X40Q",
+      "url": "https://fcc.report/FCC-ID/LNQWXB6X40Q",
+      "date": "2016-01-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PK5000 ADSL2+ with 4-Port Ethernet Wireless Gateway User ...",
+      "url": "https://fccid.io/LNQPK5000/User-Manual/User-Manual-1046725",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQPWR500  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

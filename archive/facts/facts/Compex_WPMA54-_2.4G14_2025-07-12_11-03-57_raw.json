@@ -1,0 +1,65 @@
+{
+  "id": "bbe17220-bd34-45a9-90b6-62657d921efb",
+  "model": "sonar-pro",
+  "created": 1752332637,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 39,
+    "total_tokens": 106,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Single-board_computers",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+    "https://infodepot.fandom.com/wiki/Compex_WPMA54-2.4G14"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Compex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+      "date": "2015-05-21",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "List of Single-board computers - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Single-board_computers",
+      "date": "2023-11-01",
+      "last_updated": "2025-06-04"
+    },
+    {
+      "title": "Supported Devices - DD-WRT | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "Compex WPMA54-2.4G14 - InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Compex_WPMA54-2.4G14",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (no FCCID publicly listed for Compex WPMA54-2.4G14)\nsources: [1];[2];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

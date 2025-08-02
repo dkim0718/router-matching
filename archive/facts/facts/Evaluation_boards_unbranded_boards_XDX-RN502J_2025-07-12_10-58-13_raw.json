@@ -1,0 +1,65 @@
+{
+  "id": "291f3f7c-a896-4c3f-8ecf-b6dd781982b5",
+  "model": "sonar-pro",
+  "created": 1752332293,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 14,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Widemac_SL-R720x_(XDX-RN502J)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Widemac",
+    "https://router-network.com/china/xdx-rn502j",
+    "https://router-network.com/widemac/sl-r7205-xdx-rn502j-21c1b666-7927-4e66-a7c1-3aa69d6a5644"
+  ],
+  "search_results": [
+    {
+      "title": "Widemac SL-R720x (XDX-RN502J) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Widemac_SL-R720x_(XDX-RN502J)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Widemac ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Widemac",
+      "date": "2020-12-24",
+      "last_updated": null
+    },
+    {
+      "title": "China - XDX-RN502J Default Login and Password - Router Network",
+      "url": "https://router-network.com/china/xdx-rn502j",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Widemac - SL-R7205 (XDX-RN502J) Default Login and Password",
+      "url": "https://router-network.com/widemac/sl-r7205-xdx-rn502j-21c1b666-7927-4e66-a7c1-3aa69d6a5644",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

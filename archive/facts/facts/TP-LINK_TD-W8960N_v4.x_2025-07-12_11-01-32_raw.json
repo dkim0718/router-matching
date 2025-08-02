@@ -1,0 +1,65 @@
+{
+  "id": "0213b016-e66c-48d7-9f4e-c41dba05eb82",
+  "model": "sonar-pro",
+  "created": 1752332492,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 16,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_td-w8960n_v4",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fccid.io/TE7TDW8960N/User-Manual/TD-W8960N-User-Guide-1202541",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TD-W8960N_v4.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TD_series"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TD-W8960N v4 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_td-w8960n_v4",
+      "date": "2025-05-27",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TDW8960N Wireless N ADSL2+ Modem Router User Manual TD ...",
+      "url": "https://fccid.io/TE7TDW8960N/User-Manual/TD-W8960N-User-Guide-1202541",
+      "date": "2009-11-19",
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "TP-LINK TD-W8960N v4.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TD-W8960N_v4.x",
+      "date": "2023-05-05",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "TP-LINK TD series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TD_series",
+      "date": "2021-10-17",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

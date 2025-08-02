@@ -1,0 +1,65 @@
+{
+  "id": "386761c3-aae8-488d-8964-730d2e8c8170",
+  "model": "sonar-pro",
+  "created": 1752338522,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Diamond_SupraMax_DSL642WLG_v2",
+    "https://router-network.com/diamond/supramax-dsl642wlg-v1",
+    "https://deviwiki.com/wiki/SerComm_IP806GA/GB_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Diamond_SupraMax_DSL642WLG"
+  ],
+  "search_results": [
+    {
+      "title": "Diamond SupraMax DSL642WLG v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Diamond_SupraMax_DSL642WLG_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Diamond - SupraMax DSL642WLG v1 Default Login and Password",
+      "url": "https://router-network.com/diamond/supramax-dsl642wlg-v1",
+      "date": null,
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "SerComm IP806GA/GB v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SerComm_IP806GA/GB_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Diamond SupraMax DSL642WLG v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Diamond_SupraMax_DSL642WLG",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27IP806GAV2  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

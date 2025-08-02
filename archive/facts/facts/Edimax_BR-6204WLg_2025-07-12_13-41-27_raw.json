@@ -1,0 +1,65 @@
+{
+  "id": "15507efe-10ba-4e92-bcb7-e824bcd4eb63",
+  "model": "sonar-pro",
+  "created": 1752342087,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edimax_BR-6204Wg_/_BR-6304Wg_/_EW-7209APg_v1",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6204WLg",
+    "https://fcc.report/FCC-ID/NDD9562040810/983036.pdf",
+    "https://fcc.report/FCC-ID/NDD9564240809",
+    "https://fcc.report/FCC-ID/NDD9562081312"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6204Wg / BR-6304Wg / EW-7209APg v1 - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_BR-6204Wg_/_BR-6304Wg_/_EW-7209APg_v1",
+      "date": "2022-11-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax BR-6204WLg - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6204WLg",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/NDD9562040810/983036.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NDD9564240809 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564240809",
+      "date": "2008-08-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NDD9562081312 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9562081312",
+      "date": "2016-06-01",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562040810  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

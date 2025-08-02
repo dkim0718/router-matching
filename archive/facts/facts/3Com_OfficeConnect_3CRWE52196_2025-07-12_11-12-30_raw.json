@@ -1,0 +1,65 @@
+{
+  "id": "8d45a615-7149-4997-8d2f-6c6c39f1a57d",
+  "model": "sonar-pro",
+  "created": 1752333150,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://3com.manymanuals.com/routers/3crwe52196/owners-manual-29413/118",
+    "https://wikidevi.wi-cat.ru/Microsoft_MN-100",
+    "https://www.fcc.gov/engineering-technology/laboratory-division/general/equipment-authorization",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Microsoft_MN-500"
+  ],
+  "search_results": [
+    {
+      "title": "3com 3CRWE52196 Owner's Manual download pdf (Page 118)",
+      "url": "https://3com.manymanuals.com/routers/3crwe52196/owners-manual-29413/118",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Microsoft MN-100 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Microsoft_MN-100",
+      "date": "2020-12-25",
+      "last_updated": null
+    },
+    {
+      "title": "Equipment Authorization | Federal Communications Commission",
+      "url": "https://www.fcc.gov/engineering-technology/laboratory-division/general/equipment-authorization",
+      "date": null,
+      "last_updated": "2024-09-27"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Microsoft MN-500 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Microsoft_MN-500",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWG3005BACC  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

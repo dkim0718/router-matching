@@ -1,0 +1,65 @@
+{
+  "id": "db3fc65d-c15c-41e2-bdfe-d0bdbba19dc0",
+  "model": "sonar-pro",
+  "created": 1752332853,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/en/products/di-714pplus-enhanced-2-4ghz-802-11b-wireless-router-plus-print-server",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/D-Link - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DI-714P+ Enhanced 2.4GHz (802.11b) Wireless Router Plus Print ...",
+      "url": "https://www.dlink.com/en/products/di-714pplus-enhanced-2-4ghz-802-11b-wireless-router-plus-print-server",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI714PPLUS  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "25caeb0d-d533-4cd8-9eac-a2dfe2206657",
+  "model": "sonar-pro",
+  "created": 1752337093,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F9K1113_v4",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=969656",
+    "https://deviwiki.com/wiki/Belkin_F9K1113_v5",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Belkin_F9K1113_v4"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F9K1113 v4 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F9K1113_v4",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "View topic - Belkin AC1200 DB F9K1113 with Revision",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=969656",
+      "date": "2015-06-08",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F9K1113 v5 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F9K1113_v5",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Belkin F9K1113 v4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F9K1113_v4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF9K1117V2  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

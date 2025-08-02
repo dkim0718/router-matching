@@ -1,0 +1,65 @@
+{
+  "id": "9b1abf5d-ea99-4b7c-b7f6-77dad54b89b6",
+  "model": "sonar-pro",
+  "created": 1752336902,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.plchardware.com/Products/CS-AIR-LAP1131AG-A-K9.aspx",
+    "https://fccid.io/LDK102099",
+    "https://www.globalnetpro.com/products/wireless/AIR-LAP1131AG-A-K9",
+    "https://community.cisco.com/t5/wireless/unable-to-get-air-lap1131ag-e-k9-connected-to-a-cisco-virtual/td-p/2752491",
+    "https://www.mobileidsolutions.com/resources/product-info/cisco/1130ag.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco AIR-LAP1131AG-A-K9 Aironet 1131 Lightweight ...",
+      "url": "https://www.plchardware.com/Products/CS-AIR-LAP1131AG-A-K9.aspx",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID LDK102099 Cisco Aironet 802.11ac Dual Band ...",
+      "url": "https://fccid.io/LDK102099",
+      "date": null,
+      "last_updated": "2024-06-03"
+    },
+    {
+      "title": "AIR-LAP1131AG-A-K9 - Cisco wireless",
+      "url": "https://www.globalnetpro.com/products/wireless/AIR-LAP1131AG-A-K9",
+      "date": null,
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "Unable to get AIR-LAP1131AG-E-K9 connected to a Cisco ...",
+      "url": "https://community.cisco.com/t5/wireless/unable-to-get-air-lap1131ag-e-k9-connected-to-a-cisco-virtual/td-p/2752491",
+      "date": "2021-07-05",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "CISCO AIRONET 1130AG SERIES IEEE 802.11A/B/G ...",
+      "url": "https://www.mobileidsolutions.com/resources/product-info/cisco/1130ag.pdf",
+      "date": null,
+      "last_updated": "2024-10-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102046  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

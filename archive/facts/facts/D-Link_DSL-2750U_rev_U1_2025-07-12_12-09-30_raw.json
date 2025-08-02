@@ -1,0 +1,65 @@
+{
+  "id": "c979cd20-7c9b-44d6-83b0-56723fffb772",
+  "model": "sonar-pro",
+  "created": 1752336570,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DSL-2750U_rev_U1",
+    "https://deviwiki.com/wiki/D-Link_DSL-2750U_rev_C1",
+    "https://openwrt.org/toh/hwdata/d-link/d-link_dsl-2750u_c1",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2750U",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2750U_rev_C1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2750U rev U1",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2750U_rev_U1",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "D-Link DSL-2750U rev C1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2750U_rev_C1",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: D-Link DSL-2750u C1",
+      "url": "https://openwrt.org/toh/hwdata/d-link/d-link_dsl-2750u_c1",
+      "date": "2025-05-27",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "D-Link DSL-2750U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2750U",
+      "date": "2020-08-24",
+      "last_updated": "2025-01-12"
+    },
+    {
+      "title": "D-Link DSL-2750U rev C1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2750U_rev_C1",
+      "date": "2022-03-07",
+      "last_updated": "2025-05-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2750EA1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

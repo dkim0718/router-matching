@@ -1,0 +1,65 @@
+{
+  "id": "08a6171b-f769-499d-a2e5-28efd9684215",
+  "model": "sonar-pro",
+  "created": 1752333350,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 103,
+    "total_tokens": 163,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://downloads.linksys.com/downloads/userguide/PLWK400_UG_US_3425-01588_Web.pdf",
+    "https://fccid.io/Q87-PLW400/User-Manual/User-Manual-1624147",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Linksys-L-L-C"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys PLWK400 User Guide",
+      "url": "https://downloads.linksys.com/downloads/userguide/PLWK400_UG_US_3425-01588_Web.pdf",
+      "date": null,
+      "last_updated": "2024-07-14"
+    },
+    {
+      "title": "PLW400 Powerline AV Wireless Network Extender User ...",
+      "url": "https://fccid.io/Q87-PLW400/User-Manual/User-Manual-1624147",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys/Linksys ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "LINKSYS LLC FCC Filings",
+      "url": "https://fcc.report/company/Linksys-L-L-C",
+      "date": "2020-08-12",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly found in the provided search results for the Linksys PLE400. However, based on conventions and closely related models (such as the PLW400, which is part of the same kit), the likely FCCID format would be Q87-PLE400. This is inferred from the pattern used for similar Linksys devices, where Q87 is the grantee code for Linksys and PLW400 is given as Q87-PLW400[2].\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

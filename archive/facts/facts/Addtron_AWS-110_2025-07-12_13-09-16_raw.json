@@ -1,0 +1,65 @@
+{
+  "id": "e3860177-6cc8-49a3-8e50-070292abbd1e",
+  "model": "sonar-pro",
+  "created": 1752340156,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/fccidlist.php?map=0",
+    "https://sellercentral.amazon.com/seller-forums/discussions/t/54b9b7d0b262ab56e8f62fd4118b7de5",
+    "https://sellercentral.amazon.com/help/hub/reference/external/G4SMR4GXQ3PYD8BK?locale=en-US"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Sitemap - Registered FCC IDs",
+      "url": "https://fccid.io/fccidlist.php?map=0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC Certification number - Amazon Seller Central",
+      "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/54b9b7d0b262ab56e8f62fd4118b7de5",
+      "date": "2022-03-29",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "Compliance ID Attribute - FCC Radio Frequency Emission Compliance",
+      "url": "https://sellercentral.amazon.com/help/hub/reference/external/G4SMR4GXQ3PYD8BK?locale=en-US",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I38AWS-110  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

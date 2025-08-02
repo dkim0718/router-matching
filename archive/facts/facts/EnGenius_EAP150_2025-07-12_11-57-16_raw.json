@@ -1,0 +1,65 @@
+{
+  "id": "d73bc06a-4f6d-461c-a323-51e6ae236ab0",
+  "model": "sonar-pro",
+  "created": 1752335836,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/A8J-EAP1750H",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/EnGenius_EAP300_v2",
+    "https://fcc.report/FCC-ID/A8J-EWS377AP",
+    "https://deviwiki.com/wiki/EnGenius_EAP150"
+  ],
+  "search_results": [
+    {
+      "title": "A8J-EAP1750H - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-EAP1750H",
+      "date": "2015-08-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EnGenius EAP300 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_EAP300_v2",
+      "date": "2019-10-05",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "A8J-EWS377AP - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-EWS377AP",
+      "date": "2019-04-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EnGenius EAP150 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/EnGenius_EAP150",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-EAP150\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9e65f861-26ee-4833-a5b3-948a19d991b4",
+  "model": "sonar-pro",
+  "created": 1752343979,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 30,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Tenda_F3",
+    "https://wikidevi.wi-cat.ru/Tenda_F3-16",
+    "https://fccid.io/V7TF3-16",
+    "https://fcc.report/FCC-ID/V7TF3-16",
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_F3"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda F3 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Tenda_F3",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "Tenda F3-16 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Tenda_F3-16",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-09"
+    },
+    {
+      "title": "FCC ID V7TF3-16 Wireless N300 Easy Setup Router by SHENZHEN ...",
+      "url": "https://fccid.io/V7TF3-16",
+      "date": "2017-03-26",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "V7TF3-16 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TF3-16",
+      "date": "2017-03-26",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "Tenda F3 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_F3",
+      "date": "2015-05-15",
+      "last_updated": "2025-04-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TF3; V7TF3-16  \nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

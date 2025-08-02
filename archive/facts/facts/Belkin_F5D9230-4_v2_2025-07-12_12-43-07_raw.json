@@ -1,0 +1,65 @@
+{
+  "id": "2d566ec2-bda2-4cbc-9380-3c6b8d571e11",
+  "model": "sonar-pro",
+  "created": 1752338587,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 34,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F5D9230-4_v2",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=370660&sid=3e3cfd6ecdf2e0fd48968a8d3fe04b32",
+    "https://fcc.report/FCC-ID/K7SF5D9230-4/643347.pdf",
+    "https://fcc.report/FCC-ID/K7SF5D9230E/824830.pdf",
+    "https://fccid.io/K7SF5D9230-4"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D9230-4 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D9230-4_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DD-WRT :: View topic - Belkin F5D9230-4",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=370660&sid=3e3cfd6ecdf2e0fd48968a8d3fe04b32",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] RF EXPOSURE REPORT - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D9230-4/643347.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/K7SF5D9230E/824830.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF5D9230-4 Wireless G Plus MIMO Router by Belkin ...",
+      "url": "https://fccid.io/K7SF5D9230-4",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SA3-AGN0922AR0100; K7SF5D9230-4  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

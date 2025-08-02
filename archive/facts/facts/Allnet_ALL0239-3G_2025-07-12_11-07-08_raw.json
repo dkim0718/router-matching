@@ -1,0 +1,65 @@
+{
+  "id": "f8aecc44-edd3-496c-8129-b3e85a92531a",
+  "model": "sonar-pro",
+  "created": 1752332827,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.allnet.de/fileadmin/products/datasheets/ALL0239-3G_Modem_Liste.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.192-168-1-1-ip.co/manuals/5434.pdf",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.manuals.ca/allnet/all0239-3g/manual"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] 3G USB Modems Tested Compatible - Allnet",
+      "url": "https://www.allnet.de/fileadmin/products/datasheets/ALL0239-3G_Modem_Liste.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] ALL0239-3G - 192.168.1.1 \u2013 Wireless Router Configuration",
+      "url": "https://www.192-168-1-1-ip.co/manuals/5434.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "Allnet ALL0239-3G user manual (English - 47 pages)",
+      "url": "https://www.manuals.ca/allnet/all0239-3g/manual",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the provided sources  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

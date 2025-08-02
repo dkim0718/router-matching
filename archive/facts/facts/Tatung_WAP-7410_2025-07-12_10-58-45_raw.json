@@ -1,0 +1,65 @@
+{
+  "id": "052237df-cd28-4377-beca-bb606340470e",
+  "model": "sonar-pro",
+  "created": 1752332325,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Quantenna_QTM710_(RP-5S1.1B)",
+    "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+    "https://fcc.report/FCC-ID/2AATB-000001/2103725.pdf",
+    "https://fcc.report/company/Tatung-Technology-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/Tatung_WAP-7410"
+  ],
+  "search_results": [
+    {
+      "title": "Quantenna QTM710 (RP-5S1.1B) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Quantenna_QTM710_(RP-5S1.1B)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User:Omega/List of Wireless Modules Devices",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC TEST REPORT (15.407)",
+      "url": "https://fcc.report/FCC-ID/2AATB-000001/2103725.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Tatung Technology Inc. FCC Filings",
+      "url": "https://fcc.report/company/Tatung-Technology-Inc",
+      "date": "2021-06-08",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "Tatung WAP-7410 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tatung_WAP-7410",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AATB-000001  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

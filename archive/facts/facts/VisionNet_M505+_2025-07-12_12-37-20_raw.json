@@ -1,0 +1,65 @@
+{
+  "id": "52376c82-f764-4ad5-8c79-0614f677404a",
+  "model": "sonar-pro",
+  "created": 1752338240,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 15,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/VisionNet_M505+",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/DQ_Technology_VisionNet_M505",
+    "https://fcc.report/FCC-ID/QMPM505NR31/2508862.pdf",
+    "https://www.192-168-0-1login.org/router/visionnet/m505/2715/"
+  ],
+  "search_results": [
+    {
+      "title": "VisionNet M505+ - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/VisionNet_M505+",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DQ Technology VisionNet M505 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/DQ_Technology_VisionNet_M505",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Model: M505N Product Manual Product Description",
+      "url": "https://fcc.report/FCC-ID/QMPM505NR31/2508862.pdf",
+      "date": null,
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "VisionNet M505+ Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/visionnet/m505/2715/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QMPM505PLUS\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

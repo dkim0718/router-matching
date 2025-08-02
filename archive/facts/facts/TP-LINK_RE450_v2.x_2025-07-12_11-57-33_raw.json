@@ -1,0 +1,65 @@
+{
+  "id": "72727ea3-d686-460e-bb91-5efbf7e9f48a",
+  "model": "sonar-pro",
+  "created": 1752335853,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TE7RE450V2/3459201.pdf",
+    "https://device.report/tp-link/re450",
+    "https://fcc.report/FCC-ID/TE7RE450V2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_RE_series"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] \u6548\u679c\u56fe(\u6587\u5b57\u8f6c\u66f2) - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TE7RE450V2/3459201.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "tp-link re450 wlan repeater ac1750 - device.report",
+      "url": "https://device.report/tp-link/re450",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TE7RE450V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7RE450V2",
+      "date": "2017-08-21",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TP-LINK RE series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_RE_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7RE450V2  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

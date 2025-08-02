@@ -1,0 +1,65 @@
+{
+  "id": "5a6e6502-b67c-4487-b36b-2cc6ecc95cd6",
+  "model": "sonar-pro",
+  "created": 1752340652,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/nxp/nxp_ls1012ardb",
+    "https://www.nxp.com/docs/en/reference-manual/FRWY-LS1012ARM.pdf",
+    "https://www.nxp.com/docs/en/user-guide/IIoT_UG.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/nxp-semiconductors"
+  ],
+  "search_results": [
+    {
+      "title": "NXP LS1012ARDB - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/nxp/nxp_ls1012ardb",
+      "date": "2025-02-15",
+      "last_updated": "2024-07-22"
+    },
+    {
+      "title": "[PDF] Layerscape LS1012A Freeway (FRWY-LS1012A) Board Reference ...",
+      "url": "https://www.nxp.com/docs/en/reference-manual/FRWY-LS1012ARM.pdf",
+      "date": null,
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "[PDF] Industrial IoT User Guide - NXP Semiconductors",
+      "url": "https://www.nxp.com/docs/en/user-guide/IIoT_UG.pdf",
+      "date": "2017-12-22",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NXP Semiconductors Device Database",
+      "url": "https://device.report/nxp-semiconductors",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

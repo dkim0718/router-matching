@@ -1,0 +1,65 @@
+{
+  "id": "cf66f40c-0813-4a2c-8d36-d4b8bd050174",
+  "model": "sonar-pro",
+  "created": 1752338041,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manualslib.com/manual/334148/Us-Robotics-Usr5462.html",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://deviwiki.com/wiki/USRobotics_USR5432",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+    "https://infodepot.fandom.com/wiki/US_Robotics_USR5451"
+  ],
+  "search_results": [
+    {
+      "title": "US Robotics USR5462 User Manual",
+      "url": "https://www.manualslib.com/manual/334148/Us-Robotics-Usr5462.html",
+      "date": "2012-07-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "USRobotics USR5432",
+      "url": "https://deviwiki.com/wiki/USRobotics_USR5432",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/USRobotics ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "US Robotics USR5451 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/US_Robotics_USR5451",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IXM-RTGBR02  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

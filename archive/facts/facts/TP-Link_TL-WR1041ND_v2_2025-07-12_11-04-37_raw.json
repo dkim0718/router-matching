@@ -1,0 +1,65 @@
+{
+  "id": "3029656d-1526-4add-8674-53a16f62d76e",
+  "model": "sonar-pro",
+  "created": 1752332677,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR1043ND_v2.x",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR1043ND_v3.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v4.3",
+    "https://fccid.io/TE7WR741NDV2"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR1043ND v2.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR1043ND_v2.x",
+      "date": "2021-12-20",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK TL-WR1043ND v3.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR1043ND_v3.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TP-LINK TL-WR741ND v4.3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v4.3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "FCC ID TE7WR741NDV2 150Mbps Wireless N Router by TP ...",
+      "url": "https://fccid.io/TE7WR741NDV2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR1041NDV2  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

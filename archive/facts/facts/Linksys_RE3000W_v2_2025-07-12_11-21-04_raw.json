@@ -1,0 +1,65 @@
+{
+  "id": "8e277767-feea-4ad8-b256-397ef37a1192",
+  "model": "sonar-pro",
+  "created": 1752333664,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q87-RE3000WV2",
+    "https://wikidevi.wi-cat.ru/Linksys_RE_series",
+    "https://deviwiki.com/wiki/Linksys",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_RE3000W_v2"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Q87-RE3000WV2 Linksys Wi-Fi Single-Band Wireless ...",
+      "url": "https://fccid.io/Q87-RE3000WV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys RE series",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_RE_series",
+      "date": "2023-02-17",
+      "last_updated": null
+    },
+    {
+      "title": "Linksys - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys",
+      "date": "2019-07-07",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Linksys RE3000W v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_RE3000W_v2",
+      "date": "2017-07-20",
+      "last_updated": "2025-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-RE3000WV2\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "976faa08-c1f4-4a32-b79f-556a67114f71",
+  "model": "sonar-pro",
+  "created": 1752342012,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Philips_SNB5600/00",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://icecat.biz/p/vendorName/mpn/desc-884296.html",
+    "https://fccid.io",
+    "https://deviwiki.com/wiki/Belkin_F5D7230-4_v7"
+  ],
+  "search_results": [
+    {
+      "title": "Philips SNB5600/00",
+      "url": "https://wikidevi.wi-cat.ru/Philips_SNB5600/00",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Specs Philips SNB5600 54Mbps 802.11b/g Wireless ...",
+      "url": "https://icecat.biz/p/vendorName/mpn/desc-884296.html",
+      "date": "2024-03-14",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Belkin F5D7230-4 v7",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D7230-4_v7",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWG4005G  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

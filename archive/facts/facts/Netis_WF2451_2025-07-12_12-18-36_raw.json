@@ -1,0 +1,65 @@
+{
+  "id": "3ecd8cd9-6d4f-4270-ad51-cff548bd83b5",
+  "model": "sonar-pro",
+  "created": 1752337116,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 64,
+    "total_tokens": 124,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/T58WF2411ER",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis",
+    "https://deviwiki.com/wiki/Netis",
+    "https://wikidevi.wi-cat.ru/Netis",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "T58WF2411ER - FCC ID",
+      "url": "https://fcc.report/FCC-ID/T58WF2411ER",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netis - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netis - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netis",
+      "date": "2018-03-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netis - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netis",
+      "date": "2018-03-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [2][4]\n\nThere is no FCCID listed for the Netis WF2451 in the provided sources. Related devices from Netis use FCCIDs starting with \"T58,\" but the specific FCCID for the WF2451 does not appear in the available information."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

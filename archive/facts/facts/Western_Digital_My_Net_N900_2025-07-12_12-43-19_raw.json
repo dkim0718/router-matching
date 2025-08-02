@@ -1,0 +1,65 @@
+{
+  "id": "f96bb474-55ba-468d-8bb5-1d0126d34e35",
+  "model": "sonar-pro",
+  "created": 1752338599,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/EU45UEWD1003A-WA2",
+    "https://deviwiki.com/wiki/Western_Digital_My_Net_N900_Central_(1TB)",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_N900",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_N900_Central_(2TB)"
+  ],
+  "search_results": [
+    {
+      "title": "EU45UEWD1003A-WA2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/EU45UEWD1003A-WA2",
+      "date": "2025-01-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Western Digital My Net N900 Central (1TB) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Western_Digital_My_Net_N900_Central_(1TB)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "Western Digital My Net N900 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_N900",
+      "date": null,
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "Western Digital - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Western Digital My Net N900 Central (2TB) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_N900_Central_(2TB)",
+      "date": "2012-04-27",
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-F2F  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

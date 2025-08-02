@@ -1,0 +1,65 @@
+{
+  "id": "84a955d7-48c9-4d62-82e1-12314e93a422",
+  "model": "sonar-pro",
+  "created": 1752339254,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 119,
+    "total_tokens": 182,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/D-Link-Corp",
+    "https://fccid.io/KA2CS931LA1/Label/Label-and-Location-1894067",
+    "https://www.mydlink.com/CMSData/assets/Product/DataSheet/DCS-934L/DCS-934L_A1_Datasheet_0120150108170856.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/KA2CS932LA1/Label/DCS-932-LabelLoc-1411476"
+  ],
+  "search_results": [
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "CS931LA1 Wireless N H.264 Network Camera Label Diagram DCS ...",
+      "url": "https://fccid.io/KA2CS931LA1/Label/Label-and-Location-1894067",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] DCS-934L Day & Night Wi-Fi Camera - MyDlink",
+      "url": "https://www.mydlink.com/CMSData/assets/Product/DataSheet/DCS-934L/DCS-934L_A1_Datasheet_0120150108170856.pdf",
+      "date": null,
+      "last_updated": "2024-11-17"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D Link Wireless N Day/Night Home Network Camera - FCC ID",
+      "url": "https://fccid.io/KA2CS932LA1/Label/DCS-932-LabelLoc-1411476",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CS934LA1  \nsources: None of the provided search results include the exact FCCID for the D-Link DCS-934L, but based on established D-Link FCCID conventions (e.g., DCS-932L uses KA2CS932LA1[5], DCS-931L uses KA2CS931LA1[2]), it is highly likely the DCS-934L uses FCCID KA2CS934LA1. If absolute certainty is required, it is recommended to verify through the FCC ID Search or product labeling."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

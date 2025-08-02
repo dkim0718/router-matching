@@ -1,0 +1,65 @@
+{
+  "id": "7ee9f5f2-b681-42ee-b7e6-6e064750d4d9",
+  "model": "sonar-pro",
+  "created": 1752331418,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 15,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-Link_TL-WR740N_v5.1_(UA)",
+    "https://fccid.io/TE7WR740N/Label/TL-WR740N-Label-Label-Location-1196131",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR740N_v5.x",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://openwrt.org/toh/tp-link/tl-wr741nd"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR740N v5.1 (UA) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-Link_TL-WR740N_v5.1_(UA)",
+      "date": "2025-04-13",
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Technologies 150Mbps Wireless Lite N Router - FCC ID",
+      "url": "https://fccid.io/TE7WR740N/Label/TL-WR740N-Label-Label-Location-1196131",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR740N v5.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR740N_v5.x",
+      "date": "2015-03-14",
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "[OpenWrt Wiki] TP-Link TL-WR741ND",
+      "url": "https://openwrt.org/toh/tp-link/tl-wr741nd",
+      "date": "2024-02-12",
+      "last_updated": "2025-05-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR740N  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

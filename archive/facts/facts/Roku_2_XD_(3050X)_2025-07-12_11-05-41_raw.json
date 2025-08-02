@@ -1,0 +1,65 @@
+{
+  "id": "9d5ded05-db49-46ca-8632-6c5d9b4e12aa",
+  "model": "sonar-pro",
+  "created": 1752332741,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Roku_2_XD_(3050X)",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Roku",
+    "https://wikidevi.wi-cat.ru/Roku",
+    "https://support.roku.com/article/360010968833",
+    "https://fcc.report/FCC-ID/TC2-R1027"
+  ],
+  "search_results": [
+    {
+      "title": "Roku 2 XD (3050X) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku_2_XD_(3050X)",
+      "date": "2017-10-04",
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Roku - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Roku",
+      "date": "2024-07-19",
+      "last_updated": null
+    },
+    {
+      "title": "Roku - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku",
+      "date": "2024-08-06",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku ...",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "TC2-R1027 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TC2-R1027",
+      "date": "2019-09-19",
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC23100X  \nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "63df75e6-f139-4b96-b88f-935fef272ccc",
+  "model": "sonar-pro",
+  "created": 1752334387,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 27,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Compex/802dot11n",
+    "https://wikidevi.wi-cat.ru/Atheros_AR9344",
+    "https://fcc.report/FCC-ID/TK4WPJ344",
+    "https://fccid.io/TK4WPJ344/User-Manual/users-manual-2366458",
+    "https://fccid.io/TK4WPJ344"
+  ],
+  "search_results": [
+    {
+      "title": "DeviWiki:Network/Hardware Specific/Compex/802dot11n - DeviWiki ...",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Compex/802dot11n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Atheros AR9344 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Atheros_AR9344",
+      "date": "2021-03-19",
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "TK4WPJ344 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TK4WPJ344",
+      "date": "2014-08-22",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "WPJ344 WIRELESS ACCESS POINT User Manual ah Compex ...",
+      "url": "https://fccid.io/TK4WPJ344/User-Manual/users-manual-2366458",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Compex Systems Pte WIRELESS ACCESS POINT WPJ344 FCC ID ...",
+      "url": "https://fccid.io/TK4WPJ344",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TK4WPJ344  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

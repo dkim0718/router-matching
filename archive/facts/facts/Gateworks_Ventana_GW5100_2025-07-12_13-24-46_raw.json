@@ -1,0 +1,65 @@
+{
+  "id": "e2707aa3-75c3-4d2d-bd92-f05a489a088a",
+  "model": "sonar-pro",
+  "created": 1752341086,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 57,
+    "total_tokens": 119,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://broszury.guru.com.pl/Gateworks/10001324-05_GW5100%20Datasheet.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5100-single-board-computer/",
+    "https://wikidevi.wi-cat.ru/List_of_Single-board_computers",
+    "https://trac.gateworks.com/wiki/fcc"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] GW5100 Data Sheet - GURU Control Systems",
+      "url": "https://broszury.guru.com.pl/Gateworks/10001324-05_GW5100%20Datasheet.pdf",
+      "date": null,
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ventana GW5100 Single Board Computer - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5100-single-board-computer/",
+      "date": "2024-07-08",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "List of Single-board computers - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Single-board_computers",
+      "date": "2024-09-15",
+      "last_updated": null
+    },
+    {
+      "title": "fcc - Gateworks Wiki",
+      "url": "https://trac.gateworks.com/wiki/fcc",
+      "date": "2021-06-18",
+      "last_updated": "2025-04-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable or not assigned specifically to the Gateworks Ventana GW5100; typically, the FCC ID depends on the radio modules (WiFi/cellular) installed via Mini-PCIe rather than the baseboard itself.\n\nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

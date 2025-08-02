@@ -1,0 +1,65 @@
+{
+  "id": "c193326e-e7eb-48ad-a8d1-4d3aa546a146",
+  "model": "sonar-pro",
+  "created": 1752336859,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 22,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Iconnect",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Iomega_iConnect",
+    "https://fcc.report/company/Iomega-Corp",
+    "https://www.bleepingcomputer.com/forums/t/55448/change-harddrives/"
+  ],
+  "search_results": [
+    {
+      "title": "Iconnect FCC Filings",
+      "url": "https://fcc.report/company/Iconnect",
+      "date": "2025-04-11",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Iomega iConnect - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Iomega_iConnect",
+      "date": "2010-01-01",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "Iomega Corporation FCC Filings",
+      "url": "https://fcc.report/company/Iomega-Corp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Change Harddrives - Internal Hardware - Bleeping Computer",
+      "url": "https://www.bleepingcomputer.com/forums/t/55448/change-harddrives/",
+      "date": "2006-06-14",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VQF-RT3090-1T1R  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

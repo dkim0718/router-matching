@@ -1,0 +1,65 @@
+{
+  "id": "71047f40-a865-4e10-b189-8d350fd3487e",
+  "model": "sonar-pro",
+  "created": 1752343730,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 112,
+    "total_tokens": 178,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://minnowboard.outof.biz/MinnowBoard_MAX.html",
+    "https://docs.nordicsemi.com/bundle/ncs-1.3.1/page/zephyr/boards/shields/x_nucleo_idb05a1/doc/index.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://macgyver.siliconhill.cz/wiki/projekty/virtualnibastlirna/z",
+    "https://docs.nordicsemi.com/bundle/ncs-1.5.1/page/zephyr/boards/shields/x_nucleo_idb05a1/doc/index.html"
+  ],
+  "search_results": [
+    {
+      "title": "MinnowBoard MAX",
+      "url": "http://minnowboard.outof.biz/MinnowBoard_MAX.html",
+      "date": "2016-11-07",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "X-NUCLEO-IDB05A1: BLE expansion board",
+      "url": "https://docs.nordicsemi.com/bundle/ncs-1.3.1/page/zephyr/boards/shields/x_nucleo_idb05a1/doc/index.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "projekty:virtualnibastlirna:z - MacGyver Wiki",
+      "url": "http://macgyver.siliconhill.cz/wiki/projekty/virtualnibastlirna/z",
+      "date": "2021-03-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "X-NUCLEO-IDB05A1: BLE expansion board",
+      "url": "https://docs.nordicsemi.com/bundle/ncs-1.5.1/page/zephyr/boards/shields/x_nucleo_idb05a1/doc/index.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][3][4][5]\n\nThere is no evidence in the provided search results that the MinnowBoard Max (or its typical evaluation/unbranded board variants) has an assigned FCC ID. The MinnowBoard Max is a development platform, and such evaluation boards often do not carry an FCC ID unless they contain built-in radio transmitters requiring certification. No FCC ID is listed in any official documentation or export information for MinnowBoard Max in the referenced materials[1][3][4][5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

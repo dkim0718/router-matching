@@ -1,0 +1,37 @@
+{
+  "id": "45c0703a-a9b9-4d23-aa59-fdcded94b927",
+  "model": "sonar-pro",
+  "created": 1752335080,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 75,
+    "total_tokens": 135,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1]\n\nThere is no listing or registration for the Telsey CPVA502+ device in the FCC's Equipment Authorization database according to current search results[1]. If the device is branded or sold under a different name, or if it is only marketed in regions outside the U.S., it may not have an FCCID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

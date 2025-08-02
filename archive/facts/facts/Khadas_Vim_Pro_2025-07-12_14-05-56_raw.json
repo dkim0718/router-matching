@@ -1,0 +1,65 @@
+{
+  "id": "4bc92a1b-41f7-4667-a249-5dd9d1fdd836",
+  "model": "sonar-pro",
+  "created": 1752343556,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 19,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.khadas.com/t/how-to-get-module-type-module-id-and-mac/17394",
+    "https://wikidevi.wi-cat.ru/Khadas",
+    "https://fcc.report/company/Khadas-Technology-Shenzhen-Co-L-T-D",
+    "https://fccid.io/2A8Q4-VIM1S",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "How to get module_type, module_id and MAC - Khadas Community",
+      "url": "https://forum.khadas.com/t/how-to-get-module-type-module-id-and-mac/17394",
+      "date": "2022-11-08",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "Khadas - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Khadas",
+      "date": "2020-02-11",
+      "last_updated": "2024-10-24"
+    },
+    {
+      "title": "Khadas Technology(Shenzhen) Co., Ltd. - FCC Report",
+      "url": "https://fcc.report/company/Khadas-Technology-Shenzhen-Co-L-T-D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2A8Q4-VIM1S - KHADAS TECHNOLOGY CO., LTD",
+      "url": "https://fccid.io/2A8Q4-VIM1S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Khadas Vim Pro.\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

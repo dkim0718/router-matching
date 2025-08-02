@@ -1,0 +1,65 @@
+{
+  "id": "7f73ff8e-dd8c-42f9-97f7-ba123a8f7237",
+  "model": "sonar-pro",
+  "created": 1752337047,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 114,
+    "total_tokens": 184,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.ru/pub/ADSL/DSL-2500U/Data_sh/DSL-2500U_D4_DS_EN.pdf",
+    "https://deviwiki.com/wiki/D-Link_DSL-2500U/BRU/D_D3",
+    "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U/BRU/DB",
+    "https://fccid.io/KA2SL2642B/User-Manual/User-Manual-1-924428"
+  ],
+  "search_results": [
+    {
+      "title": "DSL-2500U",
+      "url": "https://ftp.dlink.ru/pub/ADSL/DSL-2500U/Data_sh/DSL-2500U_D4_DS_EN.pdf",
+      "date": null,
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DSL-2500U/BRU/D D3",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2500U/BRU/D_D3",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2500U",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+      "date": "2019-05-01",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "D-Link DSL-2500U/BRU/DB - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U/BRU/DB",
+      "date": "2012-03-18",
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "SL2642B Wireless ADSL Router User Manual DSL-2500U D ...",
+      "url": "https://fccid.io/KA2SL2642B/User-Manual/User-Manual-1-924428",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No specific FCCID found for D-Link DSL-2500U/BRU/D D3 in the provided results. The search results discuss the DSL-2500U/BRU/D D3 device and related series, but do not list an FCCID for this exact model[2][3]. There is an FCCID KA2SL2730BT1 for a related DSL-2730E model, but not for the DSL-2500U/BRU/D D3[3].  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

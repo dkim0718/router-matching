@@ -1,0 +1,65 @@
+{
+  "id": "896cf5ea-f355-431b-9d89-4a4e634dfa36",
+  "model": "sonar-pro",
+  "created": 1752343853,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 95,
+    "total_tokens": 163,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+    "https://techinfodepot.shoutwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0",
+    "https://wikidevi.wi-cat.ru/Wippies_(BeWAN)_BWA_iBox_V1.0",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Wippies (BeWAN) BWA iBox V1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0",
+      "date": "2022-03-07",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "Wippies (BeWAN) BWA iBox V1.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Wippies_(BeWAN)_BWA_iBox_V1.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Wippies (BeWAN) BWA iBox V1.0 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the provided search results. No explicit FCCID for the Arcadyan / Astoria ARV4518PW R01 was located in the available sources. The sources reference similar models like the Arcadyan ARV4510PW and ARV7516AAW22, but not the ARV4518PW R01[1][2][3][4].\n\nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

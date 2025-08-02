@@ -1,0 +1,65 @@
+{
+  "id": "3ac40192-f7ad-48da-b37b-d0802dcaba75",
+  "model": "sonar-pro",
+  "created": 1752343460,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 28,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ubicom",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+    "https://wikidevi.wi-cat.ru/Ubicom",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+    "https://deviwiki.com/wiki/Intellon"
+  ],
+  "search_results": [
+    {
+      "title": "Ubicom - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubicom",
+      "date": "2012-04-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Ubicom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubicom",
+      "date": "2019-03-01",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "List of PowerLine Devices - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "Intellon - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Intellon",
+      "date": "2018-03-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O6M-PW250  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

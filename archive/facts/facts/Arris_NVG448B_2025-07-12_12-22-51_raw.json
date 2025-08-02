@@ -1,0 +1,65 @@
+{
+  "id": "75e5d137-6631-4724-87da-4f4aae3e9745",
+  "model": "sonar-pro",
+  "created": 1752337371,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Arris_NVG448BQ",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Arris",
+    "https://fccid.io",
+    "https://device.report/manual/4930888"
+  ],
+  "search_results": [
+    {
+      "title": "Arris NVG448BQ",
+      "url": "https://wikidevi.wi-cat.ru/Arris_NVG448BQ",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arris - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arris",
+      "date": "2024-04-12",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "nvg443b User Guide: Install, Configure & Troubleshoot",
+      "url": "https://device.report/manual/4930888",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: GZ5NVG4XX  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

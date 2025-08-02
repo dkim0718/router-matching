@@ -1,0 +1,65 @@
+{
+  "id": "263dd1cb-1be6-4b18-8223-37f4163dd396",
+  "model": "sonar-pro",
+  "created": 1752334476,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q87-E2500",
+    "https://fccid.io/Q87-03418",
+    "https://wikidevi.wi-cat.ru/Linksys_E2500_v1",
+    "https://fccid.io/Q87-E2500",
+    "https://fcc.report/FCC-ID/Q87-03418"
+  ],
+  "search_results": [
+    {
+      "title": "Q87-E2500 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-E2500",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q87-03418 LINKSYS E2500 N600 Dual-Band WIFI ...",
+      "url": "https://fccid.io/Q87-03418",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys E2500 v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_E2500_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q87-E2500 - LINKSYS LLC",
+      "url": "https://fccid.io/Q87-E2500",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Q87-03418 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-03418",
+      "date": "2019-02-02",
+      "last_updated": "2025-03-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-E2500\nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

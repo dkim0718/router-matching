@@ -1,0 +1,65 @@
+{
+  "id": "aa375a81-bad5-474f-8d9f-d0b299f18e47",
+  "model": "sonar-pro",
+  "created": 1752338461,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=oos3yXVFE6s",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=Z1tytCiXX7A",
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_Tap_(PW3840KL)",
+    "https://deviwiki.com/wiki/Amazon_Echo_Tap_(PW3840KL)"
+  ],
+  "search_results": [
+    {
+      "title": "Amazon Tap Unboxing and Setup! - YouTube",
+      "url": "https://www.youtube.com/watch?v=oos3yXVFE6s",
+      "date": "2016-04-06",
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Amazon Tap - How to Set Up WiFi - YouTube",
+      "url": "https://www.youtube.com/watch?v=Z1tytCiXX7A",
+      "date": "2017-02-28",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "Amazon Echo Tap (PW3840KL) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_Tap_(PW3840KL)",
+      "date": "2021-01-02",
+      "last_updated": null
+    },
+    {
+      "title": "Amazon Echo Tap (PW3840KL) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Amazon_Echo_Tap_(PW3840KL)",
+      "date": "2017-12-03",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AET6-0610  \nsources: [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

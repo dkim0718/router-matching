@@ -1,0 +1,65 @@
+{
+  "id": "8e752548-ec61-49c4-933d-17ce3056e023",
+  "model": "sonar-pro",
+  "created": 1752338136,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Intellinet_524780",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Intellinet_524490_Wireless_300N_4-Port_Router",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/Intellinet_524490_Wireless_300N_4-Port_Router"
+  ],
+  "search_results": [
+    {
+      "title": "Intellinet 524780 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intellinet_524780",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Intellinet 524490 Wireless 300N 4-Port Router",
+      "url": "https://wikidevi.wi-cat.ru/Intellinet_524490_Wireless_300N_4-Port_Router",
+      "date": "2023-06-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Intellinet 524490 Wireless 300N 4-Port Router",
+      "url": "https://deviwiki.com/wiki/Intellinet_524490_Wireless_300N_4-Port_Router",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

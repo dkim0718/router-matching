@@ -1,0 +1,65 @@
+{
+  "id": "a882f1f7-ca1f-4b91-b60e-456a492997d3",
+  "model": "sonar-pro",
+  "created": 1752332479,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Technicolor_TC8305C",
+    "https://wikidevi.wi-cat.ru/Technicolor_TC8305C",
+    "https://wikidevi.wi-cat.ru/Technicolor",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Talk:Technicolor_TC8305C"
+  ],
+  "search_results": [
+    {
+      "title": "technicolor TC8305C - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Technicolor_TC8305C",
+      "date": "2012-07-26",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "technicolor TC8305C - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Technicolor_TC8305C",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "Technicolor - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Technicolor",
+      "date": "2022-08-29",
+      "last_updated": "2024-11-22"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Talk:Technicolor TC8305C",
+      "url": "https://wikidevi.wi-cat.ru/Talk:Technicolor_TC8305C",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8N-PKE1331BP  \nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

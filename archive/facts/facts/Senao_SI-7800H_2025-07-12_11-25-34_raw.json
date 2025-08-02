@@ -1,0 +1,65 @@
+{
+  "id": "5b83c11e-21eb-428d-be15-15316d8c0bfa",
+  "model": "sonar-pro",
+  "created": 1752333934,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NI3-SI-7800H",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://device.report/senao/si-7800b",
+    "https://device.report/senao",
+    "https://device.report/senao/si-7800h"
+  ],
+  "search_results": [
+    {
+      "title": "NI3-SI-7800H - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NI3-SI-7800H",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Senao International Co Ltd SI 7800B - device.report",
+      "url": "https://device.report/senao/si-7800b",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao Networks, Inc. Device Database",
+      "url": "https://device.report/senao",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao Networks, Inc. SI 7800H - device.report",
+      "url": "https://device.report/senao/si-7800h",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-SI-7800H  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

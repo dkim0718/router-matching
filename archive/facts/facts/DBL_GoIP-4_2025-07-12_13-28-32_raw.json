@@ -1,0 +1,65 @@
+{
+  "id": "879cddd9-7ea5-435a-bd11-b2171785537c",
+  "model": "sonar-pro",
+  "created": 1752341312,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 71,
+    "total_tokens": 132,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.discoverytelecom.eu/upload/iblock/acb/User%20Manual%20GoIP_4%20v1.0.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "http://en.dbltek.com/4-Channels-GSM-Gateway-pd6663436.html",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "User Manual Model: GoIP_4",
+      "url": "https://www.discoverytelecom.eu/upload/iblock/acb/User%20Manual%20GoIP_4%20v1.0.pdf",
+      "date": null,
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Buy GoIP-4 Product on VoIP GSM Gateway",
+      "url": "http://en.dbltek.com/4-Channels-GSM-Gateway-pd6663436.html",
+      "date": null,
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no FCCID found for the DBL GoIP-4 in the provided search results. No search result lists the FCCID or evidence of FCC certification for this model, and the manufacturer's official materials and product documentation do not display or mention an FCC ID[1][3]. \n\nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a6baedde-77ab-4d6c-8e8f-751ad7c3fa85",
+  "model": "sonar-pro",
+  "created": 1752340446,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-2601HN-F3",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://fcc.report/FCC-ID/I88P661HNUF1",
+    "https://fcc.report/company/Zyxel-Communications-Corp",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-2601HN-F1"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL P-2601HN-F3 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-2601HN-F3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "I88P661HNUF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88P661HNUF1",
+      "date": "2010-10-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL Communications Corporation FCC Filings",
+      "url": "https://fcc.report/company/Zyxel-Communications-Corp",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL P-2601HN-F1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-2601HN-F1",
+      "date": "2015-01-01",
+      "last_updated": "2025-04-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

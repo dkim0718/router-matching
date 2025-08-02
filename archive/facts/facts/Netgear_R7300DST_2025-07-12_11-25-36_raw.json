@@ -1,0 +1,65 @@
+{
+  "id": "fa5983d1-1cf5-4e4a-8e03-7afac2884550",
+  "model": "sonar-pro",
+  "created": 1752333936,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://wikidevi.wi-cat.ru/List_of_Netgear_Nighthawk_Products",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/netgear-r7300dst-nighthawk-dst-router-dst-adapter-reviewed/"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+      "date": "2017-10-22",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Netgear Nighthawk Products - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Netgear_Nighthawk_Products",
+      "date": "2024-11-30",
+      "last_updated": null
+    },
+    {
+      "title": "NETGEAR R7300DST Nighthawk DST Router & DST Adapter ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/netgear-r7300dst-nighthawk-dst-router-dst-adapter-reviewed/",
+      "date": null,
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY315200307  \nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

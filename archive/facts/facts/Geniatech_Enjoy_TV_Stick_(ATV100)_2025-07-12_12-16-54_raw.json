@@ -1,0 +1,65 @@
+{
+  "id": "a1efc2dd-8e4d-4442-88e9-3c48637b6994",
+  "model": "sonar-pro",
+  "created": 1752337014,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://blog.clevercompliance.io/electrical-product-compliance/do-i-need-fcc-certification/",
+    "https://techinfodepot.shoutwiki.com/wiki/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+    "https://device.report/shenzhen-geniatech/0013181",
+    "https://fccid.io/ZJU00141730/User-Manual/User-manual-2367673",
+    "https://hbcompliance.com/10-things-you-must-know-about-fcc-certification-before-launching-your-product/"
+  ],
+  "search_results": [
+    {
+      "title": "Do I Need FCC Certification - The Clever Compliance Blog",
+      "url": "https://blog.clevercompliance.io/electrical-product-compliance/do-i-need-fcc-certification/",
+      "date": "2021-12-21",
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "Geniatech Enjoy TV Nano (ATV310B) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen Geniatech INC.,LTD. 0013181 - device.report",
+      "url": "https://device.report/shenzhen-geniatech/0013181",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "00141730 Enjoy TV User Manual Contents Shenzhen Geniatech .,.",
+      "url": "https://fccid.io/ZJU00141730/User-Manual/User-manual-2367673",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "10 Things You Must Know About FCC Certification Before ...",
+      "url": "https://hbcompliance.com/10-things-you-must-know-about-fcc-certification-before-launching-your-product/",
+      "date": "2025-02-19",
+      "last_updated": "2025-03-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZJU-000120010  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

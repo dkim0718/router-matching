@@ -1,0 +1,65 @@
+{
+  "id": "93851173-5ba8-41b4-af83-6c93ddce9111",
+  "model": "sonar-pro",
+  "created": 1752333053,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Hawking_HWR54G_rev_M",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Hawking",
+    "https://deviwiki.com/wiki/Hawking_HWR54G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/files/archive/djnetbsd_old/Marvell%20Libertas%20Wireless%20Routers.htm"
+  ],
+  "search_results": [
+    {
+      "title": "Hawking HWR54G rev M - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Hawking_HWR54G_rev_M",
+      "date": "2024-08-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Hawking",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Hawking",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Hawking HWR54G - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Hawking_HWR54G",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Marvell Libertas Wireless Routers",
+      "url": "https://deviwiki.com/files/archive/djnetbsd_old/Marvell%20Libertas%20Wireless%20Routers.htm",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4ARM914  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

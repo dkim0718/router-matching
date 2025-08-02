@@ -1,0 +1,65 @@
+{
+  "id": "1c4d6904-ef03-4161-80c2-593e6fb1eff5",
+  "model": "sonar-pro",
+  "created": 1752332813,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZBT_WE1326",
+    "https://techinfodepot.shoutwiki.com/wiki/ZBT_WE1026-H",
+    "https://openwrt.org/toh/hwdata/zbt/zbt_we1026-5g",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/ZBT_WE826"
+  ],
+  "search_results": [
+    {
+      "title": "ZBT WE1326 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZBT_WE1326",
+      "date": "2021-04-26",
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "ZBT WE1026-H - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZBT_WE1026-H",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZBT WE1026-5G - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zbt/zbt_we1026-5g",
+      "date": "2025-05-16",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZBT WE826 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZBT_WE826",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources.\n\nsources: [2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

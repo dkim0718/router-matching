@@ -1,0 +1,65 @@
+{
+  "id": "3c815405-f72e-424f-825e-4f99b4345980",
+  "model": "sonar-pro",
+  "created": 1752336815,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 94,
+    "total_tokens": 158,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V7TW303R/1587352.pdf",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://fcc.report/FCC-ID/V7TW303R",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Tenda",
+    "https://wikidevi.wi-cat.ru/Tenda_W303R_v1_(%3F%3F)"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Tenda - Wireless-N Broadband Router - FCC Report",
+      "url": "https://fcc.report/FCC-ID/V7TW303R/1587352.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a Tenda device",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "V7TW303R - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TW303R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Tenda - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Tenda",
+      "date": "2020-12-23",
+      "last_updated": "2025-02-17"
+    },
+    {
+      "title": "Tenda W303R v1 (??) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Tenda_W303R_v1_(%3F%3F)",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TW303R\n\nSources: FCC report listing equipment as Tenda W303R with FCC ID V7TW303R; WikiDevi entries confirm V7TW303R for W303R v1[1][4][5].\n\n(Note: The FCCID for Tenda W303R v3 is listed as V7TW303RV3 in other sources, but per your instruction and the query, only v1 is requested.)"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

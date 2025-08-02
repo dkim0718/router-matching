@@ -1,0 +1,65 @@
+{
+  "id": "028ac6ec-f9bc-47be-a906-03177008b629",
+  "model": "sonar-pro",
+  "created": 1752332923,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 19,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-XDR3020",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WA501G_v2.22",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TP-LINK",
+    "https://www.tp-link.com/us/support/faq/151/"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-XDR3020",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-XDR3020",
+      "date": "2023-07-24",
+      "last_updated": "2025-06-05"
+    },
+    {
+      "title": "TP-LINK PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TP-LINK TL-WA501G v2.22 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WA501G_v2.22",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TP-LINK",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TP-LINK",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to configure TL-WA501G/TL-WA601G as a repeater ...",
+      "url": "https://www.tp-link.com/us/support/faq/151/",
+      "date": "2016-05-24",
+      "last_updated": "2024-10-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA50XG  \nsources: [3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

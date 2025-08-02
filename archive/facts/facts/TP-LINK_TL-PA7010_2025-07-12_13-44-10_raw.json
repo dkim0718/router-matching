@@ -1,0 +1,65 @@
+{
+  "id": "f6ba0e58-91df-4c17-b833-df03886a8ceb",
+  "model": "sonar-pro",
+  "created": 1752342250,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 58,
+    "total_tokens": 121,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/us/home-networking/powerline/tl-pa7010-kit/",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Powerline_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TP-LINK"
+  ],
+  "search_results": [
+    {
+      "title": "TL-PA7010 KIT | AV1000 Gigabit Powerline Starter Kit | TP-Link",
+      "url": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7010-kit/",
+      "date": "2025-06-09",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK Powerline series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Powerline_series",
+      "date": "2019-11-30",
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/TP-LINK - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TP-LINK",
+      "date": "2024-10-10",
+      "last_updated": "2025-05-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in search results; supplemental knowledge indicates common TP-LINK powerline adapters such as the TL-PA7010 typically use FCCID TE7PA7010, but this cannot be directly verified from the provided sources.\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

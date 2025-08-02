@@ -1,0 +1,65 @@
+{
+  "id": "8c422c15-659c-4b87-ac8b-19571b48867f",
+  "model": "sonar-pro",
+  "created": 1752336862,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manua.ls/edimax/br-6104k/manual",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Edimax_BR-6204Wg_/_BR-6304Wg_/_EW-7209APg_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6104KP",
+    "https://wikidevi.wi-cat.ru/Edimax_BR-6204Wg_/_BR-6304Wg_/_EW-7209APg_v2"
+  ],
+  "search_results": [
+    {
+      "title": "User manual Edimax BR-6104K (English - 48 pages)",
+      "url": "https://www.manua.ls/edimax/br-6104k/manual",
+      "date": "2024-07-08",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6204Wg / BR-6304Wg / EW-7209APg v2 - DeviWiki (ex ...",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6204Wg_/_BR-6304Wg_/_EW-7209APg_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax BR-6104KP - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6104KP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6204Wg / BR-6304Wg / EW-7209APg v2 - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_BR-6204Wg_/_BR-6304Wg_/_EW-7209APg_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562040608  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

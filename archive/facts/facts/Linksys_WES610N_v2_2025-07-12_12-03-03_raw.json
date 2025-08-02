@@ -1,0 +1,65 @@
+{
+  "id": "477a2a39-dd66-4086-8475-4a30a3919421",
+  "model": "sonar-pro",
+  "created": 1752336183,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WES610N_v2",
+    "https://fccid.io/Q87-WRT610N",
+    "https://industrycanada.co/number.php?ic=3839A-WES610NV2&id=162855",
+    "https://fcc.report/FCC-ID/Q87-WAP610N",
+    "https://fccid.io/Q87-WES610NV2"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WES610N v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WES610N_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q87-WRT610N Simultaneous Dual-N Band Wireless Router ...",
+      "url": "https://fccid.io/Q87-WRT610N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "IC: 3839A-WES610NV2 by Linksys LLC for Dual-Band Routers and ...",
+      "url": "https://industrycanada.co/number.php?ic=3839A-WES610NV2&id=162855",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Q87-WAP610N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WAP610N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q87-WES610NV2 4-Port Dual-Band N Entertainment Bridge ...",
+      "url": "https://fccid.io/Q87-WES610NV2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WES610NV2  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

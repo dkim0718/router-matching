@@ -1,0 +1,65 @@
+{
+  "id": "c6632975-f03e-4494-9f12-ffd4c43c5a4e",
+  "model": "sonar-pro",
+  "created": 1752337564,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/X2NBL-MP02/User-Manual/Users-Manual-2169891",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://device.report/lb-link",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/X2NBL-MP01/User-Manual/Users-Manual-1660625"
+  ],
+  "search_results": [
+    {
+      "title": "BL-MP02 150M Wireless N Wi-Fi Repeater User Manual B ...",
+      "url": "https://fccid.io/X2NBL-MP02/User-Manual/Users-Manual-2169891",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Lb Link Device Database",
+      "url": "https://device.report/lb-link",
+      "date": null,
+      "last_updated": "2023-11-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "BL-MP01 11N 150M WIRELESS Router User Manual BL ...",
+      "url": "https://fccid.io/X2NBL-MP01/User-Manual/Users-Manual-1660625",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X2NBL-MP02  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

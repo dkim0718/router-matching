@@ -1,0 +1,65 @@
+{
+  "id": "0e18507f-05e3-45da-ba07-ac3ce81e0d8f",
+  "model": "sonar-pro",
+  "created": 1752333371,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/XIA-4GM3W",
+    "https://fcc.report/FCC-ID/XIA-4GM3W/2305985.pdf",
+    "https://support.netcommwireless.com/legacy-products/4GM3W",
+    "https://fccid.io/XIA",
+    "https://fccid.io/XIA-4GM3W/Test-Report/Antenna-Spec-2305991"
+  ],
+  "search_results": [
+    {
+      "title": "XIA-4GM3W - FCC ID",
+      "url": "https://fcc.report/FCC-ID/XIA-4GM3W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3G/4G Dual Band AC WiFi Router 4GM3W-01 USER GUIDE",
+      "url": "https://fcc.report/FCC-ID/XIA-4GM3W/2305985.pdf",
+      "date": null,
+      "last_updated": "2024-10-06"
+    },
+    {
+      "title": "4GM3W - NetComm Wireless Support",
+      "url": "https://support.netcommwireless.com/legacy-products/4GM3W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NetComm Wireless Pty Ltd FCC ID Applications (XIA)",
+      "url": "https://fccid.io/XIA",
+      "date": "2013-06-03",
+      "last_updated": null
+    },
+    {
+      "title": "NetComm Wireless 3G/4G Dual Band AC Wifi Router - FCC ID",
+      "url": "https://fccid.io/XIA-4GM3W/Test-Report/Antenna-Spec-2305991",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XIA-4GM3W  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

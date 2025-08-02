@@ -1,0 +1,65 @@
+{
+  "id": "d5674865-1bcb-4ff0-9b4d-0c69f2ccc15b",
+  "model": "sonar-pro",
+  "created": 1752342090,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ChipPC_Xtreme_PC_EX7552NG",
+    "https://techinfodepot.shoutwiki.com/wiki/ChipPC_Xtreme_PC_EX7552NG",
+    "https://techinfodepot.shoutwiki.com/wiki/AMD",
+    "http://portal.chippc.com/support/downloads/process.asp?id=557",
+    "https://wikidevi.wi-cat.ru/AMD"
+  ],
+  "search_results": [
+    {
+      "title": "ChipPC Xtreme PC EX7552NG - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ChipPC_Xtreme_PC_EX7552NG",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ChipPC Xtreme PC EX7552NG - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ChipPC_Xtreme_PC_EX7552NG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AMD - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AMD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Xtreme PC NG-7552 - Chip PC Technologies",
+      "url": "http://portal.chippc.com/support/downloads/process.asp?id=557",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AMD - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AMD",
+      "date": "2025-02-07",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "8c721ca0-3a43-4ae8-b097-4e55f73de044",
+  "model": "sonar-pro",
+  "created": 1752340379,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8236-4_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/K7SF5D8236A/amp",
+    "https://deviwiki.com/wiki/Belkin_F5D8236-4_v2",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D8236-4 v1",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8236-4_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID K7SF5D8236A Belkin N Wireless Router by Belkin ...",
+      "url": "https://fccid.io/K7SF5D8236A/amp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8236-4 v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D8236-4_v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": "2025-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8236A  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "51cfcc45-fb26-43db-a2f7-b192c7dd33ca",
+  "model": "sonar-pro",
+  "created": 1752341318,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 26,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ubee_U10C019",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ubee",
+    "https://wikidevi.wi-cat.ru/Ubee",
+    "https://deviwiki.com/wiki/Broadcom_BCM94318MPG"
+  ],
+  "search_results": [
+    {
+      "title": "Ubee U10C019 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubee_U10C019",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Ubee",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ubee",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubee - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubee",
+      "date": "2019-05-10",
+      "last_updated": "2024-09-27"
+    },
+    {
+      "title": "Broadcom BCM94318MPG",
+      "url": "https://deviwiki.com/wiki/Broadcom_BCM94318MPG",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QDS-BRCM1016  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

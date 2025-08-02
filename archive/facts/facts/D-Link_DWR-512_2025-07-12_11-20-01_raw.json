@@ -1,0 +1,65 @@
+{
+  "id": "e9d9c561-ef5c-4b3b-98e3-4a43157981c8",
+  "model": "sonar-pro",
+  "created": 1752333601,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 30,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/-/media/consumer_products/dwr/dwr-512/manual/dwr_512_man_reva_v1_00_all_en_20120308.pdf",
+    "http://www.dlink.com/-/media/Consumer_Products/DWR/DWR%20512/Manual/DWR_512_B1_Manual_EN_EU.pdf",
+    "https://fccid.io/KA2WR512A1/User-Manual/Users-Manual-1556292.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Trademarks - D-Link",
+      "url": "https://www.dlink.com/-/media/consumer_products/dwr/dwr-512/manual/dwr_512_man_reva_v1_00_all_en_20120308.pdf",
+      "date": null,
+      "last_updated": "2024-12-15"
+    },
+    {
+      "title": "[PDF] DWR-512 User Manual - D-Link",
+      "url": "http://www.dlink.com/-/media/Consumer_Products/DWR/DWR%20512/Manual/DWR_512_B1_Manual_EN_EU.pdf",
+      "date": "2013-11-15",
+      "last_updated": "2025-06-05"
+    },
+    {
+      "title": "[PDF] Users-Manual-1556292.pdf - FCC ID",
+      "url": "https://fccid.io/KA2WR512A1/User-Manual/Users-Manual-1556292.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the provided search results for the D-Link DWR-512.\n\nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

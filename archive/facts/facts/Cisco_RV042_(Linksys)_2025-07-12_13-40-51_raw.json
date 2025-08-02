@@ -1,0 +1,65 @@
+{
+  "id": "63355a91-459b-49f1-a345-e855b39401a5",
+  "model": "sonar-pro",
+  "created": 1752342051,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 65,
+    "total_tokens": 126,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_RV220W",
+    "https://www.linksysinfo.org/index.php?threads%2Frv042-information.2889%2F",
+    "https://www.cisco.com/c/en/us/products/collateral/routers/rv042-dual-wan-vpn-router/data_sheet_c78-501225.html",
+    "https://www.cisco.com/c/en/us/support/docs/smb/routers/cisco-rv-series-small-business-routers/smb2874-access-the-web-configuration-utility-on-rv016-rv042-rv042g-a.html",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco RV220W - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_RV220W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "RV042 Information",
+      "url": "https://www.linksysinfo.org/index.php?threads%2Frv042-information.2889%2F",
+      "date": "2005-03-03",
+      "last_updated": "2024-11-08"
+    },
+    {
+      "title": "Cisco RV042 Dual WAN VPN Router",
+      "url": "https://www.cisco.com/c/en/us/products/collateral/routers/rv042-dual-wan-vpn-router/data_sheet_c78-501225.html",
+      "date": "2011-01-20",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Access the Web Configuration Utility on RV016, RV042, ...",
+      "url": "https://www.cisco.com/c/en/us/support/docs/smb/routers/cisco-rv-series-small-business-routers/smb2874-access-the-web-configuration-utility-on-rv016-rv042-rv042g-a.html",
+      "date": "2020-02-13",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no FCC ID listed in the provided sources specifically for the Cisco RV042 (Linksys). The official Cisco data sheet confirms FCC Class B certification but does not display an FCC ID[3]. No other search result provides an FCC ID for this model.\n\nsources: [2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

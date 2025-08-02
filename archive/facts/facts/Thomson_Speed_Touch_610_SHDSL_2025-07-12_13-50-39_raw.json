@@ -1,0 +1,65 @@
+{
+  "id": "5025b062-e37a-4812-ab5b-76c49d0ef5d9",
+  "model": "sonar-pro",
+  "created": 1752342639,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://thomsontech.weebly.com/uploads/1/6/5/9/16595784/speedtouchmanual.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manualslib.com/products/Thomson-Speedtouch-605s-3120477.html",
+    "https://picclick.com.au/Computers-Tablets-Networking/Computer-Components-Parts/Interface-Add-On-Cards/Modem-Cards/",
+    "https://en.wikipedia.org/wiki/SpeedTouch"
+  ],
+  "search_results": [
+    {
+      "title": "Basic Configuration of Thomson Speedtouch DSL products",
+      "url": "http://thomsontech.weebly.com/uploads/1/6/5/9/16595784/speedtouchmanual.pdf",
+      "date": null,
+      "last_updated": "2025-02-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Thomson SPEEDTOUCH 605S Manuals",
+      "url": "https://www.manualslib.com/products/Thomson-Speedtouch-605s-3120477.html",
+      "date": "2018-01-01",
+      "last_updated": "2025-06-26"
+    },
+    {
+      "title": "Modem Cards, Interface/Add-On Cards, Computer ...",
+      "url": "https://picclick.com.au/Computers-Tablets-Networking/Computer-Components-Parts/Interface-Add-On-Cards/Modem-Cards/",
+      "date": "1998-03-02",
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "SpeedTouch",
+      "url": "https://en.wikipedia.org/wiki/SpeedTouch",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

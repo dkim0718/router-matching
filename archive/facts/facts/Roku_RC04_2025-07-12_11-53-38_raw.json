@@ -1,0 +1,65 @@
+{
+  "id": "6f12553c-a56a-4fe1-b4d8-ddeb6fe3a951",
+  "model": "sonar-pro",
+  "created": 1752335618,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 15,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.roku.com/article/360010968833",
+    "https://deviwiki.com/wiki/Roku_RC04",
+    "https://device.report/manual/2370030",
+    "https://locksmithkeyless.answerbase.com/4039736/Where-can-I-find-the-FCC-ID-PART-",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "How to find the serial number or device ID for your Roku device",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Roku RC04 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Roku_RC04",
+      "date": "2013-11-02",
+      "last_updated": null
+    },
+    {
+      "title": "Roku R1040 Express 4K+ Streaming Media Player User Guide",
+      "url": "https://device.report/manual/2370030",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Where can I find the FCC ID & PART # ? () - Locksmith Keyless Q&A",
+      "url": "https://locksmithkeyless.answerbase.com/4039736/Where-can-I-find-the-FCC-ID-PART-",
+      "date": "2022-05-27",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC2-RC03  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

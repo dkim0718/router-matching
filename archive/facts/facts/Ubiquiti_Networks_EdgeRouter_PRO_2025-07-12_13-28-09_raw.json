@@ -1,0 +1,65 @@
+{
+  "id": "07625501-9f4f-4a0b-a3e1-effdea64d47b",
+  "model": "sonar-pro",
+  "created": 1752341289,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 92,
+    "total_tokens": 154,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Ubiquiti-Inc",
+    "https://dl.ubnt.com/guides/edgemax/EdgeRouter_ERPro-8_QSG.pdf",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks",
+    "https://fcc.report/FCC-ID/SWX-UAPACMPRO",
+    "https://community.ui.com/questions/EdgeRouter-Pro-for-3-ISP-Feeds-possible/71781520-b047-4f35-833b-fe64fda0266b?page=2"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Ubiquiti-Inc",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] EdgeRouter PRO ERPro-8 Quick Start Guide - Ubiquiti",
+      "url": "https://dl.ubnt.com/guides/edgemax/EdgeRouter_ERPro-8_QSG.pdf",
+      "date": null,
+      "last_updated": "2025-03-27"
+    },
+    {
+      "title": "Ubiquiti Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks",
+      "date": "2024-04-08",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "swx-uapacmpro - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-UAPACMPRO",
+      "date": null,
+      "last_updated": "2024-07-23"
+    },
+    {
+      "title": "EdgeRouter Pro for 3 ISP Feeds, possible",
+      "url": "https://community.ui.com/questions/EdgeRouter-Pro-for-3-ISP-Feeds-possible/71781520-b047-4f35-833b-fe64fda0266b?page=2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No explicit FCC ID found for Ubiquiti Networks EdgeRouter PRO (ERPro-8) in the provided sources. However, Ubiquiti equipment typically uses FCC IDs beginning with SWX-, as seen in other Ubiquiti products[4]. The device is listed as FCC-certified in the official quick start guide[2], but the specific FCC ID is not provided in these references.\n\nsources: [2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

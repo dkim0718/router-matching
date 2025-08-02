@@ -1,0 +1,65 @@
+{
+  "id": "f7f89b13-73d7-43a3-895f-7f23090daee0",
+  "model": "sonar-pro",
+  "created": 1752342747,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 94,
+    "total_tokens": 165,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.qemu.org/docs/master/system/arm/emulation.html",
+    "https://ww2.coastal.edu/mmurphy2/oer/qemu/aarch64/",
+    "https://www.qemu.org/docs/master/system/target-arm.html",
+    "https://github.com/lima-vm/lima/issues/3226",
+    "https://manpages.debian.org/testing/qemu-system-arm/qemu-system-aarch64.1.en.html"
+  ],
+  "search_results": [
+    {
+      "title": "A-profile CPU architecture support \u2014 QEMU documentation",
+      "url": "https://www.qemu.org/docs/master/system/arm/emulation.html",
+      "date": null,
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "Using qemu-system-aarch64 - Dr. Mike Murphy",
+      "url": "https://ww2.coastal.edu/mmurphy2/oer/qemu/aarch64/",
+      "date": "2023-01-03",
+      "last_updated": "2024-09-21"
+    },
+    {
+      "title": "Arm System emulator \u2014 QEMU documentation",
+      "url": "https://www.qemu.org/docs/master/system/target-arm.html",
+      "date": null,
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "qemu-system-aarch64: Property 'host-arm-cpu.sme' not ...",
+      "url": "https://github.com/lima-vm/lima/issues/3226",
+      "date": "2025-02-12",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "qemu-system-aarch64(1) - Debian Manpages",
+      "url": "https://manpages.debian.org/testing/qemu-system-arm/qemu-system-aarch64.1.en.html",
+      "date": "2025-04-07",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable\n\nsources: [1][2][3][5]\n\nQEMU (including qemu-system-aarch64 for aarch64/ARM emulation) is not a hardware device but a software emulator. FCC IDs are only assigned to actual wireless hardware devices that are subject to FCC radio frequency regulations. There is no FCCID for QEMU or its system emulators, as they do not emit RF signals and are not physical products requiring FCC certification."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

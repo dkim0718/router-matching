@@ -1,0 +1,65 @@
+{
+  "id": "a418e5cd-fdb9-4b64-9d26-0f3c419697c0",
+  "model": "sonar-pro",
+  "created": 1752331670,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DI-614+_rev_B1",
+    "https://deviwiki.com/wiki/D-Link_DI-614+_rev_A1_/_A2",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-614+_rev_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+    "https://www.dlink.com/-/media/Consumer_Products/DI/DI%20614/QIG/DI_614_qig_en_uk.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-614+ rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DI-614+_rev_B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-614+ rev A1 / A2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-614+_rev_A1_/_A2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-614+ rev B1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-614+_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "Global Sun - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DI-614+",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DI/DI%20614/QIG/DI_614_qig_en_uk.pdf",
+      "date": null,
+      "last_updated": "2025-01-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2ACX100  \nsources: [4][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

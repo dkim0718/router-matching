@@ -1,0 +1,65 @@
+{
+  "id": "2272663f-6882-4f36-9cc6-48ce56e0c669",
+  "model": "sonar-pro",
+  "created": 1752336422,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Sputnik_AP_160",
+    "https://techinfodepot.shoutwiki.com/wiki/Medion_MD40900",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-122",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Fujitsu_Siemens_AP-600RP-USB"
+  ],
+  "search_results": [
+    {
+      "title": "Sputnik AP 160 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Sputnik_AP_160",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Medion MD40900 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Medion_MD40900",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sitecom WL-122 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-122",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Fujitsu Siemens AP-600RP-USB - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Fujitsu_Siemens_AP-600RP-USB",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-XG2000  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

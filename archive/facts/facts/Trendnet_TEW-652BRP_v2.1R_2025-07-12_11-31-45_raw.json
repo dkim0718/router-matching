@@ -1,0 +1,65 @@
+{
+  "id": "b0522cce-8a87-4d27-8cc5-8828f7c384cf",
+  "model": "sonar-pro",
+  "created": 1752334305,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 21,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://openwrt.org/toh/trendnet/tew632brp?s%5B%5D=lunzn%2A&s%5B%5D=fastrhino%2A&s%5B%5D=r68s%2A",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.trendnet.com/products/proddetail?prod=185_TEW-652BRP"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-652BRP 1.0R, 1.1R - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+      "date": "2025-05-16",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "[OpenWrt Wiki] TRENDnet TEW-632BRP & TEW-652BRP",
+      "url": "https://openwrt.org/toh/trendnet/tew632brp?s%5B%5D=lunzn%2A&s%5B%5D=fastrhino%2A&s%5B%5D=r68s%2A",
+      "date": "2021-12-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "N300 Wireless Home Router - TRENDnet TEW-652BRP",
+      "url": "https://www.trendnet.com/products/proddetail?prod=185_TEW-652BRP",
+      "date": null,
+      "last_updated": "2024-10-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTEW652BRP2  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

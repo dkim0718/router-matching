@@ -1,0 +1,65 @@
+{
+  "id": "6ae1934c-17d4-4ad4-8ff7-4f56220e3772",
+  "model": "sonar-pro",
+  "created": 1752336983,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Western_Digital_My_Net_N900_Central_(1TB)",
+    "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks_WMC-N02",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+    "https://router-network.com/western-digital/my-net-n900-central-1tb",
+    "https://openwrt.org/toh/western_digital/n900"
+  ],
+  "search_results": [
+    {
+      "title": "Western Digital My Net N900 Central (1TB) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Western_Digital_My_Net_N900_Central_(1TB)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "Alpha Networks WMC-N02 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks_WMC-N02",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Western Digital - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Western Digital - My Net N900 Central (1TB) Router Login",
+      "url": "https://router-network.com/western-digital/my-net-n900-central-1tb",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Western Digital My Net N900 and N900 Central",
+      "url": "https://openwrt.org/toh/western_digital/n900",
+      "date": "2021-04-19",
+      "last_updated": "2024-11-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-G2F  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

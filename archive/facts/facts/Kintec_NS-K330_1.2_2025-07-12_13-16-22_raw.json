@@ -1,0 +1,65 @@
+{
+  "id": "209391af-0e5a-49fb-8d57-d118f9d8a228",
+  "model": "sonar-pro",
+  "created": 1752340582,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 69,
+    "total_tokens": 134,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Kintec_NS-K330_v1.2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://grenville.wordpress.com/2011/01/01/snakeos-and-the-ns-k330-nas/",
+    "https://techinfodepot.shoutwiki.com/wiki/Cavium",
+    "https://aparcar.org/openwrt-devices/devices/kintec_ns-k330_12/"
+  ],
+  "search_results": [
+    {
+      "title": "Kintec NS-K330 v1.2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Kintec_NS-K330_v1.2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SnakeOS and the NS-K330 \u201cNAS\u201d | I am. Because. - WordPress.com",
+      "url": "https://grenville.wordpress.com/2011/01/01/snakeos-and-the-ns-k330-nas/",
+      "date": "2011-01-01",
+      "last_updated": "2025-01-12"
+    },
+    {
+      "title": "Cavium - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cavium",
+      "date": null,
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "Info about kintec_ns-k330_12 | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/kintec_ns-k330_12/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1];[5];[3];[4]\n\nNo FCCID is listed or identifiable for the Kintec NS-K330 1.2 in the available sources. This device may not have been certified by the FCC, or the FCCID is not published in widely accessible device databases."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

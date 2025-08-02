@@ -1,0 +1,65 @@
+{
+  "id": "84764ad5-3839-4062-9fd8-bb3afc00e980",
+  "model": "sonar-pro",
+  "created": 1752342206,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 86,
+    "total_tokens": 149,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/JAHT_WN-1011U",
+    "https://techinfodepot.shoutwiki.com/wiki/Conexant",
+    "https://poszukaj.elektroda.pl/szukaj,router%20radiowki.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://poszukaj.elektroda.pl/szukaj,wpc54g-linksys.html"
+  ],
+  "search_results": [
+    {
+      "title": "JAHT WN-1011U - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/JAHT_WN-1011U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Conexant - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Conexant",
+      "date": "2009-11-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Router radiowki - tematy na elektroda.pl",
+      "url": "https://poszukaj.elektroda.pl/szukaj,router%20radiowki.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Wpc54g linksys - tematy na elektroda.pl",
+      "url": "https://poszukaj.elektroda.pl/szukaj,wpc54g-linksys.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3]\n\nThere is no FCC ID directly available for the JAHT WAM-4054P in the provided search results. None of the sources list an FCC ID for this model, and the official FCC database instructions are included but without a direct reference or result for this device. If required, a manual search in the FCC database may be necessary for confirmation[4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

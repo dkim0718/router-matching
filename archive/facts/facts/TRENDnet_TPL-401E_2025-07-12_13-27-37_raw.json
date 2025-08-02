@@ -1,0 +1,65 @@
+{
+  "id": "f6336c35-ad7a-443a-9c60-370abb00f2fe",
+  "model": "sonar-pro",
+  "created": 1752341257,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.trendnet.com/support/support-detail.asp?prod=100_TPL-401E",
+    "http://downloads.trendnet.com/TPL-401E/manual/EUNL_Web_TPL_401E_401E2K(V1.0R)_05182012.pdf",
+    "https://fcc.report/company/Trendnet-Inc",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Powerline 500 AV Adapter - TRENDnet TPL-401E",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=100_TPL-401E",
+      "date": "2017-07-28",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "[PDF] TPL-401E TPL-401E2K - TRENDnet",
+      "url": "http://downloads.trendnet.com/TPL-401E/manual/EUNL_Web_TPL_401E_401E2K(V1.0R)_05182012.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDNET, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Trendnet-Inc",
+      "date": "2024-01-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of PowerLine Devices - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in provided sources.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

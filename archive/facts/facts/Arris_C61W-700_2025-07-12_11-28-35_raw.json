@@ -1,0 +1,65 @@
+{
+  "id": "07dc4323-537f-47ea-bab8-31d3b169eee1",
+  "model": "sonar-pro",
+  "created": 1752334115,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://up1.wi-cat.ru/Arris_C61W-700",
+    "https://wikidevi.wi-cat.ru/Technicolor_UIW6019COM_(Xi6-T)",
+    "https://fccid.io/PGRC61W/User-Manual/Manual-3386632",
+    "https://fcc.report/company/Arris-Group-Inc",
+    "https://wikidevi.wi-cat.ru/List_of_STB_devices"
+  ],
+  "search_results": [
+    {
+      "title": "Arris C61W-700",
+      "url": "http://up1.wi-cat.ru/Arris_C61W-700",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Technicolor UIW6019COM (Xi6-T) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Technicolor_UIW6019COM_(Xi6-T)",
+      "date": "2022-08-30",
+      "last_updated": "2025-01-04"
+    },
+    {
+      "title": "C61W ARRIS C61W-700 Wireless RVU Client User Manual ...",
+      "url": "https://fccid.io/PGRC61W/User-Manual/Manual-3386632",
+      "date": null,
+      "last_updated": "2023-10-13"
+    },
+    {
+      "title": "ARRIS Group, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Arris-Group-Inc",
+      "date": "2018-01-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of STB devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_STB_devices",
+      "date": "2018-11-10",
+      "last_updated": "2024-11-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PGRC61W  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

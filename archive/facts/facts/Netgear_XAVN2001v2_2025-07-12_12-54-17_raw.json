@@ -1,0 +1,65 @@
+{
+  "id": "8c091f6f-9aea-4a39-ba2e-4b2266dede3d",
+  "model": "sonar-pro",
+  "created": 1752339257,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_XAVN2001v2",
+    "https://www.downloads.netgear.com/files/GDC/XAVN2001/XANV2001v2_IG_29Oct2012.pdf",
+    "https://www.downloads.netgear.com/files/GDC/XAVN2001/XAVN2001v2_UM_10Jan2013.pdf",
+    "https://fcc.report/FCC-ID/PY321400546",
+    "https://fcc.report/FCC-ID/PY320100478"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear XAVN2001v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_XAVN2001v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Universal WiFi Extender - Powerline Edition (XAVN2001) Installation ...",
+      "url": "https://www.downloads.netgear.com/files/GDC/XAVN2001/XANV2001v2_IG_29Oct2012.pdf",
+      "date": null,
+      "last_updated": "2024-07-16"
+    },
+    {
+      "title": "[PDF] Universal WiFi Extender - Powerline Edition (XAVN2001) User Manual",
+      "url": "https://www.downloads.netgear.com/files/GDC/XAVN2001/XAVN2001v2_UM_10Jan2013.pdf",
+      "date": null,
+      "last_updated": "2025-03-25"
+    },
+    {
+      "title": "PY321400546 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY321400546",
+      "date": "2022-01-13",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312200195  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

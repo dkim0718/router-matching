@@ -1,0 +1,65 @@
+{
+  "id": "6e1b04b9-ff50-46a1-95ec-00a7b1408685",
+  "model": "sonar-pro",
+  "created": 1752339906,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://downloads.linksys.com/downloads/DMA2100_2200_EU_QI_7111910NC_web,1.pdf",
+    "https://downloads.linksys.com/downloads/userguide/DMA2100_2200_V10_UG_A-WEB,0.pdf",
+    "https://fcc.report/FCC-ID/2AYRA-08438"
+  ],
+  "search_results": [
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Media Center Extender - Linksys",
+      "url": "https://downloads.linksys.com/downloads/DMA2100_2200_EU_QI_7111910NC_web,1.pdf",
+      "date": null,
+      "last_updated": "2024-08-09"
+    },
+    {
+      "title": "[PDF] DMA2100, DMA2200 User Guide - Linksys",
+      "url": "https://downloads.linksys.com/downloads/userguide/DMA2100_2200_V10_UG_A-WEB,0.pdf",
+      "date": null,
+      "last_updated": "2024-07-13"
+    },
+    {
+      "title": "2AYRA-08438 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AYRA-08438",
+      "date": "2023-07-03",
+      "last_updated": "2025-04-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N89-WM821-LS  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

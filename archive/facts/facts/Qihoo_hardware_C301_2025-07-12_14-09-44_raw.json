@@ -1,0 +1,65 @@
+{
+  "id": "6c9e4c21-aec3-44ed-9a6d-287434cb7f5f",
+  "model": "sonar-pro",
+  "created": 1752343784,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/HFS-C301",
+    "https://techinfodepot.shoutwiki.com/wiki/Qihoo_hardware_C301",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/2A4MB-C301"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Quanta Computer Clover Mini 3G C301 FCC ID HFS-C301",
+      "url": "https://fccid.io/HFS-C301",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Qihoo hardware C301 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Qihoo_hardware_C301",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "2A4MB-C301 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2A4MB-C301",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2A4MB-C301  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

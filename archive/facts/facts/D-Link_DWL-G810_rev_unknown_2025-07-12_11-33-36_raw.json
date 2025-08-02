@@ -1,0 +1,65 @@
+{
+  "id": "919fe9e4-80cc-4c2e-8dca-fc7d206990e3",
+  "model": "sonar-pro",
+  "created": 1752334416,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-810+_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DWL_series",
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-G810_rev_A1",
+    "https://www.192-168-1-1-ip.co/router/d-link/dwl-g810-rev-unknown/1827/",
+    "https://ftp.dlink.de/Product_Information_Material/Datasheets/DWL-G810_Datasheet_engl.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-810+ rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-810+_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DWL series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL_series",
+      "date": "2024-08-13",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-G810 rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-G810_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DWL-G810 rev unknown Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/d-link/dwl-g810-rev-unknown/1827/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "802.11g Ethernet to Wireless LAN Client Adapter - DLink FTP",
+      "url": "https://ftp.dlink.de/Product_Information_Material/Datasheets/DWL-G810_Datasheet_engl.pdf",
+      "date": null,
+      "last_updated": "2025-04-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWLG810  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

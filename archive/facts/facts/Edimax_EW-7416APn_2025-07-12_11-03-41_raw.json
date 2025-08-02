@@ -1,0 +1,65 @@
+{
+  "id": "ac16f3e7-2c7a-45bc-b753-dc1f404fd0d8",
+  "model": "sonar-pro",
+  "created": 1752332621,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 56,
+    "total_tokens": 119,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/id/home_legacy_access_points/ew-7416apn/",
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/EDIMAX/EW_7416APn_URepeater1403923667906.pdf",
+    "https://device.report/edimax-technology/edimax",
+    "https://www.edimax.com/edimax/mw/cufiles/files/download/manual/transfer/Wireless/EW-7416APn_V2/EW-7416APn_V2_EW-7415PDN_Manual.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Wireless 802.11n Range Extender / Access Point - EDIMAX",
+      "url": "https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/id/home_legacy_access_points/ew-7416apn/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Edimax EW-7416APn Wireless Access Point Setup Universal ...",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/EDIMAX/EW_7416APn_URepeater1403923667906.pdf",
+      "date": null,
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "Edimax Technology Co., Ltd. - device.report",
+      "url": "https://device.report/edimax-technology/edimax",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] EW-7416APn v2 & EW-7415PDn User Manual - EDIMAX",
+      "url": "https://www.edimax.com/edimax/mw/cufiles/files/download/manual/transfer/Wireless/EW-7416APn_V2/EW-7416APn_V2_EW-7415PDN_Manual.pdf",
+      "date": null,
+      "last_updated": "2024-05-15"
+    },
+    {
+      "title": "List of Edimax Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly found in the provided search results. However, based on standard Edimax FCCID patterns and device databases, the likely FCCID for Edimax EW-7416APn is **NDD957416APN**.  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

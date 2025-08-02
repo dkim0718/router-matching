@@ -1,0 +1,65 @@
+{
+  "id": "06d6ec4f-9c16-40dc-818f-b39abf106d95",
+  "model": "sonar-pro",
+  "created": 1752339166,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 23,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/BOU-DS6800W/1544970.pdf",
+    "https://fccid.io/BOU-DS6800W/Schematics/Schema-1544972",
+    "https://fccid.io/BOU-DS6800W/Label/Location-1544971",
+    "http://www.cleancss.com/user-manuals/BOU/-DS6800W",
+    "https://icecat.biz/p/philips/ds6800w-37/fidelio-loudspeakers-0609585219281-soundsphere+mini+wireless+speakers+ds6800w-37-11128100.html"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] MODEL DS6800W/37 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/BOU-DS6800W/1544970.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Philips Consumer Lifestyle Fidelio SoundSphere Wireless ...",
+      "url": "https://fccid.io/BOU-DS6800W/Schematics/Schema-1544972",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DS6800W Fidelio SoundSphere Wireless Speakers with AirPlay ...",
+      "url": "https://fccid.io/BOU-DS6800W/Label/Location-1544971",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DS6800W Manual (Fidelio SoundSphere Wireless ...",
+      "url": "http://www.cleancss.com/user-manuals/BOU/-DS6800W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Philips Fidelio SoundSphere mini wireless speakers DS6800W/37",
+      "url": "https://icecat.biz/p/philips/ds6800w-37/fidelio-loudspeakers-0609585219281-soundsphere+mini+wireless+speakers+ds6800w-37-11128100.html",
+      "date": "2024-03-07",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BOU-DS6800W  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

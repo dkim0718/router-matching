@@ -1,0 +1,65 @@
+{
+  "id": "be580c20-00f6-4514-a3d8-68bcaacebaf4",
+  "model": "sonar-pro",
+  "created": 1752343198,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 24,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Encore/Wireless_Adapter",
+    "https://wikidevi.wi-cat.ru/Encore_ENUWI-1XN45",
+    "https://techinfodepot.shoutwiki.com/wiki/Encore_ENUWI-2XN45",
+    "https://techinfodepot.shoutwiki.com/wiki/Encore_ENUWI-1XN42",
+    "https://fcc.report/FCC-ID/S48EN1226"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Encore/Wireless ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Encore/Wireless_Adapter",
+      "date": "2016-06-11",
+      "last_updated": null
+    },
+    {
+      "title": "Encore ENUWI-1XN45 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Encore_ENUWI-1XN45",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Encore ENUWI-2XN45 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore_ENUWI-2XN45",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Encore ENUWI-1XN42 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore_ENUWI-1XN42",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "S48EN1226 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/S48EN1226",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in current search results.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "857ac5c9-c725-437e-8e10-6c71c6d691b4",
+  "model": "sonar-pro",
+  "created": 1752334844,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY3WGR614/333274.pdf",
+    "https://fcc.report/FCC-ID/PY3WGR614V4/393814.pdf",
+    "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+    "https://wikidevi.wi-cat.ru/Netgear_WGR614v9",
+    "https://www.myopenrouter.com/forum/wgr614l-vs-kwgr614-vs-wgr614"
+  ],
+  "search_results": [
+    {
+      "title": "Wireless Router",
+      "url": "https://fcc.report/FCC-ID/PY3WGR614/333274.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NETGEAR - Wireless Router WGR614 v4",
+      "url": "https://fcc.report/FCC-ID/PY3WGR614V4/393814.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "netgear",
+      "url": "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WGR614v9",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WGR614v9",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "WGR614L vs KWGR614 vs WGR614?",
+      "url": "https://www.myopenrouter.com/forum/wgr614l-vs-kwgr614-vs-wgr614",
+      "date": "2008-02-18",
+      "last_updated": "2025-02-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3WGR614\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

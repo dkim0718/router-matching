@@ -1,0 +1,65 @@
+{
+  "id": "7beed5f4-742f-47e6-ad11-e96bfa124650",
+  "model": "sonar-pro",
+  "created": 1752342200,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.bhphotovideo.com/c/product/766451-REG/Iomega_35436_4TB_StorCenter_ix4_200d_Network.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://device.report/iomega",
+    "https://locksmithkeyless.answerbase.com/4850188/how-to-find-and-confirm-the-FCC-ID-PART",
+    "https://fccid.io/DDX7EBPC4B"
+  ],
+  "search_results": [
+    {
+      "title": "Iomega 4TB StorCenter ix4-200d Network Storage, Cloud 35436 B&H",
+      "url": "https://www.bhphotovideo.com/c/product/766451-REG/Iomega_35436_4TB_StorCenter_ix4_200d_Network.html",
+      "date": "2025-02-26",
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Iomega Corporation Device Database",
+      "url": "https://device.report/iomega",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "how to find and confirm the FCC ID / PART# (2009 - 2012 Lexus ...",
+      "url": "https://locksmithkeyless.answerbase.com/4850188/how-to-find-and-confirm-the-FCC-ID-PART",
+      "date": "2024-03-01",
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "Iomega 7EBPC4B FCC ID DDX7EBPC4B",
+      "url": "https://fccid.io/DDX7EBPC4B",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: DDX7EBPC4B  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

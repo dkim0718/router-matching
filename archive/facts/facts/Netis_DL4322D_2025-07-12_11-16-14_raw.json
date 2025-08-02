@@ -1,0 +1,65 @@
+{
+  "id": "985f1921-774e-43f6-bd6b-77301567564f",
+  "model": "sonar-pro",
+  "created": 1752333374,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netis_DL4322D",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis_DL4322D",
+    "https://fccid.io/T58DL4322R1/Attestation-Statements/Model-difference-letter-2226366",
+    "https://deviwiki.com/wiki/Netis"
+  ],
+  "search_results": [
+    {
+      "title": "Netis DL4322D - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netis_DL4322D",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netis DL4322D - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis_DL4322D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NETIS SYSTEMS . 300Mpbs Wireless N ADSL2+ Modem Router",
+      "url": "https://fccid.io/T58DL4322R1/Attestation-Statements/Model-difference-letter-2226366",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netis - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netis",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T58DL4322R\n\nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

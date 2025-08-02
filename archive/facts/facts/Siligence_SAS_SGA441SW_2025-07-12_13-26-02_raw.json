@@ -1,0 +1,65 @@
+{
+  "id": "0af69e8d-d9f6-4574-85d4-03fcfb1e8d69",
+  "model": "sonar-pro",
+  "created": 1752341162,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 33,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.hardreset.info/devices/siligence-sas/siligence-sas-sga441sw/faq/wi-fi-channel-change/router-wifi-channel-change/",
+    "https://www.192-168-1-1-ip.co/router/siligence-sas/sga441sw/2475/",
+    "https://techinfodepot.shoutwiki.com/wiki/Siligence_SAS_SGA441SW",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Siligence_SAS_SGA441SW"
+  ],
+  "search_results": [
+    {
+      "title": "WiFi Channel Change on Siligence SAS SGA441SW, How To",
+      "url": "https://www.hardreset.info/devices/siligence-sas/siligence-sas-sga441sw/faq/wi-fi-channel-change/router-wifi-channel-change/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siligence SAS SGA441SW Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/siligence-sas/sga441sw/2475/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siligence SAS SGA441SW - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Siligence_SAS_SGA441SW",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Siligence SAS SGA441SW - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Siligence_SAS_SGA441SW",
+      "date": "2019-10-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8N-RTV1825VWD124; H8N-RTF3026VWD25  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

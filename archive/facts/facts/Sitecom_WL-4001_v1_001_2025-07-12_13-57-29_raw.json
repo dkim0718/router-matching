@@ -1,0 +1,65 @@
+{
+  "id": "e77f993e-8281-40b4-804b-f3455b68d558",
+  "model": "sonar-pro",
+  "created": 1752343049,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 103,
+    "total_tokens": 168,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+    "https://wikidevi.wi-cat.ru/0df6",
+    "https://wikidevi.wi-cat.ru/List_of_Sitecom_Wireless_Devices",
+    "https://thec64community.online/thread/1167/internet-coming",
+    "https://deviwiki.com/wiki/List_of_Sitecom_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Sitecom",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sitecom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/0df6",
+      "date": "2024-12-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Sitecom Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Sitecom_Wireless_Devices",
+      "date": "2016-06-15",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "PCUAE Network Mode - Internet Now Available in PCUAE1.9.0b1+",
+      "url": "https://thec64community.online/thread/1167/internet-coming",
+      "date": null,
+      "last_updated": "2024-10-15"
+    },
+    {
+      "title": "List of Sitecom Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_Sitecom_Wireless_Devices",
+      "date": "2016-06-15",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources for Sitecom WL-4001 v1 001. No direct FCCID listing for this model; related Sitecom devices have FCCIDs such as M4Y-750 (WL-003), but none for WL-4001 or WLA-4001. WLA-4001 uses Realtek RTL8192CU but no FCCID is specified in the search results[1][2][3].\n\nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

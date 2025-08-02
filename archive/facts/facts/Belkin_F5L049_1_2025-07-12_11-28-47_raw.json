@@ -1,0 +1,65 @@
+{
+  "id": "ad4d7166-6d69-4432-abb2-2ab52e5f0171",
+  "model": "sonar-pro",
+  "created": 1752334127,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/K7SF9K1102V2",
+    "https://fcc.report/FCC-ID/K7SF5L049V1",
+    "https://fcc.report/FCC-ID/K7SF5L149/",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5L049"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin , . N600 DB Wireless N+ Router F9K1102V2 ... - FCC ID",
+      "url": "https://fccid.io/K7SF9K1102V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7SF5L049V1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5L049V1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7SF5L149 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5L149/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "Belkin F5L049 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5L049",
+      "date": "2008-03-17",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5L049V1  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

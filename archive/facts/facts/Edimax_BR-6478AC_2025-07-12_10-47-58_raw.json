@@ -1,0 +1,65 @@
+{
+  "id": "a3a40a63-f36f-4188-a184-5491f248c677",
+  "model": "sonar-pro",
+  "created": 1752331678,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 45,
+    "total_tokens": 107,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Edimax_BR-6478AC_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6478AC",
+    "https://fcc.report/FCC-ID/ndd9564781503/2841277.pdf",
+    "https://wdi.rfwel.com/wireless-devices-info/edimax-br-6478ac-v2.html/",
+    "https://www.multitronic.fi/en/products/1321951"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6478AC v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6478AC_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-06"
+    },
+    {
+      "title": "Edimax BR-6478AC - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6478AC",
+      "date": "2013-04-30",
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "[PDF] RF EXPOSURE REPORT For AC1200 Wireless LAN ... - FCC Report",
+      "url": "https://fcc.report/FCC-ID/ndd9564781503/2841277.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6478AC v2 - Wireless Devices - Rfwel Engineering",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/edimax-br-6478ac-v2.html/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6478AC V2, AC1200, Dual-Band - Wi-Fi router - Multitronic",
+      "url": "https://www.multitronic.fi/en/products/1321951",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564781213 (for BR-6478AC V1); NDD9564781503 (for BR-6478AC V2)\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

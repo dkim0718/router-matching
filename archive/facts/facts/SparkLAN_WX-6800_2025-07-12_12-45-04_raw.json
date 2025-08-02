@@ -1,0 +1,65 @@
+{
+  "id": "189b66c1-7ad2-43cc-a7e1-14daa6b6da33",
+  "model": "sonar-pro",
+  "created": 1752338704,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/RYK-WPEA352ACN",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/RYK-WPEQ268AXBT",
+    "https://www.magnuswedberg.com/index.php?doc=How_to_run_DD-WRT_on_your_SparkLAN_WX-6800_II_without_JTAG",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID RYK-WPEA352ACN",
+      "url": "https://fccid.io/RYK-WPEA352ACN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "RYK-WPEQ268AXBT - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RYK-WPEQ268AXBT",
+      "date": "2022-12-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to run DD-WRT firmware on your SparkLAN WX-6800 II without ...",
+      "url": "https://www.magnuswedberg.com/index.php?doc=How_to_run_DD-WRT_on_your_SparkLAN_WX-6800_II_without_JTAG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": "2025-02-12",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-A930209G  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

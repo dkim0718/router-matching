@@ -1,0 +1,65 @@
+{
+  "id": "7ddc7b68-0a4e-41d0-b5b2-41fd27cb5d63",
+  "model": "sonar-pro",
+  "created": 1752340485,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.downloads.netgear.com/files/XAV2001_UM_1Mar11.pdf",
+    "https://fcc.report/FCC-ID/PY312200204",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.downloads.netgear.com/files/XAVB1501_UM_30Mar11.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "XAV2001 Powerline AV Ethernet Adapter User Manual",
+      "url": "https://www.downloads.netgear.com/files/XAV2001_UM_1Mar11.pdf",
+      "date": null,
+      "last_updated": "2025-02-15"
+    },
+    {
+      "title": "PY312200204 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY312200204",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear/3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3",
+      "date": "2011-11-06",
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Powerline AV+ 200 Adapter Kit XAVB1501",
+      "url": "https://www.downloads.netgear.com/files/XAVB1501_UM_30Mar11.pdf",
+      "date": "2011-03-30",
+      "last_updated": "2025-03-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312200204  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

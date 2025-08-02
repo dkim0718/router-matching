@@ -1,0 +1,65 @@
+{
+  "id": "b5b7d9b6-8c61-4180-acf4-79a36f2a7030",
+  "model": "sonar-pro",
+  "created": 1752332218,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 40,
+    "total_tokens": 108,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.roc-noc.com/product.php?productid=14",
+    "https://wikidevi.wi-cat.ru/MikroTik_RouterBOARD_133c_(RB133c)",
+    "https://www.aerial.net/shop/product_info.php?products_id=350",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik"
+  ],
+  "search_results": [
+    {
+      "title": "RB/133c RB133c Mikrotik RouterBOARD 133c with 175MHz MIPS ...",
+      "url": "https://www.roc-noc.com/product.php?productid=14",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RouterBOARD 133c (RB133c) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik_RouterBOARD_133c_(RB133c)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik Routerboard 133c (Level 3) - Aerial.net",
+      "url": "https://www.aerial.net/shop/product_info.php?products_id=350",
+      "date": null,
+      "last_updated": "2024-06-06"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "MikroTik - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik",
+      "date": "2018-08-02",
+      "last_updated": "2025-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No specific FCC ID found for MikroTik RouterBOARD 133c (RB133c) in the provided sources.\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

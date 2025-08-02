@@ -1,0 +1,65 @@
+{
+  "id": "caf13187-9186-4171-b522-cc80c20b4be1",
+  "model": "sonar-pro",
+  "created": 1752342828,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 28,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+    "https://wikidevi.wi-cat.ru/0df6",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Sitecom",
+    "https://router-network.com/sitecom/wlr-8200"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Sitecom",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sitecom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/0df6",
+      "date": "2024-12-19",
+      "last_updated": null
+    },
+    {
+      "title": "Sitecom - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom",
+      "date": "2013-06-01",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Sitecom - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Sitecom",
+      "date": "2020-11-11",
+      "last_updated": null
+    },
+    {
+      "title": "WLR-8200 Default Login and Password - Sitecom - Router Network",
+      "url": "https://router-network.com/sitecom/wlr-8200",
+      "date": null,
+      "last_updated": "2025-03-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found for Sitecom WLR-8200  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

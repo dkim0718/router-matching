@@ -1,0 +1,65 @@
+{
+  "id": "b334c397-8acb-4075-8d4a-309a3d4963aa",
+  "model": "sonar-pro",
+  "created": 1752342003,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY320100478",
+    "https://fccid.io/PY3",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://fcc.report/FCC-ID/PY318300430",
+    "https://www.downloads.netgear.com/files/products/FVS318G/Documentation/RM/FVS318G_RM_27Aug10.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear Incorporated FCC ID Applications (PY3)",
+      "url": "https://fccid.io/PY3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PY318300430 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY318300430",
+      "date": "2019-03-15",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "[PDF] ProSafe Gigabit 8 Port VPN Firewall FVS318G Reference Manual",
+      "url": "https://www.downloads.netgear.com/files/products/FVS318G/Documentation/RM/FVS318G_RM_27Aug10.pdf",
+      "date": "2010-08-27",
+      "last_updated": "2025-02-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY318300430  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

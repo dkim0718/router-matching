@@ -1,0 +1,65 @@
+{
+  "id": "a0d1a4e2-4c7c-44c5-af31-db9218398187",
+  "model": "sonar-pro",
+  "created": 1752338609,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 12,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-Link_TL-MR12U_v1",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fcc.report/company/Tp-Link-Corp-L-T-D",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-MR12U v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-Link_TL-MR12U_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-Link Corporation Limited - FCC Report",
+      "url": "https://fcc.report/company/Tp-Link-Corp-L-T-D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

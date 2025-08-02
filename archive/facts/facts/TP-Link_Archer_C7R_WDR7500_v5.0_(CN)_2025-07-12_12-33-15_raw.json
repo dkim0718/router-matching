@@ -1,0 +1,65 @@
+{
+  "id": "c8dca716-2125-4417-9f1b-14ae62739540",
+  "model": "sonar-pro",
+  "created": 1752337995,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 14,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-Link_Archer_C7R_WDR7500_v5.0_(CN)",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7r_wdr7500_v5.0",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C7_v5.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C7_v1.x",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C7R_WDR7500_v3.0_(CN)"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer C7R WDR7500 v5.0 (CN) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-Link_Archer_C7R_WDR7500_v5.0_(CN)",
+      "date": "2025-04-19",
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Archer C7R WDR7500 v5.0 (CN)",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7r_wdr7500_v5.0",
+      "date": "2025-05-13",
+      "last_updated": "2024-12-05"
+    },
+    {
+      "title": "TP-LINK Archer C7 v5.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C7_v5.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-05"
+    },
+    {
+      "title": "TP-LINK Archer C7 v1.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C7_v1.x",
+      "date": "2020-03-18",
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "TP-LINK Archer C7R WDR7500 v3.0 (CN) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C7R_WDR7500_v3.0_(CN)",
+      "date": "2009-01-01",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

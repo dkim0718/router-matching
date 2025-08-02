@@ -1,0 +1,65 @@
+{
+  "id": "216abef8-f3ae-48e5-a45d-f06a54c8c7ef",
+  "model": "sonar-pro",
+  "created": 1752331203,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 25,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/QIUPOWERLINE-WLA/Label/ID-LABEL-LOCATION-390120",
+    "https://fccid.io/QIUPOWERLINE-WLA/Operational-Description/OPERATIONAL-DESCRIPTION-390123",
+    "https://techinfodepot.shoutwiki.com/wiki/Corinex_Wireless_to_Powerline_Access_Point",
+    "https://www.hardreset.info/devices/corinex/corinex-wireless-to-powerline-access-point/faq/connect-router-computer/connect-router-computer-cable/",
+    "https://fccid.io/QIUPOWERLINEWLA"
+  ],
+  "search_results": [
+    {
+      "title": "POWERLINE-WLA CORINEX WIRELESS TO POWERLINE ... - FCC ID",
+      "url": "https://fccid.io/QIUPOWERLINE-WLA/Label/ID-LABEL-LOCATION-390120",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "POWERLINE-WLA CORINEX WIRELESS TO ... - FCC ID",
+      "url": "https://fccid.io/QIUPOWERLINE-WLA/Operational-Description/OPERATIONAL-DESCRIPTION-390123",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Corinex Wireless to Powerline Access Point - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Corinex_Wireless_to_Powerline_Access_Point",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Routers Corinex Wireless to Powerline Access Point",
+      "url": "https://www.hardreset.info/devices/corinex/corinex-wireless-to-powerline-access-point/faq/connect-router-computer/connect-router-computer-cable/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Corinex Communication . CORINEX WIRELESS TO POWERLINE ...",
+      "url": "https://fccid.io/QIUPOWERLINEWLA",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QIUPOWERLINE-WLA\nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

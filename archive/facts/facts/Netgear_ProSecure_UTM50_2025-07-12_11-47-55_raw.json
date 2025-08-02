@@ -1,0 +1,65 @@
+{
+  "id": "2bbb3c34-135c-4cf2-85fc-de47180a0a5c",
+  "model": "sonar-pro",
+  "created": 1752335275,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://matrixsolutionsinc.com/netgear-prosecure-utm50-3-year-s/",
+    "https://fccid.io/PY320300503",
+    "https://www.uk.shi.com/product/22033798/NETGEAR-ProSecure-Unified-Threat-Management-Appliance-UTM50",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3"
+  ],
+  "search_results": [
+    {
+      "title": "NETGEAR ProSecure UTM50 - UTM50M3-10000S - Matrix Solutions",
+      "url": "https://matrixsolutionsinc.com/netgear-prosecure-utm50-3-year-s/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear orporated LTE Module 20300503 FCC ID PY320300503",
+      "url": "https://fccid.io/PY320300503",
+      "date": null,
+      "last_updated": "2024-09-05"
+    },
+    {
+      "title": "NETGEAR ProSecure Unified Threat Management Appliance UTM50",
+      "url": "https://www.uk.shi.com/product/22033798/NETGEAR-ProSecure-Unified-Threat-Management-Appliance-UTM50",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear/3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear/3",
+      "date": "2011-11-06",
+      "last_updated": "2025-04-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

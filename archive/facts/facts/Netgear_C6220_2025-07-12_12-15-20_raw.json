@@ -1,0 +1,65 @@
+{
+  "id": "0eb958dd-8fc9-438e-858e-90547c9ebe75",
+  "model": "sonar-pro",
+  "created": 1752336920,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://fcc.report/FCC-ID/PY326200348",
+    "https://fcc.report/FCC-ID/PY320100480"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+      "date": "2017-10-22",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID PY326200348",
+      "url": "https://fcc.report/FCC-ID/PY326200348",
+      "date": "2017-03-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID PY320100480",
+      "url": "https://fcc.report/FCC-ID/PY320100480",
+      "date": "2020-08-27",
+      "last_updated": "2024-10-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY315400332  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "04bf00b3-d4d2-4237-b5bc-df46218701c1",
+  "model": "sonar-pro",
+  "created": 1752342862,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 26,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/hiwifi_gee/hiwifi_gee_hc5661a",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/HiWiFi/Gee_HC5661",
+    "https://openwrt.org/toh/hiwifi/hc5661",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: HiWiFi/Gee HC5661A",
+      "url": "https://openwrt.org/toh/hwdata/hiwifi_gee/hiwifi_gee_hc5661a",
+      "date": "2025-05-14",
+      "last_updated": "2024-06-10"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "HiWiFi HC5661 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HiWiFi/Gee_HC5661",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] HiWiFi/Gee HC5661/HC5761/HC5861",
+      "url": "https://openwrt.org/toh/hiwifi/hc5661",
+      "date": "2024-02-12",
+      "last_updated": "2024-08-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for HiWiFi/Gee HC5661[3][4].\nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

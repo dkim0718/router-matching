@@ -1,0 +1,65 @@
+{
+  "id": "5ecb1b8a-6d3f-4ec6-a9a2-05d3343eb16e",
+  "model": "sonar-pro",
+  "created": 1752335799,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_C",
+    "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_A",
+    "https://fccid.io/LNQMI424WRI",
+    "https://device.report/actiontec-electronics",
+    "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_C"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec MI424WR rev C - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_C",
+      "date": "2020-10-24",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "Actiontec MI424WR rev A - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_A",
+      "date": "2020-10-24",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "Actiontec Electronics Wireless 802.11b/g/n Broadband ... - FCC ID",
+      "url": "https://fccid.io/LNQMI424WRI",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Actiontec Electronics Device Database",
+      "url": "https://device.report/actiontec-electronics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Actiontec MI424WR rev C - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_C",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQ802MRG\nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

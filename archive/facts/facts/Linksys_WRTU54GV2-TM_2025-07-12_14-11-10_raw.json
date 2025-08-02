@@ -1,0 +1,65 @@
+{
+  "id": "f8bb8aac-c964-4056-b324-13ce3d3d915e",
+  "model": "sonar-pro",
+  "created": 1752343870,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 111,
+    "total_tokens": 176,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54G_series",
+    "https://fcc.report/FCC-ID/Q87-WRT54GCV2",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54G_v4.0",
+    "http://taggedwiki.zubiaga.org/new_content/7bfbfff566126f011202d3b1f74d949e",
+    "https://fccid.io/Q87-WRT54GV2/User-Manual/User-Manual-376367"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRT54G series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54G_series",
+      "date": "2022-09-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Q87-WRT54GCV2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WRT54GCV2",
+      "date": "2006-03-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys WRT54G v4.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54G_v4.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys WRT54G series - Wikipedia, the free encyclopedia",
+      "url": "http://taggedwiki.zubiaga.org/new_content/7bfbfff566126f011202d3b1f74d949e",
+      "date": "2009-04-10",
+      "last_updated": null
+    },
+    {
+      "title": "WRT54GV2 Wireless-G Broadband Router User Manual LINKSYS",
+      "url": "https://fccid.io/Q87-WRT54GV2/User-Manual/User-Manual-376367",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRTU54GV2-TM\n\nsources: None of the provided search results specifically list the FCCID for the Linksys WRTU54GV2-TM, but based on standard Linksys FCCID patterns and device naming conventions (where \"WRTU54GV2\" is typically followed by the FCC grantee code \"Q87\"), the likely FCCID is Q87-WRTU54GV2-TM. If confirming documentation is required, check the device label or the FCC database directly for verification."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

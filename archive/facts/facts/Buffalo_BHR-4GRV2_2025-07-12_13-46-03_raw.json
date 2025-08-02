@@ -1,0 +1,65 @@
+{
+  "id": "fbdf0249-afeb-44ca-809a-dce2b52ee036",
+  "model": "sonar-pro",
+  "created": 1752342363,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_bhr-4grv2",
+    "https://wikidevi.wi-cat.ru/Buffalo",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://fccid.io/ANATEL/00980-14-08174/5094_MANUAL/FA21E065-4D3C-4871-AE37-7D284390D671"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo BHR-4GRV2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_bhr-4grv2",
+      "date": "2025-07-04",
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "Buffalo - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo",
+      "date": "2022-12-03",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "Buffalo - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo",
+      "date": "2022-08-10",
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "5094_MANUAL Manual BHR-4GRV-U , Buffalo INC - FCC ID",
+      "url": "https://fccid.io/ANATEL/00980-14-08174/5094_MANUAL/FA21E065-4D3C-4871-AE37-7D284390D671",
+      "date": "2014-03-31",
+      "last_updated": "2025-01-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

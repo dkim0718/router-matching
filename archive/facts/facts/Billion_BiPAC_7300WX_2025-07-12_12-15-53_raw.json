@@ -1,0 +1,65 @@
+{
+  "id": "0da6c8c7-c8e6-4d40-a9fe-654891946211",
+  "model": "sonar-pro",
+  "created": 1752336953,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Billion_BiPAC_7300WX",
+    "https://fcc.report/FCC-ID/QI3-7300WX",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+    "https://router-network.com/billion/bipac-7300wx",
+    "https://www.scribd.com/document/464307608/Billion-7800VDOX-NBN"
+  ],
+  "search_results": [
+    {
+      "title": "Billion BiPAC 7300WX - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Billion_BiPAC_7300WX",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "QI3-7300WX - FCC ID",
+      "url": "https://fcc.report/FCC-ID/QI3-7300WX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Billion - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Billion - BiPAC 7300WX Default Login and Password - Router Network",
+      "url": "https://router-network.com/billion/bipac-7300wx",
+      "date": null,
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "Billion Bipac 7800vdox: Setup Guide | PDF | Wi Fi | Wireless Lan",
+      "url": "https://www.scribd.com/document/464307608/Billion-7800VDOX-NBN",
+      "date": "2025-05-19",
+      "last_updated": "2025-05-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3-7300WX  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

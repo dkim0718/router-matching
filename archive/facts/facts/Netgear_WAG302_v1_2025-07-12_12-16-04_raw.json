@@ -1,0 +1,65 @@
+{
+  "id": "ddd60ae9-b7e2-443e-be3f-b642e4a62c7a",
+  "model": "sonar-pro",
+  "created": 1752336964,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_WAG302v1",
+    "https://wikidevi.wi-cat.ru/Netgear_WG302v1",
+    "https://www.netgear.com/support/product/wag302v1/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Netgear_WAG302v1"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WAG302v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WAG302v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WG302v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WG302v1",
+      "date": "2021-01-01",
+      "last_updated": null
+    },
+    {
+      "title": "WAG302v1 \u2014 ProSAFE Dual Band Wireless Access Point - Netgear",
+      "url": "https://www.netgear.com/support/product/wag302v1/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear WAG302v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WAG302v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3WAG302  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

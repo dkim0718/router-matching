@@ -1,0 +1,65 @@
+{
+  "id": "47144b3a-332f-4466-819f-83867df4252d",
+  "model": "sonar-pro",
+  "created": 1752332850,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 17,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rbsxt5ndr2_sxt_lite_5",
+    "https://fccid.io/TV7RBD52-5ACD2ND",
+    "https://i.mt.lv/cdn/product_files/SXTug_130502.pdf",
+    "https://help.mikrotik.com/docs/spaces/UM/pages/14221556/SXTsq-series",
+    "https://download.discomp.cz/MikroTik/QG/SXT-5nD-r2-qg.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: MikroTik RBSXT5nDr2 (SXT Lite 5)",
+      "url": "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rbsxt5ndr2_sxt_lite_5",
+      "date": "2025-05-17",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "FCC ID TV7RBD52-5ACD2ND hAP ac2 by Mikrotikls SIA",
+      "url": "https://fccid.io/TV7RBD52-5ACD2ND",
+      "date": null,
+      "last_updated": "2024-05-29"
+    },
+    {
+      "title": "SXT 5HnD manual rev.2",
+      "url": "https://i.mt.lv/cdn/product_files/SXTug_130502.pdf",
+      "date": null,
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "SXTsq-series - User manuals - MikroTik Documentation - Support",
+      "url": "https://help.mikrotik.com/docs/spaces/UM/pages/14221556/SXTsq-series",
+      "date": "2025-04-24",
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "RouterBOARD SXT 5nD r2",
+      "url": "https://download.discomp.cz/MikroTik/QG/SXT-5nD-r2-qg.pdf",
+      "date": "2012-10-16",
+      "last_updated": "2025-04-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7SXT-5ND  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

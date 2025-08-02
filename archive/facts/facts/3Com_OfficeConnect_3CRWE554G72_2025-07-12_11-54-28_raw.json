@@ -1,0 +1,65 @@
+{
+  "id": "45b240f4-e40c-4b2c-b0e1-35479da68a97",
+  "model": "sonar-pro",
+  "created": 1752335668,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://manualmachine.com/3com/3crwe154g72/337187-user-manual-2/",
+    "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWE454G72",
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/3Com/33-105-302/3C16791A.pdf",
+    "https://www.wikileaks.org/vault7/document/AP_Hardware/AP_Hardware.pdf",
+    "https://www.fcc.gov/engineering-technology/laboratory-division/general/equipment-authorization"
+  ],
+  "search_results": [
+    {
+      "title": "3COM 3CRWE154G72, 3CRSHPW796, 3CRWE154A72 User ...",
+      "url": "https://manualmachine.com/3com/3crwe154g72/337187-user-manual-2/",
+      "date": "2003-09-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "3Com 3CRWE454G72 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWE454G72",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3Com\u00ae OfficeConnect\u00ae Wireless 11g Access Point, PC ...",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/3Com/33-105-302/3C16791A.pdf",
+      "date": null,
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "[PDF] Manufacturer PART NUMBER Part Type DESCRIPTION - WikiLeaks",
+      "url": "https://www.wikileaks.org/vault7/document/AP_Hardware/AP_Hardware.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Equipment Authorization",
+      "url": "https://www.fcc.gov/engineering-technology/laboratory-division/general/equipment-authorization",
+      "date": null,
+      "last_updated": "2024-09-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided search results.\n\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

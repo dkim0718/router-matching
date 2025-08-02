@@ -1,0 +1,65 @@
+{
+  "id": "588304d5-d245-4ebc-a261-22b39b7fbf49",
+  "model": "sonar-pro",
+  "created": 1752331650,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.dlink.com/resource/products/DWL-1000AP/REVA/DWL-1000AP_MANUAL_1.00_EN.PDF",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DWL-1000AP+",
+    "https://www.dlink.com/uk/en/support/faq/access-points-and-range-extenders/access-points/dwl-series/where-can-i-find-the-mac-address-of-my-access-point",
+    "https://fcc.report/FCC-ID/KA2DWL-800APPLUS/296684.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "DWL-1000AP+",
+      "url": "https://support.dlink.com/resource/products/DWL-1000AP/REVA/DWL-1000AP_MANUAL_1.00_EN.PDF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DWL-1000AP+",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-1000AP+",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Where can I find the MAC address of my access point?",
+      "url": "https://www.dlink.com/uk/en/support/faq/access-points-and-range-extenders/access-points/dwl-series/where-can-i-find-the-mac-address-of-my-access-point",
+      "date": null,
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D-Link AirPlus DWL-800AP+",
+      "url": "https://fcc.report/FCC-ID/KA2DWL-800APPLUS/296684.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWL-1000APPLUS  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

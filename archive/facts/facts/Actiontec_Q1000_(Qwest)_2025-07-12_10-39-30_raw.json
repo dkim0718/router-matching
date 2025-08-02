@@ -1,0 +1,65 @@
+{
+  "id": "d32a8f8a-41c5-4897-83c9-c16b30d0b8a5",
+  "model": "sonar-pro",
+  "created": 1752331170,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://router-network.com/actiontec/q1000-qwest",
+    "https://deskthority.net/wiki/FCC_ID_quick_reference",
+    "https://techinfodepot.shoutwiki.com/wiki/Actiontec_Q1000_(Qwest)",
+    "https://fccid.io/LNQ",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec - Q1000 (Qwest) Default Login and Password",
+      "url": "https://router-network.com/actiontec/q1000-qwest",
+      "date": null,
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "FCC ID quick reference - Deskthority wiki",
+      "url": "https://deskthority.net/wiki/FCC_ID_quick_reference",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Actiontec Q1000 (Qwest) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Actiontec_Q1000_(Qwest)",
+      "date": "2009-05-07",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "Actiontec Electronics Inc FCC ID Applications (LNQ)",
+      "url": "https://fccid.io/LNQ",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQ802MBN  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

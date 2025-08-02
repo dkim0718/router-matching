@@ -1,0 +1,65 @@
+{
+  "id": "2f665c91-cc2d-46cd-8ee1-08f13917786a",
+  "model": "sonar-pro",
+  "created": 1752339099,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 94,
+    "total_tokens": 161,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWDR100A-72",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manualslib.com/products/3com-3crwdr100a-72-Officeconnect-Adsl-Wireless-11g-Firewall-Router-138959.html",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://device.report/3com"
+  ],
+  "search_results": [
+    {
+      "title": "3Com 3CRWDR100A-72 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWDR100A-72",
+      "date": "2012-10-28",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "3Com 3CRWDR100A-72 - OfficeConnect ADSL Wireless 11g ...",
+      "url": "https://www.manualslib.com/products/3com-3crwdr100a-72-Officeconnect-Adsl-Wireless-11g-Firewall-Router-138959.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "3Com Corporation Device Database - device.report",
+      "url": "https://device.report/3com",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources  \nsources: [1][3][5]\n\nNo FCC ID is explicitly listed for the 3Com 3CRWDR100A-72 in the provided search results. The reference sources mention the device and its technical details but do not provide a specific FCC ID. If you require the FCC ID, it may be necessary to check the product label or consult the FCC directly using their search portal[2][4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

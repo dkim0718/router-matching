@@ -1,0 +1,65 @@
+{
+  "id": "864eeb65-be04-452a-a9aa-7cb1c2813abe",
+  "model": "sonar-pro",
+  "created": 1752340476,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7234-4_v3",
+    "https://fcc.report/FCC-ID/K7SF5D7234V5",
+    "https://fccid.io/K7SF5D7234V5/Label/ID-Label-Location-Info-1170937.pdf",
+    "https://deviwiki.com/wiki/Belkin_F5D7234-4_v4",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=479551&sid=29abd7614c19b00d3b10c843733b600f"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D7234-4 v3",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7234-4_v3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "K7SF5D7234V5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7234V5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Untitled - FCC ID",
+      "url": "https://fccid.io/K7SF5D7234V5/Label/ID-Label-Location-Info-1170937.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7234-4 v4",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D7234-4_v4",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Belkin F5D7234-4 v5 Support?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=479551&sid=29abd7614c19b00d3b10c843733b600f",
+      "date": "2009-11-19",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7234V5  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

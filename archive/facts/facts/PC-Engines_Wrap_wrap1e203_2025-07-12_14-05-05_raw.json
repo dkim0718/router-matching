@@ -1,0 +1,65 @@
+{
+  "id": "0fe975b8-682e-4153-809b-0dc368505c11",
+  "model": "sonar-pro",
+  "created": 1752343505,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 56,
+    "total_tokens": 120,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pcengines.ch/wrap1e203.htm",
+    "https://www.pcengines.ch/pdf/wrap1c.pdf",
+    "https://wikidevi.wi-cat.ru/AMD",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.pcengines.ch/wrap1e103.htm"
+  ],
+  "search_results": [
+    {
+      "title": "PC Engines wrap1e103 product file",
+      "url": "https://www.pcengines.ch/wrap1e203.htm",
+      "date": "2021-01-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] PC Engines WRAP router platform",
+      "url": "https://www.pcengines.ch/pdf/wrap1c.pdf",
+      "date": "2007-02-13",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "AMD - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AMD",
+      "date": "2025-02-07",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PC Engines wrap1e103 product file",
+      "url": "https://www.pcengines.ch/wrap1e103.htm",
+      "date": null,
+      "last_updated": "2024-09-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified (no FCCID found for PC-Engines Wrap wrap1e203; device is tested as a CPU board for compliance when installed in an enclosure, not certified with its own FCCID)\nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e0b22c5b-4d15-43c5-a086-c776546dd44a",
+  "model": "sonar-pro",
+  "created": 1752331407,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/NeXxT_Solutions",
+    "https://wikidevi.wi-cat.ru/Atheros_AR9331",
+    "https://modemly.com/Nexxt-Solutions-Polaris-150-ARNPR154U1-router-setup",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://router-network.com/nexxt-solutions/polaris-150-arnpr154u1"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/NeXxT Solutions",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/NeXxT_Solutions",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Atheros AR9331 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Atheros_AR9331",
+      "date": "2021-03-19",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "Nexxt Solutions Polaris 150 ARNPR154U1 router setup & security",
+      "url": "https://modemly.com/Nexxt-Solutions-Polaris-150-ARNPR154U1-router-setup",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Nexxt Solutions - Polaris 150 (ARNPR154U1) Router Login",
+      "url": "https://router-network.com/nexxt-solutions/polaris-150-arnpr154u1",
+      "date": null,
+      "last_updated": "2024-10-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X4YPOLARIS150  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

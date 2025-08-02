@@ -1,0 +1,65 @@
+{
+  "id": "1a596d8d-da7b-462d-8c81-36d50e3e4115",
+  "model": "sonar-pro",
+  "created": 1752333640,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 21,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RJE190677",
+    "https://fcc.report/FCC-ID/RJE190396-00",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "RJE190677 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RJE190677",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RJE190396-00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RJE190396-00",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

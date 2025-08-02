@@ -1,0 +1,65 @@
+{
+  "id": "150286e4-c84e-4f2e-9bee-d2ee86a51350",
+  "model": "sonar-pro",
+  "created": 1752333435,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C2300_v1.x",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C2300_v1.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C_series",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C2300_v1.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer C2300 v1.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C2300_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "TP-LINK Archer C2300 v1.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C2300_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "TP-LINK Archer C series",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C_series",
+      "date": "2021-11-11",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK Archer C2300 v1.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C2300_v1.x",
+      "date": "2017-01-24",
+      "last_updated": "2025-03-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C2300  \nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

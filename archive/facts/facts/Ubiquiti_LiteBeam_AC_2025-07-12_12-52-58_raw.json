@@ -1,0 +1,65 @@
+{
+  "id": "0dbb6dc2-5ac7-49b4-b32b-c0f0d433a9ee",
+  "model": "sonar-pro",
+  "created": 1752339178,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 39,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/SWX-LBE5ACLR",
+    "https://fcc.report/FCC-ID/SWX-LBE5ACG2",
+    "https://fcc.report/FCC-ID/SWX-LBE5ACG2/3376485.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/fccid/SWXLBE5AC120"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti . LiteBeam AC LR LBE5ACLR FCC ID SWX-LBE5ACLR",
+      "url": "https://fccid.io/SWX-LBE5ACLR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SWX-LBE5ACG2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-LBE5ACG2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] LiteBeam\u00ae LBE-5AC-Gen2 Quick Start Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/SWX-LBE5ACG2/3376485.pdf",
+      "date": null,
+      "last_updated": "2025-01-18"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "LiteBeam AC - device.report",
+      "url": "https://device.report/fccid/SWXLBE5AC120",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-LBE5ACLR; SWX-LBE5ACG2; SWXLBE5AC120  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

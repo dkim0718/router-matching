@@ -1,0 +1,65 @@
+{
+  "id": "12ac82f0-e287-4c4c-bf39-bb721d104621",
+  "model": "sonar-pro",
+  "created": 1752337306,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-1-1-ip.co/manuals/11307.pdf",
+    "https://fcc.report/FCC-ID/MXF-M940103AG47",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/AirMagnet_SmartEdge_Sensor_A5123",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] 54Mb Dual-Band Outdoor AP Gemtek System P-780 User's Guide v1.2",
+      "url": "https://www.192-168-1-1-ip.co/manuals/11307.pdf",
+      "date": "2005-02-07",
+      "last_updated": null
+    },
+    {
+      "title": "MXF-M940103AG47 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MXF-M940103AG47",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AirMagnet SmartEdge Sensor A5123 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AirMagnet_SmartEdge_Sensor_A5123",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-AP931229AG\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

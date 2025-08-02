@@ -1,0 +1,65 @@
+{
+  "id": "98d9fa7e-3166-43a6-b657-0380d7ca4e16",
+  "model": "sonar-pro",
+  "created": 1752331816,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 28,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/CastleNet_CBV704EW",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/CastleNet",
+    "https://fccid.io/RK9-CBV704W/User-Manual/user-manual-983613",
+    "https://www.hardreset.info/devices/castlenet/castlenet-cbv704ew/faq/default-ip/default-ip/",
+    "https://techinfodepot.shoutwiki.com/wiki/CastleNet_CBV704EW"
+  ],
+  "search_results": [
+    {
+      "title": "CastleNet CBV704EW - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/CastleNet_CBV704EW",
+      "date": "2020-12-23",
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/CastleNet ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/CastleNet",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CBV704W 802.11 b/g Wireless Router User Manual CastleNet ...",
+      "url": "https://fccid.io/RK9-CBV704W/User-Manual/user-manual-983613",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CastleNet CBV704EW Default IP, How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/castlenet/castlenet-cbv704ew/faq/default-ip/default-ip/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CastleNet CBV704EW - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/CastleNet_CBV704EW",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CM604A1; D6XWL5011S  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "3d8f942b-33c5-44db-be64-116dcc46254b",
+  "model": "sonar-pro",
+  "created": 1752340121,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/W5HSVG7782HH/1937040.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/W5HSVG7782HH/1937041.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+    "https://techinfodepot.shoutwiki.com/wiki/Arris"
+  ],
+  "search_results": [
+    {
+      "title": "Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/W5HSVG7782HH/1937040.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/W5HSVG7782HH/1937041.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Motorola - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+      "date": "2020-12-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Arris - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: W5HSVG7782HH\nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

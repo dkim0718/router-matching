@@ -1,0 +1,65 @@
+{
+  "id": "9da0928c-0632-412b-891f-5c1145468286",
+  "model": "sonar-pro",
+  "created": 1752334006,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 33,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.atoponline.com/wp-content/uploads/2017/11/UM_AW5500_V1.4.pdf",
+    "https://wikidevi.wi-cat.ru/Wistron_NeWeb_DNXA-116",
+    "https://wikidevi.wi-cat.ru/Atop_Technologies_AW5500",
+    "https://techinfodepot.shoutwiki.com/wiki/Bigfoot_Networks_Killer_Wireless-N_1102",
+    "https://www.atoponline.com/industrial-networking-computing/products/discontinued/industrial-wireless-connectivity/wifi-access-points-mesh-routers/aw5500"
+  ],
+  "search_results": [
+    {
+      "title": "AW5500 Industrial Wireless Access Point - Atop Technologies",
+      "url": "https://www.atoponline.com/wp-content/uploads/2017/11/UM_AW5500_V1.4.pdf",
+      "date": null,
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "Wistron NeWeb DNXA-116",
+      "url": "https://wikidevi.wi-cat.ru/Wistron_NeWeb_DNXA-116",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "atop Technologies AW5500 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Atop_Technologies_AW5500",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Bigfoot Networks Killer Wireless-N 1102 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Bigfoot_Networks_Killer_Wireless-N_1102",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AW5500 - Atop Technologies",
+      "url": "https://www.atoponline.com/industrial-networking-computing/products/discontinued/industrial-wireless-connectivity/wifi-access-points-mesh-routers/aw5500",
+      "date": "2024-07-09",
+      "last_updated": "2025-04-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RPV-AW-SW5502; PPD-AR5BHB116  \nsources: [3], [2], [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

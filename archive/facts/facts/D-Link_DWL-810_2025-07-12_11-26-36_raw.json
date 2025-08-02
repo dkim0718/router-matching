@@ -1,0 +1,65 @@
+{
+  "id": "e5582acd-2367-4a62-8db9-14b455bc9189",
+  "model": "sonar-pro",
+  "created": 1752333995,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2DWL-800APPLUS/296678.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/KA2",
+    "https://ftp.dlink.de/dwl/dwl-g810/archive/documentation/DWL-g810_qig_en_040915.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/802dot11b"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/KA2DWL-800APPLUS/296678.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "[PDF] DWL-G810 - DLink FTP",
+      "url": "https://ftp.dlink.de/dwl/dwl-g810/archive/documentation/DWL-g810_qig_en_040915.pdf",
+      "date": null,
+      "last_updated": "2025-03-05"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/D-Link/802dot11b ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/802dot11b",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-A910805\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a530cc4b-8b62-4b24-ae2d-16458ac167ec",
+  "model": "sonar-pro",
+  "created": 1752331779,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 30,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Belkin-I-N-T-Inc",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin/Belkin_2",
+    "https://fccid.io/K7SWIZ009",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin International, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Belkin-I-N-T-Inc",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Belkin/Belkin 2",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin/Belkin_2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin , . BOOST CHARGE PRO 3-in-1 Magnetic Wireless ... - FCC ID",
+      "url": "https://fccid.io/K7SWIZ009",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID was found for Belkin F5L009 ver 1 in the provided search results.\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

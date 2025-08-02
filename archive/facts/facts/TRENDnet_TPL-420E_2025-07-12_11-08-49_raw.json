@@ -1,0 +1,65 @@
+{
+  "id": "841bb979-87e2-4a7d-a52c-6e98c476e97a",
+  "model": "sonar-pro",
+  "created": 1752332929,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.trendnet.com/products/powerline-1200/TPL-420E",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.officedepot.com/a/products/427076/TRENDnet-TPL-420E-Powerline-Network-Adapter/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Powerline 1200 AV2 Adapter - TRENDnet TPL-420E",
+      "url": "https://www.trendnet.com/products/powerline-1200/TPL-420E",
+      "date": "2018-05-11",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TRENDnet TPL 420E Powerline Network Adapter 2 1 ... - Office Depot",
+      "url": "https://www.officedepot.com/a/products/427076/TRENDnet-TPL-420E-Powerline-Network-Adapter/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TPL-420E  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

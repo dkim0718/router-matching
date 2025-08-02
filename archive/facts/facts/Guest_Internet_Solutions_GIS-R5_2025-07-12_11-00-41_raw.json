@@ -1,0 +1,65 @@
+{
+  "id": "f83d0b41-6695-407b-8a57-471637b03d5f",
+  "model": "sonar-pro",
+  "created": 1752332441,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 85,
+    "total_tokens": 146,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.guest-internet.com/pdfs/GIS_product_manual_(English)_1.1.21.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.wispzone.com/products/guest-internet-gis-k5-is-a-high-performance-indoor-wireless-hotspot-gateway-with-long-range-wifi",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.guest-internet.com/quickstart/GIS_hotspot_gateway_R5_quick_start_guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Guest Internet Product Documentation",
+      "url": "https://www.guest-internet.com/pdfs/GIS_product_manual_(English)_1.1.21.pdf",
+      "date": null,
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Guest Internet GIS-K5 WiFi Indoor Wireless for large venues",
+      "url": "https://www.wispzone.com/products/guest-internet-gis-k5-is-a-high-performance-indoor-wireless-hotspot-gateway-with-long-range-wifi",
+      "date": "2022-04-29",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-06-26",
+      "last_updated": null
+    },
+    {
+      "title": "Hotspot Gateway Product Setup - Quick Start Guide 1 GIS-R5",
+      "url": "https://www.guest-internet.com/quickstart/GIS_hotspot_gateway_R5_quick_start_guide.pdf",
+      "date": null,
+      "last_updated": "2024-12-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [4][5]\n\nBased on available information, the Quick Start Guide and documentation for the Guest Internet Solutions GIS-R5 do not display an FCC ID, and the DD-WRT Wiki listing of supported Guest Internet Solutions models does not specify an FCC ID for the GIS-R5 model[4][5]. No direct FCCID was found for this device in the provided search results."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

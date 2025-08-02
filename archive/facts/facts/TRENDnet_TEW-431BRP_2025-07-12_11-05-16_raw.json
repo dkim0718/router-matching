@@ -1,0 +1,65 @@
+{
+  "id": "28dea82f-0dc5-4437-913b-28dcd44f411f",
+  "model": "sonar-pro",
+  "created": 1752332716,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 117,
+    "total_tokens": 181,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet/802dot11g",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://wikidevi.wi-cat.ru/List_of_TRENDnet_Devices_-_Wireless_Router",
+    "https://www.trendnet.com/support/support-detail.asp?prod=105_TEW-431BRP",
+    "http://download.trendnet.com/TEW-431BRP/Manual/QIG_TEW-431BRP(English).pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet/802dot11g ...",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet/802dot11g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "List of TRENDnet Devices - Wireless Router - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_TRENDnet_Devices_-_Wireless_Router",
+      "date": "2015-05-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Cable/DSL 802.11g 54Mbps Wireless Router",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=105_TEW-431BRP",
+      "date": null,
+      "last_updated": "2024-01-08"
+    },
+    {
+      "title": "[PDF] TEW-431BRP - TRENDnet",
+      "url": "http://download.trendnet.com/TEW-431BRP/Manual/QIG_TEW-431BRP(English).pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in search results\n\nsources: [1]; [2]; [3]; [4]; [5]\n\nThe search results confirm that the TRENDnet TEW-431BRP is FCC certified, but do not explicitly state its FCC ID. No direct FCC ID for TEW-431BRP is provided in the available sources. Similar TRENDnet models appear with FCC IDs such as NHPWLG2206 (for TEW-432BRP), but this code cannot be confirmed for TEW-431BRP without additional evidence."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

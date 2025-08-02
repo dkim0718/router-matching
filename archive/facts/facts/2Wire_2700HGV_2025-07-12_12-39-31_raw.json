@@ -1,0 +1,65 @@
+{
+  "id": "e34c5f9c-674b-4829-a91b-8101aa426aec",
+  "model": "sonar-pro",
+  "created": 1752338371,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PGR2W2700RD/621027.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/2Wire_2700HGV",
+    "https://techinfodepot.shoutwiki.com/wiki/Property:FCC_ID",
+    "https://wikidevi.wi-cat.ru/Category:Embedded_system/wireless_router"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] pdf - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PGR2W2700RD/621027.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "2Wire 2700HGV - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/2Wire_2700HGV",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Property:FCC ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Property:FCC_ID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Category:Embedded system/wireless router - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Category:Embedded_system/wireless_router",
+      "date": "2024-05-16",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PGR2W2700RD  \nsources: [1];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

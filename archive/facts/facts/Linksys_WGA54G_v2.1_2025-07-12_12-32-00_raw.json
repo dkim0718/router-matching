@@ -1,0 +1,65 @@
+{
+  "id": "7db14215-17b6-49c8-a57e-66f92b794161",
+  "model": "sonar-pro",
+  "created": 1752337920,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WGA54G_v2.1",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54G_v2.0",
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Linksys/802dot11g",
+    "https://fcc.report/FCC-ID/Q87-WGA54AG",
+    "https://fcc.report/company/Cisco-Linksys-L-L-C"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WGA54G v2.1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WGA54G_v2.1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT54G v2.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54G_v2.0",
+      "date": "2019-10-05",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "DeviWiki:Network/Hardware Specific/Linksys/802dot11g",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Linksys/802dot11g",
+      "date": "2016-12-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Q87-WGA54AG - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WGA54AG",
+      "date": "2004-11-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Cisco-Linksys, LLC - FCC Report",
+      "url": "https://fcc.report/company/Cisco-Linksys-L-L-C",
+      "date": "2003-05-30",
+      "last_updated": "2025-04-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WGA54GV2  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

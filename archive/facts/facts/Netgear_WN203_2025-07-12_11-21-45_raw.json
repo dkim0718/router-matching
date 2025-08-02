@@ -1,0 +1,65 @@
+{
+  "id": "5e4e5c53-f2cb-442d-bc17-4747dd9d430a",
+  "model": "sonar-pro",
+  "created": 1752333705,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WN203",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://www.downloads.netgear.com/files/GDC/WN203/WN203_UM_17June2013.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WN203 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WN203",
+      "date": null,
+      "last_updated": "2024-04-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-05-02",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ProSAFE Single Band 802.11n Wireless Access Point WN203",
+      "url": "https://www.downloads.netgear.com/files/GDC/WN203/WN203_UM_17June2013.pdf",
+      "date": "2013-06-01",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312400222  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

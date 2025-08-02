@@ -1,0 +1,65 @@
+{
+  "id": "3d64c313-2b15-447a-bba3-82365f320639",
+  "model": "sonar-pro",
+  "created": 1752342376,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 63,
+    "total_tokens": 135,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Vodafone_DSL-EasyBox_803",
+    "https://github.com/maciejlelusz/Varia/blob/master/Arcadyan%20ARV752DPW22%20(Vodafone%20EasyBox%20803A)%20Unbrick.md",
+    "https://lektiondestages.art.blog/2015/05/18/using-the-easybox-803a-arcadyan-arv752dpw22-with-openwrt-14-07-15-05/",
+    "https://openwrt.org/toh/astoria/arv752dpw22",
+    "https://wikidevi.wi-cat.ru/Arcadyan_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "Vodafone DSL-EasyBox 803 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Vodafone_DSL-EasyBox_803",
+      "date": "2011-02-11",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "Arcadyan ARV752DPW22 (Vodafone EasyBox 803A) Unbrick.md",
+      "url": "https://github.com/maciejlelusz/Varia/blob/master/Arcadyan%20ARV752DPW22%20(Vodafone%20EasyBox%20803A)%20Unbrick.md",
+      "date": "2018-01-18",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "Using the Easybox 803A (Arcadyan ARV752DPW22) with ...",
+      "url": "https://lektiondestages.art.blog/2015/05/18/using-the-easybox-803a-arcadyan-arv752dpw22-with-openwrt-14-07-15-05/",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] Arcadyan ARV752DPW22 (Vodafone EasyBox 803A)",
+      "url": "https://openwrt.org/toh/astoria/arv752dpw22",
+      "date": null,
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "Arcadyan PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arcadyan_PCB_ID",
+      "date": "2019-05-18",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4]\n\nNo FCC ID could be located for the Arcadyan / Astoria ARV752DPW22 EasyBox 803A in the provided sources. None of the referenced material includes a confirmed FCC ID for this specific device."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

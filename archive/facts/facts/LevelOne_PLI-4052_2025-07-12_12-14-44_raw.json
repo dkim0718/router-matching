@@ -1,0 +1,65 @@
+{
+  "id": "b2797ddf-762e-4d21-8922-6a7f713f6a56",
+  "model": "sonar-pro",
+  "created": 1752336884,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 113,
+    "total_tokens": 175,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manua.ls/levelone/pli-4052/manual",
+    "https://www.manual.ec/levelone/pli-3411/manual?p=51",
+    "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2019-03/Equipos+Homologados+al+20-02-2019.ods",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "User manual LevelOne PLI-4052 (English - 30 pages)",
+      "url": "https://www.manua.ls/levelone/pli-4052/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Manual de usuario LevelOne PLI-3411 (52 p\u00e1ginas)",
+      "url": "https://www.manual.ec/levelone/pli-3411/manual?p=51",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[ODF] Listado de equipos Homologados - GUB.UY",
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2019-03/Equipos+Homologados+al+20-02-2019.ods",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of PowerLine Devices - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found  \nsources: [1][2][5]\n\nThe available sources confirm that the LevelOne PLI-4052 holds FCC certification, but none of them provide a specific FCCID for this device. The WikiDevi list, which often includes FCCIDs for similar devices, also does not list a specific code for the PLI-4052[5]. If you need the FCCID for regulatory or technical purposes, you may need to check the device's label directly or consult the official FCC ID search portal[4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

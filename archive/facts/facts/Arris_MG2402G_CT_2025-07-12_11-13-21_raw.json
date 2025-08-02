@@ -1,0 +1,65 @@
+{
+  "id": "e47d01f2-47f6-4bcd-ae18-ac966858c38d",
+  "model": "sonar-pro",
+  "created": 1752333201,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Arris_TG3452",
+    "https://fccid.io/UID",
+    "https://fccid.io/UID2402GCT/User-Manual/Manual-1995267",
+    "https://wikidevi.wi-cat.ru/List_of_DOCSIS_Cable_Modems",
+    "https://www.manualslib.com/manual/1552263/Arris-Touchstone-Mg2402g.html"
+  ],
+  "search_results": [
+    {
+      "title": "Arris TG3452 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Arris_TG3452",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "UID - ARRIS FCC Wireless Applications",
+      "url": "https://fccid.io/UID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2402GCT MG2402G/CT ARRIS Media Gateway Box User Manual ...",
+      "url": "https://fccid.io/UID2402GCT/User-Manual/Manual-1995267",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of DOCSIS Cable Modems - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_DOCSIS_Cable_Modems",
+      "date": "2020-10-27",
+      "last_updated": null
+    },
+    {
+      "title": "Arris Touchstone MG2402G User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/1552263/Arris-Touchstone-Mg2402g.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UID2402GCT\nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

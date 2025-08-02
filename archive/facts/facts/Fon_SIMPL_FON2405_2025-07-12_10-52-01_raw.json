@@ -1,0 +1,65 @@
+{
+  "id": "19b22fe1-b56e-4c47-8b15-54f04298ba4a",
+  "model": "sonar-pro",
+  "created": 1752331921,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.scribd.com/document/451679933/Fonera-Simpl-FON2405",
+    "https://fccid.io/FEL2405",
+    "https://fcc.report/FCC-ID/K6620241X50/762041.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Fonera Simpl (FON2405) | PDF | Port (Computer Networking)",
+      "url": "https://www.scribd.com/document/451679933/Fonera-Simpl-FON2405",
+      "date": "2025-07-03",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "Taicom Data Systems Modem 2405 FCC ID FEL2405",
+      "url": "https://fccid.io/FEL2405",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K6620241X50 IC ID: 511B-20241X50 Operating Manual ...",
+      "url": "https://fcc.report/FCC-ID/K6620241X50/762041.pdf",
+      "date": null,
+      "last_updated": "2025-06-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FEL2405  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

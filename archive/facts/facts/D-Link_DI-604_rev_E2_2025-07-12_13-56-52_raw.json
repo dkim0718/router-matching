@@ -1,0 +1,65 @@
+{
+  "id": "12fa461e-e9b7-40b6-b565-5c557d0b53fa",
+  "model": "sonar-pro",
+  "created": 1752343012,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 29,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://ftp.dlink.de/di/di-604/documentation/DI-604_qig_revdf_QuickInstallationGuide_en.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/Wired"
+  ],
+  "search_results": [
+    {
+      "title": "DI-604 IP Router for DSL/Cable Modems with 4-Port 10 ... - D-Link",
+      "url": "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] DI-604 - DLink FTP",
+      "url": "https://ftp.dlink.de/di/di-604/documentation/DI-604_qig_revdf_QuickInstallationGuide_en.pdf",
+      "date": null,
+      "last_updated": "2025-01-13"
+    },
+    {
+      "title": "Global Sun - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/D-Link/Wired",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/Wired",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for D-Link DI-604 rev E2 in provided sources.\n\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

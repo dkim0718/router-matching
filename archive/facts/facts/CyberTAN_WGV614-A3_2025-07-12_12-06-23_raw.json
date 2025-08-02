@@ -1,0 +1,65 @@
+{
+  "id": "1a1959ff-56f9-4fed-bd24-8b9eb6ae58fb",
+  "model": "sonar-pro",
+  "created": 1752336383,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Inprocomm",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/CyberTAN_WM610-P",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://deviwiki.com/wiki/Intel/Intel_XScale_Processors"
+  ],
+  "search_results": [
+    {
+      "title": "Inprocomm - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Inprocomm",
+      "date": "2024-09-01",
+      "last_updated": "2024-10-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "CyberTAN WM610-P - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/CyberTAN_WM610-P",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intel XScale Processors - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Intel/Intel_XScale_Processors",
+      "date": "2018-05-06",
+      "last_updated": "2024-11-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N89-WM610P  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

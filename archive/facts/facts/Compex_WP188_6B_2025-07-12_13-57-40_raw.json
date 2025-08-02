@@ -1,0 +1,65 @@
+{
+  "id": "bd9b2359-af1b-4f81-9f5b-8ca39792c86f",
+  "model": "sonar-pro",
+  "created": 1752343060,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 77,
+    "total_tokens": 139,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://fcc.report/FCC-ID/TK4WLW518H25",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Compex_WP188MA-2.4G14",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "TK4WLW518H25 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TK4WLW518H25",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Compex WP188MA-2.4G14 - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Compex_WP188MA-2.4G14",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-06-26",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Compex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+      "date": "2015-05-21",
+      "last_updated": "2025-03-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified in available sources\n\nsources: [3][5]\n\nNone of the provided search results list a specific FCCID for the **Compex WP188 6B**. Both technical wikis mention the device but do not provide a corresponding FCC ID. If further identification is required, checking the physical device label or direct inquiry with Compex may be necessary."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

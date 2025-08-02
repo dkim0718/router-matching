@@ -1,0 +1,65 @@
+{
+  "id": "aef321f3-ab13-44b7-b3eb-b270f681d863",
+  "model": "sonar-pro",
+  "created": 1752343426,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 12,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR10U_v1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/2AXJ4BE800"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-MR10U v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR10U_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID 2AXJ4BE800 BE19000 Tri-Band Wi-Fi 7 Router by TP-Link ...",
+      "url": "https://fccid.io/2AXJ4BE800",
+      "date": "2023-04-21",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

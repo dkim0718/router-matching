@@ -1,0 +1,65 @@
+{
+  "id": "ff1e8236-7ff6-4329-a2f6-47174e89153a",
+  "model": "sonar-pro",
+  "created": 1752333696,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 92,
+    "total_tokens": 154,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/YZKECW5410O",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/YZKEAP101",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://techinfodepot.shoutwiki.com/wiki/Edge-corE_ECW5110"
+  ],
+  "search_results": [
+    {
+      "title": "yzkecw5410o - FCC ID",
+      "url": "https://fcc.report/FCC-ID/YZKECW5410O",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID YZKEAP101",
+      "url": "https://fcc.report/FCC-ID/YZKEAP101",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edge-corE ECW5110 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edge-corE_ECW5110",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no direct FCCID listed in the search results for the Edge-corE ECW5110. However, TechInfoDepot mentions that the FCC test report for a related device covers the Edge-corE ECW5110 (and ECW5110-L), but does not explicitly state the FCCID[5]. Without a specific FCCID in the provided sources, the exact FCCID cannot be confirmed.\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "bfd37303-4d69-4f45-981e-593c06ba9dbb",
+  "model": "sonar-pro",
+  "created": 1752331200,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Virgin_Media_Super_Hub_3",
+    "https://www.youtube.com/watch?v=qSMmrYrDQgI",
+    "https://wikidevi.wi-cat.ru/Virgin_Media",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://community.virginmedia.com/discussions/Wireless/replacement-super-hub-3-configuring/5581742"
+  ],
+  "search_results": [
+    {
+      "title": "Virgin Media Super Hub 3",
+      "url": "https://deviwiki.com/wiki/Virgin_Media_Super_Hub_3",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "Virgin Media Hub 3 0 Change SSID / Router Settings Tutorial",
+      "url": "https://www.youtube.com/watch?v=qSMmrYrDQgI",
+      "date": null,
+      "last_updated": "2024-08-21"
+    },
+    {
+      "title": "Virgin Media",
+      "url": "https://wikidevi.wi-cat.ru/Virgin_Media",
+      "date": "2024-04-11",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Replacement super hub 3 configuring",
+      "url": "https://community.virginmedia.com/discussions/Wireless/replacement-super-hub-3-configuring/5581742",
+      "date": "2024-10-26",
+      "last_updated": "2025-01-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDTG2492; VUIUPWL6024  \nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

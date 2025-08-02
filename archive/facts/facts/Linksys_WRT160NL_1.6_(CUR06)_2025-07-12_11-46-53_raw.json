@@ -1,0 +1,65 @@
+{
+  "id": "a4799d06-d824-4164-b0ec-0a217c681f25",
+  "model": "sonar-pro",
+  "created": 1752335213,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 22,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Linksys_WRT160NL",
+    "https://device.report/linksys/wrt160n",
+    "https://device.report/linksys/wrt160nl",
+    "https://openwrt.org/toh/linksys/wrt160nl",
+    "https://fccid.io/Q87-WRT160NL/User-Manual/Manual-1-1074819"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRT160NL",
+      "url": "https://deviwiki.com/wiki/Linksys_WRT160NL",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "WRT160N - linksys",
+      "url": "https://device.report/linksys/wrt160n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "linksys WRT160NL",
+      "url": "https://device.report/linksys/wrt160nl",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Linksys by Cisco WRT160NL",
+      "url": "https://openwrt.org/toh/linksys/wrt160nl",
+      "date": "2024-02-12",
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "LINKSYS Wireless-N Broadband Router with Storage Link",
+      "url": "https://fccid.io/Q87-WRT160NL/User-Manual/Manual-1-1074819",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRT160NL  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

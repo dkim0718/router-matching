@@ -1,0 +1,65 @@
+{
+  "id": "5ec894a1-19e0-4334-b0d3-b0e1738c9c98",
+  "model": "sonar-pro",
+  "created": 1752331357,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DHP-1320_rev_A1",
+    "https://wikidevi.wi-cat.ru/Intellon",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+    "https://deviwiki.com/wiki/D-Link_DAP-1320_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DHP-1320 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DHP-1320_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intellon - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intellon",
+      "date": "2018-03-17",
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": "2016-02-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "D-Link DAP-1320 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1320_rev_A1",
+      "date": "2014-06-13",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2HP1320A1  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "fe629ea4-eb5c-4d6e-bb3a-09ab02a135f8",
+  "model": "sonar-pro",
+  "created": 1752337953,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 24,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7C1200/User-Manual/1632069R-FCC-RF-Exposure-Archer-C1200-V1-1-2016-07-05-3114156",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C1200_v1.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C1200_v1.x",
+    "https://fccid.io/TE7C1200/Label/Archer-C1200-Label-Location-3114092",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C1200_v2.x"
+  ],
+  "search_results": [
+    {
+      "title": "C1200 AC1200 Wireless Dual Band Gigabit Router User ...",
+      "url": "https://fccid.io/TE7C1200/User-Manual/1632069R-FCC-RF-Exposure-Archer-C1200-V1-1-2016-07-05-3114156",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer C1200 v1.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C1200_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "TP-LINK Archer C1200 v1.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C1200_v1.x",
+      "date": "2022-10-16",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "C1200 AC1200 Wireless Dual Band Gigabit Router Label ...",
+      "url": "https://fccid.io/TE7C1200/Label/Archer-C1200-Label-Location-3114092",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer C1200 v2.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C1200_v2.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C1200  \nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

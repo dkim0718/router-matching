@@ -1,0 +1,65 @@
+{
+  "id": "0c153d7c-e41c-41b8-a65d-668a0af4d5ed",
+  "model": "sonar-pro",
+  "created": 1752336002,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 34,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend_HG-536+",
+    "https://fcc.report/FCC-ID/L9VVR3071",
+    "https://fcc.report/FCC-ID/L9V-5367",
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend_CT-536+",
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend"
+  ],
+  "search_results": [
+    {
+      "title": "Comtrend HG-536+ - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend_HG-536+",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "L9VVR3071 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/L9VVR3071",
+      "date": "2020-03-09",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "L9V-5367 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/L9V-5367",
+      "date": "2010-08-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Comtrend CT-536+ - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend_CT-536+",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for Comtrend HG-536+ (no FCC ID available in the sources)[1][5].\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

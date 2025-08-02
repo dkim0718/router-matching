@@ -1,0 +1,65 @@
+{
+  "id": "933e91d8-3536-4d08-a38c-0bc03f093f22",
+  "model": "sonar-pro",
+  "created": 1752338538,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 17,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Apple_AirPort_Express_Base_Station_A1392_(MC414LL/A)",
+    "https://fccid.io/BCGA1084",
+    "https://techinfodepot.shoutwiki.com/wiki/Apple_AirPort_Express_Base_Station_A1392_(MC414LL-A)",
+    "https://fccid.io/BCGA1392/User-Manual/User-Manual-1720318",
+    "https://support.apple.com/en-us/112421"
+  ],
+  "search_results": [
+    {
+      "title": "Apple AirPort Express Base Station A1392 (MC414LL/A) - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Apple_AirPort_Express_Base_Station_A1392_(MC414LL/A)",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-04"
+    },
+    {
+      "title": "Apple . Apple Airport Express Base Station A1084 FCC ID BCGA1084",
+      "url": "https://fccid.io/BCGA1084",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Apple AirPort Express Base Station A1392 (MC414LL-A)",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Apple_AirPort_Express_Base_Station_A1392_(MC414LL-A)",
+      "date": "2012-06-12",
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "A1392 802.11 a/b/g/n 2x2 Access Point User Manual AirPort ...",
+      "url": "https://fccid.io/BCGA1392/User-Manual/User-Manual-1720318",
+      "date": null,
+      "last_updated": "2023-10-24"
+    },
+    {
+      "title": "AirPort Express 802.11n (2nd Generation) - Technical Specifications",
+      "url": "https://support.apple.com/en-us/112421",
+      "date": "2024-03-26",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BCGA1392  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

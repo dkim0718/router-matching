@@ -1,0 +1,65 @@
+{
+  "id": "7a540ba5-baaf-4c96-a6c9-f6a6b1f6285e",
+  "model": "sonar-pro",
+  "created": 1752343647,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Arris_SBG6900-AC",
+    "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SBG6900-AC-First-Time-Installation/?l=en_US&fs=RelatedArticle",
+    "https://fcc.report/FCC-ID/UIDSBG6900",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://business.sparklight.com/sites/default/files/documents/SURFboard-SBG6900-AC.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Arris SBG6900-AC - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Arris_SBG6900-AC",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "Knowledge: SBG6900-AC: First Time Installation - Salesforce",
+      "url": "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SBG6900-AC-First-Time-Installation/?l=en_US&fs=RelatedArticle",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID UIDSBG6900",
+      "url": "https://fcc.report/FCC-ID/UIDSBG6900",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] SURFboard\u00ae SBG6900-AC - Sparklight Business",
+      "url": "https://business.sparklight.com/sites/default/files/documents/SURFboard-SBG6900-AC.pdf",
+      "date": null,
+      "last_updated": "2025-04-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDSBG6900  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "223bda6b-592f-4a07-a99c-0c39d436a6fa",
+  "model": "sonar-pro",
+  "created": 1752333930,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 40,
+    "total_tokens": 99,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_AC6_V2",
+    "https://fccid.io/V7TAC6",
+    "https://fcc.report/FCC-ID/V7TAC6-V5",
+    "https://fcc.report/FCC-ID/V7TAC6-V2",
+    "https://fccid.io/V7TAC6-V5"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda AC6 V2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_AC6_V2",
+      "date": "2017-12-20",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "FCC ID V7TAC6 AC1200 Smart Dual-Band WiFi Router by ...",
+      "url": "https://fccid.io/V7TAC6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V7TAC6-V5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TAC6-V5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V7TAC6-V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TAC6-V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID V7TAC6-V5 AC1200 Smart Dual-band Wi-Fi Router by ...",
+      "url": "https://fccid.io/V7TAC6-V5",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TAC6-V2; V7TAC6-V5; V7TAC6  \nsources: [1]; [3]; [4]; [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6dac77ef-6214-4eff-91e1-7e47c39e674f",
+  "model": "sonar-pro",
+  "created": 1752334139,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/DirecTV_Genie_Air_(HS17-100)",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Pace_HR44-700",
+    "https://blog.solidsignal.com/tutorials/manufacturer-codes-directv-receivers/",
+    "https://fccid.io/G95HS17/User-Manual/User-Manual-3224039"
+  ],
+  "search_results": [
+    {
+      "title": "DirecTV Genie Air (HS17-100) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/DirecTV_Genie_Air_(HS17-100)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Pace HR44-700 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Pace_HR44-700",
+      "date": "2012-11-29",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "UPDATED: Manufacturer codes for DIRECTV receivers",
+      "url": "https://blog.solidsignal.com/tutorials/manufacturer-codes-directv-receivers/",
+      "date": "2019-10-24",
+      "last_updated": null
+    },
+    {
+      "title": "HS17 Genie Air User Manual Product Manual GenieAir 112216 ...",
+      "url": "https://fccid.io/G95HS17/User-Manual/User-Manual-3224039",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: G95HS17  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

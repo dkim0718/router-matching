@@ -1,0 +1,65 @@
+{
+  "id": "fd5864de-5e14-4d11-9e76-9097abfbab7a",
+  "model": "sonar-pro",
+  "created": 1752334955,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 31,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-700AP_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-7000AP",
+    "https://docs.rs-online.com/282f/0900766b8034d0fb.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.badcaps.net/forum/troubleshooting-hardware-devices-and-electronics-theory/troubleshooting-designing-networks/12454-d-link-dwl-700ap-wireless-b-access-point-with-d-link-dwl-p200-poe-adapter?p=12454"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-700AP rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-700AP_rev_A1",
+      "date": "2013-11-02",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-7000AP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-7000AP",
+      "date": "2006-09-03",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "D-Link Air DWL-700AP - RS Online",
+      "url": "https://docs.rs-online.com/282f/0900766b8034d0fb.pdf",
+      "date": null,
+      "last_updated": "2024-12-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DWL-700AP Wireless B Access Point with D- ...",
+      "url": "https://www.badcaps.net/forum/troubleshooting-hardware-devices-and-electronics-theory/troubleshooting-designing-networks/12454-d-link-dwl-700ap-wireless-b-access-point-with-d-link-dwl-p200-poe-adapter?p=12454",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWL700AP-A1; KA2DWL700AP1-A1  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

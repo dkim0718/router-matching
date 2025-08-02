@@ -1,0 +1,65 @@
+{
+  "id": "334f8ac4-d325-479c-911c-f5112a2f0db5",
+  "model": "sonar-pro",
+  "created": 1752340516,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v4",
+    "https://fccid.io/K7SF5D8231-4/Label/Label-655749",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v2",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=383764&sid=5a5a1da27b920da514c7b78ef6fe7dc3",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8231-4_v5"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D8231-4 v4 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "F5D8231-4 N1 Wireless Router Label Diagram Label Belkin .",
+      "url": "https://fccid.io/K7SF5D8231-4/Label/Label-655749",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8231-4 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - Belkin F5D8231-4 v1",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=383764&sid=5a5a1da27b920da514c7b78ef6fe7dc3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8231-4 v5 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8231-4_v5",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8231-4\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

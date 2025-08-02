@@ -1,0 +1,65 @@
+{
+  "id": "2b725e85-0a08-45e3-a63b-c878fcde9419",
+  "model": "sonar-pro",
+  "created": 1752339572,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 136,
+    "total_tokens": 200,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DI-524_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DI-524_rev_E1",
+    "https://deviwiki.com/wiki/D-Link_DI-524_rev_B4",
+    "https://fccid.io/KA2DI524C1",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-524_rev_D1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-524 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-524_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DI-524 rev E1",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-524_rev_E1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-524 rev B4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-524_rev_B4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link 802.11 b/g WLAN Router DI524C1 FCC ID KA2DI524C1",
+      "url": "https://fccid.io/KA2DI524C1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-524 rev D1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-524_rev_D1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The FCCID for D-Link DI-524 rev H1 is not explicitly listed in the provided search results. However, based on the consistent naming scheme and adjacent revisions, the most likely FCCID for rev H1 is KA2DI524H1, following the pattern shown for other revisions (e.g., KA2DI524 for A1, KA2DI524E1 for E1, KA2DI524D1 for D1)[1][2][5]. This inference is based on the established format for D-Link DI-524 revision FCCIDs found in the search results.\n\nsources: [1], [2], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

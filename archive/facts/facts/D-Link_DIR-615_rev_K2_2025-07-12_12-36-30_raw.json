@@ -1,0 +1,65 @@
+{
+  "id": "e6772443-05ac-486b-b678-161ddd57ffd0",
+  "model": "sonar-pro",
+  "created": 1752338190,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 116,
+    "total_tokens": 180,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KA2DIR615C1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://deviwiki.com/wiki/D-Link_DIR-615_rev_D",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-615_rev_T1",
+    "https://fcc.report/FCC-ID/KA2IR615X1/4454385.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID KA2DIR615C1 D-Link DIR-615 Wireless N Router by ...",
+      "url": "https://fccid.io/KA2DIR615C1",
+      "date": "2011-06-30",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-615 rev D",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-615_rev_D",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-615 rev T1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-615_rev_T1",
+      "date": "2021-03-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "User Manual",
+      "url": "https://fcc.report/FCC-ID/KA2IR615X1/4454385.pdf",
+      "date": "2019-09-04",
+      "last_updated": "2025-07-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the search results. The available sources [2][4] mention D-Link DIR-615 rev K2 but do not provide a specific FCCID for this hardware revision. Closely related FCCIDs for other DIR-615 revisions (such as KA2DIR615C1 for rev C1[1] and KA2DIR605B1 for rev D[3]) exist, but no direct FCCID for rev K2 is present in the provided results.\n\nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b9ef6e53-ef25-42cf-9e99-1accd6463a2a",
+  "model": "sonar-pro",
+  "created": 1752332281,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 26,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/W23-JA736101/1566674.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/List_of_Single-board_computers"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] JJPlus Corp. Power of Attorney - FCC Report",
+      "url": "https://fcc.report/FCC-ID/W23-JA736101/1566674.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Single-board computers - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_Single-board_computers",
+      "date": "2018-04-28",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in search results for JJPlus JA73PF0.\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

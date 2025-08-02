@@ -1,0 +1,65 @@
+{
+  "id": "aa267156-9dab-4844-9447-8846ee739497",
+  "model": "sonar-pro",
+  "created": 1752340624,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D8235-4B/1074127.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Gemtek_WMIA-194GN",
+    "https://fcc.report/FCC-ID/K7SF5D76314",
+    "https://wikidevi.wi-cat.ru/Gemtek_WMIA-194GN",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7631-4_v1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] BELKIN - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8235-4B/1074127.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek WMIA-194GN - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gemtek_WMIA-194GN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7SF5D76314 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D76314",
+      "date": "2004-08-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Gemtek WMIA-194GN",
+      "url": "https://wikidevi.wi-cat.ru/Gemtek_WMIA-194GN",
+      "date": "2020-08-28",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D7631-4 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7631-4_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D76314\n\nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "29c87317-ecf7-496c-a8c9-013354f25d77",
+  "model": "sonar-pro",
+  "created": 1752339272,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 29,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Zinwell_PWQ-5121",
+    "https://fcc.report/FCC-ID/YG7-PWQ51N00",
+    "https://fccid.io/YG7-PWQ51N00/User-Manual/User-manual-1803050",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/company/Zinwell-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "Zinwell PWQ-5121 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zinwell_PWQ-5121",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "YG7-PWQ51N00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/YG7-PWQ51N00",
+      "date": "2012-09-28",
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "PWQ51N00 Powerline Wireless N User Manual Zinwell - FCC ID",
+      "url": "https://fccid.io/YG7-PWQ51N00/User-Manual/User-manual-1803050",
+      "date": null,
+      "last_updated": "2024-09-06"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Zinwell Corporation FCC Filings",
+      "url": "https://fcc.report/company/Zinwell-Corp",
+      "date": "2024-10-31",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ACSY-AX821; YG7-PWQ51N00  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "3cd631cb-1719-4803-8992-1b11102d45bd",
+  "model": "sonar-pro",
+  "created": 1752334266,
+  "usage": {
+    "prompt_tokens": 75,
+    "completion_tokens": 20,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_B1.0R",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-432BRP_D2.0R_/_D2.1R",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-432BRP_D1.0R_/_D1.1R",
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+    "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_D1.0R_/_D1.1R"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-432BRP B1.0R",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_B1.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP D2.0R / D2.1R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-432BRP_D2.0R_/_D2.1R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-432BRP D1.0R / D1.1R",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-432BRP_D1.0R_/_D1.1R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Realtek RTL8186",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP D1.0R / D1.1R",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_D1.0R_/_D1.1R",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTEW432BRPD  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

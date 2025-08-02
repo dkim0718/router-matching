@@ -1,0 +1,65 @@
+{
+  "id": "ee225d80-526e-4bfa-9b14-56e0953fea05",
+  "model": "sonar-pro",
+  "created": 1752336632,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/support-content/network-attached-storage/personal-cloud/en-us/personal-cloud-2-bay-ds-1839-1-1501-amer.pdf",
+    "https://wikidevi.wi-cat.ru/Seagate_Personal_Cloud_2-Bay",
+    "https://www.seagate.com/manuals/network-storage/seagate-personal-cloud-2bay/owner-administration/",
+    "https://apps.fcc.gov/cgb/form499/499results.cfm?FilerID=&frn=&operational=1&comm_type=Any+Type&LegalName=&state=Any+State&R1=and&XML=FALSE",
+    "https://www.seagate.com/manuals/network-storage/seagate-personal-cloud-2bay/welcome-to-your-personal-cloud-2-bay/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Personal Cloud 2-Bay Data Sheet - Seagate Technology",
+      "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/support-content/network-attached-storage/personal-cloud/en-us/personal-cloud-2-bay-ds-1839-1-1501-amer.pdf",
+      "date": null,
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "Seagate Personal Cloud 2-Bay - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Seagate_Personal_Cloud_2-Bay",
+      "date": "2023-05-26",
+      "last_updated": "2024-12-06"
+    },
+    {
+      "title": "Seagate Personal Cloud 2-Bay User Manual - Owner Administration",
+      "url": "https://www.seagate.com/manuals/network-storage/seagate-personal-cloud-2bay/owner-administration/",
+      "date": null,
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "FCC Form 499 Filer Database Search Results",
+      "url": "https://apps.fcc.gov/cgb/form499/499results.cfm?FilerID=&frn=&operational=1&comm_type=Any+Type&LegalName=&state=Any+State&R1=and&XML=FALSE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Welcome to Your Personal Cloud 2-Bay - Seagate",
+      "url": "https://www.seagate.com/manuals/network-storage/seagate-personal-cloud-2bay/welcome-to-your-personal-cloud-2-bay/",
+      "date": null,
+      "last_updated": "2024-10-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in available sources  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

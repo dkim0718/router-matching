@@ -1,0 +1,65 @@
+{
+  "id": "017b7bce-49ae-4c32-99b2-44bfc2409a78",
+  "model": "sonar-pro",
+  "created": 1752333775,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Sony_NSZ-GS7",
+    "https://fcc.report/company/Sony-Corp",
+    "https://fcc.report/FCC-ID/GT3FC013/1674198.pdf",
+    "https://forum.doozan.com/read.php?8%2C34301%2C42904%2Cquote=1",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Sony NSZ-GS7 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Sony_NSZ-GS7",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "Sony Corporation FCC Filings",
+      "url": "https://fcc.report/company/Sony-Corp",
+      "date": "2025-04-29",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "[PDF] Reference Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/GT3FC013/1674198.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Steam Link under $20 - Doozan forum",
+      "url": "https://forum.doozan.com/read.php?8%2C34301%2C42904%2Cquote=1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MCLJ20H045  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

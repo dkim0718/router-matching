@@ -1,0 +1,65 @@
+{
+  "id": "8ee4dfaa-7ebf-4c3a-a792-8420affcace8",
+  "model": "sonar-pro",
+  "created": 1752338157,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14S-N3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/YZKSMCWGBR14N2/1529357.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14S-N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/SMC - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+      "date": "2020-12-23",
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14S-N3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14S-N3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] smcwgbr14-n2 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/YZKSMCWGBR14N2/1529357.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWG7005D  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

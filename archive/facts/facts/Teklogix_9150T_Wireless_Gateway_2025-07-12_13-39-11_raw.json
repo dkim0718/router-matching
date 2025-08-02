@@ -1,0 +1,65 @@
+{
+  "id": "090c01c7-ca5c-4ae4-b883-27cfca02943b",
+  "model": "sonar-pro",
+  "created": 1752341951,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 27,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Teklogix_9150T_Wireless_Gateway",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/GM3WLPC24H/77464",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Teklogix 9150T Wireless Gateway - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Teklogix_9150T_Wireless_Gateway",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Teklogix 9150 Wireless Gateway User Manual Chapter 6 ...",
+      "url": "https://fcc.report/FCC-ID/GM3WLPC24H/77464",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "User:Omega/List of Wireless Modules Devices",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified; possible related FCCID: GM3WLPC24H  \nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

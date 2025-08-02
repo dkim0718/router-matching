@@ -1,0 +1,65 @@
+{
+  "id": "b02793de-493b-4139-a426-f41459954f54",
+  "model": "sonar-pro",
+  "created": 1752340037,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL",
+    "https://wikidevi.wi-cat.ru/ZyXEL/Keenetic_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL",
+    "https://fcc.report/FCC-ID/I88NBG5615/1948302.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL",
+      "date": "2025-01-16",
+      "last_updated": "2025-06-01"
+    },
+    {
+      "title": "ZyXEL/Keenetic series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL/Keenetic_series",
+      "date": "2025-05-07",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZyXEL",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] ZyXEL Communications Corporation - FCC Report",
+      "url": "https://fcc.report/FCC-ID/I88NBG5615/1948302.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NBG5615  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2e501a35-0da0-4536-a337-a0282ebb6313",
+  "model": "sonar-pro",
+  "created": 1752331366,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TRENDnet_LWC-L10_v1.0R",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.trendnet.com/products/smart-home/N300/THA-101",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "http://downloads.trendnet.com/THA-101/manual/EN_Web_THA-101(V1.0R).pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet LWC-L10 v1.0R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_LWC-L10_v1.0R",
+      "date": "2022-04-19",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Home Smart Switch (with Wireless Extender) - TRENDnet THA-101",
+      "url": "https://www.trendnet.com/products/smart-home/N300/THA-101",
+      "date": "2015-08-13",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "[PDF] THA-101 - TRENDnet",
+      "url": "http://downloads.trendnet.com/THA-101/manual/EN_Web_THA-101(V1.0R).pdf",
+      "date": "2014-08-26",
+      "last_updated": "2025-04-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8THA101  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

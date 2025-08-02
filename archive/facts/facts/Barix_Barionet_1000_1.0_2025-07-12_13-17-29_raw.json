@@ -1,0 +1,65 @@
+{
+  "id": "1979ba1d-cf81-427d-865b-5fcfa884a179",
+  "model": "sonar-pro",
+  "created": 1752340649,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 22,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.barix.com/wp-content/uploads/2022/08/barionet1000_productsheet_1.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://help.barix.com/barionet/barionet-1000-quick-install-guide-v-2-15",
+    "https://help.barix.com/knowledgebase/how-do-i-read-an-i-o-register-using-snmp",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Barionet 1000 | Barix",
+      "url": "https://www.barix.com/wp-content/uploads/2022/08/barionet1000_productsheet_1.pdf",
+      "date": null,
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Barionet 1000 - Quick Install Guide V 2.15",
+      "url": "https://help.barix.com/barionet/barionet-1000-quick-install-guide-v-2-15",
+      "date": null,
+      "last_updated": "2025-06-18"
+    },
+    {
+      "title": "How do I read an I/O register using SNMP ? - Barix Help Center",
+      "url": "https://help.barix.com/knowledgebase/how-do-i-read-an-i-o-register-using-snmp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AFNL-BARIONET1000\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

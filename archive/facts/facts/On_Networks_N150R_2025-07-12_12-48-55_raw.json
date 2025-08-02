@@ -1,0 +1,65 @@
+{
+  "id": "2f755121-da66-40b8-9909-04a1a7c8e5ad",
+  "model": "sonar-pro",
+  "created": 1752338935,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://www.ted.net.pl/p/_/00/0020/002038/n150rm_um_3dec12.pdf",
+    "https://wikidevi.wi-cat.ru/Delta_Networks",
+    "https://setuprouter.com/router/on-networks/n150r/1230.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/On_Networks_(Netgear)_N150R"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] N150 Wireless ADSL2+ Modem Router N150RM - Ted.NET.pl",
+      "url": "http://www.ted.net.pl/p/_/00/0020/002038/n150rm_um_3dec12.pdf",
+      "date": null,
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Delta Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Delta_Networks",
+      "date": "2020-09-27",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "[PDF] On Networks N150 WiFi Router(N150R) User Manual",
+      "url": "https://setuprouter.com/router/on-networks/n150r/1230.pdf",
+      "date": null,
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "On Networks (Netgear) N150R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/On_Networks_(Netgear)_N150R",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY309400124  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

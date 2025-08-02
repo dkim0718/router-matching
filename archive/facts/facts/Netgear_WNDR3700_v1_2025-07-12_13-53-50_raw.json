@@ -1,0 +1,65 @@
+{
+  "id": "b8af17d4-0881-4e9c-b7bb-69de248f831a",
+  "model": "sonar-pro",
+  "created": 1752342830,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.downloads.netgear.com/files/GDC/WNDR3700V1/WNDR3700_UM_16OCT2009.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNDRMACv1",
+    "https://forum.archive.openwrt.org/viewtopic.php?id=54915",
+    "https://deviwiki.com/wiki/Netgear_WNDR3700v1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RangeMax\u2122 Dual Band Wireless-N Gigabit Router WNDR3700 ...",
+      "url": "https://www.downloads.netgear.com/files/GDC/WNDR3700V1/WNDR3700_UM_16OCT2009.pdf",
+      "date": "2009-10-01",
+      "last_updated": "2024-09-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear WNDRMACv1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNDRMACv1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Topic: Netgear WNDR4300 v2 vs WNDR3700 v5",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=54915",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNDR3700v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WNDR3700v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY308300092\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

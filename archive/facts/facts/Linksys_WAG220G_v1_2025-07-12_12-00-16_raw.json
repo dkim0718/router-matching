@@ -1,0 +1,65 @@
+{
+  "id": "38c51ea1-b267-4d96-a8a1-45f478268633",
+  "model": "sonar-pro",
+  "created": 1752336016,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 34,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q87-WAG200G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2AYRA-08438",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://fccid.io/Q87-WAG200G"
+  ],
+  "search_results": [
+    {
+      "title": "Q87-WAG200G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WAG200G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "2AYRA-08438 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AYRA-08438",
+      "date": "2023-07-03",
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LINKSYS Wireless-G ADSL Home Gateway WAG200G FCC ID Q87 ...",
+      "url": "https://fccid.io/Q87-WAG200G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID for Linksys WAG220G v1 found in the provided search results.\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "5af13660-8e1d-41b0-91e9-2b1e1dc75a03",
+  "model": "sonar-pro",
+  "created": 1752338490,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-412_rev_A1",
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://ftp.dlink.ru/pub/Router/DIR-412/Description/DIR-412_A1_Manual_v1.10(I).pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-412 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-412_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "D-Link DIR-412 User Manual",
+      "url": "https://ftp.dlink.ru/pub/Router/DIR-412/Description/DIR-412_A1_Manual_v1.10(I).pdf",
+      "date": "2009-11-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR412B1\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

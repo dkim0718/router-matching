@@ -1,0 +1,65 @@
+{
+  "id": "772a25ec-4884-4b55-8d56-bf4e20a2890b",
+  "model": "sonar-pro",
+  "created": 1752334024,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 22,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Westell_7500_(A90-750015-07)",
+    "https://techinfodepot.shoutwiki.com/wiki/Westell_VersaLink_7500_(A90-750015-07)",
+    "https://fccid.io/CH8D90327W30-XX",
+    "https://deviwiki.com/wiki/Askey_RTA1435VW",
+    "https://wikidevi.wi-cat.ru/Westell_VersaLink_7501_(A90-750115-07)"
+  ],
+  "search_results": [
+    {
+      "title": "Westell 7500 (A90-750015-07) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Westell_7500_(A90-750015-07)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Westell VersaLink 7500 (A90-750015-07) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Westell_VersaLink_7500_(A90-750015-07)",
+      "date": "2007-12-21",
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "Westell 802.11g wireless router D90327W30-XX FCC ID ...",
+      "url": "https://fccid.io/CH8D90327W30-XX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Askey RTA1435VW - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Askey_RTA1435VW",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Westell VersaLink 7501 (A90-750115-07) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Westell_VersaLink_7501_(A90-750115-07)",
+      "date": "2022-09-29",
+      "last_updated": "2025-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: CH87500XX-07  \nsources: [1];[2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

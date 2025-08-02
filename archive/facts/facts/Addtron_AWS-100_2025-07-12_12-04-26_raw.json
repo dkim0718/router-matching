@@ -1,0 +1,65 @@
+{
+  "id": "c239ee29-0b9a-4d21-a494-3753ac153b9b",
+  "model": "sonar-pro",
+  "created": 1752336266,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Eumitcom_WL11000SA-N",
+    "https://techinfodepot.shoutwiki.com/wiki/Addtron_AWS-100",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/fccidlist.php?map=0",
+    "https://sellercentral.amazon.com/seller-forums/discussions/t/54b9b7d0b262ab56e8f62fd4118b7de5"
+  ],
+  "search_results": [
+    {
+      "title": "Eumitcom WL11000SA-N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Eumitcom_WL11000SA-N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Addtron AWS-100 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Addtron_AWS-100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Sitemap - Registered FCC IDs",
+      "url": "https://fccid.io/fccidlist.php?map=0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC Certification number - Amazon Seller Central",
+      "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/54b9b7d0b262ab56e8f62fd4118b7de5",
+      "date": "2022-03-29",
+      "last_updated": "2025-07-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LLM007WL11000-2  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

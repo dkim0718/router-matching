@@ -1,0 +1,65 @@
+{
+  "id": "fdea0592-4cd0-4809-a760-0e2a1fed3de9",
+  "model": "sonar-pro",
+  "created": 1752340784,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 89,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/HAME_MPR-A2_v1",
+    "https://modem.tools/router/hame/mpr-a1",
+    "https://wikidevi.wi-cat.ru/Hame_3G_Wi-Fi_Router_(MPR-A1)",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://deviwiki.com/wiki/Hame_3G_Wi-Fi_Router_(MPR-A1)"
+  ],
+  "search_results": [
+    {
+      "title": "Hame 3G Wi-Fi Router (MPR-A2) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HAME_MPR-A2_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MPR-A1 Hame Default Router Login and Password - Modem.Tools",
+      "url": "https://modem.tools/router/hame/mpr-a1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Hame 3G Wi-Fi Router (MPR-A1)",
+      "url": "https://wikidevi.wi-cat.ru/Hame_3G_Wi-Fi_Router_(MPR-A1)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "Hame 3G Wi-Fi Router (MPR-A1)",
+      "url": "https://deviwiki.com/wiki/Hame_3G_Wi-Fi_Router_(MPR-A1)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No explicit FCCID found for the HAME MPR-A1 in the provided sources; however, sources confirm that a specific FCCID covers models A1, A1+, A1B, A1S, A1W, A2, A2B, A2S, and A2W, but the actual FCCID string is not listed[3][5].  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "1376cc90-8ef3-4044-9b66-3564aed6b719",
+  "model": "sonar-pro",
+  "created": 1752334522,
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 31,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AJVP-OMEGA2",
+    "https://fccid.io/2AJVP-OMEGA2S",
+    "https://fcc.report/FCC-ID/2AJVP-OMEGA2S",
+    "https://fcc.report/FCC-ID/2AJVP-OMEGA2",
+    "http://community.onion.io/topic/3246/tune-up-tolerance-value-of-omega-2"
+  ],
+  "search_results": [
+    {
+      "title": "Onion Omega 2 OMEGA2 FCC ID 2AJVP-OMEGA2",
+      "url": "https://fccid.io/2AJVP-OMEGA2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Onion Omega 2S OMEGA2S FCC ID 2AJVP-OMEGA2S",
+      "url": "https://fccid.io/2AJVP-OMEGA2S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AJVP-OMEGA2S",
+      "url": "https://fcc.report/FCC-ID/2AJVP-OMEGA2S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AJVP-OMEGA2",
+      "url": "https://fcc.report/FCC-ID/2AJVP-OMEGA2",
+      "date": "2016-10-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Tune-up tolerance value of Omega 2",
+      "url": "http://community.onion.io/topic/3246/tune-up-tolerance-value-of-omega-2",
+      "date": "2018-10-31",
+      "last_updated": "2025-06-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AJVP-OMEGA2; 2AJVP-OMEGA2S  \nsources: [1]; [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

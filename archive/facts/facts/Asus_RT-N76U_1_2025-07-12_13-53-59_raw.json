@@ -1,0 +1,65 @@
+{
+  "id": "b6550de7-5837-446c-9cf4-3f6a1ea955b0",
+  "model": "sonar-pro",
+  "created": 1752342839,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 40,
+    "total_tokens": 102,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2ASNSRT76",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.wikiwand.com/en/articles/List_of_Asus_routers",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ASUS"
+  ],
+  "search_results": [
+    {
+      "title": "2asnsrt76 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2ASNSRT76",
+      "date": "2019-12-19",
+      "last_updated": "2025-06-18"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Asus routers",
+      "url": "https://www.wikiwand.com/en/articles/List_of_Asus_routers",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ASUS",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ASUS",
+      "date": "2016-07-01",
+      "last_updated": "2025-04-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found; the Asus RT-N76U appears to be a cancelled product and no FCC ID is listed in available sources[3][5].\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

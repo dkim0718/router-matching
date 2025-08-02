@@ -1,0 +1,65 @@
+{
+  "id": "c6faeef6-af25-46a9-be00-b01d272091a4",
+  "model": "sonar-pro",
+  "created": 1752336756,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/AJXUC337/",
+    "https://fcc.report/FCC-ID/CJ69XAFC14BC317",
+    "https://wikidevi.wi-cat.ru/Toshiba_Canvio_Wireless_Adapter_(DWW100)",
+    "https://fccid.io/2AA2U-DWW100/User-Manual/User-Manual-pdf-2140858",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "ajxuc337 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/AJXUC337/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CJ69XAFC14BC317 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/CJ69XAFC14BC317",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Toshiba Canvio Wireless Adapter (DWW100) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Toshiba_Canvio_Wireless_Adapter_(DWW100)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DWW100 Canvio Wireless Adapter User Manual Cal-Comp ...",
+      "url": "https://fccid.io/2AA2U-DWW100/User-Manual/User-Manual-pdf-2140858",
+      "date": "2013-12-12",
+      "last_updated": "2024-11-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AA2U-DWW100  \nsources: [4][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

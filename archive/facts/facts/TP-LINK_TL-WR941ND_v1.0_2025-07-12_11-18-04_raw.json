@@ -1,0 +1,65 @@
+{
+  "id": "02caf342-ced1-4162-8aa2-a4101ba0ccbb",
+  "model": "sonar-pro",
+  "created": 1752333484,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 15,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR941ND_v3.x",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=969240",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR941ND_v5.x",
+    "https://fcc.report/FCC-ID/TE7WR941NXV6",
+    "https://openwrt.org/toh/tp-link/tl-wr941nd"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR941ND v3.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR941ND_v3.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "View topic - Install TL-WR941N(D) firmware on Chines TL ...",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=969240",
+      "date": "2015-05-29",
+      "last_updated": "2023-11-18"
+    },
+    {
+      "title": "TP-LINK TL-WR941ND v5.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR941ND_v5.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-26"
+    },
+    {
+      "title": "TE7WR941NXV6 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR941NXV6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] TP-Link TL-WR941ND",
+      "url": "https://openwrt.org/toh/tp-link/tl-wr941nd",
+      "date": "2024-02-12",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR941NX  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

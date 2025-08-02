@@ -1,0 +1,65 @@
+{
+  "id": "5b77aa1f-d527-46b9-89c5-d91e16ead6c3",
+  "model": "sonar-pro",
+  "created": 1752338966,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 20,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Motorola_Netopia_3347-02-100Q_(Qwest)",
+    "https://techinfodepot.shoutwiki.com/wiki/Texas_Instruments_TNETD7200",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+    "https://wikidevi.wi-cat.ru/07b2",
+    "https://fccid.io/IHDT6AB3"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola Netopia 3347-02-100Q (Qwest) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Motorola_Netopia_3347-02-100Q_(Qwest)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Texas Instruments TNETD7200 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Texas_Instruments_TNETD7200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Motorola - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+      "date": "2020-12-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Motorola",
+      "url": "https://wikidevi.wi-cat.ru/07b2",
+      "date": "2024-08-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Motorola Mobility moto tag T6AB3 FCC ID IHDT6AB3",
+      "url": "https://fccid.io/IHDT6AB3",
+      "date": "2024-06-21",
+      "last_updated": "2024-10-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: GZ53347  \nsources: [2];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

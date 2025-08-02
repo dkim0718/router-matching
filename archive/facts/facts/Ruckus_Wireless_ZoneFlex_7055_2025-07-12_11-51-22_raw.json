@@ -1,0 +1,65 @@
+{
+  "id": "5fe6b556-e70b-42ff-834e-57eba923efa9",
+  "model": "sonar-pro",
+  "created": 1752335482,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7055",
+    "https://wikidevi.wi-cat.ru/Ruckus_Wireless_ZoneFlex_7055",
+    "https://fcc.report/FCC-ID/S9GZF7055/1903296.pdf",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ruckus_Wireless",
+    "https://fcc.report/FCC-ID/S9GZF7055"
+  ],
+  "search_results": [
+    {
+      "title": "Ruckus Wireless ZoneFlex 7055 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7055",
+      "date": "2013-02-27",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "Ruckus Wireless ZoneFlex 7055 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ruckus_Wireless_ZoneFlex_7055",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Ruckus Wireless AP ZF2942/7942 Quick Setup Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/S9GZF7055/1903296.pdf",
+      "date": null,
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Ruckus Wireless",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "S9GZF7055 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/S9GZF7055",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9GZF7055  \nsources: [1][2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

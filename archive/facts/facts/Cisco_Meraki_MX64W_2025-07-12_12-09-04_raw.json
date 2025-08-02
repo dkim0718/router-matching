@@ -1,0 +1,65 @@
+{
+  "id": "c94274ae-d0bc-47e8-8392-9a1dcd9ec7f8",
+  "model": "sonar-pro",
+  "created": 1752336544,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_Meraki_MX64W",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://wikidevi.wi-cat.ru/Cisco_Meraki_MX64",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/m/3458e10b0ce3313d2823884cbda127ae7b9ad0e58429cceb30efc5a9dbdcce10.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco Meraki MX64W - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_Meraki_MX64W",
+      "date": "2015-01-27",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "Cisco Meraki MX64 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_Meraki_MX64",
+      "date": "2017-10-29",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] CISCO. - Meraki MX64W - device.report",
+      "url": "https://device.report/m/3458e10b0ce3313d2823884cbda127ae7b9ad0e58429cceb30efc5a9dbdcce10.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UDX-60032015  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a89c14fa-d19f-4d6f-bdb1-52c5f17c87c6",
+  "model": "sonar-pro",
+  "created": 1752335083,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 17,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/2BEQO-X11",
+    "https://device.report/m/6e6043362cc285b69d6ee5b43e869fefd371f5576cf20d2191e80be3b0f8fa48.pdf",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID 2BEQO-X11 MAGNETIC POWER BANK by SHENZHEN ...",
+      "url": "https://fccid.io/2BEQO-X11",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Guide ShareLink Pro 1100 - device.report",
+      "url": "https://device.report/m/6e6043362cc285b69d6ee5b43e869fefd371f5576cf20d2191e80be3b0f8fa48.pdf",
+      "date": null,
+      "last_updated": "2024-08-23"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2BEQO-X11  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

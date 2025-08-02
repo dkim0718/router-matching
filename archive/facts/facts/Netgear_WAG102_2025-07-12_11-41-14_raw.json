@@ -1,0 +1,65 @@
+{
+  "id": "9ac6ab58-539c-4856-8211-b5f37cc35232",
+  "model": "sonar-pro",
+  "created": 1752334874,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 22,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.dd-wrt.com/wiki/index.php/Netgear_WAG_102",
+    "https://fccid.io/PY3WG102",
+    "https://fccid.io/PY3WG102/Label/ID-Label-and-Location-486083",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WAG 102 - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Netgear_WAG_102",
+      "date": "2010-04-30",
+      "last_updated": "2024-12-31"
+    },
+    {
+      "title": "Netgear Incorporated ProSafe 802.11g Wireless Access Point WG102",
+      "url": "https://fccid.io/PY3WG102",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear orporated ProSafe 802.11g Wireless Access Point - FCC ID",
+      "url": "https://fccid.io/PY3WG102/Label/ID-Label-and-Location-486083",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY307100064; PY305200015  \nsources: [1]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

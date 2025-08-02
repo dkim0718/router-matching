@@ -1,0 +1,65 @@
+{
+  "id": "89ea0fda-07c2-41be-a124-511403fe51fb",
+  "model": "sonar-pro",
+  "created": 1752342847,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 26,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ZyXEL_P-1302-T10B",
+    "https://fccid.io/I88AMG1302T10B/Label/Label-and-Location-2046391",
+    "https://wikidevi.wi-cat.ru/ZyXEL_P-1302-T10B",
+    "https://forum.archive.openwrt.org/viewtopic.php?id=57401",
+    "https://fcc.report/FCC-ID/I88AMG1202T10B"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL P-1302-T10B - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_P-1302-T10B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Communications Wireless N ADSL2+ 4-port Gateway - FCC ID",
+      "url": "https://fccid.io/I88AMG1302T10B/Label/Label-and-Location-2046391",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL P-1302-T10B - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P-1302-T10B",
+      "date": "2020-10-17",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Topic: Zyxel AMG1302-T10B - OpenWrt Forum Archive",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=57401",
+      "date": "2015-05-18",
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "FCC ID I88AMG1202T10B",
+      "url": "https://fcc.report/FCC-ID/I88AMG1202T10B",
+      "date": "2013-05-22",
+      "last_updated": "2024-12-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88AMG1302T10B  \nsources: ;[1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

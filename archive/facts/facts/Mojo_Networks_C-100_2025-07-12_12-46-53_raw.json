@@ -1,0 +1,65 @@
+{
+  "id": "765b045c-470c-4d60-90f2-86216f711141",
+  "model": "sonar-pro",
+  "created": 1752338813,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Mojo_Networks_C-100",
+    "https://fccid.io/2ABZJ-100-00113",
+    "https://www.arista.com/assets/data/pdf/qsg/qsg-books/QS_C100_Access_Point.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.openwrt.org/t/adding-support-for-arista-c-130-mojo-c-130-watchguard-ap420/117925"
+  ],
+  "search_results": [
+    {
+      "title": "Mojo Networks C-100 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Mojo_Networks_C-100",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2ABZJ-100-00113 - Mimosa Networks, Inc.",
+      "url": "https://fccid.io/2ABZJ-100-00113",
+      "date": null,
+      "last_updated": "2023-11-13"
+    },
+    {
+      "title": "[PDF] Quick Start Guide - C-100 Access Point - Arista",
+      "url": "https://www.arista.com/assets/data/pdf/qsg/qsg-books/QS_C100_Access_Point.pdf",
+      "date": null,
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Adding support for Arista C-130 / Mojo C-130 / WatchGuard AP420",
+      "url": "https://forum.openwrt.org/t/adding-support-for-arista-c-130-mojo-c-130-watchguard-ap420/117925",
+      "date": "2022-01-21",
+      "last_updated": "2025-04-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PPQ-WP8331  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

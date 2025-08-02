@@ -1,0 +1,65 @@
+{
+  "id": "3c15b7b0-b37d-483f-80da-6f314218b166",
+  "model": "sonar-pro",
+  "created": 1752336200,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 31,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_Dot_(S04WQR)",
+    "https://blog.luke.lol/tech/amazon-echo-sk705di/",
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_(SK705DI)",
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_Devices",
+    "https://deviwiki.com/wiki/Amazon_Echo_(SK705DI)"
+  ],
+  "search_results": [
+    {
+      "title": "Amazon Echo Dot (S04WQR) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_Dot_(S04WQR)",
+      "date": "2024-03-11",
+      "last_updated": "2024-10-15"
+    },
+    {
+      "title": "Amazon Echo SK705DI \u2013 blog.luke.lol",
+      "url": "https://blog.luke.lol/tech/amazon-echo-sk705di/",
+      "date": "2020-12-28",
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "Amazon Echo (SK705DI) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_(SK705DI)",
+      "date": "2018-03-05",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Amazon Echo Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_Devices",
+      "date": "2024-03-13",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Amazon Echo (SK705DI) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Amazon_Echo_(SK705DI)",
+      "date": "2018-03-05",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZWJ-0823; PPD-QCA6234  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

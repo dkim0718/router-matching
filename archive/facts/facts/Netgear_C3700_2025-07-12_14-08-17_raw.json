@@ -1,0 +1,65 @@
+{
+  "id": "735c474e-68e3-4749-9355-4e8ff9243417",
+  "model": "sonar-pro",
+  "created": 1752343697,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_C3700",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.downloads.netgear.com/files/GDC/C3700/C3700_UM_4Mar2014.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_Netgear_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear C3700 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_C3700",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] N600 WiFi Cable Modem Router Model C3700 User Manual",
+      "url": "https://www.downloads.netgear.com/files/GDC/C3700/C3700_UM_4Mar2014.pdf",
+      "date": null,
+      "last_updated": "2025-01-31"
+    },
+    {
+      "title": "List of Netgear Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Netgear_Wireless_Devices",
+      "date": "2025-01-28",
+      "last_updated": "2025-04-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY313300241  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

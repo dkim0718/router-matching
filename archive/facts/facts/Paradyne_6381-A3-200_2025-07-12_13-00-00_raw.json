@@ -1,0 +1,65 @@
+{
+  "id": "e094a48b-335f-4057-bd78-ff41bb10d106",
+  "model": "sonar-pro",
+  "created": 1752339600,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manualslib.com/manual/120314/Paradyne-6381-A3.html",
+    "https://picclick.es/Inform%C3%A1tica-y-tablets/Componentes-piezas-ordenador/Tarjetas-de-interfaz-add-On/Tarjetas-internas-de-m%C3%B3dems/",
+    "https://statuslights.com/statuslights.php?vendor=Paradyne&device=DSL-Modem-6381",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://picclick.com.au/Computers-Tablets-Networking/Computer-Components-Parts/Interface-Add-On-Cards/Modem-Cards/"
+  ],
+  "search_results": [
+    {
+      "title": "PARADYNE 6381-A3 USER MANUAL Pdf Download",
+      "url": "https://www.manualslib.com/manual/120314/Paradyne-6381-A3.html",
+      "date": "2012-05-11",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "Tarjetas internas de m\u00f3dems - PicClick ES",
+      "url": "https://picclick.es/Inform%C3%A1tica-y-tablets/Componentes-piezas-ordenador/Tarjetas-de-interfaz-add-On/Tarjetas-internas-de-m%C3%B3dems/",
+      "date": "1998-03-02",
+      "last_updated": "2025-03-25"
+    },
+    {
+      "title": "Paradyne DSL Modem 6381 Normal Status Lights",
+      "url": "https://statuslights.com/statuslights.php?vendor=Paradyne&device=DSL-Modem-6381",
+      "date": "2021-01-01",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Modem Cards, Interface/Add-On Cards, Computer ...",
+      "url": "https://picclick.com.au/Computers-Tablets-Networking/Computer-Components-Parts/Interface-Add-On-Cards/Modem-Cards/",
+      "date": "1998-03-02",
+      "last_updated": "2025-04-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: US:AW2DL03B6381-AX  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

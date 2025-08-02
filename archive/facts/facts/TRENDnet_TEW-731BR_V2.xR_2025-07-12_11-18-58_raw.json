@@ -1,0 +1,65 @@
+{
+  "id": "098c5aeb-f8d6-4f6e-9e61-5de7aece8045",
+  "model": "sonar-pro",
+  "created": 1752333538,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 19,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/XU8TEW731BRV3/Letter/DOC-letter-3181539.pdf",
+    "https://www.trendnet.com/support/support-detail.asp?prod=265_TEW-731BR",
+    "https://www.uk.shi.com/product/24833288/TRENDnet-TEW-731BR",
+    "https://router-network.com/trendnet/tew-731br-v2-xr",
+    "https://www.trendnet.com/products/product-detail?prod=230_TEW-731BR"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] CERTIFICATE OF COMPLIANCE - FCC ID",
+      "url": "https://fccid.io/XU8TEW731BRV3/Letter/DOC-letter-3181539.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "N300 WiFi Router - TRENDnet TEW-731BR",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=265_TEW-731BR",
+      "date": "2018-02-28",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "TRENDnet TEW-731BR - | Overview, Specs, Details - SHI UK",
+      "url": "https://www.uk.shi.com/product/24833288/TRENDnet-TEW-731BR",
+      "date": "2020-01-01",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "TRENDnet - TEW-731BR V2.xR Default Login and Password",
+      "url": "https://router-network.com/trendnet/tew-731br-v2-xr",
+      "date": null,
+      "last_updated": "2025-01-18"
+    },
+    {
+      "title": "N300 Wireless Home Router - TRENDnet TEW-731BR",
+      "url": "https://www.trendnet.com/products/product-detail?prod=230_TEW-731BR",
+      "date": null,
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW731BRV3\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

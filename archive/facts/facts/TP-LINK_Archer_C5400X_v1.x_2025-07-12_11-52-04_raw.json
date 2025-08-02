@@ -1,0 +1,65 @@
+{
+  "id": "4b819bb4-1a64-4de6-b174-47bd6afddb13",
+  "model": "sonar-pro",
+  "created": 1752335524,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/us/home-networking/wifi-router/archer-c5400x/",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C5400X_v1.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C5400X_v1.x"
+  ],
+  "search_results": [
+    {
+      "title": "Archer C5400X | AC5400 MU-MIMO Tri-Band Gaming Router",
+      "url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-c5400x/",
+      "date": "2025-06-09",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK Archer C5400X v1.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C5400X_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TP-LINK Archer C5400X v1.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C5400X_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C5400X  \nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6c5d13f3-1798-461f-8d5d-b05de1571928",
+  "model": "sonar-pro",
+  "created": 1752343469,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 24,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/AMIT_WL531P",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Alvarion_Networking_Gateway_(NG-4D1W)",
+    "https://wikidevi.wi-cat.ru/AMIT",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-115"
+  ],
+  "search_results": [
+    {
+      "title": "AMIT WL531P - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/AMIT_WL531P",
+      "date": "2013-11-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Alvarion Networking Gateway (NG-4D1W) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Alvarion_Networking_Gateway_(NG-4D1W)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AMIT",
+      "url": "https://wikidevi.wi-cat.ru/AMIT",
+      "date": "2017-09-21",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "Sitecom WL-115 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-115",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PBLWL531M\n\nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

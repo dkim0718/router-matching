@@ -1,0 +1,65 @@
+{
+  "id": "dac0cae8-1b62-4ed9-a613-d7ad9138da2f",
+  "model": "sonar-pro",
+  "created": 1752337362,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.speedguide.net/routers/siemens-speedstream-4200-adsl122-router-319",
+    "https://siemens.manymanuals.com/hardware/speedstream-4200/user-manual-36837",
+    "https://wikidevi.wi-cat.ru/GlobespanVirata",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/ANATEL/00011-05-01501/Manual-SpeedStream-4200_4100/00A4372B-30D5-4000-ABBF-42292ABA615C"
+  ],
+  "search_results": [
+    {
+      "title": "Siemens SpeedStream 4200 DSL Router - SpeedGuide.net",
+      "url": "https://www.speedguide.net/routers/siemens-speedstream-4200-adsl122-router-319",
+      "date": "2009-08-06",
+      "last_updated": null
+    },
+    {
+      "title": "Siemens SpeedStream 4200 User Manual download pdf",
+      "url": "https://siemens.manymanuals.com/hardware/speedstream-4200/user-manual-36837",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GlobespanVirata - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/GlobespanVirata",
+      "date": "2020-10-31",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Manual SpeedStream 4200_4100 Manual SpeedStream ... - FCC ID",
+      "url": "https://fccid.io/ANATEL/00011-05-01501/Manual-SpeedStream-4200_4100/00A4372B-30D5-4000-ABBF-42292ABA615C",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Information not found in search results.\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

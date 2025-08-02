@@ -1,0 +1,65 @@
+{
+  "id": "3061eca1-8ace-406f-ab42-298280581b05",
+  "model": "sonar-pro",
+  "created": 1752343598,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DCS-942L",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/D-Link_Cameras_series_DCS"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DCS-942L",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCS-942L",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "List of D-Link Wireless Devices/D-Link Cameras series DCS ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/D-Link_Cameras_series_DCS",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CS2136LA1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

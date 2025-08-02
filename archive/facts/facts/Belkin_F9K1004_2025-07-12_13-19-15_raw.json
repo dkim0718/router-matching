@@ -1,0 +1,65 @@
+{
+  "id": "28f2364a-f840-4235-81a1-4d1f94bc9157",
+  "model": "sonar-pro",
+  "created": 1752340755,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/K7SF9K1010V2",
+    "https://fccid.io/K7SF9K1002V4/User-Manual/User-Manual-1592848",
+    "https://priceblaze.com/f9k1004-Belkin-Network-Routers",
+    "https://fcc.report/FCC-ID/K7SF9K1009V1",
+    "https://www.belkin.com/support-article/?articleNum=4420"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID K7SF9K1010V2 Wireless N300 Router by Belkin ...",
+      "url": "https://fccid.io/K7SF9K1010V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "F9K1002V4 N300 Wireless N Router User Manual Belkin .",
+      "url": "https://fccid.io/K7SF9K1002V4/User-Manual/User-Manual-1592848",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "F9K1004 Belkin Wireless Router IEEE 802.11n 2 x ...",
+      "url": "https://priceblaze.com/f9k1004-Belkin-Network-Routers",
+      "date": "2025-05-19",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "K7SF9K1009V1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF9K1009V1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin Official Support - F9K1004 User Guide",
+      "url": "https://www.belkin.com/support-article/?articleNum=4420",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF9K1004  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

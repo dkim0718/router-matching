@@ -1,0 +1,65 @@
+{
+  "id": "64589bed-ee7c-40f8-9442-50790f564722",
+  "model": "sonar-pro",
+  "created": 1752341954,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 93,
+    "total_tokens": 157,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.8bitmammoth.com/d-link-dns-320-rev-a1/",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-320_rev_A1",
+    "https://www.dlink.com/-/media/consumer_products/dns/dns-320/manual/dns_320_a1_manual_v200_en_ww.pdf",
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DNS-320 rev A1 - 8Bit Mammoth",
+      "url": "https://www.8bitmammoth.com/d-link-dns-320-rev-a1/",
+      "date": "2019-04-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-320 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-320_rev_A1",
+      "date": "2007-09-20",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "[PDF] USER MANUAL - ShareCenter\u2122 Pulse DNS-320 - D-Link",
+      "url": "https://www.dlink.com/-/media/consumer_products/dns/dns-320/manual/dns_320_a1_manual_v200_en_ww.pdf",
+      "date": null,
+      "last_updated": "2024-06-06"
+    },
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "D-Link - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link",
+      "date": "2020-05-13",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from available search results.\n\nsources: [1][3][5]\n\nThe search results do not provide an explicit FCCID for the D-Link DNS-320 rev A1. If you require the FCCID specifically, it is typically found on a label on the bottom or back of the device, or in the product's regulatory documentation. None of the provided sources directly list this identifier for the DNS-320 rev A1."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

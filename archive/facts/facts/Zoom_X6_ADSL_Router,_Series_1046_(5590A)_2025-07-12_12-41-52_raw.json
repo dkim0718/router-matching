@@ -1,0 +1,65 @@
+{
+  "id": "c9c0b031-c2d0-46db-8861-a5d1d077302d",
+  "model": "sonar-pro",
+  "created": 1752338512,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 18,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/zoom/25-115-112/5590_X6_2_2.pdf",
+    "https://fccid.io/BDN",
+    "https://techinfodepot.shoutwiki.com/wiki/Zoom_X6_ADSL_Router,_Series_1046_(5590A)",
+    "https://modemly.com/Zoom-Adsl-X6-5590-router-setup",
+    "https://fcc.report/FCC-ID/BDN-WL1046/521684.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Zoom ADSL X6",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/zoom/25-115-112/5590_X6_2_2.pdf",
+      "date": null,
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "Zoom Telephonics, Inc FCC ID Applications (BDN)",
+      "url": "https://fccid.io/BDN",
+      "date": "2010-02-03",
+      "last_updated": null
+    },
+    {
+      "title": "Zoom X6 ADSL Router, Series 1046 (5590A) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zoom_X6_ADSL_Router,_Series_1046_(5590A)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom Adsl X6 5590 Router Login and Password",
+      "url": "https://modemly.com/Zoom-Adsl-X6-5590-router-setup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/BDN-WL1046/521684.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDN-WL1046  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

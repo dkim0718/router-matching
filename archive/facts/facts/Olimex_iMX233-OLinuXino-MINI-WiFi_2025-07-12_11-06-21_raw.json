@@ -1,0 +1,65 @@
+{
+  "id": "d4b59a49-ff4f-43cd-9d92-5da7e0c11bf1",
+  "model": "sonar-pro",
+  "created": 1752332781,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 26,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.olimex.com/Products/OLinuXino/iMX233/iMX233-OLinuXino-MINI/open-source-hardware",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.olimex.com/Products/OLinuXino/iMX233/iMX233-OLinuXino-MINI/resources/iMX233-OLINUXINO-MINI.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Olimex_OLinuXino-MINI-WiFi"
+  ],
+  "search_results": [
+    {
+      "title": "iMX233-OLinuXino-MINI - Open Source Hardware Board",
+      "url": "https://www.olimex.com/Products/OLinuXino/iMX233/iMX233-OLinuXino-MINI/open-source-hardware",
+      "date": null,
+      "last_updated": "2023-10-20"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "OLinuXino-MINI Open-source single-board Linux computer ...",
+      "url": "https://www.olimex.com/Products/OLinuXino/iMX233/iMX233-OLinuXino-MINI/resources/iMX233-OLINUXINO-MINI.pdf",
+      "date": "2012-10-29",
+      "last_updated": "2025-06-18"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Olimex OLinuXino-MINI-WiFi - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Olimex_OLinuXino-MINI-WiFi",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RK9-RTL8188CTV; CastleNet RTL8188CTV  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7f31f7e7-16b3-4df6-9c14-b9e88fe7bf7d",
+  "model": "sonar-pro",
+  "created": 1752332010,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY313200233",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/PY316200351",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://fccid.io/PY313200233"
+  ],
+  "search_results": [
+    {
+      "title": "PY313200233 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313200233",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "PY316200351 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY316200351",
+      "date": "2019-06-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID PY313200233 R7000 AC1900 Smart WiFi Router / AC1750 ...",
+      "url": "https://fccid.io/PY313200233",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY313200233  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

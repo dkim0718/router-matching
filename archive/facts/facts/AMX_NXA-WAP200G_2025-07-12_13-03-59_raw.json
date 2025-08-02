@@ -1,0 +1,65 @@
+{
+  "id": "ad689604-6a73-4e48-b514-d58bf3773547",
+  "model": "sonar-pro",
+  "created": 1752339839,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manualslib.com/manual/395218/Amx-Modero-Nxa-Wap200g.html",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/Lite-On",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://techinfodepot.shoutwiki.com/wiki/AMX_NXA-WAP200G"
+  ],
+  "search_results": [
+    {
+      "title": "AMX Modero NXA-WAP200G Instruction Manual",
+      "url": "https://www.manualslib.com/manual/395218/Amx-Modero-Nxa-Wap200g.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Lite-On",
+      "url": "https://wikidevi.wi-cat.ru/Lite-On",
+      "date": "2022-11-15",
+      "last_updated": "2025-01-09"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AMX NXA-WAP200G - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AMX_NXA-WAP200G",
+      "date": "2012-03-03",
+      "last_updated": "2025-06-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PPQWP300UP  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

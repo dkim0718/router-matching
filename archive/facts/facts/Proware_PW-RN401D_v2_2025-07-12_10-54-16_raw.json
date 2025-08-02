@@ -1,0 +1,65 @@
+{
+  "id": "b4932bc4-5ca9-4aa9-b85b-8dc5d19d846d",
+  "model": "sonar-pro",
+  "created": 1752332056,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Atheros_AR9331",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR9331",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/WWMRN401XV3/1708242.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Atheros AR9331 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Atheros_AR9331",
+      "date": "2021-03-19",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Atheros AR9331 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR9331",
+      "date": "2018-08-01",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] AUDIX Technology (Shenzhen) Co., Ltd. FCC PART 15C TEST ...",
+      "url": "https://fcc.report/FCC-ID/WWMRN401XV3/1708242.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WWMRN401XV3  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

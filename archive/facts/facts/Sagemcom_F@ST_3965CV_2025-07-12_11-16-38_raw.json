@@ -1,0 +1,65 @@
+{
+  "id": "35810535-5c83-4c97-b0d0-637058cb82a1",
+  "model": "sonar-pro",
+  "created": 1752333398,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 24,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_3965CV",
+    "https://fcc.report/FCC-ID/VW3FAST3965CV/1817007.pdf",
+    "https://fccid.io/VW3FAST3965CV/User-Manual/User-Guide-1817021",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sagemcom",
+    "https://fcc.report/FCC-ID/VW3FAST3965CV"
+  ],
+  "search_results": [
+    {
+      "title": "Sagemcom F@ST 3965CV - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_3965CV",
+      "date": "2012-12-14",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "[PDF] F@st 3965CV - FCC Report",
+      "url": "https://fcc.report/FCC-ID/VW3FAST3965CV/1817007.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SAGEMCOM SAS F@st 3965CV Managed Home Router",
+      "url": "https://fccid.io/VW3FAST3965CV/User-Manual/User-Guide-1817021",
+      "date": null,
+      "last_updated": "2024-06-27"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Sagemcom",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sagemcom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VW3FAST3965CV - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VW3FAST3965CV",
+      "date": "2012-12-14",
+      "last_updated": "2025-06-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VW3FAST3965CV  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

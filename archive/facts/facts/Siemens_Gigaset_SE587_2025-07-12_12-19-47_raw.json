@@ -1,0 +1,65 @@
+{
+  "id": "5ada9d51-98b2-4a8c-a1b4-1a261a9cd5cf",
+  "model": "sonar-pro",
+  "created": 1752337187,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Siemens_Gigaset_SE587",
+    "https://www.fccidlookup.com/fcc-id/N89/SE587/Gigaset-SE587-WLAN-dsl",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manualslib.com/manual/824308/Gigaset-Gigaset-Se587-Wlan-Dsl.html",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Siemens Gigaset SE587 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Siemens_Gigaset_SE587",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID N89SE587: Gigaset SE587 WLAN dsl",
+      "url": "https://www.fccidlookup.com/fcc-id/N89/SE587/Gigaset-SE587-WLAN-dsl",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Gigaset SE587 WLAN dsl User Manual",
+      "url": "https://www.manualslib.com/manual/824308/Gigaset-Gigaset-Se587-Wlan-Dsl.html",
+      "date": "2014-12-24",
+      "last_updated": "2024-11-18"
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N89SE587  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

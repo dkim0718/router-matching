@@ -1,0 +1,65 @@
+{
+  "id": "192e692f-2349-4762-92cd-f15633975827",
+  "model": "sonar-pro",
+  "created": 1752340521,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TL498243/1961755.pdf",
+    "https://fccid.io/TL498243/User-Manual/User-manual-1961747",
+    "https://device.report/verbatim/49160",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "MVerbatim MediaShare Wireless - www.verbatim.com - SSID",
+      "url": "https://fcc.report/FCC-ID/TL498243/1961755.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "98243 Wireless SD/USB User Manual Verbatim - FCC ID",
+      "url": "https://fccid.io/TL498243/User-Manual/User-manual-1961747",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Verbatim 49160",
+      "url": "https://device.report/verbatim/49160",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TL498243; TL449160  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

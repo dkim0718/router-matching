@@ -1,0 +1,65 @@
+{
+  "id": "f235ab0a-db62-4c22-9781-c61da4338c82",
+  "model": "sonar-pro",
+  "created": 1752343844,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv452cpw",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: Arcadyan / Astoria ARV452CPW",
+      "url": "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv452cpw",
+      "date": "2025-05-14",
+      "last_updated": "2025-05-03"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Wippies (BeWAN) BWA iBox V1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0",
+      "date": "2022-03-07",
+      "last_updated": "2025-04-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWN4401CARC\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

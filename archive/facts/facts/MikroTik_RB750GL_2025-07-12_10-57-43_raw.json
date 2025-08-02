@@ -1,0 +1,65 @@
+{
+  "id": "10f936d5-f4de-4412-8b5e-258699bb396a",
+  "model": "sonar-pro",
+  "created": 1752332263,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 73,
+    "total_tokens": 135,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TV7WAPG60AD",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://fccid.io/ANATEL/03409-14-07555/Manual-_RouterBOARD-750-GL/D48A2865-3CFE-4293-951D-F763AB512F1B/PDF",
+    "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rb750",
+    "https://wikidevi.wi-cat.ru/MikroTik"
+  ],
+  "search_results": [
+    {
+      "title": "TV7WAPG60AD - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TV7WAPG60AD",
+      "date": "2017-08-22",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "MikroTik/FCC ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "[PDF] RouterBOARD 750 GL - FCC ID",
+      "url": "https://fccid.io/ANATEL/03409-14-07555/Manual-_RouterBOARD-750-GL/D48A2865-3CFE-4293-951D-F763AB512F1B/PDF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RB750 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rb750",
+      "date": "2025-05-17",
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "MikroTik - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik",
+      "date": "2024-07-27",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed in the available search results. The provided sources do not show an explicit FCCID for the MikroTik RB750GL. The closest reference is a manual mentioning the RB750GL[3], but it does not include an FCCID, and no other results directly provide this information. \n\nsources: [3], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

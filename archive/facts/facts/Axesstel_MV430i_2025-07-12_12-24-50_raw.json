@@ -1,0 +1,65 @@
+{
+  "id": "1a00ec96-d5d6-492a-89e4-bb5a0da30acf",
+  "model": "sonar-pro",
+  "created": 1752337489,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Axesstel_MV430i",
+    "https://deviwiki.com/wiki/Micrel",
+    "https://wikidevi.wi-cat.ru/Axesstel_MV440",
+    "https://fccid.io",
+    "https://fcc.report/FCC-ID/PH7PX430"
+  ],
+  "search_results": [
+    {
+      "title": "Axesstel MV430i - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Axesstel_MV430i",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Micrel - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Micrel",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Axesstel MV440 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Axesstel_MV440",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "PH7PX430 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PH7PX430",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PH7MV430A\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

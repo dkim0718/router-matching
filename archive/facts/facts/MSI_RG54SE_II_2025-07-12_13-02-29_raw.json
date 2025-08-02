@@ -1,0 +1,65 @@
+{
+  "id": "0199a653-a999-4f26-8039-623472e12d63",
+  "model": "sonar-pro",
+  "created": 1752339749,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54SE",
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54SE_II",
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+    "https://router-network.com/msi/rg54se-ii",
+    "https://wiki.dd-wrt.com/wiki/index.php/Wrt54g_v7"
+  ],
+  "search_results": [
+    {
+      "title": "MSI RG54SE - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54SE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSI RG54SE II - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54SE_II",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Realtek RTL8186 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "RG54SE II Default Login and Password - MSI - Router Network",
+      "url": "https://router-network.com/msi/rg54se-ii",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Wrt54g_v7",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR54XG\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

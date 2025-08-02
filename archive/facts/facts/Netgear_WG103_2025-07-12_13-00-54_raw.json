@@ -1,0 +1,65 @@
+{
+  "id": "cecd9212-5f76-490b-90fd-1bc0e5b864f9",
+  "model": "sonar-pro",
+  "created": 1752339654,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WG103",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/PY313300241",
+    "https://fcc.report/FCC-ID/PY318300430",
+    "https://www.downloads.netgear.com/files/WG103_RM_27Feb09.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WG103 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WG103",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PY313300241 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313300241",
+      "date": "2016-05-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PY318300430 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY318300430",
+      "date": "2019-03-15",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "[PDF] WG103 ProSafe 802.11g Wireless Access Point Reference Manual",
+      "url": "https://www.downloads.netgear.com/files/WG103_RM_27Feb09.pdf",
+      "date": "2009-02-01",
+      "last_updated": "2024-04-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY308400097  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

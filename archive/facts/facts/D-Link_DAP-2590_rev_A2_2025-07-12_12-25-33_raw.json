@@ -1,0 +1,65 @@
+{
+  "id": "84513b60-a2c1-4713-b668-b62839dc73e7",
+  "model": "sonar-pro",
+  "created": 1752337533,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DAP-2590_rev_A2",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://deviwiki.com/wiki/Alpha_Networks_WMP-ND03",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-2590_rev_A2",
+    "http://files.dlink.com.au/products/DAP-2590/Manuals/DAP-2590_A2_Manual_v1.20(WW).pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-2590 rev A2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DAP-2590_rev_A2",
+      "date": "2019-10-05",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Alpha Networks WMP-ND03 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Alpha_Networks_WMP-ND03",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-2590 rev A2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-2590_rev_A2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] D-Link DAP-2590 User Manual",
+      "url": "http://files.dlink.com.au/products/DAP-2590/Manuals/DAP-2590_A2_Manual_v1.20(WW).pdf",
+      "date": null,
+      "last_updated": "2025-02-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRKWMPND03  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

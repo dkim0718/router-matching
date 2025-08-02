@@ -1,0 +1,65 @@
+{
+  "id": "50e4a929-99b4-4e34-b9d3-717839a86ffc",
+  "model": "sonar-pro",
+  "created": 1752343190,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 80,
+    "total_tokens": 142,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6010",
+    "https://download.level1.info/manual/WBR-6010_UM(EN).pdf",
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/LevelOne"
+  ],
+  "search_results": [
+    {
+      "title": "LevelOne WBR-6010 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6010",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] WBR-6010 - DIGITAL DATA",
+      "url": "https://download.level1.info/manual/WBR-6010_UM(EN).pdf",
+      "date": null,
+      "last_updated": "2025-04-20"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/LevelOne ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/LevelOne",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified for LevelOne WBR-6010 in available sources. Similar LevelOne routers have FCCIDs (e.g., WBR-6000: ULT540564070601), but no direct FCCID for WBR-6010 is listed in any referenced database or technical documentation[1][3][5].\n\nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

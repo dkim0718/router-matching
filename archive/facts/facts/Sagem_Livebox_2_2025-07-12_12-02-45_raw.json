@@ -1,0 +1,65 @@
+{
+  "id": "7e5a8ba5-94d7-4485-84b6-32771f1067e5",
+  "model": "sonar-pro",
+  "created": 1752336165,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 27,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/VW3FAST4320HP",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://wikidevi.wi-cat.ru/Orange_Livebox_Pro_V2",
+    "https://fcc.report/company/Sagemcom-Broa-Nd-S-A-S",
+    "https://device.report/sagemcom"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID VW3FAST4320HP - sagemcom broadband sas",
+      "url": "https://fccid.io/VW3FAST4320HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "Orange Livebox Pro V2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Orange_Livebox_Pro_V2",
+      "date": "2020-01-14",
+      "last_updated": "2025-06-05"
+    },
+    {
+      "title": "SAGEMCOM BROADBAND SAS FCC Filings",
+      "url": "https://fcc.report/company/Sagemcom-Broa-Nd-S-A-S",
+      "date": null,
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "Sagemcom Broadband SAS Device Database",
+      "url": "https://device.report/sagemcom",
+      "date": null,
+      "last_updated": "2023-11-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VW3FAST4320HP; RRK20005110016-1  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

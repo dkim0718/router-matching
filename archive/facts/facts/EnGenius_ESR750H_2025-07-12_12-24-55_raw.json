@@ -1,0 +1,65 @@
+{
+  "id": "d9a16dee-957f-404e-a1c0-e335e16c1161",
+  "model": "sonar-pro",
+  "created": 1752337495,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/A8JESR750H",
+    "https://git.openwrt.org/project/ubus.git;git:/git.openwrt.org/project/ubox.git?p=openwrt%2Fstaging%2Fynezz.git%3Ba%3Dcommit%3Bh%3Da459696eb1529e68f1f74c9230dcbf143c2800b1",
+    "https://industrycanada.co/number.php?ic=10103A-ESR750H&id=156905",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR600H"
+  ],
+  "search_results": [
+    {
+      "title": "A8JESR750H - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8JESR750H",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "openwrt/staging/ynezz.git/commit - git.openwrt.org Git",
+      "url": "https://git.openwrt.org/project/ubus.git;git:/git.openwrt.org/project/ubox.git?p=openwrt%2Fstaging%2Fynezz.git%3Ba%3Dcommit%3Bh%3Da459696eb1529e68f1f74c9230dcbf143c2800b1",
+      "date": "2020-11-26",
+      "last_updated": null
+    },
+    {
+      "title": "IC: 10103A-ESR750H by EnGenius Technologies for 802.11 a/b/g/n ...",
+      "url": "https://industrycanada.co/number.php?ic=10103A-ESR750H&id=156905",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EnGenius ESR600H - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR600H",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8JESR750H  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

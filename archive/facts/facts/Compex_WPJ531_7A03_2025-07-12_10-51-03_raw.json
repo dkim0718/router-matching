@@ -1,0 +1,65 @@
+{
+  "id": "2b8ea677-4b04-403f-a9f6-c297ce790617",
+  "model": "sonar-pro",
+  "created": 1752331863,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 15,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Compex_WPJ342_7A05",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Compex",
+    "https://openwrt.org/toh/compex/wpj531",
+    "https://manuals.plus/m/84719884680e233ce72ff27723f17fe960f64142f813a554b7b8b05a33385879"
+  ],
+  "search_results": [
+    {
+      "title": "Compex WPJ342 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Compex_WPJ342_7A05",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Compex",
+      "url": "https://wikidevi.wi-cat.ru/Compex",
+      "date": "2024-10-24",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "[OpenWrt Wiki] Compex WPJ531",
+      "url": "https://openwrt.org/toh/compex/wpj531",
+      "date": "2024-02-12",
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "wireless embedded boards",
+      "url": "https://manuals.plus/m/84719884680e233ce72ff27723f17fe960f64142f813a554b7b8b05a33385879",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TK4WPJ531  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

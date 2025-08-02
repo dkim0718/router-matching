@@ -1,0 +1,65 @@
+{
+  "id": "698f9e58-8f99-4ed8-93a3-c8e03a216064",
+  "model": "sonar-pro",
+  "created": 1752339042,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 86,
+    "total_tokens": 148,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manua.ls/zonet/zsr4174we/manual",
+    "https://picclick.es/Inform%C3%A1tica-y-tablets/Conexi%C3%B3n-de-redes/Routers-con-cable/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manualslib.com/manual/391462/Zonet-Zsr4174we.html",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Zonet"
+  ],
+  "search_results": [
+    {
+      "title": "User manual Zonet ZSR4174WE (English - 82 pages)",
+      "url": "https://www.manua.ls/zonet/zsr4174we/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Routers con cable, Conexi\u00f3n de redes, Inform\u00e1tica y tablets",
+      "url": "https://picclick.es/Inform%C3%A1tica-y-tablets/Conexi%C3%B3n-de-redes/Routers-con-cable/",
+      "date": "2004-06-16",
+      "last_updated": "2025-04-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZONET ZSR4174WE USER MANUAL Pdf Download - ManualsLib",
+      "url": "https://www.manualslib.com/manual/391462/Zonet-Zsr4174we.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Zonet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Zonet",
+      "date": null,
+      "last_updated": "2024-06-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found in the provided sources.\n\nsources: [1][2][3][4][5]\n\nThe available search results did not provide an FCC ID for the Zonet ZSR4174WE. If you need the FCC ID, it is recommended to check the label on the device itself or consult the original packaging or documentation. You may also use the FCC's official database as referenced[3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

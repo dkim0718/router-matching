@@ -1,0 +1,65 @@
+{
+  "id": "6bbbaca5-45ec-4334-9c15-68ce06000079",
+  "model": "sonar-pro",
+  "created": 1752336463,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 19,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AQ9Y-ZEROLTS/4709589.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Orange_Pi_Zero",
+    "https://forums.raspberrypi.com/viewtopic.php?t=172246",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://forum.armbian.com/topic/6012-solved-orange-pi-zero-usb-dongle-cant-be-detect/"
+  ],
+  "search_results": [
+    {
+      "title": "ELECTROMAGNETIC EMISSIONS COMPLIANCE REPORT",
+      "url": "https://fcc.report/FCC-ID/2AQ9Y-ZEROLTS/4709589.pdf",
+      "date": null,
+      "last_updated": "2024-09-21"
+    },
+    {
+      "title": "Orange Pi Zero - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Orange_Pi_Zero",
+      "date": "2017-04-08",
+      "last_updated": "2025-06-19"
+    },
+    {
+      "title": "RPi Zero's FCC ID missing - Raspberry Pi Forums",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=172246",
+      "date": "2017-01-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[Solved] - Orange Pi Zero - USB dongle can't be detect",
+      "url": "https://forum.armbian.com/topic/6012-solved-orange-pi-zero-usb-dongle-cant-be-detect/",
+      "date": "2017-12-23",
+      "last_updated": "2024-11-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AQ9Y-ZEROLTS\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

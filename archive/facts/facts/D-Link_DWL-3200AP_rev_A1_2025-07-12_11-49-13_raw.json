@@ -1,0 +1,65 @@
+{
+  "id": "79fe713c-bcb0-48cc-94d5-8402e329918c",
+  "model": "sonar-pro",
+  "created": 1752335353,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 20,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DWL-2100AP_rev_A5",
+    "https://fccid.io/KA2DWL3200APA1/Letter/authorization-letter-511526",
+    "https://www.dlink.com/uk/en/products/dwl-3200ap-wireless-poe-access-point",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-3200AP_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-2100AP rev A5",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-2100AP_rev_A5",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DWL3200APA1 IEEE 802.11g Wireless Access Point Cover Letter ...",
+      "url": "https://fccid.io/KA2DWL3200APA1/Letter/authorization-letter-511526",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DWL-3200AP Wireless PoE Access Point",
+      "url": "https://www.dlink.com/uk/en/products/dwl-3200ap-wireless-poe-access-point",
+      "date": "2020-09-20",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-3200AP rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-3200AP_rev_A1",
+      "date": "2005-02-02",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWL3200APA1  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

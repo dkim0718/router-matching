@@ -1,0 +1,65 @@
+{
+  "id": "1d38d03d-8190-4f41-9edd-078bf79374fb",
+  "model": "sonar-pro",
+  "created": 1752337697,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 146,
+    "total_tokens": 207,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ubee",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/XCNUBC1310",
+    "https://www.cisco.com/c/en/us/products/collateral/switches/small-business-smart-switches/data-sheet-c78-737359.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubee"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Ubee",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ubee",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Ubee Interactive . Cable modem UBC1310 FCC ID XCNUBC1310",
+      "url": "https://fccid.io/XCNUBC1310",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco 350 Series Managed Switches Data Sheet",
+      "url": "https://www.cisco.com/c/en/us/products/collateral/switches/small-business-smart-switches/data-sheet-c78-737359.html",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "Ubee - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubee",
+      "date": "2019-02-14",
+      "last_updated": "2025-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QDS-BRCM1016  \nSources: TechInfoDepot:Network/Hardware Specific/Ubee[1], TechInfoDepot/Ubee[5]  \n\n**Note:**  \nThere are references to Ubee DDM3513 with the associated FCCID \"QDS-BRCM1016,\" but this may be a shared or partial identifier used for similar devices or hardware modules. There is no explicit FCCID uniquely and solely labeled \"Ubee DDM3513\" in the available sources; only the above identifier is presently linked in documentation. If more FCCIDs are found in official FCC databases or elsewhere, they would be added here. As of now, this is the only available connection."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d9488c92-a536-4a23-baab-c471e6f10a93",
+  "model": "sonar-pro",
+  "created": 1752335530,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C59_v1.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C_series",
+    "https://static.tp-link.com/res/down/doc/Archer_C9_V3_QIG.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://fcc.report/FCC-ID/TE7C59V3"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer C59 v1.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C59_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "TP-LINK Archer C series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C_series",
+      "date": "2021-11-11",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "7106506059_Archer C9 (UN) 3.0_QIG_V1 - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/Archer_C9_V3_QIG.pdf",
+      "date": null,
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TE7C59V3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7C59V3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C59V3  \nsources: [2];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

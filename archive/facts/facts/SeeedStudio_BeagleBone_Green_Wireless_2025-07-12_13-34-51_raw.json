@@ -1,0 +1,65 @@
+{
+  "id": "219a30e6-fd5a-46fc-a46c-aa71aae1998b",
+  "model": "sonar-pro",
+  "created": 1752341691,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://seeeddoc.github.io/Beaglebone_green_wireless/",
+    "https://wiki.seeedstudio.com/BeagleBone_Green_Wireless/",
+    "https://thinkrobotics.com/products/beaglebone-blue-online",
+    "https://device.report/seeed",
+    "https://createlabz.store/products/13-001"
+  ],
+  "search_results": [
+    {
+      "title": "Beaglebone green wireless",
+      "url": "https://seeeddoc.github.io/Beaglebone_green_wireless/",
+      "date": null,
+      "last_updated": "2025-06-12"
+    },
+    {
+      "title": "BeagleBone\u00ae Green Wireless - Seeed Studio Wiki",
+      "url": "https://wiki.seeedstudio.com/BeagleBone_Green_Wireless/",
+      "date": "2023-01-10",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "Seeed Studio BeagleBone\u00ae Green (no WiFi)",
+      "url": "https://thinkrobotics.com/products/beaglebone-blue-online",
+      "date": "2022-12-06",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "Seeed Studio Device Database",
+      "url": "https://device.report/seeed",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BeagleBone Green Wireless (SeeedStudio)",
+      "url": "https://createlabz.store/products/13-001",
+      "date": "2024-07-21",
+      "last_updated": "2024-12-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WS2-WG78SBV0  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

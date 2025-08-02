@@ -1,0 +1,65 @@
+{
+  "id": "dc92e98b-59aa-4196-a9e9-dbbe3997ad78",
+  "model": "sonar-pro",
+  "created": 1752331182,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/WDT-B4J",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+    "https://fccid.io/RRK-C3H/User-Manual/User-Man-RRK-C3H-1527856",
+    "https://www.smallnetbuilder.com/smarthome/smarthome-reviews/western-digital-wd-tv-reviewed/",
+    "https://images10.newegg.com/User-Manual/User_Manual_22-236-058.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "WDT-B4J WD TV HD Media Player - FCC ID",
+      "url": "https://fccid.io/WDT-B4J",
+      "date": "2008-09-17",
+      "last_updated": null
+    },
+    {
+      "title": "Western Digital - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Alpha Networks . WD TV Live Streaming Media Player - C3H - FCC ID",
+      "url": "https://fccid.io/RRK-C3H/User-Manual/User-Man-RRK-C3H-1527856",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Western Digital WD TV Reviewed - SmallNetBuilder",
+      "url": "https://www.smallnetbuilder.com/smarthome/smarthome-reviews/western-digital-wd-tv-reviewed/",
+      "date": null,
+      "last_updated": "2025-06-17"
+    },
+    {
+      "title": "[PDF] WD TV\u2122 HD Media Player",
+      "url": "https://images10.newegg.com/User-Manual/User_Manual_22-236-058.pdf",
+      "date": null,
+      "last_updated": "2025-04-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N89-WE301A1  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

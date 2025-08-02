@@ -1,0 +1,65 @@
+{
+  "id": "58761edc-4cf6-472b-8d7c-6db224f750c1",
+  "model": "sonar-pro",
+  "created": 1752332613,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tme.eu/en/details/ngw100/microchip-development-kits/microchip-technology/atngw100/",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.microchip.com/en-us/development-tool/atngw100"
+  ],
+  "search_results": [
+    {
+      "title": "ATNGW100 MICROCHIP TECHNOLOGY - Dev.kit: AVR32 Atmel",
+      "url": "https://www.tme.eu/en/details/ngw100/microchip-development-kits/microchip-technology/atngw100/",
+      "date": "2024-11-25",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "MATURE NGW100 NETWORK GATEWAY KIT | Microchip Technology",
+      "url": "https://www.microchip.com/en-us/development-tool/atngw100",
+      "date": "2016-12-11",
+      "last_updated": "2025-04-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

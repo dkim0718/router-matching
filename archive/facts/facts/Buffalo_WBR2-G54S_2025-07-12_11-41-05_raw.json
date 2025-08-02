@@ -1,0 +1,65 @@
+{
+  "id": "a2c5e710-159f-46fa-8e75-d80b030b6d24",
+  "model": "sonar-pro",
+  "created": 1752334865,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Buffalo_WLA2-G54L",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Buffalo_WBR2-G54S",
+    "https://device.report/buffalo",
+    "https://wikidevi.wi-cat.ru/Buffalo_WBR2-G54S"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WLA2-G54L - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Buffalo_WLA2-G54L",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Buffalo WBR2-G54S - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Buffalo_WBR2-G54S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BUFFALO Device Database",
+      "url": "https://device.report/buffalo",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WBR2-G54S - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WBR2-G54S",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-04600142-0  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

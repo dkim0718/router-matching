@@ -1,0 +1,65 @@
+{
+  "id": "91be6dba-99ab-4bac-82db-a0d79ce20520",
+  "model": "sonar-pro",
+  "created": 1752338670,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/MSI_RG60G",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://wikidevi.wi-cat.ru/LevelOne_WBR-3800"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSI RG60G - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MSI_RG60G",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LevelOne WBR-3800 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/LevelOne_WBR-3800",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PBLWL533M  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

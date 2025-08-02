@@ -1,0 +1,51 @@
+{
+  "id": "23aaad66-5766-4bd0-84ac-895f43b44c73",
+  "model": "sonar-pro",
+  "created": 1752342174,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://git.kos.org.cn/aio-3399b/openwrt_aio/commit/1f06144cdec1487122201faa9350825ed565d99c?style=split&whitespace=ignore-all&show-outdated=",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://git.openwrt.org/project/ubus.git;git:/git.openwrt.org/project/ubox.git?p=openwrt%2Fstaging%2Fstintel.git%3Ba%3Dcommitdiff%3Bh%3Dc198ca682c187e61730119134e1dde75da2e7a16"
+  ],
+  "search_results": [
+    {
+      "title": "ar71xx: add support for Teltonika RUT900 \u00b7 1f06144cde ... - \u597d\u4e00\u4e2a\u4ed3\u5e93",
+      "url": "https://git.kos.org.cn/aio-3399b/openwrt_aio/commit/1f06144cdec1487122201faa9350825ed565d99c?style=split&whitespace=ignore-all&show-outdated=",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "openwrt/staging/stintel.git/commitdiff - git.openwrt.org Git",
+      "url": "https://git.openwrt.org/project/ubus.git;git:/git.openwrt.org/project/ubox.git?p=openwrt%2Fstaging%2Fstintel.git%3Ba%3Dcommitdiff%3Bh%3Dc198ca682c187e61730119134e1dde75da2e7a16",
+      "date": "2016-12-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available in provided sources  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

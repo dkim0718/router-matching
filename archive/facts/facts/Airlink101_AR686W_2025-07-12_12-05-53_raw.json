@@ -1,0 +1,65 @@
+{
+  "id": "763e0402-0d7c-44c0-9ed8-f2c571a0681c",
+  "model": "sonar-pro",
+  "created": 1752336353,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 25,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Airlink101_AR685W",
+    "https://www.192-168-0-1login.org/router/airlink-101/ar686w/4961/",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11n",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=749557"
+  ],
+  "search_results": [
+    {
+      "title": "Airlink101 AR685W - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Airlink101_AR685W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Airlink 101 AR686W Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/airlink-101/ar686w/4961/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Airlink101/802dot11n ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DD-WRT :: View topic - AirLink 101 - AR686W Wireless N 300 Router",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=749557",
+      "date": "2013-04-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PBLCDE560AM001; PBLCDE560AM011  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

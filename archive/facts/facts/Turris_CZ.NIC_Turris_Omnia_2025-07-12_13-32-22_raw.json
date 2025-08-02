@@ -1,0 +1,65 @@
+{
+  "id": "52373fbf-7318-4d1d-a4eb-2a4bd9228d98",
+  "model": "sonar-pro",
+  "created": 1752341542,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 133,
+    "total_tokens": 197,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/turris/turris_omnia",
+    "https://www.hardreset.info/devices/cz-nic/cznic-turris-omnia/faq/manual/manual/",
+    "https://openwrt.org/toh/hwdata/turris/turris_turris_omnia",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wiki.postmarketos.org/wiki/Turris_Omnia_(turris-omnia)"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Turris CZ.NIC Omnia",
+      "url": "https://openwrt.org/toh/turris/turris_omnia",
+      "date": "2025-01-01",
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "How to Find User Guide for CZ.NIC Turris Omnia?, How To",
+      "url": "https://www.hardreset.info/devices/cz-nic/cznic-turris-omnia/faq/manual/manual/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Turris CZ.NIC Omnia - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/turris/turris_turris_omnia",
+      "date": "2025-06-27",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Turris Omnia (turris-omnia) - postmarketOS Wiki",
+      "url": "https://wiki.postmarketos.org/wiki/Turris_Omnia_(turris-omnia)",
+      "date": "2025-05-29",
+      "last_updated": "2025-06-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided sources\n\nsources: [1][3][5]\n\nThe search results do not provide the FCCID for the CZ.NIC Turris Omnia. None of the linked pages specify this information, nor do they indicate a label or documentation containing the FCCID. To find the FCCID, you may need to check the device\u2019s label, documentation, or perform a search on the official FCC database[4]. If the device uses generic or third-party Wi-Fi cards (commonly the case in Turris Omnia units), the FCCID would be found on those specific wireless modules, not on the router chassis itself."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

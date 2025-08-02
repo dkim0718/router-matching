@@ -1,0 +1,65 @@
+{
+  "id": "62977bb0-fe7f-488e-8001-0c22794b84ef",
+  "model": "sonar-pro",
+  "created": 1752331374,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F7D3302",
+    "https://www.manualslib.com/manual/214648/Belkin-F7d3302.html",
+    "https://device.report/belkin",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F7D3302"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F7D3302 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F7D3302",
+      "date": "2022-09-19",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F7D3302 User Manual - Wireless Router",
+      "url": "https://www.manualslib.com/manual/214648/Belkin-F7d3302.html",
+      "date": "2012-05-22",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "belkin Device Database",
+      "url": "https://device.report/belkin",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Belkin F7D3302 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F7D3302",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF7D3302V1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

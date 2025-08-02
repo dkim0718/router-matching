@@ -1,0 +1,65 @@
+{
+  "id": "e08bc63e-a470-4ddb-9fd4-b4d3a8d2c4ae",
+  "model": "sonar-pro",
+  "created": 1752340024,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V7TAC23",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://setuprouter.com/router/tenda/w548d/login.htm",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "V7TAC23 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TAC23",
+      "date": "2020-03-10",
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a Tenda device",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Tenda W548D Login Instructions - SetupRouter.com",
+      "url": "https://setuprouter.com/router/tenda/w548d/login.htm",
+      "date": "2022-09-23",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided results\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

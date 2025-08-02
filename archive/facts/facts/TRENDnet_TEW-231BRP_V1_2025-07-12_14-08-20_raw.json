@@ -1,0 +1,65 @@
+{
+  "id": "3de135e0-d9ec-4002-bfca-5165a1f1b0fb",
+  "model": "sonar-pro",
+  "created": 1752343700,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 25,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-231BRP_V1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://downloads.trendnet.com/Certifications/TEW-231BRP/TEW-231BRP_FCC.pdf",
+    "https://wikidevi.wi-cat.ru/Lexra_LX5280",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-231BRP V1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-231BRP_V1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] TRENDware TEW-231BRP FCC TEST REPORT",
+      "url": "http://downloads.trendnet.com/Certifications/TEW-231BRP/TEW-231BRP_FCC.pdf",
+      "date": "2003-11-24",
+      "last_updated": null
+    },
+    {
+      "title": "Lexra LX5280 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Lexra_LX5280",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLB2203  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

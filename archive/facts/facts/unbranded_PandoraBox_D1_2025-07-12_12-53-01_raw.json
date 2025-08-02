@@ -1,0 +1,65 @@
+{
+  "id": "a6a27008-1df6-4443-b052-66099743952a",
+  "model": "sonar-pro",
+  "created": 1752339181,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://manuals.jvckenwood.com/download/files/B5A-2062-00_DDX_K_En.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/RR-yj7-Pandorabox"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] DDX6904S DDX6704S",
+      "url": "https://manuals.jvckenwood.com/download/files/B5A-2062-00_DDX_K_En.pdf",
+      "date": null,
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "RR-yj7-Pandorabox Pandora Box - FCC ID",
+      "url": "https://fccid.io/RR-yj7-Pandorabox",
+      "date": "2020-04-14",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RR-yj7-Pandorabox  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9e405966-e299-4a6b-98a6-b941c50f94af",
+  "model": "sonar-pro",
+  "created": 1752334655,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 28,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.abicom.co.uk/wp-content/uploads/2018/12/SC1750-Data-Sheet-REV01.pdf",
+    "https://fccid.io",
+    "https://www.scribd.com/document/466801139/r1",
+    "https://fcc.report/FCC-ID/MQ4AMB7220"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Scorpion SC1750 - Abicom International",
+      "url": "https://www.abicom.co.uk/wp-content/uploads/2018/12/SC1750-Data-Sheet-REV01.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Device Type Brand Model Version FCCID Availability Supported ...",
+      "url": "https://www.scribd.com/document/466801139/r1",
+      "date": "2025-06-06",
+      "last_updated": "2025-06-06"
+    },
+    {
+      "title": "MQ4AMB7220 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MQ4AMB7220",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Abicom International Scorpion SC1750 in the provided search results.\n\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

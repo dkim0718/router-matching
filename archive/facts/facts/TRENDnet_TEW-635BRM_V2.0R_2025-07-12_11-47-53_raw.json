@@ -1,0 +1,65 @@
+{
+  "id": "6541a885-06e4-4d6e-95df-5e8a809a04bf",
+  "model": "sonar-pro",
+  "created": 1752335273,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 18,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-635BRM_V1.0R",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/S9ZTEW635BRM/Label/label-info-1034450"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-635BRM V1.0R - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-635BRM_V1.0R",
+      "date": "2008-11-24",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TEW635BRM Wireless N ADSL Modem Router Label Diagram ...",
+      "url": "https://fccid.io/S9ZTEW635BRM/Label/label-info-1034450",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW635-657  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

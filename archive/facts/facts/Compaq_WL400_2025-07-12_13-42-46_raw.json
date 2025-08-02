@@ -1,0 +1,65 @@
+{
+  "id": "efc6504e-244f-499b-88ca-de47f1c1cb3f",
+  "model": "sonar-pro",
+  "created": 1752342166,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Z-Com_XI-300",
+    "https://techinfodepot.shoutwiki.com/wiki/BreezeCOM_AP-DS.11",
+    "https://techinfodepot.shoutwiki.com/wiki/Best_Data_WL400-RAP",
+    "https://wikidevi.wi-cat.ru/Z-Com_XI-300",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Z-Com XI-300 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Z-Com_XI-300",
+      "date": "2017-09-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "BreezeCOM AP-DS.11 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BreezeCOM_AP-DS.11",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Best Data WL400-RAP - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Best_Data_WL400-RAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Z-Com XI-300 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Z-Com_XI-300",
+      "date": "2021-10-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: OGD10310308\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

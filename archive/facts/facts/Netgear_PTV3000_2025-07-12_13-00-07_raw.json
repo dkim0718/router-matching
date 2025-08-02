@@ -1,0 +1,65 @@
+{
+  "id": "697a362d-1443-485b-b81b-459d50c6278d",
+  "model": "sonar-pro",
+  "created": 1752339607,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PY312200199/Label/Label-1786042.pdf",
+    "https://fccid.io/PY320100490",
+    "https://fcc.report/FCC-ID/PY321300543",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PTV3000"
+  ],
+  "search_results": [
+    {
+      "title": "Download [PDF] - FCC ID",
+      "url": "https://fccid.io/PY312200199/Label/Label-1786042.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY320100490 Nighthawk AX4 AX3000 4-Stream WiFi ...",
+      "url": "https://fccid.io/PY320100490",
+      "date": "2020-07-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "PY321300543 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY321300543",
+      "date": "2022-02-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear PTV3000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PTV3000",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312200199\nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

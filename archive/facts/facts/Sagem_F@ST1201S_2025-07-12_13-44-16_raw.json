@@ -1,0 +1,65 @@
+{
+  "id": "04b170fe-9d11-4941-8ffb-91cead4bf570",
+  "model": "sonar-pro",
+  "created": 1752342256,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/VW3FAST3965CV",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_3686_V2.2",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Sagem",
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID VW3FAST3965CV F@st 3965CV Managed Home Router by ...",
+      "url": "https://fccid.io/VW3FAST3965CV",
+      "date": null,
+      "last_updated": "2024-06-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Sagemcom F@ST 3686 V2.2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_3686_V2.2",
+      "date": "2022-11-17",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Sagem - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Sagem",
+      "date": "2020-12-24",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "Sagemcom - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

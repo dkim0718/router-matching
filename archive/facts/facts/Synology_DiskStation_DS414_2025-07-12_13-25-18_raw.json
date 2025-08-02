@@ -1,0 +1,65 @@
+{
+  "id": "0b03f29b-ca14-417a-90ff-d39b13110430",
+  "model": "sonar-pro",
+  "created": 1752341118,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 50,
+    "total_tokens": 111,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://global.download.synology.com/download/Document/Hardware/DataSheet/DiskStation/14-year/DS414/enu/Synology_DS414_Data_Sheet_enu.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=c9mVxeAr7Rk",
+    "https://www.youtube.com/watch?v=ULD2d3sZirs",
+    "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/14-year/DS414/enu/Syno_QIG_4bay_enu.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DiskStation DS414 - Synology",
+      "url": "https://global.download.synology.com/download/Document/Hardware/DataSheet/DiskStation/14-year/DS414/enu/Synology_DS414_Data_Sheet_enu.pdf",
+      "date": null,
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Synology DS414 NAS Server - YouTube",
+      "url": "https://www.youtube.com/watch?v=c9mVxeAr7Rk",
+      "date": "2014-03-09",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "Replace Defective Hard Disk Synology DS414",
+      "url": "https://www.youtube.com/watch?v=ULD2d3sZirs",
+      "date": null,
+      "last_updated": "2024-12-18"
+    },
+    {
+      "title": "[PDF] Synology DiskStation DS414 Quick Installation Guide",
+      "url": "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/14-year/DS414/enu/Syno_QIG_4bay_enu.pdf",
+      "date": null,
+      "last_updated": "2025-03-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable (Synology DiskStation DS414 does not have an individual FCC ID; it is listed as FCC Class B compliant but is not an RF wireless transmitter device that requires an FCC ID)[5].\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f3394e68-e436-4d26-92f1-3a17adc10454",
+  "model": "sonar-pro",
+  "created": 1752337667,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/2AA4M-HPM5",
+    "https://wikidevi.wi-cat.ru/Amlogic",
+    "https://techinfodepot.shoutwiki.com/wiki/Amlogic"
+  ],
+  "search_results": [
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID 2AA4M-HPM5 Full HD Cloudio TV Set-Top Box by Sun TV ...",
+      "url": "https://fccid.io/2AA4M-HPM5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Amlogic - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amlogic",
+      "date": "2024-12-24",
+      "last_updated": "2025-03-05"
+    },
+    {
+      "title": "Amlogic - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Amlogic",
+      "date": "2023-12-01",
+      "last_updated": "2025-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: R2J-STTFD5\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

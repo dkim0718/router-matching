@@ -1,0 +1,65 @@
+{
+  "id": "18f616ea-ae92-4167-b162-be6131fec3cb",
+  "model": "sonar-pro",
+  "created": 1752342284,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 63,
+    "total_tokens": 130,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.provu.co.uk/media/AVM/fritz_7170/fritz_7170.pdf",
+    "https://www.manualpdf.in/avm/fritzbox-7170-fon-wlan/manual",
+    "https://miapple.me/how-to-set-up-a-gsm-gateway-on-a-fritzbox-7170/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/m/dd45d2790e52141ea9366f677ee74ec497bb313da79ece0bc51765ebbc4aa7ac.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FRITZ!Box Fon WLAN 7170 - ProVu Communications",
+      "url": "https://www.provu.co.uk/media/AVM/fritz_7170/fritz_7170.pdf",
+      "date": null,
+      "last_updated": "2024-11-06"
+    },
+    {
+      "title": "AVM Fritz!Box 7170 Fon WLAN",
+      "url": "https://www.manualpdf.in/avm/fritzbox-7170-fon-wlan/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How To Set Up A GSM Gateway On A FRITZ!Box 7170 - miapple.me",
+      "url": "https://miapple.me/how-to-set-up-a-gsm-gateway-on-a-fritzbox-7170/",
+      "date": "2012-09-15",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FRITZ!Box Fon WLAN 7170 - device.report",
+      "url": "https://device.report/m/dd45d2790e52141ea9366f677ee74ec497bb313da79ece0bc51765ebbc4aa7ac.pdf",
+      "date": null,
+      "last_updated": "2025-06-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no FCCID found in the provided search results for the AVM FRITZ!Box Fon WLAN 7170. No documentation directly lists the FCCID for this model[1][2][3][5].\n\nsources: [1], [2], [3], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

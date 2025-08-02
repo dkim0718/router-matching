@@ -1,0 +1,65 @@
+{
+  "id": "e190cd23-9696-4bc5-89ae-5cb6f46afa15",
+  "model": "sonar-pro",
+  "created": 1752341077,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY320300508",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_DG834Gv3",
+    "https://deviwiki.com/wiki/Netgear_PCB_ID",
+    "https://www.downloads.netgear.com/files/GDC/DG834GV5/DG834Gv5_UM_11Mar10.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID PY320300508",
+      "url": "https://fcc.report/FCC-ID/PY320300508",
+      "date": "2021-05-19",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "Netgear PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Netgear DG834Gv3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_DG834Gv3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear PCB ID",
+      "url": "https://deviwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-04-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Wireless ADSL2+ Modem Router DG834Gv5 User Manual",
+      "url": "https://www.downloads.netgear.com/files/GDC/DG834GV5/DG834Gv5_UM_11Mar10.pdf",
+      "date": "2010-03-02",
+      "last_updated": "2024-07-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY308200087  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

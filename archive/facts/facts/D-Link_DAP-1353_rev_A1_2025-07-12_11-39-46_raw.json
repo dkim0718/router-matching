@@ -1,0 +1,65 @@
+{
+  "id": "d6071527-b478-4780-9f6e-dcb4e9f8fe01",
+  "model": "sonar-pro",
+  "created": 1752334786,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DAP-1353_rev_B1",
+    "https://wikidevi.wi-cat.ru/D-Link_DAP-1353_rev_A1",
+    "https://ftp.dlink.de/dap/dap-1353/documentation/DAP-1353_man_reva_Manual_en.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/me/sr/products/dap-1353-wireless-n-access-point"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1353 rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1353_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP-1353 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DAP-1353_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] D-Link DAP-1353 User Manual Table of Contents - DLink FTP",
+      "url": "https://ftp.dlink.de/dap/dap-1353/documentation/DAP-1353_man_reva_Manual_en.pdf",
+      "date": null,
+      "last_updated": "2025-01-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DAP-1353 Wireless N Access Point - D-Link",
+      "url": "https://www.dlink.com/me/sr/products/dap-1353-wireless-n-access-point",
+      "date": "2014-09-11",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1353A1\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

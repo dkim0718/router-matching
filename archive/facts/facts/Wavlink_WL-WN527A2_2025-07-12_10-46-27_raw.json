@@ -1,0 +1,65 @@
+{
+  "id": "9bacf265-e785-4863-8eab-afbce7657954",
+  "model": "sonar-pro",
+  "created": 1752331587,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/WAVLINK",
+    "https://deviwiki.com/wiki/Winstars",
+    "https://wikidevi.wi-cat.ru/Winstars",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/WAVLINK_WL-WN527A2"
+  ],
+  "search_results": [
+    {
+      "title": "WAVLINK - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WAVLINK",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Winstars - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Winstars",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Winstars - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Winstars",
+      "date": "2020-04-18",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WAVLINK WL-WN527A2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WAVLINK_WL-WN527A2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NZ3WS-WN527  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

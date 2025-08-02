@@ -1,0 +1,65 @@
+{
+  "id": "69fb04f0-8b29-488a-a693-bbe2ec57880c",
+  "model": "sonar-pro",
+  "created": 1752339534,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 43,
+    "total_tokens": 105,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.seeedstudio.com/BeagleBone_Green/",
+    "https://techinfodepot.shoutwiki.com/wiki/SeeedStudio_BeagleBone_Green_Gateway",
+    "https://mgsuperlabs.com/featured-brands/seeed-studio/2834/beaglebone-green",
+    "https://www.beagleboard.org/boards/seeedstudio-beaglebone-green",
+    "https://wikidevi.wi-cat.ru/SeeedStudio_BeagleBone_Green_Gateway"
+  ],
+  "search_results": [
+    {
+      "title": "SeeedStudio BeagleBone\u00ae Green | Seeed Studio Wiki",
+      "url": "https://wiki.seeedstudio.com/BeagleBone_Green/",
+      "date": "2023-01-10",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "SeeedStudio BeagleBone Green Gateway - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SeeedStudio_BeagleBone_Green_Gateway",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BeagleBone Green | MG Super Labs",
+      "url": "https://mgsuperlabs.com/featured-brands/seeed-studio/2834/beaglebone-green",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SeeedStudio BeagleBone\u00ae Green - BeagleBoard",
+      "url": "https://www.beagleboard.org/boards/seeedstudio-beaglebone-green",
+      "date": null,
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "SeeedStudio BeagleBone Green Gateway - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SeeedStudio_BeagleBone_Green_Gateway",
+      "date": "2021-02-23",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No explicit FCCID is found for the standard SeeedStudio BeagleBone Green (non-wireless variant) in the provided search results.  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

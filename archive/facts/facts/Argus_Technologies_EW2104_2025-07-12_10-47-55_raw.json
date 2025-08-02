@@ -1,0 +1,65 @@
+{
+  "id": "231e96d5-735e-4e4e-b263-f210cb1bdb2e",
+  "model": "sonar-pro",
+  "created": 1752331675,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/NYTAGS-EW2104/Letter/DTS-Request-179192.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/argus-technologies",
+    "https://fccid.io/NYT",
+    "https://fcc.report/FCC-ID/NYTAGS-EW2104/"
+  ],
+  "search_results": [
+    {
+      "title": "AGS-EW2104 Wireless Router Cover Letter DTS Request Argus ...",
+      "url": "https://fccid.io/NYTAGS-EW2104/Letter/DTS-Request-179192.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Argus Technologies Co Ltd",
+      "url": "https://device.report/argus-technologies",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Argus Technologies Co Ltd FCC ID Applications (NYT)",
+      "url": "https://fccid.io/NYT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID NYTAGS-EW2104",
+      "url": "https://fcc.report/FCC-ID/NYTAGS-EW2104/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NYTAGS-EW2104  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

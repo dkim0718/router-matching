@@ -1,0 +1,65 @@
+{
+  "id": "9317c15d-ef58-4a74-ae3c-aaf3d203360a",
+  "model": "sonar-pro",
+  "created": 1752336804,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/T-Mobile_Sonic_4G_Mobile_Hotspot_(UMG587)",
+    "https://deviwiki.com/wiki/T-Mobile_Sonic_4G_Mobile_Hotspot",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Mobile_Sonic_4G_Mobile_Hotspot_(UMG587)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.t-mobile.com/support/devices/t-mobile-sonic-2-0-mobile-hotspot-lte"
+  ],
+  "search_results": [
+    {
+      "title": "T-Mobile Sonic 4G Mobile Hotspot (UMG587) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/T-Mobile_Sonic_4G_Mobile_Hotspot_(UMG587)",
+      "date": "2022-05-15",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "T-Mobile Sonic 4G Mobile Hotspot",
+      "url": "https://deviwiki.com/wiki/T-Mobile_Sonic_4G_Mobile_Hotspot",
+      "date": "2019-01-24",
+      "last_updated": null
+    },
+    {
+      "title": "T-Mobile Sonic 4G Mobile Hotspot (UMG587) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Mobile_Sonic_4G_Mobile_Hotspot_(UMG587)",
+      "date": "2011-07-08",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T-Mobile Sonic 2.0 Mobile HotSpot LTE",
+      "url": "https://www.t-mobile.com/support/devices/t-mobile-sonic-2-0-mobile-hotspot-lte",
+      "date": null,
+      "last_updated": "2024-12-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISE587U-5  \nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

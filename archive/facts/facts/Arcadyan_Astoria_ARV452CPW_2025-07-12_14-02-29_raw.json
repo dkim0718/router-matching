@@ -1,0 +1,65 @@
+{
+  "id": "1c802e38-3971-4b91-9f69-70f28e975964",
+  "model": "sonar-pro",
+  "created": 1752343349,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 107,
+    "total_tokens": 173,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv452cpw",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://aparcar.org/openwrt-devices/devices/arcadyanastoria_arv452cpw/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan / Astoria ARV452CPW - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv452cpw",
+      "date": "2025-05-14",
+      "last_updated": "2025-05-03"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Info about arcadyanastoria_arv452cpw | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/arcadyanastoria_arv452cpw/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][3][5]\n\nThe provided search results do not contain an explicit FCC ID for the Arcadyan / Astoria ARV452CPW device. None of the technical wikis or device lists list this information. For similar Arcadyan models, FCC IDs often begin with \"RAX\" (as seen in [5]), but there is no direct confirmation for the ARV452CPW. Additional research using the FCC database or checking the device label directly is recommended."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

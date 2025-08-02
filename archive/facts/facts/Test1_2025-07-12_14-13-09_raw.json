@@ -1,0 +1,65 @@
+{
+  "id": "e2279b19-7669-4384-a4f9-82cd7c517e1d",
+  "model": "sonar-pro",
+  "created": 1752343989,
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 89,
+    "total_tokens": 146,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.digi.com/support/knowledge-base/how-to-access-fcc-test-reports",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://compliancetesting.com/what-does-fcc-id-mean/",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/"
+  ],
+  "search_results": [
+    {
+      "title": "How to access FCC test reports",
+      "url": "https://www.digi.com/support/knowledge-base/how-to-access-fcc-test-reports",
+      "date": "2024-01-01",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "What Does FCC ID Mean?",
+      "url": "https://compliancetesting.com/what-does-fcc-id-mean/",
+      "date": "2024-03-28",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]\n\nNo FCC ID matching \"Test1\" was found in the provided search results. If \"Test1\" is a placeholder or an internal/test device name, an associated FCC ID is not available in public databases or documentation based on the information at hand. For further information, you may search directly in the FCC\u2019s database as described in the sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

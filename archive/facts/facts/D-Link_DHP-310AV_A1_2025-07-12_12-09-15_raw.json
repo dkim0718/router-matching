@@ -1,0 +1,65 @@
+{
+  "id": "e887d24a-be65-4312-9ee3-2682751c354b",
+  "model": "sonar-pro",
+  "created": 1752336555,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 131,
+    "total_tokens": 196,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DHP-W310AV",
+    "https://files.dlink.com.au/products/DHP-311AV/REV_A/Manuals/DHP-311AV_A1_Manual_v1.20(DI).pdf",
+    "https://www.pcnation.com/d-link-dhp-310av-kz9983",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DHP-310AV_A1",
+    "https://fcc.report/FCC-ID/KA2HPW310AVA1/1827856.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DHP-W310AV - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DHP-W310AV",
+      "date": "2018-07-03",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "[PDF] D-Link DHP-310AV User Manual",
+      "url": "https://files.dlink.com.au/products/DHP-311AV/REV_A/Manuals/DHP-311AV_A1_Manual_v1.20(DI).pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DHP-310AV Powerline Network Adapter - PCNation",
+      "url": "https://www.pcnation.com/d-link-dhp-310av-kz9983",
+      "date": "2025-01-01",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "D-Link DHP-310AV A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DHP-310AV_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] PDF - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2HPW310AVA1/1827856.pdf",
+      "date": null,
+      "last_updated": "2025-04-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][4]\n\nNo explicit FCCID for D-Link DHP-310AV A1 is confirmed in the provided search results. The results mention related models (such as DHP-W310AV and DHP-W310AV B1 with FCCID: KA2HPW310AVB1[1]), but do not supply the FCCID for the DHP-310AV A1 itself. None of the detailed device listings or manuals in the results yield this ID[3][4]. If you need to verify compliance, consult the device label or contact D-Link support directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

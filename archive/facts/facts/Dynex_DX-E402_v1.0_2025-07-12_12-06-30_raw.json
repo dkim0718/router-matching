@@ -1,0 +1,65 @@
+{
+  "id": "76c650d4-8039-4f87-ac64-17e8c15d9e13",
+  "model": "sonar-pro",
+  "created": 1752336390,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Dynex_DX-E402_v1.0",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://portforward.com/dynex/dx-e402/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dynex"
+  ],
+  "search_results": [
+    {
+      "title": "Dynex DX-E402 v1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Dynex_DX-E402_v1.0",
+      "date": null,
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Fastest Dynex DX-E402 Router Open Port Instructions",
+      "url": "https://portforward.com/dynex/dx-e402/",
+      "date": "2024-05-24",
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Dynex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dynex",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in available sources\n\nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

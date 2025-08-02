@@ -1,0 +1,65 @@
+{
+  "id": "46503122-a6e3-4dcf-8cc1-9fbea2dcf2e8",
+  "model": "sonar-pro",
+  "created": 1752337303,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 39,
+    "total_tokens": 108,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_BEFW11S4_v2_(WL-375P)",
+    "https://wikidevi.wi-cat.ru/Linksys_BEFW11S4_v2_(WL-375)",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFW11S4_v4_(r1,_Taiwan)",
+    "https://deviwiki.com/wiki/Linksys_BEFW11S4_v2_(WL-375P)",
+    "https://fcc.report/FCC-ID/PKW-BEFW11S4V4"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys BEFW11S4 v2 (WL-375P)",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_BEFW11S4_v2_(WL-375P)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys BEFW11S4 v2 (WL-375)",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_BEFW11S4_v2_(WL-375)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys BEFW11S4 v4 (r1, Taiwan) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFW11S4_v4_(r1,_Taiwan)",
+      "date": "2003-05-22",
+      "last_updated": "2025-04-13"
+    },
+    {
+      "title": "Linksys BEFW11S4 v2 (WL-375P)",
+      "url": "https://deviwiki.com/wiki/Linksys_BEFW11S4_v2_(WL-375P)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PKW-BEFW11S4V4 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PKW-BEFW11S4V4",
+      "date": "2004-01-07",
+      "last_updated": "2025-05-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PKW-BEFW11S4V4; Q87-BEFW11S4; MXF-C901114\nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

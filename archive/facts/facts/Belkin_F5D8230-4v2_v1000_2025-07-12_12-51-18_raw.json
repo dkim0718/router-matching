@@ -1,0 +1,65 @@
+{
+  "id": "db33c710-d068-4d5e-8cd8-3f322c9795a1",
+  "model": "sonar-pro",
+  "created": 1752339078,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 31,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D8235-4B/1074127.pdf",
+    "https://fcc.report/FCC-ID/K7SF5D8231-4/",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.belkin.com/support-article/?articleNum=2819"
+  ],
+  "search_results": [
+    {
+      "title": "BELKIN",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8235-4B/1074127.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF5D8231-4",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8231-4/",
+      "date": "2006-05-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "F5D8230-4 User Guides - SUPPORT",
+      "url": "https://www.belkin.com/support-article/?articleNum=2819",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SA3-AGN0901AP0100; SA3-AGN1223AR0300  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

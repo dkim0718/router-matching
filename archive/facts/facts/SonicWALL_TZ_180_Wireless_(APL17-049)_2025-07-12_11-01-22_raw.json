@@ -1,0 +1,65 @@
+{
+  "id": "aa865c38-fbc5-4b7b-99b5-3405e63f1233",
+  "model": "sonar-pro",
+  "created": 1752332482,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 17,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SonicWALL_TZ_180_Wireless_(APL17-049)",
+    "https://www.manualslib.com/manual/826198/Sonicwall-Tz-180.html",
+    "https://wikidevi.wi-cat.ru/SonicWALL_TZ_180_(APL17-048)",
+    "https://fcc.report/FCC-ID/QWU-049",
+    "https://deviwiki.com/wiki/SonicWALL_TZ_190_Wireless_(APL18-046)"
+  ],
+  "search_results": [
+    {
+      "title": "SonicWALL TZ 180 Wireless (APL17-049) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SonicWALL_TZ_180_Wireless_(APL17-049)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "SonicWALL TZ 180 Getting Started Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/826198/Sonicwall-Tz-180.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SonicWALL TZ 180 (APL17-048) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SonicWALL_TZ_180_(APL17-048)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "QWU-049 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/QWU-049",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SonicWALL TZ 190 Wireless (APL18-046) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SonicWALL_TZ_190_Wireless_(APL18-046)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QWU-049  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

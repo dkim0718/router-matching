@@ -1,0 +1,65 @@
+{
+  "id": "c91a4e41-b2c6-4ec3-83da-92965acf75df",
+  "model": "sonar-pro",
+  "created": 1752338763,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 38,
+    "total_tokens": 101,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netis_DL4311_(v1%3F)",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis",
+    "https://deviwiki.com/wiki/Netis_DL4311_(v2%3F)",
+    "https://fcc.report/FCC-ID/T58DL4311R2",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis_DL4311_(v2%3F)"
+  ],
+  "search_results": [
+    {
+      "title": "Netis DL4311 (v1?)",
+      "url": "https://deviwiki.com/wiki/Netis_DL4311_(v1%3F)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "Netis - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netis DL4311 (v2?)",
+      "url": "https://deviwiki.com/wiki/Netis_DL4311_(v2%3F)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "T58DL4311R2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/T58DL4311R2",
+      "date": "2014-01-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netis DL4311 (v2?) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis_DL4311_(v2%3F)",
+      "date": "2014-03-27",
+      "last_updated": "2025-06-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: **T58DL4311R1**; **T58DL4311R2**  \nsources: [2]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

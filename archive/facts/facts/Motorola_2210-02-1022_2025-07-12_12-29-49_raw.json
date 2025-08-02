@@ -1,0 +1,65 @@
+{
+  "id": "24ca4c5a-2790-4fc3-9aed-732014029621",
+  "model": "sonar-pro",
+  "created": 1752337789,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+    "https://motorola.manymanuals.com/hardware/netopia-2210-02/user-manual-38985",
+    "https://techinfodepot.shoutwiki.com/wiki/Motorola_2210-02-1022",
+    "https://www.manualslib.com/manual/106651/Motorola-Netopia-2210-02.html",
+    "https://www.finestplanet.com/downloads/2210-02-Manual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Motorola - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+      "date": "2020-12-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Motorola NETOPIA 2210-02 User Manual download pdf",
+      "url": "https://motorola.manymanuals.com/hardware/netopia-2210-02/user-manual-38985",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Motorola 2210-02-1022 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Motorola_2210-02-1022",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Motorola NETOPIA 2210-02 User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/106651/Motorola-Netopia-2210-02.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2210-02 User Manual",
+      "url": "https://www.finestplanet.com/downloads/2210-02-Manual.pdf",
+      "date": null,
+      "last_updated": "2024-06-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

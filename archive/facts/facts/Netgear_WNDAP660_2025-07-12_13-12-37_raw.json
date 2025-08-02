@@ -1,0 +1,65 @@
+{
+  "id": "6333f813-a56e-459d-81f6-14093c6706ae",
+  "model": "sonar-pro",
+  "created": 1752340357,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 29,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_WNDAP660",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://deviwiki.com/wiki/Netgear_WNDAP620",
+    "https://wikidevi.wi-cat.ru/Wistron_NeWeb_DNXA-G1",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNDAP660"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNDAP660 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WNDAP660",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNDAP620 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WNDAP620",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Wistron NeWeb DNXA-G1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Wistron_NeWeb_DNXA-G1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNDAP660 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNDAP660",
+      "date": "2011-04-13",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312200203; NKR-DNXAG1  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

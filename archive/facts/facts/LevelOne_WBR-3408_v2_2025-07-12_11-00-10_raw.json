@@ -1,0 +1,65 @@
+{
+  "id": "aeb09de3-26b0-49a9-92af-51ccfb756a4b",
+  "model": "sonar-pro",
+  "created": 1752332410,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 75,
+    "total_tokens": 139,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://router-network.com/levelone/wbr-3408-v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "List of LevelOne Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LevelOne - WBR-3408 v2 Default Login and Password",
+      "url": "https://router-network.com/levelone/wbr-3408-v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+      "date": "2020-08-27",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found in the search results for LevelOne WBR-3408 v2. The available sources list the device and its chipset but do not provide an FCC ID for this specific model[1][5]. If you have access to the device, the FCC ID may be printed on its label.  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

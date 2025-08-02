@@ -1,0 +1,65 @@
+{
+  "id": "076097c4-2a3d-4420-95b6-72844e3f9586",
+  "model": "sonar-pro",
+  "created": 1752343238,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 20,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Inventel_Livebox_1.2(Mini)_BlueDSL_8G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Inventel_Livebox_1_DV4210",
+    "https://techinfodepot.shoutwiki.com/wiki/Orange",
+    "https://wikidevi.wi-cat.ru/Orange"
+  ],
+  "search_results": [
+    {
+      "title": "Inventel Livebox 1.2(Mini) BlueDSL 8G - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Inventel_Livebox_1.2(Mini)_BlueDSL_8G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Inventel Livebox 1 DV4210 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Inventel_Livebox_1_DV4210",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Orange - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Orange",
+      "date": null,
+      "last_updated": "2024-09-26"
+    },
+    {
+      "title": "Orange - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Orange",
+      "date": "2025-02-01",
+      "last_updated": "2025-02-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK20005110016-1  \nsources: [5][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

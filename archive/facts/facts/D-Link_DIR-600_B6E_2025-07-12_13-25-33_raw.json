@@ -1,0 +1,65 @@
+{
+  "id": "d63c60ec-f41f-4bb2-ad26-99cb013cb3da",
+  "model": "sonar-pro",
+  "created": 1752341133,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 28,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20600/Manual/DIR_600_C1_Manual_v4_10_en.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://global.dlink.com.sg/site_support/DIR-600/Manual/DIR-600_B1_Manual_v2.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-600",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_rev_B6"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] D-Link DIR-600 User Manual",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20600/Manual/DIR_600_C1_Manual_v4_10_en.pdf",
+      "date": "2010-05-25",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] 2 D-Link DIR-600 User Manual Table of Contents - D-Link - Singapore",
+      "url": "https://global.dlink.com.sg/site_support/DIR-600/Manual/DIR-600_B1_Manual_v2.pdf",
+      "date": null,
+      "last_updated": "2024-05-31"
+    },
+    {
+      "title": "D-Link DIR-600 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-600",
+      "date": "2020-04-09",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "D-Link DIR-600 rev B6 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_rev_B6",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found; possible reference: KA2IR600B5 (for B5E model)\n\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

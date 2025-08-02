@@ -1,0 +1,65 @@
+{
+  "id": "c7996921-879e-4d7c-9e19-9d9986468a39",
+  "model": "sonar-pro",
+  "created": 1752341936,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 12,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/general/fcc-search-tools",
+    "https://wikidevi.wi-cat.ru/Foxconn_Wireless_Adapters",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Ambit_Microsystems_U10C007.60-23_QUERYa9d647aa95ecb8274b950d2e9894980d",
+    "https://fcc.report"
+  ],
+  "search_results": [
+    {
+      "title": "FCC Search Tools | Federal Communications Commission",
+      "url": "https://www.fcc.gov/general/fcc-search-tools",
+      "date": "1996-01-01",
+      "last_updated": "2025-03-06"
+    },
+    {
+      "title": "Foxconn Wireless Adapters - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Foxconn_Wireless_Adapters",
+      "date": "2019-05-04",
+      "last_updated": "2024-11-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ambit Microsystems U10C007.60 - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Ambit_Microsystems_U10C007.60-23_QUERYa9d647aa95ecb8274b950d2e9894980d",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC Report - Databases of FCC Filings",
+      "url": "https://fcc.report",
+      "date": "2025-01-01",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

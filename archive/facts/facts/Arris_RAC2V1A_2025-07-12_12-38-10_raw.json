@@ -1,0 +1,65 @@
+{
+  "id": "69e9b491-eda0-4651-ae84-6f9cf99ebe98",
+  "model": "sonar-pro",
+  "created": 1752338290,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 27,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Arris_RAC2V1A",
+    "https://community.netgear.com/discussions/home-wifi-range-extenders/pc-will-not-connect-to-internet/1943830",
+    "https://techinfodepot.shoutwiki.com/wiki/Arris_RAC2V1A",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/H8NRAC2V1K"
+  ],
+  "search_results": [
+    {
+      "title": "Arris RAC2V1A - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arris_RAC2V1A",
+      "date": "2025-02-15",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "PC will not connect to internet - the NETGEAR Community",
+      "url": "https://community.netgear.com/discussions/home-wifi-range-extenders/pc-will-not-connect-to-internet/1943830",
+      "date": "2020-07-11",
+      "last_updated": null
+    },
+    {
+      "title": "Arris RAC2V1A - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris_RAC2V1A",
+      "date": "2017-12-20",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Askey Computer DBDC ROUTER RAC2V1K FCC ID H8NRAC2V1K",
+      "url": "https://fccid.io/H8NRAC2V1K",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8NRAC2V1K; UIDTR4400  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7f819847-af92-4c59-8b16-a3f3cdd7025c",
+  "model": "sonar-pro",
+  "created": 1752339192,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.digitalstore.co.ke/products/d-link-dsl-504t-4-port-adsl-modem-router",
+    "https://fcc.report/company/D-Link-Corp",
+    "http://www.dlink.com/-/media/Consumer_Products/DSL/DSL%20504T/Additional%20Downloads/DSL_504T_Install_Guides_EN_DE.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+    "https://openwrt.org/toh/hwdata/d-link/d-link_dsl-504t_c3"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-504T 4 Port ADSL Modem Router - Digital Store, Kenya",
+      "url": "https://www.digitalstore.co.ke/products/d-link-dsl-504t-4-port-adsl-modem-router",
+      "date": "2020-12-18",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] D-Link Europe Limited DSL-504T Install Guides UK Support Team",
+      "url": "http://www.dlink.com/-/media/Consumer_Products/DSL/DSL%20504T/Additional%20Downloads/DSL_504T_Install_Guides_EN_DE.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2640 series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSL-504T C3 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/d-link/d-link_dsl-504t_c3",
+      "date": "2025-05-15",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the available search results.\n\nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

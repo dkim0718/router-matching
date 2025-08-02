@@ -1,0 +1,65 @@
+{
+  "id": "c7fc9c81-15b4-4aaf-8eed-4f631d31b62c",
+  "model": "sonar-pro",
+  "created": 1752333139,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 93,
+    "total_tokens": 155,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/U2M-OC86107001",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/2AISULED-3018",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/company/Senao-Networks-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "Senao Networks, . Wireless-A/G OC86107001 FCC ID U2M ...",
+      "url": "https://fccid.io/U2M-OC86107001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "2aisuled-3018 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AISULED-3018",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Senao Networks, Inc. - FCC Report",
+      "url": "https://fcc.report/company/Senao-Networks-Inc",
+      "date": "2024-12-02",
+      "last_updated": "2025-07-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources  \nsources: [1], [5]\n\nNo FCC ID specifically for the **Senao WSR-3018** appears in the available search results. The FCC ID database and related listings for Senao Networks do not mention WSR-3018; the closest matches are for other model numbers. Please check the device label or documentation for a direct FCC ID, or consult the FCC equipment authorization database for updated information."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

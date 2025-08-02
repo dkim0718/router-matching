@@ -1,0 +1,65 @@
+{
+  "id": "463a5346-da76-4391-be86-7583883ab2fd",
+  "model": "sonar-pro",
+  "created": 1752336431,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/MitraStar_DSL-2401HN",
+    "https://techinfodepot.shoutwiki.com/wiki/MitraStar_DSL-2401HN",
+    "https://fccid.io/ZMYDSL2401HN2E1C/User-Manual/User-Manual-3348878",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/2AC9MDSL2401HNT1C/2594247.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "MitraStar DSL-2401HN - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MitraStar_DSL-2401HN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MitraStar DSL-2401HN - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MitraStar_DSL-2401HN",
+      "date": "2015-04-23",
+      "last_updated": "2025-04-21"
+    },
+    {
+      "title": "DSL2401HN2E1C VDSL VOIP User Manual MitraStar Technology",
+      "url": "https://fccid.io/ZMYDSL2401HN2E1C/User-Manual/User-Manual-3348878",
+      "date": "2017-04-07",
+      "last_updated": "2024-10-26"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Wuxi Mitrastar Technology Co., Ltd - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2AC9MDSL2401HNT1C/2594247.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AC9MDSL2401HNT1C\n\nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d37d1524-9ea0-44d5-b639-311a7d69e4d5",
+  "model": "sonar-pro",
+  "created": 1752335850,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.scribd.com/document/385936329/manual-scientific-atlanta-DPC2203",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.cisco.com/en/US/docs/video/at_home/Cable_Modems/2200_Series/72-4017315-01_B.pdf",
+    "https://www.manualslib.com/manual/628336/Scientific-Atlanta-Dpc2203.html",
+    "https://d15yx0mnc9teae.cloudfront.net/sites/default/files/dpc2203-1415902726.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Manual Scientific Atlanta DPC2203 | PDF | Usb | Power Supply",
+      "url": "https://www.scribd.com/document/385936329/manual-scientific-atlanta-DPC2203",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] DPC2203C VoIP Cable Modem Installation and Operation Guide",
+      "url": "https://www.cisco.com/en/US/docs/video/at_home/Cable_Modems/2200_Series/72-4017315-01_B.pdf",
+      "date": null,
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "Scientific Atlanta DPC2203 User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/628336/Scientific-Atlanta-Dpc2203.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Cisco Model DPC2203 Cable Modem with Embedded MTA",
+      "url": "https://d15yx0mnc9teae.cloudfront.net/sites/default/files/dpc2203-1415902726.pdf",
+      "date": null,
+      "last_updated": "2024-01-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ACQ-DPC2203\n\nsources: [3], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

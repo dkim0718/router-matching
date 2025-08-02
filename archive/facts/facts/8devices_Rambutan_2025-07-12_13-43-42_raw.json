@@ -1,0 +1,65 @@
+{
+  "id": "55423963-1dda-4901-ae4b-dabac48a45d6",
+  "model": "sonar-pro",
+  "created": 1752342222,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/8devices_Rambutan",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/8devices",
+    "https://device.report/fccid/Z9WCM4",
+    "https://fcc.report/FCC-ID/Z9W-RMB/3175289.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "8devices Rambutan - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/8devices_Rambutan",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "8devices Device Database",
+      "url": "https://device.report/8devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Broadband Digital Transmission System - device.report",
+      "url": "https://device.report/fccid/Z9WCM4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Rambutan is a dual-band (2.4 or 5 GHz) module with a ...",
+      "url": "https://fcc.report/FCC-ID/Z9W-RMB/3175289.pdf",
+      "date": null,
+      "last_updated": "2024-10-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Z9W-RMB  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2395ea40-6ded-46d1-bb16-377395d60b09",
+  "model": "sonar-pro",
+  "created": 1752340052,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 25,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Best_Data_WL400-RAP",
+    "https://wikidevi.wi-cat.ru/Z-Com_XI-300",
+    "https://deviwiki.com/wiki/IBM_High_Rate_Wireless_LAN_Gateway_(DR-E200W)",
+    "https://deviwiki.com/wiki/Z-Com_XI-300",
+    "https://deviwiki.com/wiki/Proxim_Harmony_8430"
+  ],
+  "search_results": [
+    {
+      "title": "Best Data WL400-RAP - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Best_Data_WL400-RAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Z-Com XI-300 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Z-Com_XI-300",
+      "date": "2021-10-21",
+      "last_updated": null
+    },
+    {
+      "title": "IBM High Rate Wireless LAN Gateway (DR-E200W) - DeviWiki (ex ...",
+      "url": "https://deviwiki.com/wiki/IBM_High_Rate_Wireless_LAN_Gateway_(DR-E200W)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Z-Com XI-300 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Z-Com_XI-300",
+      "date": "2017-09-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Proxim Harmony 8430 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Proxim_Harmony_8430",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-XI-300  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

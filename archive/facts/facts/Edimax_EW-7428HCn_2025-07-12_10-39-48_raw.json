@@ -1,0 +1,65 @@
+{
+  "id": "312d8fe1-545a-4092-8d9e-0ecef023d8f8",
+  "model": "sonar-pro",
+  "created": 1752331188,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9564281204/1828776.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://manuals.plus/edimax/ew-7428hcn-n300-high-power-ceiling-mount-wireless-poe-range-extender-manual",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+    "https://wikidevi.wi-cat.ru/Edimax_EW-7428HCn"
+  ],
+  "search_results": [
+    {
+      "title": "edimax",
+      "url": "https://fcc.report/FCC-ID/NDD9564281204/1828776.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EDIMAX EW-7428HCn N300 High Power Ceiling Mount ...",
+      "url": "https://manuals.plus/edimax/ew-7428hcn-n300-high-power-ceiling-mount-wireless-poe-range-extender-manual",
+      "date": "2023-04-23",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Edimax",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "Edimax EW-7428HCn",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_EW-7428HCn",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9574281201  \nsources: [4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

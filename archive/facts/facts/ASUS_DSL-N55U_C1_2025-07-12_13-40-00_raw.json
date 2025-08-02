@@ -1,0 +1,65 @@
+{
+  "id": "618978bd-8a23-4d2c-800c-fd8428e2a92a",
+  "model": "sonar-pro",
+  "created": 1752342000,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/MSQ-RTBE7000",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N55U_C1",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/ASUS_DSL_series"
+  ],
+  "search_results": [
+    {
+      "title": "MSQ-RTBE7000 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTBE7000",
+      "date": "2024-09-16",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS DSL-N55U C1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N55U_C1",
+      "date": "2009-01-01",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ASUS DSL series",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_DSL_series",
+      "date": "2022-12-15",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified or not available\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

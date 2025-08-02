@@ -1,0 +1,65 @@
+{
+  "id": "f89fd9a2-ed9d-4022-97ac-7e446bc9134e",
+  "model": "sonar-pro",
+  "created": 1752337230,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 22,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Intellinet_524490_Wireless_300N_4-Port_Router",
+    "https://www.icintracom.biz/redazione/libretti/libretto8647-02-1.pdf",
+    "https://www.desertcart.sc/products/21621552-intellinet-300-n-4-port-wireless-router-with-2-d-bi-fixed-dipole-antenna-524490",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://deviwiki.com/wiki/Intellinet_524490_Wireless_300N_4-Port_Router"
+  ],
+  "search_results": [
+    {
+      "title": "Intellinet 524490 Wireless 300N 4-Port Router - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intellinet_524490_Wireless_300N_4-Port_Router",
+      "date": "2023-06-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Wireless 300N 4-Port Router USER MANUAL - IC Intracom",
+      "url": "https://www.icintracom.biz/redazione/libretti/libretto8647-02-1.pdf",
+      "date": null,
+      "last_updated": "2023-10-07"
+    },
+    {
+      "title": "Intellinet 300n 4 Port Wireless Router With 2dbi Fixed Dipole",
+      "url": "https://www.desertcart.sc/products/21621552-intellinet-300-n-4-port-wireless-router-with-2-d-bi-fixed-dipole-antenna-524490",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Intellinet 524490 Wireless 300N 4-Port Router - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Intellinet_524490_Wireless_300N_4-Port_Router",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564281014  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

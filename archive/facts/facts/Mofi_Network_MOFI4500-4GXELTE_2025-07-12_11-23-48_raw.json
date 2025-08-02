@@ -1,0 +1,65 @@
+{
+  "id": "1ff1626a-8817-4aff-84ed-2b46968bf9be",
+  "model": "sonar-pro",
+  "created": 1752333828,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://mofinetwork.com/files/MOFI4500_4GXeLTE_SIM4_Spec_Sheet.pdf",
+    "https://support.swiftnav.com/support/solutions/articles/44001850778-mofi-network-mofi4500-router",
+    "https://fcc.report/FCC-ID/2AE6X-MOFI5500",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/MoFi_Network_MOFI4500-4GXELTE"
+  ],
+  "search_results": [
+    {
+      "title": "MOFI4500-4GXeLTE-SIM4 Spec Sheet",
+      "url": "http://mofinetwork.com/files/MOFI4500_4GXeLTE_SIM4_Spec_Sheet.pdf",
+      "date": null,
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "MoFi Network - MOFI4500 Router",
+      "url": "https://support.swiftnav.com/support/solutions/articles/44001850778-mofi-network-mofi4500-router",
+      "date": "2024-11-01",
+      "last_updated": "2024-11-12"
+    },
+    {
+      "title": "2AE6X-MOFI5500 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AE6X-MOFI5500",
+      "date": "2021-12-19",
+      "last_updated": "2025-04-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MoFi Network MOFI4500-4GXELTE - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MoFi_Network_MOFI4500-4GXELTE",
+      "date": null,
+      "last_updated": "2025-03-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AE6X-RR\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

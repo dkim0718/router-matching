@@ -1,0 +1,65 @@
+{
+  "id": "a7344bbd-344b-4526-983e-33279d3c4265",
+  "model": "sonar-pro",
+  "created": 1752334567,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 73,
+    "total_tokens": 133,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://modemly.com/Thomson-SpeedTouch-536-v6-router-setup",
+    "https://www.ccsleeds.co.uk/kb/routers/st536v6.pdf",
+    "https://wikidevi.wi-cat.ru/Broadcom_BCM6348S"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Thomson SpeedTouch 536 v6 Router Login and Password - Modemly",
+      "url": "https://modemly.com/Thomson-SpeedTouch-536-v6-router-setup",
+      "date": null,
+      "last_updated": "2023-12-16"
+    },
+    {
+      "title": "[PDF] SpeedTouch\u2122536(v6) User's Guide - CCS Leeds",
+      "url": "https://www.ccsleeds.co.uk/kb/routers/st536v6.pdf",
+      "date": null,
+      "last_updated": "2024-08-09"
+    },
+    {
+      "title": "Broadcom BCM6348S - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Broadcom_BCM6348S",
+      "date": "2025-02-04",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found; the Thomson SpeedTouch 536 does not appear to have a published FCC ID. The closest related product, the Thomson SpeedTouch 585 v6, is listed with FCC ID: RSE-ST585V6, but there is no direct FCC ID reference for the SpeedTouch 536 itself[5].\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

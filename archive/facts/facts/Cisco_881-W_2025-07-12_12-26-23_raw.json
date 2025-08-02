@@ -1,0 +1,65 @@
+{
+  "id": "1d5abec5-f8e1-47fd-9028-5dfda0438ebf",
+  "model": "sonar-pro",
+  "created": 1752337583,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/UDX-600200010",
+    "https://fcc.report/FCC-ID/LDKTG2050/1779287.pdf",
+    "https://www.cisco.com/c/en/us/products/collateral/routers/800-series-routers/end_of_life_notice_c51-709985.html"
+  ],
+  "search_results": [
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID UDX-600200010 Cisco Wireless 9178I Series Wi-Fi 7 ...",
+      "url": "https://fccid.io/UDX-600200010",
+      "date": "2024-09-24",
+      "last_updated": "2024-11-13"
+    },
+    {
+      "title": "[PDF] Cisco Router Guide (PDF) - FCC Report",
+      "url": "https://fcc.report/FCC-ID/LDKTG2050/1779287.pdf",
+      "date": null,
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "End-of-Sale and End-of-Life Announcement for the Cisco 881 ...",
+      "url": "https://www.cisco.com/c/en/us/products/collateral/routers/800-series-routers/end_of_life_notice_c51-709985.html",
+      "date": null,
+      "last_updated": "2025-06-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102087\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

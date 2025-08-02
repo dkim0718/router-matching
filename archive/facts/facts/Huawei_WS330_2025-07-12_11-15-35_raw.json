@@ -1,0 +1,65 @@
+{
+  "id": "40ecc74f-5af7-481e-a719-23d721c24b1a",
+  "model": "sonar-pro",
+  "created": 1752333335,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 17,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/QIS-WS330/User-Manual/User-Manual-1990374",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/QISY330-U01",
+    "https://fcc.report/FCC-ID/qisy330u07/2259555.pdf",
+    "https://wikidevi.wi-cat.ru/Huawei"
+  ],
+  "search_results": [
+    {
+      "title": "WS330 300Mbps Wireless Router User Manual Huawei ...",
+      "url": "https://fccid.io/QIS-WS330/User-Manual/User-Manual-1990374",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "QISY330-U01 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/QISY330-U01",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC RF Test Report",
+      "url": "https://fcc.report/FCC-ID/qisy330u07/2259555.pdf",
+      "date": "2014-04-16",
+      "last_updated": null
+    },
+    {
+      "title": "Huawei - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei",
+      "date": "2020-08-26",
+      "last_updated": "2024-09-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QIS-WS330  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

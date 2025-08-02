@@ -1,0 +1,65 @@
+{
+  "id": "b425cd33-ea21-4cd1-b67c-f7d4438aa6de",
+  "model": "sonar-pro",
+  "created": 1752338637,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tivo.com/content/dam/tivo/consumer/us/en/pdfs/Mini_StartHere_0317.pdf",
+    "https://www.instok.co.ke/ugreen-ethernet-adapter-for-fire-tv-stick-chromecast-roku-mi-stick?tag=Ethernet+ADapters&sort=p.price&order=ASC",
+    "https://device.report/fccid/TGNCRB97",
+    "https://tivoidp.tivo.com/tivoCommunitySupport/s/article/TiVo-Unified-Entertainment-System-DVR-Software-and-Model-Information-TiVo-Experience-4",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] TiVo Mini VOX Limited Warranty",
+      "url": "https://www.tivo.com/content/dam/tivo/consumer/us/en/pdfs/Mini_StartHere_0317.pdf",
+      "date": null,
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "Buy UGREEN Ethernet Adapter for Fire TV Stick ,Chromecast, Roku ...",
+      "url": "https://www.instok.co.ke/ugreen-ethernet-adapter-for-fire-tv-stick-chromecast-roku-mi-stick?tag=Ethernet+ADapters&sort=p.price&order=ASC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "REMOTE CONTROL UNIT - device.report",
+      "url": "https://device.report/fccid/TGNCRB97",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TiVo Unified Entertainment System/DVR Software and Model ...",
+      "url": "https://tivoidp.tivo.com/tivoCommunitySupport/s/article/TiVo-Unified-Entertainment-System-DVR-Software-and-Model-Information-TiVo-Experience-4",
+      "date": "2023-03-15",
+      "last_updated": "2025-04-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ACQ-IP901  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

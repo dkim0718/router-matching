@@ -1,0 +1,65 @@
+{
+  "id": "a728e09a-2f16-40f0-b518-bc5956bec22d",
+  "model": "sonar-pro",
+  "created": 1752334168,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/EnGenius_ESR300",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/A8J-ESR300",
+    "https://www.engeniustech.com/wp-content/uploads/2016/12/ESR300_Manual.pdf",
+    "https://deviwiki.com/wiki/EnGenius_ERB300H"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ESR300 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/EnGenius_ESR300",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EnGenius Technologies Wireless N300 Router ESR300 FCC ID A8J ...",
+      "url": "https://fccid.io/A8J-ESR300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] To install this router, please refer to the Quick Start Guide - EnGenius",
+      "url": "https://www.engeniustech.com/wp-content/uploads/2016/12/ESR300_Manual.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ERB300H - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/EnGenius_ERB300H",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR300H  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

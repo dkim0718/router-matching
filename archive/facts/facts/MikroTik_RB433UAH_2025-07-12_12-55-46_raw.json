@@ -1,0 +1,65 @@
+{
+  "id": "96896fae-7060-464b-a792-b26f6a96d332",
+  "model": "sonar-pro",
+  "created": 1752339346,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://mikrotik.com/product/RB433UAH",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://deviwiki.com/wiki/MikroTik_RouterBOARD_433UAH_(RB433UAH)",
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_433UAH_(RB433UAH)",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik Routers and Wireless - Products: RB433UAH",
+      "url": "https://mikrotik.com/product/RB433UAH",
+      "date": null,
+      "last_updated": "2024-02-27"
+    },
+    {
+      "title": "MikroTik/FCC ID",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "MikroTik RouterBOARD 433UAH (RB433UAH)",
+      "url": "https://deviwiki.com/wiki/MikroTik_RouterBOARD_433UAH_(RB433UAH)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RouterBOARD 433UAH (RB433UAH) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_433UAH_(RB433UAH)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in search results  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "526669f1-67fa-4bcf-8abe-e0dfa374b967",
+  "model": "sonar-pro",
+  "created": 1752333574,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 29,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Xiaomi_MiWiFi_HD_(R3D)",
+    "https://techinfodepot.shoutwiki.com/wiki/Xiaomi_MiWiFi_HD_(R3D)",
+    "https://wikidevi.wi-cat.ru/Xiaomi_MiWiFi_3_(R3)",
+    "https://fccid.io/2AIMRMIWIFIR3D/Letter/R3D-Declaration-of-authorization-3672707",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Xiaomi MiWiFi HD (R3D)",
+      "url": "https://wikidevi.wi-cat.ru/Xiaomi_MiWiFi_HD_(R3D)",
+      "date": "2022-01-23",
+      "last_updated": "2024-10-19"
+    },
+    {
+      "title": "Xiaomi MiWiFi HD (R3D) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Xiaomi_MiWiFi_HD_(R3D)",
+      "date": "2017-12-13",
+      "last_updated": "2025-06-01"
+    },
+    {
+      "title": "Xiaomi MiWiFi 3 (R3)",
+      "url": "https://wikidevi.wi-cat.ru/Xiaomi_MiWiFi_3_(R3)",
+      "date": "2021-04-15",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "MIWIFIR3D Xiaomi Router HD Cover Letter R3D-Declaration ...",
+      "url": "https://fccid.io/2AIMRMIWIFIR3D/Letter/R3D-Declaration-of-authorization-3672707",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AIMRMIWIFIR3D  \nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "824cd8d3-303d-4bcc-a22b-aa010e1cc936",
+  "model": "sonar-pro",
+  "created": 1752334561,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 81,
+    "total_tokens": 146,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.sparklan.com/product/wpea-352acn/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/SparkLAN",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SparkLAN",
+    "https://deviwiki.com/wiki/SparkLAN_WRTA-352ACN(P)"
+  ],
+  "search_results": [
+    {
+      "title": "WPEA-352ACN",
+      "url": "https://www.sparklan.com/product/wpea-352acn/",
+      "date": null,
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SparkLAN - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SparkLAN",
+      "date": "2024-08-30",
+      "last_updated": "2024-11-08"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/SparkLAN ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SparkLAN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SparkLAN WRTA-352ACN(P)",
+      "url": "https://deviwiki.com/wiki/SparkLAN_WRTA-352ACN(P)",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [5][1][3]\n\nNo FCCID is explicitly listed in the provided sources for the SparkLAN WRTA-352ACN(P) device. If you require the FCCID for certification or compliance purposes, it is recommended to check directly with the manufacturer or perform an advanced search on the official FCC ID database as suggested by the FCC[2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

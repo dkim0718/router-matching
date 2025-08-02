@@ -1,0 +1,65 @@
+{
+  "id": "b97cdba0-8516-4807-8b1e-1d689e83c27b",
+  "model": "sonar-pro",
+  "created": 1752335968,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.alliedtelesis.com/sites/default/files/documents/datasheets/tq2403_ds_revb.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.alliedtelesis.com/sites/default/files/documents/installation-guides/at-tq2403_qig_a.pdf",
+    "https://fcc.report/FCC-ID/RSL-TQ2402GEN2",
+    "https://fcc.report/company/Allied-Telesis-K-K"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] AT-TQ2403 IEEE 802.11a/b/g Dual-radio Enterprise Access Point",
+      "url": "https://www.alliedtelesis.com/sites/default/files/documents/datasheets/tq2403_ds_revb.pdf",
+      "date": null,
+      "last_updated": "2024-07-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] AT-TQ2403 IEEE 802.11abgh, Dual Radio, Enterprise Wireless ...",
+      "url": "https://www.alliedtelesis.com/sites/default/files/documents/installation-guides/at-tq2403_qig_a.pdf",
+      "date": null,
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "RSL-TQ2402GEN2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RSL-TQ2402GEN2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Allied Telesis K.K. FCC Filings",
+      "url": "https://fcc.report/company/Allied-Telesis-K-K",
+      "date": "2024-12-11",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RSL-TQ2403\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

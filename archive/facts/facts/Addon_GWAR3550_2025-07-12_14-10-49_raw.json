@@ -1,0 +1,65 @@
+{
+  "id": "5f07404b-de87-4edc-bc0b-6ff31eb6e0e7",
+  "model": "sonar-pro",
+  "created": 1752343849,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_Gongjin_Electronics_Gaw9.5Z97-4",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Addon_GWAR3550",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Shenzhen_Gongjin_Electronics"
+  ],
+  "search_results": [
+    {
+      "title": "Shenzhen Gongjin Electronics Gaw9.5Z97-4 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_Gongjin_Electronics_Gaw9.5Z97-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Addon GWAR3550 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Addon_GWAR3550",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Shenzhen_Gongjin_Electronics",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\n\nsources: [3][1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

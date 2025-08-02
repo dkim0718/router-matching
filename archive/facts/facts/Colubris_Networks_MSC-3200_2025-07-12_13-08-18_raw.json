@@ -1,0 +1,65 @@
+{
+  "id": "5a83b8f0-0d31-4f46-9610-d11966998378",
+  "model": "sonar-pro",
+  "created": 1752340098,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 27,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Colubris_Networks_MAP-320",
+    "https://deviwiki.com/wiki/Wistron_NeWeb_CM9",
+    "https://deviwiki.com/wiki/Colubris_Networks_MAP-320",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Colubris_Networks_MSC-3200"
+  ],
+  "search_results": [
+    {
+      "title": "Colubris Networks MAP-320 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Colubris_Networks_MAP-320",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "Wistron NeWeb CM9 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Wistron_NeWeb_CM9",
+      "date": "2013-11-28",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Colubris Networks MAP-320 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Colubris_Networks_MAP-320",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Colubris Networks MSC-3200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Colubris_Networks_MSC-3200",
+      "date": "2013-05-25",
+      "last_updated": "2025-06-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RTP-550-10016-5; NKRCM9  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

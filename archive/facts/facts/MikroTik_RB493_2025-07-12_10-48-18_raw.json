@@ -1,0 +1,65 @@
+{
+  "id": "a6fabd2c-5896-4ddc-a070-e459b3ff4cd2",
+  "model": "sonar-pro",
+  "created": 1752331698,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 137,
+    "total_tokens": 198,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://device.report/manual/3574669",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://openwrt.org/toh/mikrotik/rb493"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MikroTik/FCC ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "MikroTik RBM11G Wireless Routerboard User Manual - device.report",
+      "url": "https://device.report/manual/3574669",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[OpenWrt Wiki] MikroTik Routerboard RB493",
+      "url": "https://openwrt.org/toh/mikrotik/rb493",
+      "date": "2024-02-12",
+      "last_updated": "2024-09-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][5]\n\nThe provided search results do not show an FCCID specifically assigned to the MikroTik RB493 model. The WikiDevi page lists FCCIDs for other MikroTik RouterBOARD models but does not include the RB493[2]. Similarly, the OpenWrt Wiki page for the RB493 does not mention any FCCID or relevant certification data[5].\n\nIf you need the FCCID for regulatory compliance or certification purposes, you may need to check the label on the physical device itself or consult official MikroTik documentation, as this information does not appear to be publicly available in the sources provided."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

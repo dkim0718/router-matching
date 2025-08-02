@@ -1,0 +1,65 @@
+{
+  "id": "117f766d-1c9b-4905-a228-fb5fd800730c",
+  "model": "sonar-pro",
+  "created": 1752333249,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KA2DIR615C1",
+    "https://deviwiki.com/wiki/D-Link_DIR-615_rev_D",
+    "https://fcc.report/FCC-ID/KA2IR615X1/4454385.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-615_series",
+    "https://deviwiki.com/wiki/D-Link_DIR-615_rev_G1"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID KA2DIR615C1 D-Link DIR-615 Wireless N Router by D-Link ...",
+      "url": "https://fccid.io/KA2DIR615C1",
+      "date": "2011-06-30",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "D-Link DIR-615 rev D - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-615_rev_D",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] User Manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2IR615X1/4454385.pdf",
+      "date": "2019-09-04",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "D-Link DIR-615 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-615_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-615 rev G1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-615_rev_G1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR615E5  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

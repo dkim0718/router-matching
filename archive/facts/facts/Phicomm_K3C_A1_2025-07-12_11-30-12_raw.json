@@ -1,0 +1,65 @@
+{
+  "id": "19f5d811-763b-4b25-bdcc-34d36b8fe9b3",
+  "model": "sonar-pro",
+  "created": 1752334212,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Phicomm_K3",
+    "https://fcc.report/FCC-ID/YJYK3",
+    "https://techinfodepot.shoutwiki.com/wiki/Phicomm_K3C",
+    "https://fccid.io/YJYK3C/User-Manual/Users-Manual-3473194",
+    "https://fccid.io/YJYK3C/RF-Exposure-Info/MPE-3473202"
+  ],
+  "search_results": [
+    {
+      "title": "Phicomm K3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Phicomm_K3",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "YJYK3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/YJYK3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Phicomm K3C - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Phicomm_K3C",
+      "date": "2017-05-30",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "K3C AC1900 Smart Wi-Fi Router User Manual QIG_811002192_V1 ...",
+      "url": "https://fccid.io/YJYK3C/User-Manual/Users-Manual-3473194",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Phicomm (Shanghai) AC1900 Smart Wi-Fi Router - K3C - FCC ID",
+      "url": "https://fccid.io/YJYK3C/RF-Exposure-Info/MPE-3473202",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YJYK3C  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

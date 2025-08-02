@@ -1,0 +1,65 @@
+{
+  "id": "5738b417-3508-46ec-b655-85d05c9c73f0",
+  "model": "sonar-pro",
+  "created": 1752341484,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SerComm_IP806GA/GB_v4",
+    "https://fcc.report/company/Sercomm-Corp",
+    "https://deviwiki.com/wiki/SerComm_IP806GA/GB_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+    "https://wikidevi.wi-cat.ru/SerComm_IP806GA/GB_v1"
+  ],
+  "search_results": [
+    {
+      "title": "SerComm IP806GA/GB v4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SerComm_IP806GA/GB_v4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Sercomm Corporation FCC Filings",
+      "url": "https://fcc.report/company/Sercomm-Corp",
+      "date": "2025-04-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SerComm IP806GA/GB v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SerComm_IP806GA/GB_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SerComm - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SerComm IP806GA/GB v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SerComm_IP806GA/GB_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27IP806GAV2  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

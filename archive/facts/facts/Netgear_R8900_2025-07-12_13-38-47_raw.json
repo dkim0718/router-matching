@@ -1,0 +1,65 @@
+{
+  "id": "6d7e410e-312f-4070-968e-40400a7af203",
+  "model": "sonar-pro",
+  "created": 1752341927,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 33,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_R9000",
+    "https://wikidevi.wi-cat.ru/Netgear_R8900",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_R8900",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/PY317400405"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear R9000 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_R9000",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-17"
+    },
+    {
+      "title": "Netgear R8900 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_R8900",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-17"
+    },
+    {
+      "title": "Netgear R8900 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_R8900",
+      "date": null,
+      "last_updated": "2025-03-30"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PY317400405 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY317400405",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316200339; PPD-QCA9008-SBD1; PY317400405\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

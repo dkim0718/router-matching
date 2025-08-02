@@ -1,0 +1,65 @@
+{
+  "id": "8a5ceb00-e648-41cf-943c-d678829c07f8",
+  "model": "sonar-pro",
+  "created": 1752337480,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/NETGEAR_WNR2000",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR2000v3",
+    "https://fcc.report/FCC-ID/PY320100478",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR2000v4"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNR2000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NETGEAR_WNR2000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNR2000v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR2000v3",
+      "date": "2010-07-19",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear WNR2000v4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR2000v4",
+      "date": "2013-10-04",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312300212  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4267523d-c04c-42d7-9c9d-19ec8bacf97d",
+  "model": "sonar-pro",
+  "created": 1752342521,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.furbify.eu/access-point-ubiquiti-unifi-ap-ac-pro-mn-uap-ac-pro-fcc-id-swx-uapacpro-ic-6545a-uapacpro-without-mounting-bracket-2360004",
+    "https://dl.ubnt.com/guides/UniFi/UniFi_AP-AC-LR_QSG.pdf",
+    "https://dl.ubnt.com/guides/UniFi/UniFi_AP-PRO_AC_UG.pdf",
+    "https://fccid.io/SWX-UAPACPRO/User-Manual/Users-Manual-3289035",
+    "https://www.furbify.sk/access-point-ubiquiti-unifi-ap-ac-pro-mn-uap-pro-fcc-id-swx-uapro-ic-6545a-uapro-without-mounting-bracket-with-poe-48-101001000mbps-gigabit-poe-adapter-2360008"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti UniFi AP AC PRO (M/N: UAP-AC-PRO, FCC ID: SWX ...",
+      "url": "https://www.furbify.eu/access-point-ubiquiti-unifi-ap-ac-pro-mn-uap-ac-pro-fcc-id-swx-uapacpro-ic-6545a-uapacpro-without-mounting-bracket-2360004",
+      "date": null,
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "[PDF] UniFi UAP-AC-LR Quick Start Guide",
+      "url": "https://dl.ubnt.com/guides/UniFi/UniFi_AP-AC-LR_QSG.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] UniFi AP-PRO/AP-AC User Guide - UniFi Cloud Gateways",
+      "url": "https://dl.ubnt.com/guides/UniFi/UniFi_AP-PRO_AC_UG.pdf",
+      "date": null,
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "UAPACPRO Access Point User Manual UniFi AP-AC PRO Quick ...",
+      "url": "https://fccid.io/SWX-UAPACPRO/User-Manual/Users-Manual-3289035",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti UniFi AP AC PRO (M/N: UAP-PRO, FCC ID: SWX-UAPRO ...",
+      "url": "https://www.furbify.sk/access-point-ubiquiti-unifi-ap-ac-pro-mn-uap-pro-fcc-id-swx-uapro-ic-6545a-uapro-without-mounting-bracket-with-poe-48-101001000mbps-gigabit-poe-adapter-2360008",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-UAPACPRO; SWX-UAPRO  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

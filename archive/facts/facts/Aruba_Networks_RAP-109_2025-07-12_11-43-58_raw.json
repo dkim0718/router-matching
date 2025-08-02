@@ -1,0 +1,65 @@
+{
+  "id": "1edcd191-55aa-4dcb-a05c-ed0926eb1207",
+  "model": "sonar-pro",
+  "created": 1752335038,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q9DAP104",
+    "https://csrc.nist.rip/groups/STM/cmvp/documents/140-1/140sp/140sp2182.pdf",
+    "https://arubanetworking.hpe.com/techdocs/hardware/raps/rap100/ig/RAP-10x%20Installation%20Guide_CN.pdf",
+    "https://fcc.report/FCC-ID/Q9DAPIN0224225",
+    "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks_RAP-109_(APINR109)"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Q9DAP104 Aruba Networks Access Point by Hewlett ...",
+      "url": "https://fccid.io/Q9DAP104",
+      "date": "2012-11-01",
+      "last_updated": "2025-01-06"
+    },
+    {
+      "title": "[PDF] for Aruba RAP-3WN, RAP-3WNP, RAP-108, RAP-109, AP ... - CSRC",
+      "url": "https://csrc.nist.rip/groups/STM/cmvp/documents/140-1/140sp/140sp2182.pdf",
+      "date": null,
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "[PDF] Aruba RAP-108 \u548cRAP-109 \u8fdc\u7a0b\u63a5\u5165\u70b9- \u5b89\u88c5\u6307\u5357",
+      "url": "https://arubanetworking.hpe.com/techdocs/hardware/raps/rap100/ig/RAP-10x%20Installation%20Guide_CN.pdf",
+      "date": null,
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "q9dapin0224225 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q9DAPIN0224225",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks RAP-109 (APINR109) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks_RAP-109_(APINR109)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DAPIN0224225\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

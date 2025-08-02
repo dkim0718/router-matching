@@ -1,0 +1,65 @@
+{
+  "id": "a46a0b87-0542-40aa-a42e-0bd459134369",
+  "model": "sonar-pro",
+  "created": 1752332365,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 27,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Seagate_GoFlex_Satellite_(500GB)",
+    "https://www.seagate.com/content/dam/seagate/migrated-assets/staticfiles/support/docs/goflex/goflex-net-user-guide-en-us.pdf",
+    "https://fcc.report/company/Seagate-Technology",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://help.getac.com/kb/article/636-finding-fcc-id/"
+  ],
+  "search_results": [
+    {
+      "title": "Seagate GoFlex Satellite (500GB) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Seagate_GoFlex_Satellite_(500GB)",
+      "date": "2009-01-14",
+      "last_updated": "2025-01-14"
+    },
+    {
+      "title": "[PDF] FreeAgent GoFlex Net Media Sharing Device User Guide",
+      "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/staticfiles/support/docs/goflex/goflex-net-user-guide-en-us.pdf",
+      "date": null,
+      "last_updated": "2024-06-24"
+    },
+    {
+      "title": "Seagate Technology FCC Filings",
+      "url": "https://fcc.report/company/Seagate-Technology",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Finding FCC ID - GVS Support Help Desk",
+      "url": "https://help.getac.com/kb/article/636-finding-fcc-id/",
+      "date": "2025-03-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZC9001AYBA1; ZC9001AYBA2  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

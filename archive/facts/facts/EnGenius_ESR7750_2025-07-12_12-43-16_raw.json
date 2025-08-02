@@ -1,0 +1,65 @@
+{
+  "id": "72f2fb7f-f7b4-40a3-8044-7ea5914b03cb",
+  "model": "sonar-pro",
+  "created": 1752338596,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/engenius-esr9850-300mbps-wireless-n-router-with-gigabit-switch-reviewed/",
+    "https://fcc.report/FCC-ID/6567750",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=670810",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ESR9850 300Mbps Wireless N Router with ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/engenius-esr9850-300mbps-wireless-n-router-with-gigabit-switch-reviewed/",
+      "date": "2010-03-18",
+      "last_updated": "2024-12-24"
+    },
+    {
+      "title": "6567750 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/6567750",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DD-WRT :: View topic - Trendnet TEW-671BR",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=670810",
+      "date": "2011-11-01",
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR7260  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

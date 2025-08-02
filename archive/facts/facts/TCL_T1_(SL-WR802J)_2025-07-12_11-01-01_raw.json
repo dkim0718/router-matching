@@ -1,0 +1,65 @@
+{
+  "id": "73bf08df-8df5-41ea-9d76-5f9d53e5b3d5",
+  "model": "sonar-pro",
+  "created": 1752332461,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TCL_T1_(SL-WR802J)",
+    "https://router-network.com/tcl/t1-sl-wr802j",
+    "https://fcc.report/company/Tcl-Communication-L-T-D",
+    "https://wikidevi.wi-cat.ru/MediaTek_MT7620",
+    "https://wikidevi.wi-cat.ru/List_of_NAS_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "TCL T1 (SL-WR802J) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TCL_T1_(SL-WR802J)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TCL - T1 (SL-WR802J) Default Login and Password",
+      "url": "https://router-network.com/tcl/t1-sl-wr802j",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TCL Communication Ltd. FCC Filings",
+      "url": "https://fcc.report/company/Tcl-Communication-L-T-D",
+      "date": "2025-04-09",
+      "last_updated": "2025-04-21"
+    },
+    {
+      "title": "MediaTek MT7620",
+      "url": "https://wikidevi.wi-cat.ru/MediaTek_MT7620",
+      "date": "2019-05-05",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "List of NAS Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_NAS_Devices",
+      "date": "2022-03-27",
+      "last_updated": "2025-04-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZVASB000013  \nsources: [1]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

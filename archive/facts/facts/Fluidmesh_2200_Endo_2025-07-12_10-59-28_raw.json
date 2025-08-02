@@ -1,0 +1,65 @@
+{
+  "id": "c8f2031a-04d5-43b4-840e-d3da13284f05",
+  "model": "sonar-pro",
+  "created": 1752332368,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Fluidmesh_2200_Endo",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://www4.securitytoday.com/directory/2009/10/wireless-network-system.aspx",
+    "https://fccid.io/ANATEL/02363-09-05628/Selo-Anatel/B489C2A6-A243-4967-AD7B-60A9AAAF31F9",
+    "https://www.accu-tech.com/accu-insider/bid/33243/Fluidmesh-Announces-Single-Radio-Indoor-Unit-and-New-Firmware"
+  ],
+  "search_results": [
+    {
+      "title": "Fluidmesh 2200 Endo - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fluidmesh_2200_Endo",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Wireless Network System",
+      "url": "http://www4.securitytoday.com/directory/2009/10/wireless-network-system.aspx",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Selo Anatel Selo Anatel FM2200E-D, FM2200E-ENDO, Fluidmesh ...",
+      "url": "https://fccid.io/ANATEL/02363-09-05628/Selo-Anatel/B489C2A6-A243-4967-AD7B-60A9AAAF31F9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fluidmesh Announces Single Radio Indoor Unit and New ...",
+      "url": "https://www.accu-tech.com/accu-insider/bid/33243/Fluidmesh-Announces-Single-Radio-Indoor-Unit-and-New-Firmware",
+      "date": "2010-01-07",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a517c1b2-1984-4d0e-9676-cf8c09dbfe94",
+  "model": "sonar-pro",
+  "created": 1752331762,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 23,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.eprin.cz/files/soubory_ke_stazeni/aruba-rap-155-series-datasheet.pdf",
+    "https://community.arubanetworks.com/discussion/apinr15p-setup-help",
+    "https://fccid.io/Q9DAPINR15515P/User-Manual/Installation-Guide-1971211",
+    "https://fccid.io/Q9DAPINR15515P/User-Manual/Installation-Guide-1971194",
+    "https://wikidevi.wi-cat.ru/Aruba_Networks"
+  ],
+  "search_results": [
+    {
+      "title": "ARUBA RAP-155 SERIES REMOTE ACCESS POINTS",
+      "url": "https://www.eprin.cz/files/soubory_ke_stazeni/aruba-rap-155-series-datasheet.pdf",
+      "date": null,
+      "last_updated": "2024-12-17"
+    },
+    {
+      "title": "APINR15P setup help | Controllerless Networks - Airheads Community",
+      "url": "https://community.arubanetworks.com/discussion/apinr15p-setup-help",
+      "date": "2017-04-10",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "APINR15515P Wireless Access Point User Manual Aruba ...",
+      "url": "https://fccid.io/Q9DAPINR15515P/User-Manual/Installation-Guide-1971211",
+      "date": "2013-05-22",
+      "last_updated": "2025-02-20"
+    },
+    {
+      "title": "APINR15515P Wireless Access Point User Manual Aruba RAP-155 ...",
+      "url": "https://fccid.io/Q9DAPINR15515P/User-Manual/Installation-Guide-1971194",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks",
+      "date": "2024-10-17",
+      "last_updated": "2024-10-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DAPINR15515P  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

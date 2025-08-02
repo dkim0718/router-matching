@@ -1,0 +1,65 @@
+{
+  "id": "53b0e7ab-1bb2-4c47-a8fa-c1a8e8a8617f",
+  "model": "sonar-pro",
+  "created": 1752335441,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/EnGenius_ESR350H",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/EnGenius",
+    "https://deviwiki.com/wiki/EnGenius_ESR350",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR1200",
+    "https://fccid.io/A8J-ESR350"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ESR350H - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_ESR350H",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/EnGenius",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/EnGenius",
+      "date": null,
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "EnGenius ESR350 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/EnGenius_ESR350",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ESR1200 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR1200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Technologies Wireless N300 Router ESR350 FCC ID A8J ...",
+      "url": "https://fccid.io/A8J-ESR350",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8JESR350H\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

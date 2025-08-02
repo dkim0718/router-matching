@@ -1,0 +1,65 @@
+{
+  "id": "96a87e64-57f7-4c4c-ad22-0523871b5081",
+  "model": "sonar-pro",
+  "created": 1752334692,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.cisco.com/c/dam/en/us/td/docs/voice_ip_comm/csbpvga/pap2t/administration/guide/pap2t_user.pdf",
+    "https://fcc.report/FCC-ID/Q87-03458",
+    "https://www.inphonex.com/download/PAP2-NA%20user%20guide%20rev%20B%20web.pdf",
+    "https://fcc.report/FCC-ID/PKW-WCF12",
+    "https://fcc.report/FCC-ID/2AYRA-08438"
+  ],
+  "search_results": [
+    {
+      "title": "Internet Phone Adapter - with 2 Ports for Voice-over-IP",
+      "url": "https://www.cisco.com/c/dam/en/us/td/docs/voice_ip_comm/csbpvga/pap2t/administration/guide/pap2t_user.pdf",
+      "date": null,
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "Q87-03458 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-03458",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Phone Adapter - with 2 Ports for Voice-over-IP",
+      "url": "https://www.inphonex.com/download/PAP2-NA%20user%20guide%20rev%20B%20web.pdf",
+      "date": null,
+      "last_updated": "2025-05-08"
+    },
+    {
+      "title": "PKW-WCF12 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PKW-WCF12",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2AYRA-08438 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AYRA-08438",
+      "date": "2023-07-03",
+      "last_updated": "2025-04-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-03458  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

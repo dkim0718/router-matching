@@ -1,0 +1,65 @@
+{
+  "id": "c42c427b-65b2-4039-96ec-5583db6c9f8d",
+  "model": "sonar-pro",
+  "created": 1752338300,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 15,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/LKTERB-DS11/107544.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/BreezeCOM_PC-DS.11",
+    "https://wikidevi.wi-cat.ru/BreezeCOM_PC-DS.11",
+    "https://techinfodepot.shoutwiki.com/wiki/BreezeCOM_WBS-DS.11"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] BreezeNET DS.11 Series User's Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/LKTERB-DS11/107544.pdf",
+      "date": null,
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "BreezeCOM PC-DS.11 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/BreezeCOM_PC-DS.11",
+      "date": "2017-09-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "BreezeCOM PC-DS.11 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/BreezeCOM_PC-DS.11",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BreezeCOM WBS-DS.11 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BreezeCOM_WBS-DS.11",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: OGD10310308\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "db68d7af-c1f5-410e-abd0-52738731136d",
+  "model": "sonar-pro",
+  "created": 1752334147,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 26,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DCS-5020L",
+    "https://fcc.report/FCC-ID/KA2CS5020LA1/1927982",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-5020L",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/KA2CS5020LA1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DCS-5020L - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCS-5020L",
+      "date": "2020-08-02",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "(DCS-5020L)LabelLoc KA2CS5020LA1 ID Label/Location ...",
+      "url": "https://fcc.report/FCC-ID/KA2CS5020LA1/1927982",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DCS-5020L - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-5020L",
+      "date": "2013-03-29",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "KA2CS5020LA1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2CS5020LA1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CS5020LA1  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

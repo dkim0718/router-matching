@@ -1,0 +1,65 @@
+{
+  "id": "cec6a83a-b421-440b-8439-f3cbd1b151ba",
+  "model": "sonar-pro",
+  "created": 1752342048,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Planet_VC-230N",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Billion_BiPAC_8200N",
+    "https://www.manualslib.com/manual/712236/Planet-Vc-230.html",
+    "https://www.manualslib.com/manual/634955/Planet-Vc-230n.html"
+  ],
+  "search_results": [
+    {
+      "title": "Planet VC-230N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Planet_VC-230N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Billion BiPAC 8200N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Billion_BiPAC_8200N",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PLANET VC-230 USER MANUAL Pdf Download - ManualsLib",
+      "url": "https://www.manualslib.com/manual/712236/Planet-Vc-230.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PLANET VC-230N USER MANUAL Pdf Download - ManualsLib",
+      "url": "https://www.manualslib.com/manual/634955/Planet-Vc-230n.html",
+      "date": "2014-03-16",
+      "last_updated": "2025-02-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

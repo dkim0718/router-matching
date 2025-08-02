@@ -1,0 +1,65 @@
+{
+  "id": "f4540643-570d-481d-8679-0fe43b859849",
+  "model": "sonar-pro",
+  "created": 1752337005,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/uk/en/products/dsr-1000n-wireless-n-dual-band-unified-service-router",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/D-Link_DSR-1000N_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DSR-1000N_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "DSR-1000N Wireless N Dual Band Unified Service Router | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dsr-1000n-wireless-n-dual-band-unified-service-router",
+      "date": "2021-04-23",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSR-1000N rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSR-1000N_rev_A1",
+      "date": "2023-12-03",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSR-1000N rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSR-1000N_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SR1000NA1  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

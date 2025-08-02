@@ -1,0 +1,65 @@
+{
+  "id": "a4fb9c60-00c9-4673-a75f-ca0c8e2b41c4",
+  "model": "sonar-pro",
+  "created": 1752336890,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Linksys_WRVS4400N_v2.0",
+    "https://fccid.io/Q87-WRVS4400NV2/User-Manual/User-manual-1-of-2-967976",
+    "https://openwrt.org/toh/hwdata/cisco/cisco_wrvs4400n_20",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRVS4400N_v2.0"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRVS4400N v2.0 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_WRVS4400N_v2.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "LINKSYS Wireless-N Gigabit Security Router with VPN - FCC ID",
+      "url": "https://fccid.io/Q87-WRVS4400NV2/User-Manual/User-manual-1-of-2-967976",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco WRVS4400N v2.0 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/cisco/cisco_wrvs4400n_20",
+      "date": "2025-06-05",
+      "last_updated": "2024-12-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRVS4400N v2.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRVS4400N_v2.0",
+      "date": "2008-07-09",
+      "last_updated": "2025-01-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRVS4400NV2  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

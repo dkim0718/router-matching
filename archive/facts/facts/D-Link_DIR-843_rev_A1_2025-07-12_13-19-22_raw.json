@@ -1,0 +1,65 @@
+{
+  "id": "c93d362a-3b88-42cc-9daa-d3c4842f4c62",
+  "model": "sonar-pro",
+  "created": 1752340762,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-843_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-841_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DIR-842_rev_A1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://ftp.dlink.ru/pub/Router/DIR-843/Data_sh/DIR-843_B1_DS_v.4.0.1_02.02.23_EN.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-843 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-843_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-841 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-841_rev_A1",
+      "date": "2022-12-03",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-842 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-842_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] DIR-843 - D-Link",
+      "url": "https://ftp.dlink.ru/pub/Router/DIR-843/Data_sh/DIR-843_B1_DS_v.4.0.1_02.02.23_EN.pdf",
+      "date": null,
+      "last_updated": "2025-03-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR842C1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

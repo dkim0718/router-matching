@@ -1,0 +1,65 @@
+{
+  "id": "ce717d9b-76e4-428c-840a-9088284d05ec",
+  "model": "sonar-pro",
+  "created": 1752337900,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/huawei/huawei_hg556a_a",
+    "https://openwrt.org/toh/huawei/hg556a",
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG556a_C",
+    "https://fccid.io/QISHG556/User-Manual/User-s-Manual-1228057",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei HG556a A - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/huawei/huawei_hg556a_a",
+      "date": "2025-06-27",
+      "last_updated": "2024-11-17"
+    },
+    {
+      "title": "[OpenWrt Wiki] Huawei EchoLife HG556a",
+      "url": "https://openwrt.org/toh/huawei/hg556a",
+      "date": null,
+      "last_updated": "2025-05-18"
+    },
+    {
+      "title": "Huawei HG556a C - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG556a_C",
+      "date": "2023-05-05",
+      "last_updated": "2025-04-19"
+    },
+    {
+      "title": "HG556 Home Gateway User Manual User's Manual Huawei ...",
+      "url": "https://fccid.io/QISHG556/User-Manual/User-s-Manual-1228057",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISHG556  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

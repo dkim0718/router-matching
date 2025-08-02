@@ -1,0 +1,65 @@
+{
+  "id": "25ce2e05-0add-461c-b4a5-8222aa0325bf",
+  "model": "sonar-pro",
+  "created": 1752336138,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GC_v2",
+    "https://device.report/fccid/q87-wrt54gv2",
+    "https://fccid.io/Q87-WRT54GCV2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/Q87-WRT54GCV2/Label/Label-637568"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRT54GC v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GC_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wireless-G Broadband Router - device.report",
+      "url": "https://device.report/fccid/q87-wrt54gv2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q87-WRT54GCV2 Compact Wireless-G Broadband Router ...",
+      "url": "https://fccid.io/Q87-WRT54GCV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WRT54GCV2 Compact Wireless-G Broadband Router ... - FCC ID",
+      "url": "https://fccid.io/Q87-WRT54GCV2/Label/Label-637568",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRT54GCV2  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

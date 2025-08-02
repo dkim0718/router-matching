@@ -1,0 +1,65 @@
+{
+  "id": "751e26ad-bac3-4bff-b1e0-367a95650ece",
+  "model": "sonar-pro",
+  "created": 1752339222,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://bectechnologies.net/devices/8920ne/",
+    "https://fcc.report/FCC-ID/QI3BIL-8920NE/2002861.pdf",
+    "https://bectechnologies.net/wp-content/uploads/2018/11/BEC_8920ne_DS.pdf",
+    "https://router-network.com/bec-technologies/bec-8920ne",
+    "https://bectechnologies.net/wp-content/uploads/2018/11/BEC-8920NE_UM_v1.0_2013.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Ultimum\u00ae 8920NE - BEC Technologies, Inc.",
+      "url": "https://bectechnologies.net/devices/8920ne/",
+      "date": "2020-09-30",
+      "last_updated": "2024-12-04"
+    },
+    {
+      "title": "[PDF] Product Description of BEC 8920NE - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QI3BIL-8920NE/2002861.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] BEC Ultimum\u00ae",
+      "url": "https://bectechnologies.net/wp-content/uploads/2018/11/BEC_8920ne_DS.pdf",
+      "date": null,
+      "last_updated": "2024-05-20"
+    },
+    {
+      "title": "BEC Technologies - BEC 8920NE Default Login and Password",
+      "url": "https://router-network.com/bec-technologies/bec-8920ne",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] BEC 8920NE",
+      "url": "https://bectechnologies.net/wp-content/uploads/2018/11/BEC-8920NE_UM_v1.0_2013.pdf",
+      "date": "2013-07-31",
+      "last_updated": "2024-09-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3BIL-8920NE\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

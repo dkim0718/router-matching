@@ -1,0 +1,65 @@
+{
+  "id": "62a14f36-ab13-4b8c-8cfc-2c326ac206f6",
+  "model": "sonar-pro",
+  "created": 1752335269,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP11_v2.2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/List_of_Linksys_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys",
+      "date": "2011-09-22",
+      "last_updated": "2024-09-25"
+    },
+    {
+      "title": "List of Linksys Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WAP11 v2.2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP11_v2.2",
+      "date": "2002-04-11",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Linksys Wireless Devices",
+      "url": "https://deviwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7JGL2411AP  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

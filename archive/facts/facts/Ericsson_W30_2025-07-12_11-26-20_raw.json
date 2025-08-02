@@ -1,0 +1,65 @@
+{
+  "id": "ecf2c410-4cf7-466f-93c1-1309801685ac",
+  "model": "sonar-pro",
+  "created": 1752333980,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 24,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ericsson_W35",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/ericsson-ab",
+    "https://fccid.io",
+    "https://fcc.report/FCC-ID/TA8AKRD901108"
+  ],
+  "search_results": [
+    {
+      "title": "Ericsson W35 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ericsson_W35",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ericsson AB Device Database",
+      "url": "https://device.report/ericsson-ab",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "TA8AKRD901108 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TA8AKRD901108",
+      "date": null,
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PJWMBRW35; N7NMC8790  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

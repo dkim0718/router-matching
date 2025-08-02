@@ -1,0 +1,65 @@
+{
+  "id": "d9c58d97-338a-48b1-b2bc-007c214812d5",
+  "model": "sonar-pro",
+  "created": 1752340891,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ODMNPOWER/User-Manual/user-manual-1877386",
+    "https://techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_AirMax5N",
+    "https://fcc.report/FCC-ID/ODMNPOWER",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/OvisLink_AirLive_N.MINI"
+  ],
+  "search_results": [
+    {
+      "title": "NPOWER Hi-Power Wireless-N PoE AP Router User Manual AirLive ...",
+      "url": "https://fccid.io/ODMNPOWER/User-Manual/user-manual-1877386",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OvisLink AirLive AirMax5N - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OvisLink_AirLive_AirMax5N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID ODMNPOWER",
+      "url": "https://fcc.report/FCC-ID/ODMNPOWER",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "OvisLink AirLive N.MINI - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/OvisLink_AirLive_N.MINI",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ODMNPOWER  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

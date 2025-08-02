@@ -1,0 +1,65 @@
+{
+  "id": "f24f1c0b-6da6-4bb1-8475-3e5ef7f3a20c",
+  "model": "sonar-pro",
+  "created": 1752339195,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 17,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/CLEAR_Spot_Voyager",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://www.youtube.com/watch?v=GjDAx1s5OCA",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "CLEAR Spot Voyager - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/CLEAR_Spot_Voyager",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "How to locate the FCC ID & Part Number on your flip key ... - YouTube",
+      "url": "https://www.youtube.com/watch?v=GjDAx1s5OCA",
+      "date": "2017-01-30",
+      "last_updated": "2024-12-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZKJIMWC910W\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

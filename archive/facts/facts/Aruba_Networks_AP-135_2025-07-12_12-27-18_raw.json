@@ -1,0 +1,65 @@
+{
+  "id": "c047aa3e-d2d6-4fc9-ad05-ae6cfe77d733",
+  "model": "sonar-pro",
+  "created": 1752337638,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 25,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Aruba_Networks_AP-135",
+    "https://fccid.io/Q9DAP134135/User-Manual/User-Manual-1586150",
+    "https://wikidevi.wi-cat.ru/Aruba_Networks",
+    "https://www.securewirelessworks.com/datasheets/Access-Points/DS_AP134_135.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks"
+  ],
+  "search_results": [
+    {
+      "title": "Aruba Networks AP-135 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Aruba_Networks_AP-135",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "AP134135 IEEE 802.11a/b/g/n Access Point User Manual ...",
+      "url": "https://fccid.io/Q9DAP134135/User-Manual/User-Manual-1586150",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks",
+      "date": "2024-10-17",
+      "last_updated": "2024-10-30"
+    },
+    {
+      "title": "ARUBA\u00ae AP-134 AND AP-135 ACCESS POINTS",
+      "url": "https://www.securewirelessworks.com/datasheets/Access-Points/DS_AP134_135.pdf",
+      "date": null,
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "Aruba Networks - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks",
+      "date": "2019-05-13",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DAP134135  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

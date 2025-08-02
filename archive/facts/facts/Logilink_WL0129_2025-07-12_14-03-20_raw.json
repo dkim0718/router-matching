@@ -1,0 +1,65 @@
+{
+  "id": "285ced8f-c533-40db-92d7-17f88492c22e",
+  "model": "sonar-pro",
+  "created": 1752343400,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.manualslib.com/manual/1100231/Logilink-Wl0129.html"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices 802.11n - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+      "date": "2025-02-12",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": null
+    },
+    {
+      "title": "LogiLink WL0129 User Manual",
+      "url": "https://www.manualslib.com/manual/1100231/Logilink-Wl0129.html",
+      "date": "2016-06-23",
+      "last_updated": "2024-12-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "b86732ea-bde1-4447-8ba0-bb7ea7521548",
+  "model": "sonar-pro",
+  "created": 1752338033,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 18,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+    "https://openwrt.org/toh/trendnet/tew632brp?s%5B%5D=lunzn%2A&s%5B%5D=fastrhino%2A&s%5B%5D=r68s%2A",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://device.report/trendnet/tew-632brp"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-652BRP 1.0R, 1.1R - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+      "date": "2025-05-16",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] TRENDnet TEW-632BRP & TEW-652BRP",
+      "url": "https://openwrt.org/toh/trendnet/tew632brp?s%5B%5D=lunzn%2A&s%5B%5D=fastrhino%2A&s%5B%5D=r68s%2A",
+      "date": "2021-12-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "trendnet TEW 632BRP - device.report",
+      "url": "https://device.report/trendnet/tew-632brp",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTEW652BRP  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6a915c10-a8df-4531-9612-8e1c9b22bd67",
+  "model": "sonar-pro",
+  "created": 1752338473,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 100,
+    "total_tokens": 160,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/MSQ-USBAC56",
+    "https://device.report/asus/pl-e56p",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+    "https://www.manualslib.com/manual/1440718/Asus-Pl-E56p.html",
+    "https://fccid.io/MSQ-USBAC56"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID MSQ-USBAC56",
+      "url": "https://fcc.report/FCC-ID/MSQ-USBAC56",
+      "date": "2019-12-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Asus PL E56P",
+      "url": "https://device.report/asus/pl-e56p",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "Asus PL-E56P Quick Start Manual",
+      "url": "https://www.manualslib.com/manual/1440718/Asus-Pl-E56p.html",
+      "date": "2016-01-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID MSQ-USBAC56 USB-AC56 dual-bank wireless ...",
+      "url": "https://fccid.io/MSQ-USBAC56",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][3][4]\n\nThere is no direct FCCID listed for the ASUS PL-E56P in the provided search results. The available sources discuss the product, its manuals, and related models, but do not specify an FCCID for PL-E56P. If you need the FCCID for regulatory or compliance purposes, it is recommended to check the product label, packaging, or ASUS support documentation, as these typically display the exact FCCID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

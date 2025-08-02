@@ -1,0 +1,65 @@
+{
+  "id": "1ef48880-e44b-4d60-922f-111838c49c9c",
+  "model": "sonar-pro",
+  "created": 1752339325,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Motorola_SURFboard_SVG1501",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/W5HSVG1501/User-Manual/Manual-1098912",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_DOCSIS_Cable_Modems"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola SURFboard SVG1501 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Motorola_SURFboard_SVG1501",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "SVG1501 Wireless Voice Gateway User Manual Motorola ... - FCC ID",
+      "url": "https://fccid.io/W5HSVG1501/User-Manual/Manual-1098912",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of DOCSIS Cable Modems - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_DOCSIS_Cable_Modems",
+      "date": "2020-10-27",
+      "last_updated": "2025-01-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: W5HSVG1501  \nsources: [3][5][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

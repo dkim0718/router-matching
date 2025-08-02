@@ -1,0 +1,65 @@
+{
+  "id": "d8558ac7-ed68-4d05-8809-3e8fab8aeba3",
+  "model": "sonar-pro",
+  "created": 1752340030,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 18,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_Hornet-UB",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+    "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR9331",
+    "https://hackerwarehouse.com/product/alfa-ap121u-802-11n-aprouter/",
+    "https://openwrt.org/toh/alfa_network/ap121"
+  ],
+  "search_results": [
+    {
+      "title": "ALFA Network Hornet-UB - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_Hornet-UB",
+      "date": null,
+      "last_updated": "2024-04-25"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ALFA Network ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Atheros AR9331 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR9331",
+      "date": "2018-08-01",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Alfa AP121U 802.11n AP/Router",
+      "url": "https://hackerwarehouse.com/product/alfa-ap121u-802-11n-aprouter/",
+      "date": null,
+      "last_updated": "2024-01-21"
+    },
+    {
+      "title": "[OpenWrt Wiki] ALFA Network AP121",
+      "url": "https://openwrt.org/toh/alfa_network/ap121",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UQ2121  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

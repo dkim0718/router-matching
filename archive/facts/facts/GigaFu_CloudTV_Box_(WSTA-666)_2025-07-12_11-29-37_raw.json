@@ -1,0 +1,44 @@
+{
+  "id": "f9519943-3926-41d3-a511-e7879ecf2b5e",
+  "model": "sonar-pro",
+  "created": 1752334177,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 16,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/ZQ6-WSTA666/User-Manual/User-Manual-1919035"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "User Manual - AMPAK Technology . Cloud TV BOX - FCC ID",
+      "url": "https://fccid.io/ZQ6-WSTA666/User-Manual/User-Manual-1919035",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZQ6-WSTA666  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

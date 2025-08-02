@@ -1,0 +1,65 @@
+{
+  "id": "7c1e33e9-fa1f-4a48-ab21-77f8f04d56c2",
+  "model": "sonar-pro",
+  "created": 1752338205,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 91,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/MSQX01BDA",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://dlcdnets.asus.com/pub/ASUS/wireless/PL-N12/U10923_PL_N12_QSG.pdf",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "MSQX01BDA - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQX01BDA",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Asus routers - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] PL-N12 Kit 300Mbps AV500 Wi-Fi Powerline Extender - ASUS",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/wireless/PL-N12/U10923_PL_N12_QSG.pdf",
+      "date": "2015-10-20",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided sources\n\nsources: [3][4][5]\n\nThe available search results do not contain a direct FCCID listing for the ASUS PL-N12. While several related ASUS models and their FCCIDs are mentioned, the PL-N12 specifically is not covered in the provided sources. If you require the exact FCCID, using the FCC's official ID search with the model number or checking the device label is recommended."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

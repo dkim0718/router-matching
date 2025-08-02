@@ -1,0 +1,65 @@
+{
+  "id": "0b144f40-510c-4475-8698-41f28a905928",
+  "model": "sonar-pro",
+  "created": 1752337831,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Huawei/802dot11n",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.524wifi.com/index.php/priceslider/slider/view/?SID=8im6n6s36p38me7trmoq27ra87&dir=desc&id=195&limit=30&max=230&min=0&mode=list&order=price",
+    "https://device.report/huawei/b612s-51d",
+    "https://wikidevi.wi-cat.ru/Huawei"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Huawei/802dot11n ...",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Huawei/802dot11n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Gateways & 4G 5G LTE Routers - 524wifi.com",
+      "url": "https://www.524wifi.com/index.php/priceslider/slider/view/?SID=8im6n6s36p38me7trmoq27ra87&dir=desc&id=195&limit=30&max=230&min=0&mode=list&order=price",
+      "date": "2021-01-01",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Huawei B612S 51D - LTE CPE - device.report",
+      "url": "https://device.report/huawei/b612s-51d",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Huawei - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei",
+      "date": "2020-08-26",
+      "last_updated": "2024-09-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZMYM4G-301  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

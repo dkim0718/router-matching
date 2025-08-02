@@ -1,0 +1,65 @@
+{
+  "id": "fe608e41-5087-43b3-bc59-f30f724e2936",
+  "model": "sonar-pro",
+  "created": 1752334032,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-1-1-ip.co/manuals/14611.pdf",
+    "https://wikidevi.wi-cat.ru/HP_ProCurve_Radio_Port_210_(J9004A)",
+    "https://wikidevi.wi-cat.ru/HP_ProCurve_Radio_Port_230_(J9006A)",
+    "https://www.manualslib.com/manual/1476580/Hp-Procurve-Radio-Port-210.html?page=14",
+    "https://techinfodepot.shoutwiki.com/wiki/HP_ProCurve_Radio_Port_230_(J9006A)"
+  ],
+  "search_results": [
+    {
+      "title": "ProCurve Radio Port 230 ProCurve Radio Port 210 Radio Port ...",
+      "url": "https://www.192-168-1-1-ip.co/manuals/14611.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP ProCurve Radio Port 210 (J9004A)",
+      "url": "https://wikidevi.wi-cat.ru/HP_ProCurve_Radio_Port_210_(J9004A)",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "HP ProCurve Radio Port 230 (J9006A)",
+      "url": "https://wikidevi.wi-cat.ru/HP_ProCurve_Radio_Port_230_(J9006A)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Regulatory Statements - HP ProCurve Radio Port 210 ...",
+      "url": "https://www.manualslib.com/manual/1476580/Hp-Procurve-Radio-Port-210.html?page=14",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP ProCurve Radio Port 230 (J9006A) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HP_ProCurve_Radio_Port_230_(J9006A)",
+      "date": "2005-12-16",
+      "last_updated": "2025-05-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: B94RSVLC-0505\nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

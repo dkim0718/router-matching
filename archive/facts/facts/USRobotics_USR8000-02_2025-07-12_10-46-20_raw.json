@@ -1,0 +1,65 @@
+{
+  "id": "107e8101-2142-495d-a97d-1070764a9735",
+  "model": "sonar-pro",
+  "created": 1752331580,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AN2O-S83USC02",
+    "https://ads.usr.com/support/product-code.asp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://support.usr.com/support/8000/8000-uk-ug/Broadband%20Router%20User%20Guide.htm"
+  ],
+  "search_results": [
+    {
+      "title": "2AN2O-S83USC02 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AN2O-S83USC02",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USRobotics Product Code Finder",
+      "url": "https://ads.usr.com/support/product-code.asp",
+      "date": "2003-01-01",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "USRobotics Broadband Router User Guide",
+      "url": "https://support.usr.com/support/8000/8000-uk-ug/Broadband%20Router%20User%20Guide.htm",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

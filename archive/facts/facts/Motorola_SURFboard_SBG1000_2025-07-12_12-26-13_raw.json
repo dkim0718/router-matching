@@ -1,0 +1,65 @@
+{
+  "id": "e54939e9-6b2a-4ccc-90b8-332e85d0b403",
+  "model": "sonar-pro",
+  "created": 1752337573,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Motorola/802dot11b",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Motorola/802dot11b",
+    "https://fccid.io",
+    "http://media2.comcast.net/anon.comcastonline2/support/help/manuals/motorola_sbg1000.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "DeviWiki:Network/Hardware Specific/Motorola/802dot11b - DeviWiki ...",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Motorola/802dot11b",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Motorola/802dot11b ...",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Motorola/802dot11b",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "[PDF] SBG1000 Wireless Cable Modem Gateway User Guide - Comcast.net",
+      "url": "http://media2.comcast.net/anon.comcastonline2/support/help/manuals/motorola_sbg1000.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: F2NSBG1000-1  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "58b0cc8f-ffaa-480a-ad25-938dd845a476",
+  "model": "sonar-pro",
+  "created": 1752343986,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_F9-17",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/V7TF9-17",
+    "https://wikidevi.wi-cat.ru/Tenda_PCB_ID",
+    "https://wikidevi.wi-cat.ru/Tenda_F9-17"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda F9-17 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_F9-17",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "V7TF9-17 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TF9-17",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Tenda PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Tenda_PCB_ID",
+      "date": "2025-01-26",
+      "last_updated": null
+    },
+    {
+      "title": "Tenda F9-17",
+      "url": "https://wikidevi.wi-cat.ru/Tenda_F9-17",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TF9-17  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

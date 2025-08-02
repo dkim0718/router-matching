@@ -1,0 +1,65 @@
+{
+  "id": "629a58d9-0045-42b7-9aa4-0af499cccfac",
+  "model": "sonar-pro",
+  "created": 1752343968,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 119,
+    "total_tokens": 178,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://locksmithkeyless.answerbase.com/4261518/How-do-I-find-the-FCC-",
+    "https://fccid.io",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How do I find the FCC #? (2011 - 2019 Ford Key Fob w",
+      "url": "https://locksmithkeyless.answerbase.com/4261518/How-do-I-find-the-FCC-",
+      "date": "2022-12-16",
+      "last_updated": "2024-10-03"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][4]\n\nI was unable to locate a specific FCC ID for the RIoTboard in the provided search results or using my own knowledge. The RIoTboard is an open-source development board often used for embedded and IoT projects and may not itself carry a unique FCC ID unless it is sold with integrated wireless functionality that requires FCC certification. If the RIoTboard is used with add-on wireless modules (such as Wi-Fi or Bluetooth), those **modules** would have their own FCC IDs, typically printed on the module itself."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

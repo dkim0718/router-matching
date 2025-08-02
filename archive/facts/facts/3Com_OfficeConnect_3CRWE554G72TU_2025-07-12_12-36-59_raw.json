@@ -1,0 +1,65 @@
+{
+  "id": "a3df5f2b-c89f-4ae1-a219-4de293e57565",
+  "model": "sonar-pro",
+  "created": 1752338219,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 17,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://360compliance.co/regulatory-radio-testing/fcc-certification/",
+    "https://device.report/m/52fe09bb324410b0cdf7e6f07dc42ddf983fe2c44e23be1c7cdede96499a118c.pdf",
+    "https://blog.clevercompliance.io/electrical-product-compliance/do-i-need-fcc-certification/",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.zdtronic.com/index.php?main_page=product_info&products_id=3807"
+  ],
+  "search_results": [
+    {
+      "title": "FCC Certification Services and Testing - 360 Compliance",
+      "url": "https://360compliance.co/regulatory-radio-testing/fcc-certification/",
+      "date": "2024-04-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "[PDF] WG4005D-32(US) UL Label.cdr - device.report",
+      "url": "https://device.report/m/52fe09bb324410b0cdf7e6f07dc42ddf983fe2c44e23be1c7cdede96499a118c.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Do I Need FCC Certification",
+      "url": "https://blog.clevercompliance.io/electrical-product-compliance/do-i-need-fcc-certification/",
+      "date": "2021-12-21",
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "3COM 3CRWE554G72TU OFFICECONNECT WIRELESS ...",
+      "url": "https://www.zdtronic.com/index.php?main_page=product_info&products_id=3807",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWG4005DARC  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

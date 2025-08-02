@@ -1,0 +1,65 @@
+{
+  "id": "ce29bb81-a4c1-45b9-95a5-4b97d674c7a8",
+  "model": "sonar-pro",
+  "created": 1752338692,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ADB_P.DG_A4001N",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ADB_P.DG_A2100N",
+    "https://router-network.com/adb/p-dg-a2100n",
+    "https://deviwiki.com/wiki/Category:Embedded_system/wireless_router"
+  ],
+  "search_results": [
+    {
+      "title": "ADB P.DG A4001N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ADB_P.DG_A4001N",
+      "date": "2020-10-08",
+      "last_updated": "2024-11-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ADB P.DG A2100N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ADB_P.DG_A2100N",
+      "date": null,
+      "last_updated": "2024-03-17"
+    },
+    {
+      "title": "ADB - P.DG A2100N Default Login and Password - Router Network",
+      "url": "https://router-network.com/adb/p-dg-a2100n",
+      "date": null,
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "Category:Embedded system/wireless router - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Category:Embedded_system/wireless_router",
+      "date": "2019-07-07",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RS3PDGA2100NA\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "df52a174-e125-494c-afac-ce02a8dcdfd1",
+  "model": "sonar-pro",
+  "created": 1752334926,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-Link_TL-WR847N_v8",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v7.x",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR847N",
+    "https://patchwork.ozlabs.org/patch/743522/",
+    "https://fccid.io/TE7WR840N"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR847N v8 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-Link_TL-WR847N_v8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR841N v7.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v7.x",
+      "date": "2024-03-09",
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "TP-LINK TL-WR847N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR847N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[LEDE-DEV,v2] ar71xx: Add TP-LINK TL-WR841N v12 support.",
+      "url": "https://patchwork.ozlabs.org/patch/743522/",
+      "date": "2017-03-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID TE7WR840N 300Mbps Wireless N Router by TP-Link ...",
+      "url": "https://fccid.io/TE7WR840N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "77a1f0e4-39a6-47b1-bb80-e92bac54f018",
+  "model": "sonar-pro",
+  "created": 1752338544,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/manual/3574669",
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_433AH_(RB433AH)",
+    "https://fcc.report/FCC-ID/TV7LHG5NDM",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik RBM11G Wireless Routerboard User Manual",
+      "url": "https://device.report/manual/3574669",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RouterBOARD 433AH (RB433AH) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_433AH_(RB433AH)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TV7LHG5NDM - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TV7LHG5NDM",
+      "date": "2017-10-26",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "MikroTik/FCC ID",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB433AH  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

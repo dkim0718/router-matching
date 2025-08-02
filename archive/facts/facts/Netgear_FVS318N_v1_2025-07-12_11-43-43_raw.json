@@ -1,0 +1,65 @@
+{
+  "id": "1e74d659-bc36-42cf-82fa-6f747fa65718",
+  "model": "sonar-pro",
+  "created": 1752335023,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_FVS318N",
+    "https://www.downloads.netgear.com/files/GDC/FVS318N/FVS318N_RM_26Apr2013.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_FVS318N",
+    "https://fcc.report/FCC-ID/PY323200598",
+    "https://www.downloads.netgear.com/files/FVS318N/usermanualM0_5.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear FVS318N",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_FVS318N",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] ProSAFE Wireless-N 8-Port Gigabit VPN Firewall FVS318N",
+      "url": "https://www.downloads.netgear.com/files/GDC/FVS318N/FVS318N_RM_26Apr2013.pdf",
+      "date": "2012-03-06",
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "Netgear FVS318N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_FVS318N",
+      "date": "2011-07-07",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "PY323200598 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY323200598",
+      "date": "2024-05-08",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "ProSafe Wireless-N 8-Port Gigabit VPN Firewall FVS318N",
+      "url": "https://www.downloads.netgear.com/files/FVS318N/usermanualM0_5.pdf",
+      "date": "2012-03-16",
+      "last_updated": "2024-08-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY311100158  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

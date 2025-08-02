@@ -1,0 +1,65 @@
+{
+  "id": "77947ad8-b11e-48b6-bf8e-edf81a35587c",
+  "model": "sonar-pro",
+  "created": 1752341449,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DSM-G600_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+    "https://wikidevi.wi-cat.ru/D-Link_DSM-G600_A1",
+    "https://wikidevi.wi-cat.ru/Intel/Intel_XScale_Processors",
+    "https://openwrt.org/toh/d-link/d-link_dsm-g600_a1?s%5B%5D=lunzn%2A&s%5B%5D=fastrhino%2A&s%5B%5D=r68s%2A"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSM-G600 B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSM-G600_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "D-Link DSM-G600 A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSM-G600_A1",
+      "date": "2021-12-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Intel/Intel XScale Processors - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intel/Intel_XScale_Processors",
+      "date": "2018-05-06",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DSM-G600 A1",
+      "url": "https://openwrt.org/toh/d-link/d-link_dsm-g600_a1?s%5B%5D=lunzn%2A&s%5B%5D=fastrhino%2A&s%5B%5D=r68s%2A",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7J-WLMP2454-1A3  \nsources: [3][4][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

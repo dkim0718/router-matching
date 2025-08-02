@@ -1,0 +1,65 @@
+{
+  "id": "3daec7fa-c15c-4f33-b70a-d6012fbd5109",
+  "model": "sonar-pro",
+  "created": 1752343489,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-230APB_C1",
+    "https://techinfodepot.shoutwiki.com/wiki/Lexra_LX5280",
+    "https://fcc.report/FCC-ID/xu8tew820821/2370726.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://download.trendnet.com/Certifications/TEW-230APB/TEW-230APB_RF.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-230APB C1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-230APB_C1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Lexra LX5280 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Lexra_LX5280",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC RF Exposure Report",
+      "url": "https://fcc.report/FCC-ID/xu8tew820821/2370726.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] TRENDware International Inc. TEW-230APB RF Test Report",
+      "url": "https://download.trendnet.com/Certifications/TEW-230APB/TEW-230APB_RF.pdf",
+      "date": "2003-11-18",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLB2006\nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

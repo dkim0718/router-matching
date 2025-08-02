@@ -1,0 +1,65 @@
+{
+  "id": "49a0dd1b-d7f8-4407-8428-6bf8d283051e",
+  "model": "sonar-pro",
+  "created": 1752334961,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.ipshu.com/router/11401",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.192-168-1-1-ip.co/router/d-link/dwl-g700ap-rev-b1/2866/",
+    "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-700AP-rev-B1 Login Page Username Password",
+      "url": "https://en.ipshu.com/router/11401",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DWL-G700AP rev B1 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/d-link/dwl-g700ap-rev-b1/2866/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA22003080003-1  \nsources: [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

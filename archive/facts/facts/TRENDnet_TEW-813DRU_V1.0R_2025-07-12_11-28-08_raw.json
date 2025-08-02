@@ -1,0 +1,65 @@
+{
+  "id": "aa81ea10-2d6a-4219-a8a5-2fa78a3fb218",
+  "model": "sonar-pro",
+  "created": 1752334088,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 24,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-813DRU_V1.0R",
+    "https://deviwiki.com/wiki/TRENDnet_TEW-828DRU_V1.0R",
+    "https://fcc.report/FCC-ID/XU8TEW813DRU/2251244.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-828DRU_V1.0R"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-813DRU V1.0R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-813DRU_V1.0R",
+      "date": null,
+      "last_updated": "2024-08-09"
+    },
+    {
+      "title": "TRENDnet TEW-828DRU V1.0R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-828DRU_V1.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] \u65e5\u671f\u7522\u54c1\u6a5f\u7a2e\u7522\u54c1\u6599\u865f\u5ba2\u6236\u540d\u7a31\u7533\u8acb\u8005\u8a2d\u8a08\u8005\u5099\u8a3b - FCC Report",
+      "url": "https://fcc.report/FCC-ID/XU8TEW813DRU/2251244.pdf",
+      "date": "2013-10-17",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TRENDnet TEW-828DRU V1.0R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-828DRU_V1.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW813DRU  \nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

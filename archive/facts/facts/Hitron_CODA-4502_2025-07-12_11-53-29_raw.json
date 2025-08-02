@@ -1,0 +1,65 @@
+{
+  "id": "83e1fbbd-404d-4869-941a-139ad6a4b8ef",
+  "model": "sonar-pro",
+  "created": 1752335609,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.speedguide.net/routers/hitron-coda-4502-docsis-31-cable-modem-with-moca-3965",
+    "https://fcc.report/FCC-ID/2AHKM-CODA45893A/",
+    "https://fcc.report/company/Hitron-Technologies",
+    "https://device.report/hitron/coda-45",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "SG :: Hitron CODA-4502 Cable Modem - SpeedGuide.net",
+      "url": "https://www.speedguide.net/routers/hitron-coda-4502-docsis-31-cable-modem-with-moca-3965",
+      "date": "2017-07-07",
+      "last_updated": "2025-01-13"
+    },
+    {
+      "title": "2AHKM-CODA45893A - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AHKM-CODA45893A/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Hitron TECHNOLOGIES FCC Filings",
+      "url": "https://fcc.report/company/Hitron-Technologies",
+      "date": "2025-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "CODA 45 - Hitron Technologies Inc.",
+      "url": "https://device.report/hitron/coda-45",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AHKM-CODA45893A  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

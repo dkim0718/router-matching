@@ -1,0 +1,51 @@
+{
+  "id": "8c9a089f-0a43-46e0-acc8-767935a8766d",
+  "model": "sonar-pro",
+  "created": 1752338848,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/BDN3GM1086/Label/Label-Location-1378280.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manualslib.com/manual/2075430/Zoom-4520.html"
+  ],
+  "search_results": [
+    {
+      "title": "We3G Series 1086 - FCC ID",
+      "url": "https://fccid.io/BDN3GM1086/Label/Label-Location-1378280.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZOOM 1086 SERIES QUICK START Pdf Download",
+      "url": "https://www.manualslib.com/manual/2075430/Zoom-4520.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDN3GM1086  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

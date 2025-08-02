@@ -1,0 +1,65 @@
+{
+  "id": "b9857a37-eb70-4820-9a68-34eda1495d7e",
+  "model": "sonar-pro",
+  "created": 1752336076,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-810L_rev_A1",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices?creative=&matchtype=b&network=o&device=m&cq_src=google_ads&cq_cmp=603387971&cq_con=1167683188799948&cq_term=hexnode&cq_med=&cq_plac=&cq_net=o&cq_pos=&cq_plt=gp&wtime=seek_to_second_number&wtime=seek_to_second_number",
+    "https://www.dlink.com/-/media/consumer_products/dir/dir-810l/datasheet/dir_810l_datasheet_en.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://ftp.dlink.de/dir/dir-810l/documentation/DIR-810L_reva_man_en_Manual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-810L rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-810L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices?creative=&matchtype=b&network=o&device=m&cq_src=google_ads&cq_cmp=603387971&cq_con=1167683188799948&cq_term=hexnode&cq_med=&cq_plac=&cq_net=o&cq_pos=&cq_plt=gp&wtime=seek_to_second_number&wtime=seek_to_second_number",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DIR-810L Datasheet (source files).indd",
+      "url": "https://www.dlink.com/-/media/consumer_products/dir/dir-810l/datasheet/dir_810l_datasheet_en.pdf",
+      "date": null,
+      "last_updated": "2024-08-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User Manual - DLink FTP",
+      "url": "https://ftp.dlink.de/dir/dir-810l/documentation/DIR-810L_reva_man_en_Manual.pdf",
+      "date": "2013-05-03",
+      "last_updated": "2024-05-31"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR810LA1  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

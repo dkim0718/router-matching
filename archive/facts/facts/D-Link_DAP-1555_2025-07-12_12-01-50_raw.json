@@ -1,0 +1,65 @@
+{
+  "id": "e5995a92-258e-4106-a86b-6a17e68f2af5",
+  "model": "sonar-pro",
+  "created": 1752336110,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2AP1955A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://fccid.io/KA2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/KA2APX2850A1"
+  ],
+  "search_results": [
+    {
+      "title": "KA2AP1955A1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2AP1955A1",
+      "date": "2020-08-15",
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "KA2APX2850A1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2APX2850A1",
+      "date": "2020-12-29",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1555A1\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

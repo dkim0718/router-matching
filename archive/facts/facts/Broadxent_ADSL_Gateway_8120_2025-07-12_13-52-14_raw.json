@@ -1,0 +1,65 @@
+{
+  "id": "cd075a5a-f6d7-41ba-8c3e-e9e89b608e0d",
+  "model": "sonar-pro",
+  "created": 1752342734,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 100,
+    "total_tokens": 164,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.speedguide.net/routers/broadxent-8120-adsl-modem-router-1283",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/O6ZBGW320/4522478.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/VW3SBDV01"
+  ],
+  "search_results": [
+    {
+      "title": "SG :: Broadxent 8120 DSL Router - SpeedGuide.net",
+      "url": "https://www.speedguide.net/routers/broadxent-8120-adsl-modem-router-1283",
+      "date": "2010-09-14",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] BGW320-500 XGS-PON Broadband Gateway - FCC Report",
+      "url": "https://fcc.report/FCC-ID/O6ZBGW320/4522478.pdf",
+      "date": null,
+      "last_updated": "2025-04-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "VW3SBDV01 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VW3SBDV01",
+      "date": "2019-05-26",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided sources  \nsources: [1][2][4]\n\nNone of the search results directly provide the FCCID for the Broadxent ADSL Gateway 8120. The available listings describe the device but do not specify its FCC certification number. For direct FCCID lookup, the official FCC database would need to be searched using the manufacturer name (Broadxent) and the model number (8120), but this information is not present in the provided results."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

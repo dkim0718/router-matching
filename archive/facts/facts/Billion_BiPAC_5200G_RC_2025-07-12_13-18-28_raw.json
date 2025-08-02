@@ -1,0 +1,65 @@
+{
+  "id": "5ad561e3-c8ef-41d9-8d71-4d564c400041",
+  "model": "sonar-pro",
+  "created": 1752340708,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Billion_BiPAC_5200G_R4",
+    "https://fccid.io",
+    "https://techinfodepot.shoutwiki.com/wiki/Billion_BiPAC_5200G_R4",
+    "https://www.routerdefaults.org/billion",
+    "https://wikidevi.wi-cat.ru/Billion_BiPAC_5200G_RC"
+  ],
+  "search_results": [
+    {
+      "title": "Billion BiPAC 5200G R4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Billion_BiPAC_5200G_R4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Billion BiPAC 5200G R4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Billion_BiPAC_5200G_R4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Default settings for Billion routers",
+      "url": "https://www.routerdefaults.org/billion",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Billion BiPAC 5200G RC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Billion_BiPAC_5200G_RC",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3BIL-5200GR4\nsources: [5][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "adf0b851-bd41-484c-92eb-8a947d223651",
+  "model": "sonar-pro",
+  "created": 1752339409,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 28,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/2Wire_3800HGV-B",
+    "https://techinfodepot.shoutwiki.com/wiki/2Wire_3800HGV-B",
+    "https://fccid.io/PGR2W3800HP/User-Manual/Users-Manual-983423",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/arris"
+  ],
+  "search_results": [
+    {
+      "title": "2Wire 3800HGV-B",
+      "url": "https://wikidevi.wi-cat.ru/2Wire_3800HGV-B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2Wire 3800HGV-B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/2Wire_3800HGV-B",
+      "date": "2011-09-12",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "User Manual - Pace Americas 2Wire Gateway - FCC ID",
+      "url": "https://fccid.io/PGR2W3800HP/User-Manual/Users-Manual-983423",
+      "date": "2008-08-11",
+      "last_updated": "2025-01-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "arris technology (shenzhen) co.,ltd",
+      "url": "https://device.report/arris",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PGR2W3800; PGR2W3800HP  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4d3c4338-b841-47f6-aea8-acc7e639ddbc",
+  "model": "sonar-pro",
+  "created": 1752337837,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_C",
+    "https://openwrt.org/toh/actiontec/mi424wr",
+    "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_D",
+    "https://techinfodepot.shoutwiki.com/wiki/Actiontec_MI424WR_rev_A",
+    "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_D"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec MI424WR rev C",
+      "url": "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_C",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] Actiontec MI424WR",
+      "url": "https://openwrt.org/toh/actiontec/mi424wr",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "Actiontec MI424WR rev D",
+      "url": "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Actiontec MI424WR rev A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Actiontec_MI424WR_rev_A",
+      "date": "2018-06-01",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "Actiontec MI424WR rev D",
+      "url": "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_D",
+      "date": "2020-10-24",
+      "last_updated": "2025-03-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQ2MI424WR\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "08c7aff5-88f0-42b1-a344-bfce704c9c63",
+  "model": "sonar-pro",
+  "created": 1752332949,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 15,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR842N_v3.x",
+    "https://openwrt.org/toh/tp-link/tl-wr842nd",
+    "https://www.youtube.com/watch?v=1kgFFHD0q6Q",
+    "https://static.tp-link.com/res/down/doc/TL-WR842N_V3_UG.pdf",
+    "https://fccid.io/TE7WR842ND"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR842N v3.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR842N_v3.x",
+      "date": "2016-01-06",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "[OpenWrt Wiki] TP-Link TL-WR842N/ND",
+      "url": "https://openwrt.org/toh/tp-link/tl-wr842nd",
+      "date": "2025-01-05",
+      "last_updated": "2025-01-06"
+    },
+    {
+      "title": "How to Setup TP-Link TL-WR842N - YouTube",
+      "url": "https://www.youtube.com/watch?v=1kgFFHD0q6Q",
+      "date": "2022-12-28",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "[PDF] TL-WR842N - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WR842N_V3_UG.pdf",
+      "date": null,
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "FCC ID TE7WR842ND 300Mbps Multi-Function Wireless N Router ...",
+      "url": "https://fccid.io/TE7WR842ND",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR842ND  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

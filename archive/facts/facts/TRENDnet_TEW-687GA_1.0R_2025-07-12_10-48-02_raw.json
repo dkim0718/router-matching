@@ -1,0 +1,65 @@
+{
+  "id": "f78c173f-b9c9-4457-972d-3f43094b513e",
+  "model": "sonar-pro",
+  "created": 1752331682,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 29,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/trendnet-tew-687ga-450mbps-wireless-n-gaming-adapter-reviewed/",
+    "https://wikidevi.wi-cat.ru/List_of_Three_Stream_Hardware",
+    "https://fccid.io/XU8TEW687GA/Label/Label-Info-1394308",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Three_Stream_Hardware",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-687GA 450Mbps Wireless N Gaming Adapter ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/trendnet-tew-687ga-450mbps-wireless-n-gaming-adapter-reviewed/",
+      "date": "2022-10-21",
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "List of Three Stream Hardware",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Three_Stream_Hardware",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TEW687GA 450MBPS WIRELESS N GAMING ADAPTER ... - FCC ID",
+      "url": "https://fccid.io/XU8TEW687GA/Label/Label-Info-1394308",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Three Stream Hardware - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Three_Stream_Hardware",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW687GA  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7579da41-6961-4789-bf05-3483483e2922",
+  "model": "sonar-pro",
+  "created": 1752339557,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 47,
+    "total_tokens": 108,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/ANOIBM486A33",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://router-network.com/cnet/wnir3300"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Business Machines Accelerator Card IBM486A33 FCC ID ...",
+      "url": "https://fccid.io/ANOIBM486A33",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "CNet - WNIR3300 Default Login and Password",
+      "url": "https://router-network.com/cnet/wnir3300",
+      "date": null,
+      "last_updated": "2025-02-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided sources.\n\nsources: [5]\n\nThe search results do not contain the FCCID for the CNet WNIR3300 device. No FCCID is listed or referenced in the provided materials."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

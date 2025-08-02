@@ -1,0 +1,65 @@
+{
+  "id": "c40fa69a-ae73-4277-9cbe-865e62dc4fc8",
+  "model": "sonar-pro",
+  "created": 1752331949,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Hi-Link_HLK-RM04_v1",
+    "https://www.prometec.net/wp-content/uploads/2015/01/HLK-RM04-user-manual.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Hi-Link_HLK-RM04_v2",
+    "https://openwrt.org/toh/hilink/hlk-rm04",
+    "https://openwrt.org/toh/hwdata/hi-link/hi-link_hlk-rm04_v1"
+  ],
+  "search_results": [
+    {
+      "title": "Hi-Link HLK-RM04 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Hi-Link_HLK-RM04_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] HLK-RM04 User Manual | Prometec",
+      "url": "https://www.prometec.net/wp-content/uploads/2015/01/HLK-RM04-user-manual.pdf",
+      "date": null,
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "Hi-Link HLK-RM04 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Hi-Link_HLK-RM04_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Hi-Link HLK-RM04",
+      "url": "https://openwrt.org/toh/hilink/hlk-rm04",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: Hi-Link HLK-RM04 v1",
+      "url": "https://openwrt.org/toh/hwdata/hi-link/hi-link_hlk-rm04_v1",
+      "date": "2025-05-15",
+      "last_updated": "2025-02-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

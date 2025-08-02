@@ -1,0 +1,65 @@
+{
+  "id": "54b6e247-f745-403f-9eb8-a516b2b8419a",
+  "model": "sonar-pro",
+  "created": 1752335067,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7004AWBR_v1",
+    "https://device.report/smc/r",
+    "https://deviwiki.com/wiki/SMC_SMC2632W_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+    "https://wikidevi.wi-cat.ru/SMC_SMC7004VWBR_v1"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC7004AWBR v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7004AWBR_v1",
+      "date": "2005-01-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "smc_networks R",
+      "url": "https://device.report/smc/r",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMC2632W v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMC2632W_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "SMC SMC7004VWBR v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMC7004VWBR_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWG3005B1-17  \nsources: [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "42e3e53f-7b64-4a2a-9544-b8f6b2d1a9ea",
+  "model": "sonar-pro",
+  "created": 1752342495,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WR843NV2/Label/Label-Location-2812957",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841nd_v3",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR843N_v2.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://forum.archive.openwrt.org/viewtopic.php?id=68090"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Technologies 300Mbps Wireless AP/Client Router - FCC ID",
+      "url": "https://fccid.io/TE7WR843NV2/Label/Label-Location-2812957",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TL-WR841N(D) v3 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841nd_v3",
+      "date": "2025-05-16",
+      "last_updated": "2024-10-27"
+    },
+    {
+      "title": "TP-LINK TL-WR843N v2.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR843N_v2.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "Topic: Support for TP-Link TL-WR843N V2 - OpenWrt Forum Archive",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=68090",
+      "date": "2016-10-15",
+      "last_updated": "2024-10-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR843NV2  \nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

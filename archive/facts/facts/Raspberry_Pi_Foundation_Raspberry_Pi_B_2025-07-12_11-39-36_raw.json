@@ -1,0 +1,65 @@
+{
+  "id": "25ec0eed-5261-4c66-8fdf-017049865f80",
+  "model": "sonar-pro",
+  "created": 1752334776,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/RPF_Raspberry_Pi_4_Model_B_2GB",
+    "https://forums.raspberrypi.com/viewtopic.php?t=96665",
+    "https://fccid.io/2ABCB-RPI4B",
+    "https://fccid.io/2ABCB-RPI32",
+    "https://techinfodepot.shoutwiki.com/wiki/RPF_Raspberry_Pi_4_Model_B_Series"
+  ],
+  "search_results": [
+    {
+      "title": "RPF Raspberry Pi 4 Model B 2GB - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/RPF_Raspberry_Pi_4_Model_B_2GB",
+      "date": "2019-07-03",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "B+ FCC ID? - Raspberry Pi Forums",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=96665",
+      "date": "2021-11-13",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "Raspberry Pi Trading Single Board Computer RPI4B FCC ID 2ABCB ...",
+      "url": "https://fccid.io/2ABCB-RPI4B",
+      "date": "2019-06-20",
+      "last_updated": "2025-01-17"
+    },
+    {
+      "title": "FCC ID 2ABCB-RPI32 Raspberry Pi 3 Model B",
+      "url": "https://fccid.io/2ABCB-RPI32",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RPF Raspberry Pi 4 Model B Series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/RPF_Raspberry_Pi_4_Model_B_Series",
+      "date": "2025-02-19",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABCB-RPI21\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

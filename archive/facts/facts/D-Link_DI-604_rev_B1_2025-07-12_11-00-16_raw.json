@@ -1,0 +1,65 @@
+{
+  "id": "c16fb61b-a611-48bb-9d2b-333ce99e437b",
+  "model": "sonar-pro",
+  "created": 1752332416,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://fcc.report/FCC-ID/XMR201906EM06A/4229588.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/Wired"
+  ],
+  "search_results": [
+    {
+      "title": "DI-604 IP Router for DSL/Cable Modems with 4-Port 10 ...",
+      "url": "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "EM06 Hardware Design",
+      "url": "https://fcc.report/FCC-ID/XMR201906EM06A/4229588.pdf",
+      "date": null,
+      "last_updated": "2025-02-25"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/D-Link/Wired",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link/Wired",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI604B1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

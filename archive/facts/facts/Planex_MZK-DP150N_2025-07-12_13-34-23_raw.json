@@ -1,0 +1,65 @@
+{
+  "id": "29327077-b676-42bf-8c91-f21ccadde17a",
+  "model": "sonar-pro",
+  "created": 1752341663,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 12,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Planex_MZK-DP150N",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Planex",
+    "https://fccid.io/SJ9MZK-KR150N/User-Manual/Users-Manual-1614410",
+    "https://samy.link/blog/a-hidden-web-shell-in-the-plug-in-wireless-planex-mzk-dp150n"
+  ],
+  "search_results": [
+    {
+      "title": "Planex MZK-DP150N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Planex_MZK-DP150N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Planex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Planex",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MZK-KR150N 11n/g/b Wall-mount Wi-Fi router User Manual",
+      "url": "https://fccid.io/SJ9MZK-KR150N/User-Manual/Users-Manual-1614410",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Security issue in Planex MZK-DP150N",
+      "url": "https://samy.link/blog/a-hidden-web-shell-in-the-plug-in-wireless-planex-mzk-dp150n",
+      "date": "2021-01-01",
+      "last_updated": "2025-05-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

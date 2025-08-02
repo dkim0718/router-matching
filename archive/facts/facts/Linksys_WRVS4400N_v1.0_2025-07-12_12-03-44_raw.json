@@ -1,0 +1,65 @@
+{
+  "id": "1ed18b8b-fd3d-4731-96b5-d619c38f4f9a",
+  "model": "sonar-pro",
+  "created": 1752336224,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Linksys_WRVS4400N_v2.0",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRVS4400N_v2.0",
+    "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Linksys_WRVS4400N_v1.0-23_ff48c7fadc1ae7ff0a333666f708a9aa",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+    "https://wikidevi.wi-cat.ru/Linksys_WRVS4400N_v1.1"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRVS4400N v2.0 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_WRVS4400N_v2.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "Linksys WRVS4400N v2.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRVS4400N_v2.0",
+      "date": "2008-07-09",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "Linksys WRVS4400N v1.0 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Linksys_WRVS4400N_v1.0-23_ff48c7fadc1ae7ff0a333666f708a9aa",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Linksys - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Linksys",
+      "date": "2022-12-13",
+      "last_updated": "2024-11-03"
+    },
+    {
+      "title": "Linksys WRVS4400N v1.1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRVS4400N_v1.1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRVS4400N  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

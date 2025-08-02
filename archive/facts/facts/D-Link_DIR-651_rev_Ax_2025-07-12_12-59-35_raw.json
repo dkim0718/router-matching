@@ -1,0 +1,65 @@
+{
+  "id": "b3520b5c-ddab-4cd3-8c33-b1e9345694bb",
+  "model": "sonar-pro",
+  "created": 1752339575,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-651_rev_Ax",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://ftp.dlink.ru/pub/Router/Data_sh/DIR-651_AA2_AB1_DS_table_05.05.17_EN.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/d-link/dir-615"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-651 rev Ax - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-651_rev_Ax",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] DIR-651 - D-Link",
+      "url": "https://ftp.dlink.ru/pub/Router/Data_sh/DIR-651_AA2_AB1_DS_table_05.05.17_EN.pdf",
+      "date": null,
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DIR-615",
+      "url": "https://openwrt.org/toh/d-link/dir-615",
+      "date": "2025-03-11",
+      "last_updated": "2025-03-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR651A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

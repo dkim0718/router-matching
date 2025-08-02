@@ -1,0 +1,65 @@
+{
+  "id": "ecce9279-9bad-4560-9288-98fdd091b29d",
+  "model": "sonar-pro",
+  "created": 1752334990,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DAP-1360_rev_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1360_rev_F1",
+    "https://deviwiki.com/wiki/D-Link_DAP-1360_rev_C1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/KA2AP1360C1/User-Manual/User-Manual-1559362"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1360 rev B1",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1360_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP-1360 rev F1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1360_rev_F1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-1360 rev C1",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1360_rev_C1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AP1360C1 Wireless N300 Bridge/Access Point User Manual ...",
+      "url": "https://fccid.io/KA2AP1360C1/User-Manual/User-Manual-1559362",
+      "date": null,
+      "last_updated": "2023-12-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1360B1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

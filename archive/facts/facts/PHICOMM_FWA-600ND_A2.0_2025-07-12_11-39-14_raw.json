@@ -1,0 +1,65 @@
+{
+  "id": "a937ee13-644c-48d5-acc1-c7386284d2b8",
+  "model": "sonar-pro",
+  "created": 1752334754,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 16,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.speedguide.net/routers/phicomm-fwa-600nd-150mbps-wireless-n-access-point-3194",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://techinfodepot.shoutwiki.com/wiki/Phicomm_FWA-600ND_A2.0",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Phicomm FWA-600ND Wireless Access Point - SpeedGuide.net",
+      "url": "https://www.speedguide.net/routers/phicomm-fwa-600nd-150mbps-wireless-n-access-point-3194",
+      "date": "2013-12-15",
+      "last_updated": "2024-11-07"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Phicomm FWA-600ND A2.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Phicomm_FWA-600ND_A2.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YJYAP203NA  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

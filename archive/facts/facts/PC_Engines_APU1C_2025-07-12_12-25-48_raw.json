@@ -1,0 +1,65 @@
+{
+  "id": "63168f80-4915-40bb-a36b-42da8a440060",
+  "model": "sonar-pro",
+  "created": 1752337548,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 132,
+    "total_tokens": 193,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.ipfire.org/docs/hardware/pcengines/apu1c",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.pcengines.ch/apu1c.htm",
+    "https://forum.opnsense.org/index.php?topic=22661.0",
+    "https://forum.netgate.com/topic/183110/apu1c-latest-bios"
+  ],
+  "search_results": [
+    {
+      "title": "APU1C/APU1D - www.ipfire.org",
+      "url": "https://www.ipfire.org/docs/hardware/pcengines/apu1c",
+      "date": "2023-08-31",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PC Engines apu1c product file",
+      "url": "https://www.pcengines.ch/apu1c.htm",
+      "date": "2021-01-01",
+      "last_updated": "2024-12-14"
+    },
+    {
+      "title": "[SOLVED] How to compute the PC Engines APU serial ...",
+      "url": "https://forum.opnsense.org/index.php?topic=22661.0",
+      "date": "2021-04-16",
+      "last_updated": null
+    },
+    {
+      "title": "APu1C latest BIOS? - Netgate Forum",
+      "url": "https://forum.netgate.com/topic/183110/apu1c-latest-bios",
+      "date": "2023-09-29",
+      "last_updated": "2025-03-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found  \nsources: [1][3][5]\n\nBased on all available sources, there is no evidence that the PC Engines APU1C system board itself has an FCC ID. This is consistent with it being a general-purpose single-board computer, which typically does not require FCC certification unless it contains and markets integrated wireless or RF modules. If a wireless miniPCIe card is installed (such as the Compex WLE200NX or WLE600VX, as mentioned on the product page[3]), those specific wireless modules would have their own FCC IDs, but the APU1C mainboard does not."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

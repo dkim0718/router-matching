@@ -1,0 +1,65 @@
+{
+  "id": "b1a87e88-2463-4510-8d99-e682d4957b1f",
+  "model": "sonar-pro",
+  "created": 1752333818,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.bhphotovideo.com/c/product/886261-REG/Iomega_35550_StorCenter_ix2_Network_Storage.html",
+    "https://forums.lenovo.com/t5/Iomega-Network-Storage/StorCenter-ix2-latest-firmware-2/m-p/1463913",
+    "https://techinfodepot.shoutwiki.com/wiki/Iomega_StorCenter_ix2_(NHDD2M)",
+    "https://techinfodepot.shoutwiki.com/wiki/Maxim",
+    "https://sscc.quanam.com/public/hardware/Iomega/82fc057633010e01719644d341b5fe1d.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Iomega StorCenter ix2 4TB Network Storage",
+      "url": "https://www.bhphotovideo.com/c/product/886261-REG/Iomega_35550_StorCenter_ix2_Network_Storage.html",
+      "date": "2025-04-23",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "Re: StorCenter ix2 latest firmware 2 - LENOVO COMMUNITY",
+      "url": "https://forums.lenovo.com/t5/Iomega-Network-Storage/StorCenter-ix2-latest-firmware-2/m-p/1463913",
+      "date": "2014-03-02",
+      "last_updated": null
+    },
+    {
+      "title": "Iomega StorCenter ix2 (NHDD2M) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Iomega_StorCenter_ix2_(NHDD2M)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Maxim - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Maxim",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "StorCenter ix2 Network Storage Manual",
+      "url": "https://sscc.quanam.com/public/hardware/Iomega/82fc057633010e01719644d341b5fe1d.pdf",
+      "date": "2010-07-25",
+      "last_updated": "2024-10-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

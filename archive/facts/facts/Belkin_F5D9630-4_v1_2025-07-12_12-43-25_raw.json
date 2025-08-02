@@ -1,0 +1,65 @@
+{
+  "id": "64b5ed16-6134-4a96-ac4d-3d5e7084deed",
+  "model": "sonar-pro",
+  "created": 1752338605,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D7230-4",
+    "https://wikidevi.wi-cat.ru/Broadcom_BCM6348S",
+    "https://router-network.com/belkin/f5d9630-4-v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID K7SF5D7230-4",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7230-4",
+      "date": "2004-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Broadcom BCM6348S - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Broadcom_BCM6348S",
+      "date": "2025-02-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin - F5D9630-4 v1 Default Login and Password - Router Network",
+      "url": "https://router-network.com/belkin/f5d9630-4-v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": "2025-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D9630-4  \nsources: [2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

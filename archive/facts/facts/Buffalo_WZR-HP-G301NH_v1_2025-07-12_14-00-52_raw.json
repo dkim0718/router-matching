@@ -1,0 +1,65 @@
+{
+  "id": "6fb2e347-6ea6-4ee6-a3a3-fdf32e70c071",
+  "model": "sonar-pro",
+  "created": 1752343252,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 97,
+    "total_tokens": 162,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Buffalo_WZR-HP-G300NH_(r1,_RTL8366SR)",
+    "https://infodepot.fandom.com/wiki/Buffalo_WZR-HP-G300NH_v1.0",
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g300nh_v1",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-HP-G301NH"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WZR-HP-G300NH (r1, RTL8366SR) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WZR-HP-G300NH_(r1,_RTL8366SR)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Buffalo WZR-HP-G300NH v1.0 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Buffalo_WZR-HP-G300NH_v1.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WZR-HP-G300NH v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g300nh_v1",
+      "date": "2025-07-04",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WZR-HP-G301NH - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-HP-G301NH",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: (none specified)\nsources: [5]\n\nThe search results do not specify an FCC ID for the Buffalo WZR-HP-G301NH v1 model. The commonly listed FCC ID (FDI-09101560-0) is associated with the similar Buffalo WZR-HP-G300NH v1 model but is not confirmed for the WZR-HP-G301NH v1, which appears to lack a documented FCC ID across reliable databases[5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

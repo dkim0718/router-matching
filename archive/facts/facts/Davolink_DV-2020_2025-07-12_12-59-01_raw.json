@@ -1,0 +1,65 @@
+{
+  "id": "d7cbe9d2-4d8a-45fd-a485-aaffad0403b3",
+  "model": "sonar-pro",
+  "created": 1752339541,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 95,
+    "total_tokens": 157,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RZEDV-201DM",
+    "https://en.ipshu.com/router/14893",
+    "https://fccid.io/RZEDV-201DM/User-Manual/User-Manual-409989",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://portforward.com/davolink/dv-2020/"
+  ],
+  "search_results": [
+    {
+      "title": "rzedv-201dm - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RZEDV-201DM",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Davolink DV-2020 Login Page Username Password - IPshu",
+      "url": "https://en.ipshu.com/router/14893",
+      "date": "2022-08-17",
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "DV-201DM VoIP Gateway User Manual FCC CERTIFICATION B ...",
+      "url": "https://fccid.io/RZEDV-201DM/User-Manual/User-Manual-409989",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Fastest Davolink DV-2020 Router Open Port Guide",
+      "url": "https://portforward.com/davolink/dv-2020/",
+      "date": "2024-05-24",
+      "last_updated": "2025-07-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][5]\n\nThere is no FCCID listed for the Davolink DV-2020 in the provided sources, and no evidence found in the search results that directly identifies an FCCID for this model. If you need official FCC certification details, you may have to consult the device label directly or reach out to the manufacturer, as the DV-2020 does not appear in the FCC public database according to these results."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

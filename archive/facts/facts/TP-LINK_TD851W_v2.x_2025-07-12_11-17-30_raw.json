@@ -1,0 +1,65 @@
+{
+  "id": "75eeec71-a8ac-4a4f-b12c-3bda22c254d3",
+  "model": "sonar-pro",
+  "created": 1752333450,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fcc.report/FCC-ID/TE7WN851NV2",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WN851N_v2"
+  ],
+  "search_results": [
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TE7WN851NV2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WN851NV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+      "date": "2017-10-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK TL-WN851N v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WN851N_v2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TD851WV2  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

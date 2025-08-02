@@ -1,0 +1,65 @@
+{
+  "id": "633e555c-e99d-41de-81b3-b71b8a5302e3",
+  "model": "sonar-pro",
+  "created": 1752342328,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 22,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TWS-AP-100/User-Manual/Users-Manual-2090868",
+    "https://fcc.report/FCC-ID/TWS-AP-100",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2ACTO-AP15C/2886136.pdf",
+    "https://fccid.io/TWS-AP-100/External-Photos/External-Photos-2090860"
+  ],
+  "search_results": [
+    {
+      "title": "Handlink Technologies . AP-100 Smart Wi-Fi Access Point",
+      "url": "https://fccid.io/TWS-AP-100/User-Manual/Users-Manual-2090868",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TWS-AP-100 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TWS-AP-100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Operating Instructions",
+      "url": "https://fcc.report/FCC-ID/2ACTO-AP15C/2886136.pdf",
+      "date": null,
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "Handlink Technologies . AP-100 Smart Wi-Fi Access Point",
+      "url": "https://fccid.io/TWS-AP-100/External-Photos/External-Photos-2090860",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TWS-AP-100  \nsources: [1];[2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

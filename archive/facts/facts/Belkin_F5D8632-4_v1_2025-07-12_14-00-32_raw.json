@@ -1,0 +1,65 @@
+{
+  "id": "f38d7bd4-15ee-49a0-96a5-89afa35b3f59",
+  "model": "sonar-pro",
+  "created": 1752343232,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=223916&sid=293bfd4bf5af64bf72c7d58d286dfcf4",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/K7SF5D8631-4C",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?t=33382&postdays=0&postorder=asc&start=60&sid=48c9c9f109cea544a8780d88dda1eba1"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin N1 vision : sources and toolchain available - DD-WRT Forum",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=223916&sid=293bfd4bf5af64bf72c7d58d286dfcf4",
+      "date": "2008-09-12",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "K7SF5D8631-4C - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8631-4C",
+      "date": "2008-01-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "View topic - Belkin N1 vision : sources and toolchain ... - DD-WRT",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?t=33382&postdays=0&postorder=asc&start=60&sid=48c9c9f109cea544a8780d88dda1eba1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8231-4  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

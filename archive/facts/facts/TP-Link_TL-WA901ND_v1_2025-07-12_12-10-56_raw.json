@@ -1,0 +1,65 @@
+{
+  "id": "ccaf8990-d85c-406f-bafd-338f3f573331",
+  "model": "sonar-pro",
+  "created": 1752336656,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 15,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wa901nd_v4",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WA901ND_v3.x",
+    "https://fcc.report/FCC-ID/TE7WA901ND",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://static.tp-link.com/res/down/doc/TL-WA901ND_V3_UG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-WA901ND v4 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wa901nd_v4",
+      "date": "2025-05-17",
+      "last_updated": "2025-04-13"
+    },
+    {
+      "title": "TP-LINK TL-WA901ND v3.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WA901ND_v3.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TE7WA901ND - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WA901ND",
+      "date": "2010-04-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "[PDF] TL-WA901ND 300Mbps Wireless N Access Point - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WA901ND_V3_UG.pdf",
+      "date": null,
+      "last_updated": "2024-01-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA901ND\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

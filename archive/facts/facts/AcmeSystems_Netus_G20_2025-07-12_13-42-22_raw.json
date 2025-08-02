@@ -1,0 +1,65 @@
+{
+  "id": "321340fa-6898-43b4-8bd5-f495a998e5eb",
+  "model": "sonar-pro",
+  "created": 1752342142,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 90,
+    "total_tokens": 152,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.acmesystems.it/NETUSG20",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.acmesystems.it/FOXG20"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netus G20 - Legacy system on module",
+      "url": "https://www.acmesystems.it/NETUSG20",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FOX Board G20 - Legacy Linux Embedded SBC",
+      "url": "https://www.acmesystems.it/FOXG20",
+      "date": null,
+      "last_updated": "2024-10-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][5]\n\nNo FCCID could be identified for the AcmeSystems Netus G20 based on the available information. The official product pages and technical resources do not mention FCC certification or an FCCID for this module. It is possible that the Netus G20 is not a wireless device requiring FCC certification, or if it is, the certification details are not publicly listed in the provided sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

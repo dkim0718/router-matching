@@ -1,0 +1,65 @@
+{
+  "id": "768d5217-c0b8-470d-9417-9a451f84035d",
+  "model": "sonar-pro",
+  "created": 1752342618,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 86,
+    "total_tokens": 148,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/openembed/som9331_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR9331",
+    "https://git.openwrt.org/project/ubus.git;git:/git.openwrt.org/project/ubox.git?p=openwrt%2Fstaging%2Fstintel.git%3Ba%3Dcommitdiff%3Bh%3Dc198ca682c187e61730119134e1dde75da2e7a16",
+    "https://techinfodepot.shoutwiki.com/wiki/OpenEmbed_SOM9331_v1"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] OpenEmbed SOM9331 v1",
+      "url": "https://openwrt.org/toh/openembed/som9331_v1",
+      "date": "2024-02-12",
+      "last_updated": "2024-09-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Atheros AR9331 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR9331",
+      "date": "2018-08-01",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "openwrt/staging/stintel.git/commitdiff - git.openwrt.org Git",
+      "url": "https://git.openwrt.org/project/ubus.git;git:/git.openwrt.org/project/ubox.git?p=openwrt%2Fstaging%2Fstintel.git%3Ba%3Dcommitdiff%3Bh%3Dc198ca682c187e61730119134e1dde75da2e7a16",
+      "date": "2016-12-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "OpenEmbed SOM9331 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OpenEmbed_SOM9331_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No specific FCCID was found for the OpenEmbed SOM9331 v1 in the provided search results. The device uses the Atheros AR9331 chipset, and similar development boards using this chipset have FCCIDs like Z9W-CM2, but there is no direct evidence that this FCCID applies to the OpenEmbed SOM9331 v1 itself[3].\n\nsources: [1], [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

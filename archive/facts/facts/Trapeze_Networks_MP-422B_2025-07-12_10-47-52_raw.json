@@ -1,0 +1,65 @@
+{
+  "id": "a6f6c2be-5346-466e-ab05-e09bc737ab14",
+  "model": "sonar-pro",
+  "created": 1752331672,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Trapeze_Networks_MP-422B",
+    "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks",
+    "https://www.piospartslap.de/?a=10935&lang=eng",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.4gon.co.uk/documents/trapeze_networks_mobility_point_mp422b_datasheet.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Trapeze Networks MP-422B",
+      "url": "https://wikidevi.wi-cat.ru/Trapeze_Networks_MP-422B",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Alpha Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Trapeze MP-422B Wireless LAN Access Point WiFi Dual ...",
+      "url": "https://www.piospartslap.de/?a=10935&lang=eng",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Mobility Point\u00ae MP-422B",
+      "url": "https://www.4gon.co.uk/documents/trapeze_networks_mobility_point_mp422b_datasheet.pdf",
+      "date": null,
+      "last_updated": "2023-12-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QZE250  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

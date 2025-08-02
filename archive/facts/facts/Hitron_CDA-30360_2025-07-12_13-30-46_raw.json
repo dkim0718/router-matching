@@ -1,0 +1,65 @@
+{
+  "id": "9e3936cb-ffdf-43bb-8109-ea3686003382",
+  "model": "sonar-pro",
+  "created": 1752341446,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Hitron-Technologies",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/company/Hitron-Technologies-Inc",
+    "https://www.cox.com/residential/support/hitron-cda-30360.html",
+    "https://deviwiki.com/wiki/Hitron"
+  ],
+  "search_results": [
+    {
+      "title": "Hitron TECHNOLOGIES FCC Filings",
+      "url": "https://fcc.report/company/Hitron-Technologies",
+      "date": "2025-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Hitron Technologies Inc. FCC Filings",
+      "url": "https://fcc.report/company/Hitron-Technologies-Inc",
+      "date": "2025-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Hitron CDA-30360 - Cox",
+      "url": "https://www.cox.com/residential/support/hitron-cda-30360.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Hitron - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Hitron",
+      "date": "2018-07-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

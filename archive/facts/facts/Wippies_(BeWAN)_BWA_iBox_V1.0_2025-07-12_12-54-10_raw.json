@@ -1,0 +1,65 @@
+{
+  "id": "de1ede5e-a7e4-44bd-a2e9-be733c544234",
+  "model": "sonar-pro",
+  "created": 1752339250,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 26,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan_WN4401C",
+    "https://deviwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0",
+    "https://wikidevi.wi-cat.ru/Wippies_(BeWAN)_BWA_iBox_V1.0",
+    "https://en.ipshu.com/router/4291",
+    "https://deviwiki.com/wiki/Arcadyan_WN4401C"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan WN4401C - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan_WN4401C",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wippies (BeWAN) BWA iBox V1.0 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Wippies (BeWAN) BWA iBox V1.0",
+      "url": "https://wikidevi.wi-cat.ru/Wippies_(BeWAN)_BWA_iBox_V1.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Wippies (BeWAN) BWA iBox V1.0 Login Page Username Password",
+      "url": "https://en.ipshu.com/router/4291",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arcadyan WN4401C",
+      "url": "https://deviwiki.com/wiki/Arcadyan_WN4401C",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWN4401CARC  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

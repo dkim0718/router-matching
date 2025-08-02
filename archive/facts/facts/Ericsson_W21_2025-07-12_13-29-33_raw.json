@@ -1,0 +1,65 @@
+{
+  "id": "d6831427-f9ea-4832-98e5-85e38cc18c70",
+  "model": "sonar-pro",
+  "created": 1752341373,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 13,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://locksmithkeyless.answerbase.com/4039736/Where-can-I-find-the-FCC-ID-PART-",
+    "https://fccid.io",
+    "https://fccid.io/UIDW21",
+    "https://fcc.report/company/Ericsson-Ab"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Where can I find the FCC ID & PART # ? () - Locksmith Keyless Q&A",
+      "url": "https://locksmithkeyless.answerbase.com/4039736/Where-can-I-find-the-FCC-ID-PART-",
+      "date": "2022-05-27",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "ARRIS Wireless Router W21 FCC ID UIDW21",
+      "url": "https://fccid.io/UIDW21",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ericsson AB FCC Filings",
+      "url": "https://fcc.report/company/Ericsson-Ab",
+      "date": "2025-05-27",
+      "last_updated": "2025-06-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDW21\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

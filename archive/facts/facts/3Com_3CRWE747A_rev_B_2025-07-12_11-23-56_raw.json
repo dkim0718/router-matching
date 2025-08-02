@@ -1,0 +1,65 @@
+{
+  "id": "8c263f84-0b87-4c05-b46f-4018d62495f2",
+  "model": "sonar-pro",
+  "created": 1752333836,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 25,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/3Com_3CRWE747A_rev_B",
+    "http://wikidevi.wi-cat.ru/3Com_3CRWE747A_rev_B",
+    "https://deviwiki.com/wiki/3Com_3CRWE747A_rev_B",
+    "https://wikidevi.wi-cat.ru/Symbol_LA-4111",
+    "https://www.mtmnet.com/3CRWE747A.htm"
+  ],
+  "search_results": [
+    {
+      "title": "3Com 3CRWE747A rev B - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/3Com_3CRWE747A_rev_B",
+      "date": "2013-11-02",
+      "last_updated": null
+    },
+    {
+      "title": "3Com 3CRWE747A rev B",
+      "url": "http://wikidevi.wi-cat.ru/3Com_3CRWE747A_rev_B",
+      "date": "2013-11-02",
+      "last_updated": null
+    },
+    {
+      "title": "3Com 3CRWE747A rev B - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/3Com_3CRWE747A_rev_B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Symbol LA-4111",
+      "url": "https://wikidevi.wi-cat.ru/Symbol_LA-4111",
+      "date": "2013-11-02",
+      "last_updated": null
+    },
+    {
+      "title": "3CRWE74796B 3Com AirConnect Access Point Page - MTMnet, Inc.",
+      "url": "https://www.mtmnet.com/3CRWE747A.htm",
+      "date": null,
+      "last_updated": "2023-10-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H9PLA4111  \nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

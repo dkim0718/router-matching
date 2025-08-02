@@ -1,0 +1,65 @@
+{
+  "id": "e781dd17-cc04-44fe-81b7-0a58c81bc1ec",
+  "model": "sonar-pro",
+  "created": 1752332139,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 54,
+    "total_tokens": 121,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WR841NXV9/Test-Report/TL-WR841N-FCC-ID-Report-Part2-2192214",
+    "https://fccid.io/TE7WR841NV13/Label/TL-WR841N-Label-3214018",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841nd_v3",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=736633",
+    "https://fccid.io/TE7WR841NXV9"
+  ],
+  "search_results": [
+    {
+      "title": "WR841NXV9 300Mbps Wireless N Router Test Report TP-Link ...",
+      "url": "https://fccid.io/TE7WR841NXV9/Test-Report/TL-WR841N-FCC-ID-Report-Part2-2192214",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WR841NV13 300Mbps Wireless N Router Label Diagram TL ...",
+      "url": "https://fccid.io/TE7WR841NV13/Label/TL-WR841N-Label-3214018",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TL-WR841N(D) v3 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841nd_v3",
+      "date": "2025-05-16",
+      "last_updated": "2024-10-27"
+    },
+    {
+      "title": "View topic - TP-LINK TL-WR841N FCCID: TE7WR841NXV8",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=736633",
+      "date": "2013-01-27",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7WR841NXV9 - TP-Link Technologies Co., Ltd.",
+      "url": "https://fccid.io/TE7WR841NXV9",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR841NXV9; TE7WR841NV13; TE7WR841ND; TE7WR841NXV8; TE7WR841NXV7\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

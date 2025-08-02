@@ -1,0 +1,65 @@
+{
+  "id": "6d553b09-eddb-4274-a935-61f97791cc16",
+  "model": "sonar-pro",
+  "created": 1752331206,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_DG834Gv2",
+    "https://fcc.report/FCC-ID/PY3DG834GV2",
+    "https://deviwiki.com/wiki/Netgear_DG834Gv2",
+    "https://fccid.io/PY3DG834GV2/Label/Label-Sample-450676",
+    "https://fccid.io/PY3DG834GT"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear DG834Gv2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_DG834Gv2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "PY3DG834GV2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY3DG834GV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear DG834Gv2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_DG834Gv2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "DG834GV2 Wireless ADSL Firewall Router Label Diagram FCC ID ...",
+      "url": "https://fccid.io/PY3DG834GV2/Label/Label-Sample-450676",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY3DG834GT 108 Mbps Super Wireless ADSL Router by ...",
+      "url": "https://fccid.io/PY3DG834GT",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3DG834GV2  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

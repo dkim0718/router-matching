@@ -1,0 +1,65 @@
+{
+  "id": "b1600fc9-ad08-41b0-8461-41d69c3644eb",
+  "model": "sonar-pro",
+  "created": 1752339208,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 31,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F9K1119_v2",
+    "https://fccid.io/K7SF9K1102V2",
+    "https://fcc.report/FCC-ID/K7SF9K1117V2",
+    "https://device.report/belkin",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F9K1124_v1"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F9K1119 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F9K1119_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID K7SF9K1102V2 N600 DB Wireless N+ Router by Belkin ...",
+      "url": "https://fccid.io/K7SF9K1102V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7SF9K1117V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF9K1117V2",
+      "date": "2016-06-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "belkin Device Database",
+      "url": "https://device.report/belkin",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F9K1124 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F9K1124_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF9K1124V1; K7SF9K1115V2  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

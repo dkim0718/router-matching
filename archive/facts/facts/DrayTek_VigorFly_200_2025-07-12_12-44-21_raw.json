@@ -1,0 +1,65 @@
+{
+  "id": "5c91784e-dc64-4a33-a212-5543ba020437",
+  "model": "sonar-pro",
+  "created": 1752338661,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 53,
+    "total_tokens": 116,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.visus.pt/mirrors/draytek/VigorFly%20200/Manual/UG-VigorFly200-V1.04.pdf",
+    "https://fcc.report/FCC-ID/VGY2767AX",
+    "https://www.visus.pt/mirrors/draytek/VigorFly%20200/Manual/QS-VigorFly200-V1.03.pdf",
+    "https://fcc.report/FCC-ID/VGY2765",
+    "https://techinfodepot.shoutwiki.com/wiki/DrayTek_Vigor_Fly200"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] VigorFly 200 Wi-Fi Router User's Guide",
+      "url": "https://www.visus.pt/mirrors/draytek/VigorFly%20200/Manual/UG-VigorFly200-V1.04.pdf",
+      "date": null,
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "VGY2767AX - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VGY2767AX",
+      "date": "2024-09-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] VigorFly 200 Quick Start Guide",
+      "url": "https://www.visus.pt/mirrors/draytek/VigorFly%20200/Manual/QS-VigorFly200-V1.03.pdf",
+      "date": null,
+      "last_updated": "2025-06-19"
+    },
+    {
+      "title": "VGY2765 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VGY2765",
+      "date": "2020-04-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DrayTek Vigor Fly200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/DrayTek_Vigor_Fly200",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the available documentation for the DrayTek VigorFly 200. The user manuals and quick start guide confirm FCC compliance but do not provide the actual FCC ID[1][3].\nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

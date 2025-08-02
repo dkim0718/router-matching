@@ -1,0 +1,65 @@
+{
+  "id": "b8a3acc5-bc25-4f5c-a676-bde8a495efc8",
+  "model": "sonar-pro",
+  "created": 1752342912,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 31,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6003_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://download.level1.info/manual/WBR-6003_UM_V1.0.pdf",
+    "https://wikidevi.wi-cat.ru/AMIT",
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "LevelOne WBR-6003 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6003_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] LevelOne - User Manual - DIGITAL DATA",
+      "url": "https://download.level1.info/manual/WBR-6003_UM_V1.0.pdf",
+      "date": null,
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "AMIT - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AMIT",
+      "date": "2017-09-21",
+      "last_updated": null
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PBLCDE530AM002; AMIT CDE530AM-002  \nsources: [1]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

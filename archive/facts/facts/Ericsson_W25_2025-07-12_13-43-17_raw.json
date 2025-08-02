@@ -1,0 +1,65 @@
+{
+  "id": "323f2839-e03b-470e-8aab-8739d4609508",
+  "model": "sonar-pro",
+  "created": 1752342197,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 16,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://docs.fcc.gov/public/attachments/DOC-326849A1.txt",
+    "https://www.scribd.com/document/225420807/TEMS-Investigation-16-0-Connectable-Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Ericsson-Ab",
+    "https://wwsinternational.com.au/pdfs/Ericsson%20W25%20Manual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "DOC-326849A1.txt",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-326849A1.txt",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TEMS Investigation 16 0 Connectable Devices | PDF - Scribd",
+      "url": "https://www.scribd.com/document/225420807/TEMS-Investigation-16-0-Connectable-Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ericsson AB FCC Filings",
+      "url": "https://fcc.report/company/Ericsson-Ab",
+      "date": "2025-05-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Ericsson W25 - Wired & Wireless Solutions International",
+      "url": "https://wwsinternational.com.au/pdfs/Ericsson%20W25%20Manual.pdf",
+      "date": null,
+      "last_updated": "2024-08-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N7NMC8775  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

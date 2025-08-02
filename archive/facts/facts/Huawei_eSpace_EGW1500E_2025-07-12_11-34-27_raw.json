@@ -1,0 +1,65 @@
+{
+  "id": "55cf6c87-8d9c-4d0c-a40e-decb1f264a4c",
+  "model": "sonar-pro",
+  "created": 1752334467,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 27,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_eSpace_EGW1500E",
+    "https://fccid.io/QIS-EGW1500E/User-Manual/Manual-1842447",
+    "https://fccid.io/ANATEL/03215-12-03257/Manual-do-produto/B4375D4E-1DC9-4C32-94FD-71AD0B46A88A",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Huawei",
+    "https://fcc.report/FCC-ID/QIS-EGW1500E/1842442.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei eSpace EGW1500E - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_eSpace_EGW1500E",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EGW1500E Enterprise Gateway User Manual Manual Huawei ...",
+      "url": "https://fccid.io/QIS-EGW1500E/User-Manual/Manual-1842447",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "eSpace EGW1500E, Huawei Technologies Co. Ltd - FCC ID",
+      "url": "https://fccid.io/ANATEL/03215-12-03257/Manual-do-produto/B4375D4E-1DC9-4C32-94FD-71AD0B46A88A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Huawei - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Huawei",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] 02353519M01_eSpace EGW1500E DC 12V 2A - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QIS-EGW1500E/1842442.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QIS-EGW1500E  \nsources: [1];[2];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

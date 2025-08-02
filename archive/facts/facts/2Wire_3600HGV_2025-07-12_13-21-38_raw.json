@@ -1,0 +1,65 @@
+{
+  "id": "f966229d-a043-4618-93aa-63ee3ff27c12",
+  "model": "sonar-pro",
+  "created": 1752340898,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/2Wire_3600HGV",
+    "https://techinfodepot.shoutwiki.com/wiki/2Wire_3800HGV-B",
+    "https://fcc.report/FCC-ID/2AGND6X2PRO",
+    "https://wikidevi.wi-cat.ru/Ikanos",
+    "https://fccid.io/PY320100482"
+  ],
+  "search_results": [
+    {
+      "title": "2Wire 3600HGV - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/2Wire_3600HGV",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "2Wire 3800HGV-B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/2Wire_3800HGV-B",
+      "date": "2011-09-12",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "2AGND6X2PRO - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AGND6X2PRO",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ikanos - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ikanos",
+      "date": "2022-11-07",
+      "last_updated": "2024-08-28"
+    },
+    {
+      "title": "FCC ID PY320100482 NIGHTHAWK AX6 AX1800 LTE WiFi Router ...",
+      "url": "https://fccid.io/PY320100482",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PGR2W3800HP  \nsources: [1][4][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f983a4e9-08c9-451f-b644-045b4b577c03",
+  "model": "sonar-pro",
+  "created": 1752339081,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/SWX-UCGF",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+    "https://fcc.report/company/Ubiquiti-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_FiberStation"
+  ],
+  "search_results": [
+    {
+      "title": "SWX-UCGF - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-UCGF",
+      "date": "2025-01-31",
+      "last_updated": "2025-06-05"
+    },
+    {
+      "title": "Ubiquiti Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+      "date": "2019-05-01",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "Ubiquiti Networks, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Ubiquiti-Inc",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ubiquiti Networks FiberStation - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_FiberStation",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-EFCPE  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

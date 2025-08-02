@@ -1,0 +1,51 @@
+{
+  "id": "b47d2e00-16c6-4144-8891-5768cc696bdf",
+  "model": "sonar-pro",
+  "created": 1752336672,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 133,
+    "total_tokens": 193,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/YunCore_AP80Q",
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/a74fd570a23f2226afcf63f92f22bcb9df37beee/target?page=3"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "YunCore AP80Q - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/YunCore_AP80Q",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "hurricos/openwrt-mirror - Git your Tea @ LaboratoryB",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/a74fd570a23f2226afcf63f92f22bcb9df37beee/target?page=3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID for YunCore AP90Q is not explicitly found in the provided search results. The search results confirm that the YunCore AP90Q and AP80Q have identical hardware, but no FCCID is listed for either model[2][3]. The FCC database search instructions are given but no specific FCCID for YunCore AP90Q was retrieved[1].\n\nTherefore, based on the available data, the FCCID for YunCore AP90Q cannot be determined from the provided search results. Further direct search on the FCC website or inquiry with the manufacturer may be required.\n\nFCCID: Not found  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

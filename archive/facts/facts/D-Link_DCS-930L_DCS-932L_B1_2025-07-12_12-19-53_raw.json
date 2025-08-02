@@ -1,0 +1,65 @@
+{
+  "id": "5270c7bf-f04e-4f12-bdbe-fdad733bcf74",
+  "model": "sonar-pro",
+  "created": 1752337193,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 23,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/d-link/dcs-930l",
+    "https://wikidevi.wi-cat.ru/D-Link_DCS-933L_rev_A2",
+    "https://www.cameraftp.com/CameraFTP/Support/DlinkWirelessIPCamera.aspx",
+    "https://www.ispyconnect.com/camera/d-link",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-930L_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] D-Link DCS-930L/932L/933L",
+      "url": "https://openwrt.org/toh/d-link/dcs-930l",
+      "date": "2014-04-21",
+      "last_updated": "2024-09-28"
+    },
+    {
+      "title": "D-Link DCS-933L rev A2",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCS-933L_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Configure D-link DCS-932L/934L/930L/931L Wireless ... - CameraFTP",
+      "url": "https://www.cameraftp.com/CameraFTP/Support/DlinkWirelessIPCamera.aspx",
+      "date": null,
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Complete D-link IP Camera Setup Guide",
+      "url": "https://www.ispyconnect.com/camera/d-link",
+      "date": "2021-01-01",
+      "last_updated": "2024-09-28"
+    },
+    {
+      "title": "D-Link DCS-930L rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-930L_rev_A1",
+      "date": "2018-06-08",
+      "last_updated": "2025-06-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CS930LB1; KA2CS932LB1  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

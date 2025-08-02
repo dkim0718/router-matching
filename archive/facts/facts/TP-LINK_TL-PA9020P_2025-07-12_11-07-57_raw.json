@@ -1,0 +1,65 @@
+{
+  "id": "3b196819-bb03-4eae-8c61-5b2b7d96eb41",
+  "model": "sonar-pro",
+  "created": 1752332877,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://static.tp-link.com/TL-PA9020P%20KIT(US)_V2_Datasheet.pdf",
+    "https://static.tp-link.com/res/down/doc/TL-PA9020P_KIT(US)_V1_UG.pdf",
+    "https://www.tp-link.com/us/home-networking/powerline/tl-pa9020p-kit/",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TP-LINK",
+    "https://www.tp-link.com/us/user-guides/tl-pa9020pkit_v4/authentication"
+  ],
+  "search_results": [
+    {
+      "title": "AV2000 2-port Gigabit Passthrough Powerline Starter Kit",
+      "url": "https://static.tp-link.com/TL-PA9020P%20KIT(US)_V2_Datasheet.pdf",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "[PDF] TL-PA9020P - User Guide - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-PA9020P_KIT(US)_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "AV2000 2-Port Gigabit Passthrough Powerline Starter Kit",
+      "url": "https://www.tp-link.com/us/home-networking/powerline/tl-pa9020p-kit/",
+      "date": "2025-06-09",
+      "last_updated": "2025-06-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/TP-LINK - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TP-LINK",
+      "date": "2024-10-10",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "TL-PA9020P V4 User Guide - TP-Link",
+      "url": "https://www.tp-link.com/us/user-guides/tl-pa9020pkit_v4/authentication",
+      "date": "2019-10-09",
+      "last_updated": "2025-05-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7PA9020P  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

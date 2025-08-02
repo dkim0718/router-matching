@@ -1,0 +1,65 @@
+{
+  "id": "59bc0aa7-2240-425f-8d7a-be3d13972283",
+  "model": "sonar-pro",
+  "created": 1752336132,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Nortel_NetWave_AirSurfer_Pro",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.techinfodepot.shoutwiki.com/wiki/User:&Omega/List_of_Wireless_Modules_Devices",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Hitachi"
+  ],
+  "search_results": [
+    {
+      "title": "Nortel NetWave AirSurfer Pro - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Nortel_NetWave_AirSurfer_Pro",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "User:&Omega/List of Wireless Modules Devices - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/User:&Omega/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Hitachi - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Hitachi",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NALASPRO; RVW2330  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

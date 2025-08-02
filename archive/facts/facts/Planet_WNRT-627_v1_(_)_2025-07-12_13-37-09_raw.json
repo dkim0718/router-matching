@@ -1,0 +1,65 @@
+{
+  "id": "49407f82-f14a-4911-8556-6923f1104da5",
+  "model": "sonar-pro",
+  "created": 1752341828,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Planet_WNRT-627_v1",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.genians.com/platform/PLANET_WNRT-627_Wireless_Router/?infokey=bl6D6nlcQXMIvHWmIFCMTw%3D%3D",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Planet WNRT-627 v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Planet_WNRT-627_v1",
+      "date": "2024-03-09",
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PLANET WNRT-627 Wireless Router Platform Intelligence - GENIANS",
+      "url": "https://www.genians.com/platform/PLANET_WNRT-627_Wireless_Router/?infokey=bl6D6nlcQXMIvHWmIFCMTw%3D%3D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR841NXV7  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6869012a-bd47-4151-b4e8-cd42129e330e",
+  "model": "sonar-pro",
+  "created": 1752341507,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Cradlepoint-Inc",
+    "https://www.manua.ls/cradlepoint/mbr900/manual",
+    "https://www.manualpdf.in/cradlepoint/mbr900/manual",
+    "https://device.report/cradlepoint/mbr900",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Cradlepoint, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Cradlepoint-Inc",
+      "date": "2024-06-12",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "User manual Cradlepoint MBR900 (English - 2 pages)",
+      "url": "https://www.manua.ls/cradlepoint/mbr900/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User manual Cradlepoint MBR900 (English - 2 pages)",
+      "url": "https://www.manualpdf.in/cradlepoint/mbr900/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "mbr900 - CradlePoint, Inc. - device.report",
+      "url": "https://device.report/cradlepoint/mbr900",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SI5WRT383UV2  \nsources: [2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

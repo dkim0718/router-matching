@@ -1,0 +1,65 @@
+{
+  "id": "1c77944d-5ca5-4d39-b7e8-7acf2c66a639",
+  "model": "sonar-pro",
+  "created": 1752341111,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://emanual.robotis.com/docs/en/parts/controller/openrb-150/",
+    "https://forum.robotis.com/t/openrb-150-no-longer-recognises-dynamixel-xm430-w530/4623"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "OpenRB-150 - ROBOTIS e-Manual",
+      "url": "https://emanual.robotis.com/docs/en/parts/controller/openrb-150/",
+      "date": "2012-10-08",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "OpenRB-150 no longer recognises Dynamixel XM430-W530",
+      "url": "https://forum.robotis.com/t/openrb-150-no-longer-recognises-dynamixel-xm430-w530/4623",
+      "date": "2024-08-15",
+      "last_updated": "2024-09-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

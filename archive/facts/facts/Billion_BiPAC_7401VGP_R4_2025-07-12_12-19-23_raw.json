@@ -1,0 +1,65 @@
+{
+  "id": "c06700ad-181f-419a-be6d-07d4f38ea646",
+  "model": "sonar-pro",
+  "created": 1752337163,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 27,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.techinfodepot.shoutwiki.com/wiki/Billion_BiPAC_7401VGP_R4",
+    "https://techinfodepot.shoutwiki.com/wiki/Conexant",
+    "https://deviwiki.com/wiki/Billion_BiPAC_5200G_R4",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion"
+  ],
+  "search_results": [
+    {
+      "title": "Billion BiPAC 7401VGP R4 - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Billion_BiPAC_7401VGP_R4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Conexant - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Conexant",
+      "date": "2009-11-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Billion BiPAC 5200G R4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Billion_BiPAC_5200G_R4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Billion - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3BIL-7401VGPR4  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

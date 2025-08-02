@@ -1,0 +1,65 @@
+{
+  "id": "de37a216-ac0b-4da4-a2f1-0dd0f450466f",
+  "model": "sonar-pro",
+  "created": 1752342261,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 25,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Xirrus_XR-1000H_Series,_XR-1230H",
+    "https://www.hardreset.info/devices/xirrus/xirrus-xr-1000h-series-xr-1230h/faq/default-wi-fi-password/default-wifi-password/",
+    "https://wikidevi.wi-cat.ru/Xirrus_XR-520",
+    "https://techinfodepot.shoutwiki.com/wiki/STMicroelectronics",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Xirrus XR-1000H Series, XR-1230H - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Xirrus_XR-1000H_Series,_XR-1230H",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Xirrus XR-1000H Series, XR-1230H Default Wi-Fi Password, How To",
+      "url": "https://www.hardreset.info/devices/xirrus/xirrus-xr-1000h-series-xr-1230h/faq/default-wi-fi-password/default-wifi-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Xirrus XR-520 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Xirrus_XR-520",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "STMicroelectronics - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/STMicroelectronics",
+      "date": "2022-03-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SK6-XR1000H; SK6-XR520  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

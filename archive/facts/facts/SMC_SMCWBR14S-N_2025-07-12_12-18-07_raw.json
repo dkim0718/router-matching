@@ -1,0 +1,65 @@
+{
+  "id": "86190360-e8fa-439c-87aa-7f9c15b8731c",
+  "model": "sonar-pro",
+  "created": 1752337087,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+    "https://fcc.report/FCC-ID/YZKSMCWBR14SN5V2",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14S-N3",
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N4",
+    "https://www.techinfodepot.shoutwiki.com/wiki/SMC_SMCWBR14S-3GN"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14S-N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "FCC ID YZKSMCWBR14SN5V2",
+      "url": "https://fcc.report/FCC-ID/YZKSMCWBR14SN5V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14S-N3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14S-N3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC SMCWBR14S-N4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14S-3GN - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/SMC_SMCWBR14S-3GN",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWG7005B  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

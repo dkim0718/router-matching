@@ -1,0 +1,65 @@
+{
+  "id": "721d4b6c-51d8-4fef-9e84-eb6ca5aa1a68",
+  "model": "sonar-pro",
+  "created": 1752331385,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-655_rev_A4",
+    "https://fcc.report/FCC-ID/2AFZZ113SG/5348948.pdf",
+    "https://www.dlink.com/uk/en/products/dir-655-wireless-n-gigabit-router",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-655"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-655 rev A4",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-655_rev_A4",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC RF Test Report",
+      "url": "https://fcc.report/FCC-ID/2AFZZ113SG/5348948.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DIR-655 Wireless N Gigabit Router",
+      "url": "https://www.dlink.com/uk/en/products/dir-655-wireless-n-gigabit-router",
+      "date": "2018-05-14",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DIR-655",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-655",
+      "date": "2019-05-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR655A4  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

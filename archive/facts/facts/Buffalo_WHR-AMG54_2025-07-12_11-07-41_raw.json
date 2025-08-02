@@ -1,0 +1,65 @@
+{
+  "id": "ea1f615c-079c-4d08-8708-feae110e801b",
+  "model": "sonar-pro",
+  "created": 1752332861,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+    "https://device.report/buffalo/whr-g125",
+    "https://wikidevi.wi-cat.ru/Buffalo",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Default SSID (2.4GHz) - FC MODEL: WHR-HP-G54 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BUFFALO AirStation WHR-G125 - device.report",
+      "url": "https://device.report/buffalo/whr-g125",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo",
+      "date": "2022-12-03",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki - DD-WRT Forum",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed (Japan model; FCCID not applicable)\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a7b795f0-df3c-4956-a71d-9ead3e219a24",
+  "model": "sonar-pro",
+  "created": 1752331909,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://global.dlink.com.sg/site_support/starhub/downloads/DVG-N5402SP_V1.4Manual.pdf",
+    "https://fccid.io/KA2DVGG5402SP/Label/Label-874995",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://portforward.com/d-link/dvg-n5402sp/"
+  ],
+  "search_results": [
+    {
+      "title": "DVG-N5402SP VoIP Wireless Router User's Manual",
+      "url": "https://global.dlink.com.sg/site_support/starhub/downloads/DVG-N5402SP_V1.4Manual.pdf",
+      "date": "2011-03-30",
+      "last_updated": "2024-05-14"
+    },
+    {
+      "title": "DVGG5402SP VoIP Wireless Router Label Diagram FCC ID ...",
+      "url": "https://fccid.io/KA2DVGG5402SP/Label/Label-874995",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DVG-N5402SP Router Open Port Guide",
+      "url": "https://portforward.com/d-link/dvg-n5402sp/",
+      "date": "2024-05-24",
+      "last_updated": "2025-06-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DVGG5402SP  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

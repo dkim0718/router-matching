@@ -1,0 +1,65 @@
+{
+  "id": "8b88d2db-afbe-48e1-88cf-cd514eadb1c8",
+  "model": "sonar-pro",
+  "created": 1752333235,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.cellularforless.com/resources/userguides/CTR35_quick.pdf",
+    "https://customer.cradlepoint.com/s/article/CTR35",
+    "https://en.techinfodepot.shoutwiki.com/wiki/CradlePoint_CTR35",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/CradlePoint",
+    "https://fccid.io/UXX-CTR35"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] QUICK START GUIDE 1 ) - Cellular Accessories For Less",
+      "url": "https://www.cellularforless.com/resources/userguides/CTR35_quick.pdf",
+      "date": null,
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "CTR35 - Cradlepoint Connect",
+      "url": "https://customer.cradlepoint.com/s/article/CTR35",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CradlePoint CTR35 - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/CradlePoint_CTR35",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/CradlePoint ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/CradlePoint",
+      "date": "2019-12-12",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Cradlepoint, . Cellular Travel Router CTR35 FCC ID UXX-CTR35",
+      "url": "https://fccid.io/UXX-CTR35",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UXX-CTR35  \nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

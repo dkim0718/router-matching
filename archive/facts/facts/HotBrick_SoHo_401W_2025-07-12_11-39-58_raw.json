@@ -1,0 +1,65 @@
+{
+  "id": "ef7ba673-7568-4b8f-a348-a469cd3e9688",
+  "model": "sonar-pro",
+  "created": 1752334798,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/N7ZRT-710",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/AboCom_ARM914",
+    "https://www.keylessentryremotefob.com/blog/where-is-the-part-number-on-my-key-fob-a-stepbystep-guide-to-ordering-the-right-key-fob/",
+    "https://deviwiki.com/wiki/Airlink101_AR315W"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID N7ZRT-710 SOHO Router / SofaBox by Turbocomm Tech Inc.",
+      "url": "https://fccid.io/N7ZRT-710",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AboCom ARM914 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AboCom_ARM914",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Where is the Part Number on My Key Fob? A Step-by-Step Guide to ...",
+      "url": "https://www.keylessentryremotefob.com/blog/where-is-the-part-number-on-my-key-fob-a-stepbystep-guide-to-ordering-the-right-key-fob/",
+      "date": "2025-01-20",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "Airlink+ AR315W - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Airlink101_AR315W",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4ARM914  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

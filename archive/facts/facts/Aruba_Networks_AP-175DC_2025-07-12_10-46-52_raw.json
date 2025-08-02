@@ -1,0 +1,65 @@
+{
+  "id": "c40a9dee-55b9-4c0f-ad83-4bd9a2bec93b",
+  "model": "sonar-pro",
+  "created": 1752331612,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.securewirelessworks.com/datasheets/Access-Points/DS_AP175.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/Q9DAP175SDR/User-Manual/AP-175-Rev-05-1911940.pdf",
+    "https://fcc.report/FCC-ID/Q9DAPIN0114115",
+    "https://wikidevi.wi-cat.ru/Aruba_Networks"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] ArubA\u00ae AP-175 Access POint - SecureWirelessWorks.com",
+      "url": "https://www.securewirelessworks.com/datasheets/Access-Points/DS_AP175.pdf",
+      "date": null,
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Aruba AP-175 Outdoor Access Point - FCC ID",
+      "url": "https://fccid.io/Q9DAP175SDR/User-Manual/AP-175-Rev-05-1911940.pdf",
+      "date": null,
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "q9dapin0114115 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q9DAPIN0114115",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks",
+      "date": "2024-10-17",
+      "last_updated": "2024-10-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DAP175SDR  \nsources: [5][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "cf872155-30d8-42b0-af6f-fce42d94853c",
+  "model": "sonar-pro",
+  "created": 1752337567,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-626L_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://router-network.com/d-link/dir-626l-rev-a1",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1032233"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-626L rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-626L_rev_A1",
+      "date": "2012-07-26",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link - DIR-626L rev A1 Default Login and Password",
+      "url": "https://router-network.com/d-link/dir-626l-rev-a1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - D-Link DIR-826L - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1032233",
+      "date": "2016-04-14",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR626LA1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

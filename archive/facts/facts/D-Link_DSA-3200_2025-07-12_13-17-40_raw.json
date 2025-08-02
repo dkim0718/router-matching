@@ -1,0 +1,65 @@
+{
+  "id": "03e43c60-712e-466d-85d9-53cb7ba871c0",
+  "model": "sonar-pro",
+  "created": 1752340660,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/KA2",
+    "https://www.secureswitches.com/DES-3200-28.asp",
+    "https://deviwiki.com/wiki/D-Link_DSM-320"
+  ],
+  "search_results": [
+    {
+      "title": "Alpha Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "D-Link DES-3200-28 24-Port Fast Ethernet managed L2 switch",
+      "url": "https://www.secureswitches.com/DES-3200-28.asp",
+      "date": null,
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "D-Link DSM-320",
+      "url": "https://deviwiki.com/wiki/D-Link_DSM-320",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK2003120027-1  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

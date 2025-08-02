@@ -1,0 +1,65 @@
+{
+  "id": "f003c96a-f9ef-4904-8502-2426a9d4b674",
+  "model": "sonar-pro",
+  "created": 1752341933,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Sonos_Connect_(S15)",
+    "https://support.sonos.com/en-us/article/find-the-serial-number-and-pin-on-your-sonos-products",
+    "https://vowe.net/archives/016539.html",
+    "https://fccid.io/SBVRM013",
+    "https://fccid.io/SBVRM013/User-Manual/User-Manual-R1-3339523"
+  ],
+  "search_results": [
+    {
+      "title": "Sonos Connect (S15)",
+      "url": "https://deviwiki.com/wiki/Sonos_Connect_(S15)",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "Find the serial number and PIN on your Sonos products",
+      "url": "https://support.sonos.com/en-us/article/find-the-serial-number-and-pin-on-your-sonos-products",
+      "date": "2024-12-11",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "Sonos FCC Filings - vowe dot net",
+      "url": "https://vowe.net/archives/016539.html",
+      "date": "2017-08-28",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "Sonos, Inc. 802.11 b/g/n, 3x3, HT20 Device RM013 - FCC ID",
+      "url": "https://fccid.io/SBVRM013",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RM013 802.11 b/g/n, 3x3, HT20 Device User Manual Sonos ...",
+      "url": "https://fccid.io/SBVRM013/User-Manual/User-Manual-R1-3339523",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SBVRM013  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

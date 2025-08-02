@@ -1,0 +1,65 @@
+{
+  "id": "bf304d52-eb53-4805-b837-65da4419f549",
+  "model": "sonar-pro",
+  "created": 1752336847,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-300_rev_B1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/KA2DIR300B1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-600 rev B1/B2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-300 rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-300_rev_B1",
+      "date": "2018-06-09",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link WIRELESS G ROUTER DIR300B1 FCC ID KA2DIR300B1",
+      "url": "https://fccid.io/KA2DIR300B1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR300B1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

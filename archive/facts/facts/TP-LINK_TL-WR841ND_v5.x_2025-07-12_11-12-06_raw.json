@@ -1,0 +1,65 @@
+{
+  "id": "a2e08a81-ab59-406d-83a0-e54bb2549c74",
+  "model": "sonar-pro",
+  "created": 1752333126,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR841ND_v5.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841ND_v5.x",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR841ND_v7.x",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841n_v9",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR841ND"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR841ND v5.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR841ND_v5.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR841ND v5.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841ND_v5.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-30"
+    },
+    {
+      "title": "TP-LINK TL-WR841ND v7.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR841ND_v7.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link TL-WR841N(D) v9",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841n_v9",
+      "date": "2025-05-16",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TP-LINK TL-WR841ND - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR841ND",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR841NXV5  \nsources: [1];[2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

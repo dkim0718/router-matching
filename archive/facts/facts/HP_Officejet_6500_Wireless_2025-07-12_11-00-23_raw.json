@@ -1,0 +1,65 @@
+{
+  "id": "5fd56791-898c-4a81-9e75-f5945c61ac71",
+  "model": "sonar-pro",
+  "created": 1752332423,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/HP",
+    "https://www.toner2print.com/support/hp/all-in-one_inkjet/CB057A/",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+    "https://support.hp.com/in-en/document/c01636617",
+    "https://wikidevi.wi-cat.ru/HP"
+  ],
+  "search_results": [
+    {
+      "title": "HP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP officejet 6500 wireless all-in-one printer - e709n Parts List",
+      "url": "https://www.toner2print.com/support/hp/all-in-one_inkjet/CB057A/",
+      "date": "2025-01-01",
+      "last_updated": "2025-01-14"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/HP",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Printer Specifications for HP Officejet 6500 and ...",
+      "url": "https://support.hp.com/in-en/document/c01636617",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/HP",
+      "date": "2020-10-11",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: B94RSVLD0707\nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

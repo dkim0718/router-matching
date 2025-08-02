@@ -1,0 +1,65 @@
+{
+  "id": "29d25057-b984-45d6-84fc-163b2cb4955d",
+  "model": "sonar-pro",
+  "created": 1752341194,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 60,
+    "total_tokens": 120,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/2ACTO-APX120",
+    "https://infodepot.fandom.com/wiki/Tonze_AP-120"
+  ],
+  "search_results": [
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Sophos Sophos Access Point APX120 FCC ID 2ACTO-APX120",
+      "url": "https://fccid.io/2ACTO-APX120",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Tonze AP-120 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Tonze_AP-120",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5]\n\nThere is no publicly available FCC ID for the Tonze AP-120 based on current search results. The reference explicitly lists \"FCC ID = ?\" indicating that this information is not documented or may not exist for this device[5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

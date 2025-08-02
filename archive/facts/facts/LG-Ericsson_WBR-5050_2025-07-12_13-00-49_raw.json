@@ -1,0 +1,65 @@
+{
+  "id": "13a445e9-6f94-42db-9643-0a2f024fd166",
+  "model": "sonar-pro",
+  "created": 1752339649,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/LG-Ericsson_WBR-5050",
+    "https://fcc.report/company/Ericsson-Lg-Co-L-T-D",
+    "https://fcc.report/FCC-ID/U2M-SR7260/1524625.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/LG-Ericsson_WBR-5050"
+  ],
+  "search_results": [
+    {
+      "title": "LG-Ericsson WBR-5050 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LG-Ericsson_WBR-5050",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ericsson-LG Enterprise Co., Ltd. - FCC Report",
+      "url": "https://fcc.report/company/Ericsson-Lg-Co-L-T-D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "6710A2063640_WBR-5050 [V2]",
+      "url": "https://fcc.report/FCC-ID/U2M-SR7260/1524625.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LG-Ericsson WBR-5050",
+      "url": "https://wikidevi.wi-cat.ru/LG-Ericsson_WBR-5050",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR7260  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

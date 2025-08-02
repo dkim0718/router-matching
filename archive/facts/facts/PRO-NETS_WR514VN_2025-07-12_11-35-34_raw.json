@@ -1,0 +1,65 @@
+{
+  "id": "7661f185-2ded-4042-8de8-99a375fd08a0",
+  "model": "sonar-pro",
+  "created": 1752334534,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/PRO-NETS_WR514VN",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/RXZ-WR514R",
+    "https://fccid.io/MTR",
+    "https://wikidevi.wi-cat.ru/NetComm_NP740n"
+  ],
+  "search_results": [
+    {
+      "title": "PRO-NETS WR514VN - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/PRO-NETS_WR514VN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "RXZ-WR514R - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RXZ-WR514R",
+      "date": "2006-05-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Pro Nets Technology Corporation FCC ID Applications (MTR)",
+      "url": "https://fccid.io/MTR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NetComm NP740n - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/NetComm_NP740n",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RXZ-WM81RL  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

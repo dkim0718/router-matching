@@ -1,0 +1,65 @@
+{
+  "id": "bf0a062c-e6f1-47b7-a025-1a8d30e2a407",
+  "model": "sonar-pro",
+  "created": 1752343444,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 25,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/ADQ-HD3002/1813207.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/ADQ-HD3002",
+    "https://wikidevi.wi-cat.ru/List_of_Camera_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Dropcam_DROPCAM3-HD/B"
+  ],
+  "search_results": [
+    {
+      "title": "Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/ADQ-HD3002/1813207.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Dropcam, . IP wireless camera HD3002 FCC ID ADQ-HD3002",
+      "url": "https://fccid.io/ADQ-HD3002",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Camera Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Camera_Devices",
+      "date": "2024-11-17",
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "Dropcam DROPCAM3-HD/B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Dropcam_DROPCAM3-HD/B",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ADQ-HD3002  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

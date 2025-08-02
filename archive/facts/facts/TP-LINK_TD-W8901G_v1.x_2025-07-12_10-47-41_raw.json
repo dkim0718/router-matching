@@ -1,0 +1,65 @@
+{
+  "id": "f01361df-cb99-4f0a-b355-2cc8dbaf40cd",
+  "model": "sonar-pro",
+  "created": 1752331661,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TD-W8901G_v1.x",
+    "https://fccid.io/TE7TDW8901GV6/Internal-Photos/TD-W8901G-Intphoto-1490285",
+    "https://fccid.io/TE7TDW8901GV6/Label/TD-W8901G-Label-Location-1490284",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TD_series"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TD-W8901G v1.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TD-W8901G_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Technologies 54Mbps Wireless ADSL2+Modem Router",
+      "url": "https://fccid.io/TE7TDW8901GV6/Internal-Photos/TD-W8901G-Intphoto-1490285",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Technologies 54Mbps Wireless ADSL2+Modem Router",
+      "url": "https://fccid.io/TE7TDW8901GV6/Label/TD-W8901G-Label-Location-1490284",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK TD series",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TD_series",
+      "date": "2021-10-17",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW8901G  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e2b70fd5-c59e-408a-a9f6-3f985397451f",
+  "model": "sonar-pro",
+  "created": 1752331967,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 16,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ZME-MLWG3/User-Manual/User-Manual-2860889",
+    "https://media.kingston.com/support/downloads/mlw_user_manual_android.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://media.kingston.com/support/downloads/mlwg2_usermanual_android_v2.pdf",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Kingston Digital . MobileLite WIRELESS G3 (MLWG3 ... - FCC ID",
+      "url": "https://fccid.io/ZME-MLWG3/User-Manual/User-Manual-2860889",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User Manual",
+      "url": "https://media.kingston.com/support/downloads/mlw_user_manual_android.pdf",
+      "date": null,
+      "last_updated": "2024-10-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "MobileLite Wireless G2 5-in-1 Mobile Companion User ...",
+      "url": "https://media.kingston.com/support/downloads/mlwg2_usermanual_android_v2.pdf",
+      "date": null,
+      "last_updated": "2025-04-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZME-MLWG3\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

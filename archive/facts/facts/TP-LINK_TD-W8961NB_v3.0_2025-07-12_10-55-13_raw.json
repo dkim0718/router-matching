@@ -1,0 +1,65 @@
+{
+  "id": "78e7741f-8612-44aa-b6ae-f119e7ba3958",
+  "model": "sonar-pro",
+  "created": 1752332113,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 23,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TE7TDW8961NDV3",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TD-W8961_Series",
+    "https://device.report/tp-link",
+    "https://fccid.io/TE7TDW8961NDV3"
+  ],
+  "search_results": [
+    {
+      "title": "TE7TDW8961NDV3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7TDW8961NDV3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TP-LINK TD-W8961 Series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TD-W8961_Series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Device Database",
+      "url": "https://device.report/tp-link",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7TDW8961NDV3 300Mbps Wireless N ADSL2+ Modem ...",
+      "url": "https://fccid.io/TE7TDW8961NDV3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW8961NDV3  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

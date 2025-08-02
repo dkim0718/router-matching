@@ -1,0 +1,65 @@
+{
+  "id": "10687e97-2e62-4c4d-969c-8b049405c163",
+  "model": "sonar-pro",
+  "created": 1752338501,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/EnGenius_ESR-9750G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/EnGenius_ESR-9750",
+    "https://fcc.report/FCC-ID/A8J-EWS377AP",
+    "https://fcc.report/FCC-ID/U2M-SR97908002/959988.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ESR-9750G",
+      "url": "https://deviwiki.com/wiki/EnGenius_ESR-9750G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EnGenius ESR-9750",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_ESR-9750",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A8J-EWS377AP - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-EWS377AP",
+      "date": "2019-04-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "\u5200\u6a21\u5c3a\u5bf8\u5716",
+      "url": "https://fcc.report/FCC-ID/U2M-SR97908002/959988.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR97908002  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

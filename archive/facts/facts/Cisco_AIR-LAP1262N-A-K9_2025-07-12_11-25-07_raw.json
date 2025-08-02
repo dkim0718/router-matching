@@ -1,0 +1,65 @@
+{
+  "id": "e682f00c-0d77-46e7-9264-6248884a59db",
+  "model": "sonar-pro",
+  "created": 1752333907,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_AIR-LAP1262N-A-K9",
+    "https://fcc.report/FCC-ID/LDK102104",
+    "https://deviwiki.com/wiki/Cisco_AIR-LAP1262N-A-K9",
+    "https://www.plchardware.com/Products/CS-AIR-LAP1262N-A-K9-UPP.aspx",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_AIR-LAP1262N-A-K9"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco AIR-LAP1262N-A-K9",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_AIR-LAP1262N-A-K9",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "LDK102104 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/LDK102104",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco AIR-LAP1262N-A-K9",
+      "url": "https://deviwiki.com/wiki/Cisco_AIR-LAP1262N-A-K9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco AIR-LAP1262N-A-K9, Used PLCH Packaging - PLC Hardware",
+      "url": "https://www.plchardware.com/Products/CS-AIR-LAP1262N-A-K9-UPP.aspx",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco AIR-LAP1262N-A-K9 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_AIR-LAP1262N-A-K9",
+      "date": null,
+      "last_updated": "2024-07-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102073\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

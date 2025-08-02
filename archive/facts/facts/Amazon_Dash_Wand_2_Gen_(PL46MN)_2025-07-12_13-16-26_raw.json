@@ -1,0 +1,65 @@
+{
+  "id": "e7066c81-6436-4e81-b614-fdb79313f4ed",
+  "model": "sonar-pro",
+  "created": 1752340586,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 27,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://mpetroff.net/2016/12/second-generation-amazon-dash-wand-teardown/",
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_Devices",
+    "https://deviwiki.com/wiki/Amazon_Dash_Button_2_Gen_(JK29LP)",
+    "https://deviwiki.com/wiki/Amazon_Echo_Devices",
+    "https://deviwiki.com/wiki/Amazon_Dash_Button_1_Gen_(JK76PL)"
+  ],
+  "search_results": [
+    {
+      "title": "Second Generation Amazon Dash (Wand) Teardown - Matthew Petroff",
+      "url": "https://mpetroff.net/2016/12/second-generation-amazon-dash-wand-teardown/",
+      "date": "2016-12-31",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "Amazon Echo Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_Devices",
+      "date": "2024-03-13",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Amazon Dash Button 2 Gen (JK29LP) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Amazon_Dash_Button_2_Gen_(JK29LP)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Amazon Echo Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Amazon_Echo_Devices",
+      "date": "2019-04-14",
+      "last_updated": "2025-03-27"
+    },
+    {
+      "title": "Amazon Dash Button 1 Gen (JK76PL) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Amazon_Dash_Button_1_Gen_(JK76PL)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AETI-0610  \nsources: [2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

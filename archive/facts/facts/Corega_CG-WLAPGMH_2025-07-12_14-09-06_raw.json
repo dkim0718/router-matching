@@ -1,0 +1,65 @@
+{
+  "id": "57e6a5d1-7c92-459b-a106-2c871ff93bc5",
+  "model": "sonar-pro",
+  "created": 1752343746,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLAPGMH",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/allied-telesis",
+    "https://techinfodepot.shoutwiki.com/wiki/Airgo_Networks",
+    "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLBARGMH"
+  ],
+  "search_results": [
+    {
+      "title": "Corega CG-WLAPGMH - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLAPGMH",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Allied Telesis Holdings K.K. Device Database",
+      "url": "https://device.report/allied-telesis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Airgo Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Airgo_Networks",
+      "date": "2006-12-03",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "Corega CG-WLBARGMH - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLBARGMH",
+      "date": "2005-01-01",
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

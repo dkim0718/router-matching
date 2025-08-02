@@ -1,0 +1,65 @@
+{
+  "id": "572015d5-ca50-4427-b77a-84d4d301dfad",
+  "model": "sonar-pro",
+  "created": 1752331737,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ANATEL/00028-05-02468/Label_Anatel_HomePortal-1800HG/95796D34-2E70-40F4-9FA5-6EFB44A09441",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Property:FCC_ID",
+    "https://www.hardreset.info/devices/2wire/2wire-homeportal-1800hg/faq/connect-router/connect-router/",
+    "https://device.report/arris"
+  ],
+  "search_results": [
+    {
+      "title": "Label_Anatel_HomePortal 1800HG Selo Anatel Home Portal ...",
+      "url": "https://fccid.io/ANATEL/00028-05-02468/Label_Anatel_HomePortal-1800HG/95796D34-2E70-40F4-9FA5-6EFB44A09441",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Property:FCC ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Property:FCC_ID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Connect to the 2Wire HomePortal 1800HG router, How To",
+      "url": "https://www.hardreset.info/devices/2wire/2wire-homeportal-1800hg/faq/connect-router/connect-router/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "arris technology (shenzhen) co.,ltd - device.report",
+      "url": "https://device.report/arris",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PGR2WATHG01\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "aed0a241-d56f-453c-af5e-146bd662120b",
+  "model": "sonar-pro",
+  "created": 1752342278,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://portforward.com/davolink/dv-201-amr/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/RZEDV-201DM/User-Manual/User-Manual-409989",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/RZEDV-201DM"
+  ],
+  "search_results": [
+    {
+      "title": "Fastest Davolink DV-201 AMR Router Open Port Instructions",
+      "url": "https://portforward.com/davolink/dv-201-amr/",
+      "date": "2024-05-24",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DV-201DM VoIP Gateway User Manual FCC CERTIFICATION B ...",
+      "url": "https://fccid.io/RZEDV-201DM/User-Manual/User-Manual-409989",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "rzedv-201dm - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RZEDV-201DM",
+      "date": "2004-03-30",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RZEDV-201DM  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

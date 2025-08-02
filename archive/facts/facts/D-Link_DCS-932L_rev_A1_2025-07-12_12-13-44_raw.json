@@ -1,0 +1,65 @@
+{
+  "id": "18246085-c56d-47ce-99e4-1111ddb5983c",
+  "model": "sonar-pro",
+  "created": 1752336824,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/-/media/Consumer_Products/DCS/DCS%20932L/Manuals/DE_Manual_DCS932L_RevA.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DCS-942L",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/D-Link_Cameras_series_DCS",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-933L_rev_A2",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-932L_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] D-Link DCS-932L User Manual",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DCS/DCS%20932L/Manuals/DE_Manual_DCS932L_RevA.pdf",
+      "date": "2010-04-11",
+      "last_updated": "2024-05-09"
+    },
+    {
+      "title": "D-Link DCS-942L",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCS-942L",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices/D-Link Cameras series DCS ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/D-Link_Cameras_series_DCS",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DCS-933L rev A2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-933L_rev_A2",
+      "date": "2013-02-04",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DCS-932L rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-932L_rev_A1",
+      "date": "2015-07-22",
+      "last_updated": "2025-03-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CS932LA1  \nsources: [2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

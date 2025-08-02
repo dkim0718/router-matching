@@ -1,0 +1,65 @@
+{
+  "id": "5beed472-93da-411f-8c4e-bf8444fbbf2f",
+  "model": "sonar-pro",
+  "created": 1752339759,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 103,
+    "total_tokens": 165,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+    "https://ads.usr.com/support/product-code.asp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://support.usr.com/support/8011/8011-ug/seven.html"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/USRobotics ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USRobotics Product Code Finder",
+      "url": "https://ads.usr.com/support/product-code.asp",
+      "date": "2003-01-01",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Wireless Cable/DSL Router User Guide (Windows 95, 98, 2000, NT ...",
+      "url": "https://support.usr.com/support/8011/8011-ug/seven.html",
+      "date": "2000-01-01",
+      "last_updated": "2025-05-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the provided results for the USRobotics USR8011. The most relevant source lists other USRobotics FCC IDs (for example, USR2450: LLM007WL11000-2) but does not specify the FCCID for the USR8011 itself[1]. If you require the exact FCCID, it is recommended to check the device label or search the FCC database directly[3][4].\n\nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

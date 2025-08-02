@@ -1,0 +1,65 @@
+{
+  "id": "34db8073-d276-44b4-8a34-4ed78e19b3ee",
+  "model": "sonar-pro",
+  "created": 1752335515,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 25,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C3150_v2.x",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C3150",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C3150_v2.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C3150",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C3150_v2.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer C3150 v2.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_C3150_v2.x",
+      "date": null,
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "TP-LINK Archer C3150 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C3150",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "TP-LINK Archer C3150 v2.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C3150_v2.x",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer C3150 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C3150",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "TP-LINK Archer C3150 v2.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C3150_v2.x",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C3150V2  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

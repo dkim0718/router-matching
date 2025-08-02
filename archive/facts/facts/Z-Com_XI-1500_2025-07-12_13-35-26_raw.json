@@ -1,0 +1,65 @@
+{
+  "id": "5ffa1d7d-88bc-4c86-8ef7-6addab77ddce",
+  "model": "sonar-pro",
+  "created": 1752341726,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Z-Com_XI-1500",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/M4Y-03500/296472.pdf",
+    "https://fcc.report/FCC-ID/M4Y-06250/325605.pdf",
+    "https://wikidevi.wi-cat.ru/Z-Com_XI-300"
+  ],
+  "search_results": [
+    {
+      "title": "Z-Com XI-1500",
+      "url": "https://deviwiki.com/wiki/Z-Com_XI-1500",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "22Mbps Wireless LAN PC Card FCC ID. : M4Y-03500 MODEL",
+      "url": "https://fcc.report/FCC-ID/M4Y-03500/296472.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID",
+      "url": "https://fcc.report/FCC-ID/M4Y-06250/325605.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Z-Com XI-300",
+      "url": "https://wikidevi.wi-cat.ru/Z-Com_XI-300",
+      "date": "2021-10-21",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-0325H  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c13c2d63-9f6b-46b5-a8da-5ff846f9482e",
+  "model": "sonar-pro",
+  "created": 1752335260,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://archive.org/download/manualsonline-id-581558fe-e595-4e3b-b8bc-cd7389ed472e/581558fe-e595-4e3b-b8bc-cd7389ed472e.pdf",
+    "https://deviwiki.com/wiki/Proxim_Skyline_473a",
+    "https://deviwiki.com/wiki/Asante_FriendlyNET_AL1011",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Netgear_MA401_rev_A"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FriendlyNET\u2122 Cable/DSL Router - Internet Archive",
+      "url": "https://archive.org/download/manualsonline-id-581558fe-e595-4e3b-b8bc-cd7389ed472e/581558fe-e595-4e3b-b8bc-cd7389ed472e.pdf",
+      "date": null,
+      "last_updated": "2024-12-11"
+    },
+    {
+      "title": "Proxim Skyline 473a - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Proxim_Skyline_473a",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Asante FriendlyNET AL1011 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Asante_FriendlyNET_AL1011",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear MA401 rev A - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_MA401_rev_A",
+      "date": "2013-11-04",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PD5LMWP100  \nsources: [2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

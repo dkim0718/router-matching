@@ -1,0 +1,65 @@
+{
+  "id": "d28f4ba2-0bfc-4f28-8adb-c76894014e84",
+  "model": "sonar-pro",
+  "created": 1752334239,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.mythtv.org/wiki/Silicondust_HDHomeRun_Prime",
+    "http://info.hdhomerun.com/info/prime:diagnostics",
+    "https://forum.silicondust.com/forum/viewtopic.php?t=10490&start=45",
+    "http://info.hdhomerun.com/info/prime:faq",
+    "https://www.silicondust.com/hdhomerun/hdhomerun_install.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Silicondust HDHomeRun Prime - MythTV Official Wiki",
+      "url": "https://www.mythtv.org/wiki/Silicondust_HDHomeRun_Prime",
+      "date": "2019-01-19",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "Basic Diagnostics for HDHomeRun PRIME",
+      "url": "http://info.hdhomerun.com/info/prime:diagnostics",
+      "date": "2019-12-29",
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "CableCARD Activation Hotlines/Websites - Page 4 - Silicondust",
+      "url": "https://forum.silicondust.com/forum/viewtopic.php?t=10490&start=45",
+      "date": "2018-04-10",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "HDHomeRun PRIME FAQ",
+      "url": "http://info.hdhomerun.com/info/prime:faq",
+      "date": "2025-04-01",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "HDHomeRun\u00ae Installation Instructions (20121008)",
+      "url": "https://www.silicondust.com/hdhomerun/hdhomerun_install.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HDHR3-CC  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

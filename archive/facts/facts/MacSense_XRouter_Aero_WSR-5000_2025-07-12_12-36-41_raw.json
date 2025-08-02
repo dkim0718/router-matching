@@ -1,0 +1,65 @@
+{
+  "id": "82561f5c-ccab-433a-b4a2-109523874a3a",
+  "model": "sonar-pro",
+  "created": 1752338201,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 85,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/MacSense_XRouter_Aero_WSR-5000",
+    "https://www.macsense.com/SpecSheet/WSR-5000/WSR-5000_User%20Manual.pdf",
+    "https://fccid.io",
+    "https://fcc.report/FCC-ID/2BADE-SEISECSTRX"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MacSense XRouter Aero WSR-5000",
+      "url": "https://wikidevi.wi-cat.ru/MacSense_XRouter_Aero_WSR-5000",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Networking the Future User Manual WSR-5000 XRouter Aero",
+      "url": "https://www.macsense.com/SpecSheet/WSR-5000/WSR-5000_User%20Manual.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "FCC ID 2BADE-SEISECSTRX",
+      "url": "https://fcc.report/FCC-ID/2BADE-SEISECSTRX",
+      "date": "2023-05-30",
+      "last_updated": "2025-03-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in search results  \nsources: [2][3]\n\nBased on available results, the specific FCCID for the MacSense XRouter Aero WSR-5000 is not listed or directly searchable in the provided sources. The user manual acknowledges FCC certification, but does not state the FCCID itself[3]. No database result among the sources delivers the FCCID for this model[2][3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

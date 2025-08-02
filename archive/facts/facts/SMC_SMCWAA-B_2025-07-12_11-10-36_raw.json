@@ -1,0 +1,65 @@
+{
+  "id": "ec411b0c-4fba-4890-9373-95dc42f976ca",
+  "model": "sonar-pro",
+  "created": 1752333036,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AJE7SMC-WEX05",
+    "https://fccid.io/SMC-7K5",
+    "https://fcc.report/FCC-ID/IXMWAA-B-AGB-01/386839.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC"
+  ],
+  "search_results": [
+    {
+      "title": "SMC Wireless I/O Device SMC-WEX05 FCC ID 2AJE7SMC ...",
+      "url": "https://fccid.io/2AJE7SMC-WEX05",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SHENZHEN HOLATEK ,. Smart projector 7K5 FCC ID SMC-7K5",
+      "url": "https://fccid.io/SMC-7K5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ACDSeePrint Job",
+      "url": "https://fcc.report/FCC-ID/IXMWAA-B-AGB-01/386839.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/SMC - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+      "date": "2020-12-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IXMWAA-B-AGB-01  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

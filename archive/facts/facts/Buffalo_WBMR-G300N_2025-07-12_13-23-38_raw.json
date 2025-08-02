@@ -1,0 +1,65 @@
+{
+  "id": "09d96f3f-ae40-409a-9070-864f91a665f3",
+  "model": "sonar-pro",
+  "created": 1752341018,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://c85091.ssl.cf0.rackcdn.com/WHR-HP-GN_man.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://fccid.io/FDI-09101561/Letter/PoA-1208137.pdf",
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_whr-hp-gn_v1",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WBMR-G300N"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] WHR-HP-GN - Rackcdn.com",
+      "url": "https://c85091.ssl.cf0.rackcdn.com/WHR-HP-GN_man.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "Untitled - FCC ID",
+      "url": "https://fccid.io/FDI-09101561/Letter/PoA-1208137.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WHR-HP-GN v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_whr-hp-gn_v1",
+      "date": "2025-05-16",
+      "last_updated": "2025-02-26"
+    },
+    {
+      "title": "Buffalo WBMR-G300N - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WBMR-G300N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

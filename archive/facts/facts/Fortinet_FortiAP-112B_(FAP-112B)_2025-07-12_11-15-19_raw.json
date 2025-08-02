@@ -1,0 +1,65 @@
+{
+  "id": "6f9ae7ba-ed16-42c0-ba12-f286850c2042",
+  "model": "sonar-pro",
+  "created": 1752333319,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.avfirewalls.co.uk/datasheets/fortiap/fortiap-112b.pdf",
+    "https://wireless.optrics.com/downloads/fortinet/FortiAP-112B-datasheet.pdf",
+    "https://www.avfirewalls.com/FortiAP-112B.asp",
+    "https://fcc.report/FCC-ID/TVE-220103",
+    "https://deviwiki.com/wiki/Fortinet_FortiAP-112B_(FAP-112B)"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FortiAP-112B Datasheet",
+      "url": "https://www.avfirewalls.co.uk/datasheets/fortiap/fortiap-112b.pdf",
+      "date": null,
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "[PDF] FortiAP-112B datasheet - Wireless Solutions",
+      "url": "https://wireless.optrics.com/downloads/fortinet/FortiAP-112B-datasheet.pdf",
+      "date": null,
+      "last_updated": "2024-02-27"
+    },
+    {
+      "title": "Fortinet FortiAP 112B Wireless Access Pointt - AVFirewalls.com",
+      "url": "https://www.avfirewalls.com/FortiAP-112B.asp",
+      "date": null,
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TVE-220103 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TVE-220103",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fortinet FortiAP-112B (FAP-112B) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Fortinet_FortiAP-112B_(FAP-112B)",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ENS200  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

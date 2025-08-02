@@ -1,0 +1,65 @@
+{
+  "id": "c3d6d7eb-bc48-4733-a22c-96ef235b7c01",
+  "model": "sonar-pro",
+  "created": 1752343841,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 60,
+    "total_tokens": 126,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv7518pw",
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://aparcar.org/openwrt-devices/devices/arcadyanastoria_arv7510pw22/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan / Astoria ARV7518PW - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv7518pw",
+      "date": "2025-05-14",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Info about arcadyanastoria_arv7510pw22 | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/arcadyanastoria_arv7510pw22/",
+      "date": "2018-06-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\nsources: [2][3][5]\n\nThe search results do not provide a specific FCCID for the Arcadyan / Astoria ARV7510PW. Several resources list technical specifications and related models, but none include the FCC ID for this particular device."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

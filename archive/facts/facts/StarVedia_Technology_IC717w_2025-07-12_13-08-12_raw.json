@@ -1,0 +1,65 @@
+{
+  "id": "06bd49c9-d017-4ed2-b5ca-38c366e2b8a6",
+  "model": "sonar-pro",
+  "created": 1752340092,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/StarVedia_Technology_IC717w",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/N5C90172201/amp",
+    "https://fccid.io/N5C90172201/Test-Setup-Photos/Test-Setup-Photo-DTS-3172344.html",
+    "https://wikidevi.wi-cat.ru/List_of_Camera_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "StarVedia Technology IC717w - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/StarVedia_Technology_IC717w",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID N5C90172201 Full HD IP CAM by StarVedia Technology Inc",
+      "url": "https://fccid.io/N5C90172201/amp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "90172201 Full HD IP CAM Test Setup Photos 1 StarVedia Technology",
+      "url": "https://fccid.io/N5C90172201/Test-Setup-Photos/Test-Setup-Photo-DTS-3172344.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Camera Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Camera_Devices",
+      "date": "2024-11-17",
+      "last_updated": "2025-04-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N5C90171701  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "3b4183a8-fe7d-4632-95bd-a718bd389c34",
+  "model": "sonar-pro",
+  "created": 1752339862,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-842_rev_G1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-842_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DIR-842_rev_A1",
+    "https://fccid.io/KA2IR842C1/User-Manual/User-Manual-3443404",
+    "https://fcc.report/FCC-ID/KA2IR842C1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-842 rev G1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-842_rev_G1",
+      "date": "2021-03-02",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "D-Link DIR-842 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-842_rev_A1",
+      "date": "2015-07-27",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "D-Link DIR-842 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-842_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "User Manual - D Link AC1200 Wi-Fi Gigabit Router - FCC ID",
+      "url": "https://fccid.io/KA2IR842C1/User-Manual/User-Manual-3443404",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "KA2IR842C1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2IR842C1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR842C1  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

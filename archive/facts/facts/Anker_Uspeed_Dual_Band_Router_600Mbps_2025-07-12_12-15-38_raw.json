@@ -1,0 +1,65 @@
+{
+  "id": "33e6ba59-db34-4c80-8e57-2f879d4547d7",
+  "model": "sonar-pro",
+  "created": 1752336938,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 12,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Anker",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/TE7WDR3600",
+    "https://fcc.report/FCC-ID/PY309300116",
+    "https://techinfodepot.shoutwiki.com/wiki/Anker_Uspeed_Dual_Band_Router_600Mbps"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Anker - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Anker",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID TE7WDR3600 N600 Wireless Dual Band Gigabit ...",
+      "url": "https://fccid.io/TE7WDR3600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY309300116 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY309300116",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Anker Uspeed Dual Band Router 600Mbps - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Anker_Uspeed_Dual_Band_Router_600Mbps",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N6  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

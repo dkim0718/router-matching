@@ -1,0 +1,65 @@
+{
+  "id": "595ce097-0d54-47cb-a934-aa463e992cac",
+  "model": "sonar-pro",
+  "created": 1752334739,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Huawei_HG255s",
+    "https://deviwiki.com/wiki/Huawei_HG255s",
+    "https://openwrt.org/toh/hwdata/huawei/huawei_hg253s_v2",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Huawei",
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG253s_v2"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei HG255s - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei_HG255s",
+      "date": "2021-02-08",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "Huawei HG255s - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Huawei_HG255s",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-10"
+    },
+    {
+      "title": "Huawei HG253s v2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/huawei/huawei_hg253s_v2",
+      "date": "2025-05-15",
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Huawei - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Huawei",
+      "date": "2020-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Huawei HG253s v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG253s_v2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

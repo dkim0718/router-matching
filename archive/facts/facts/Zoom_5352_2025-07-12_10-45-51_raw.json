@@ -1,0 +1,65 @@
+{
+  "id": "f9ae46e2-0f1d-44ae-8c02-a08e8b9d110c",
+  "model": "sonar-pro",
+  "created": 1752331551,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 15,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.neweggbusiness.com/product/product.aspx?item=9b-33-892-003",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/5815352",
+    "https://www.tonercable.com/pdf/Zoom_5352_Quick_Start.pdf",
+    "https://deviwiki.com/wiki/Zoom_5352"
+  ],
+  "search_results": [
+    {
+      "title": "Zoom 5352-00-00 DOCSIS 3.0 Cable Modem/Router With ...",
+      "url": "https://www.neweggbusiness.com/product/product.aspx?item=9b-33-892-003",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "5815352 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/5815352",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZOOM WIRELESS-N USB ADAPTER QUICK START",
+      "url": "https://www.tonercable.com/pdf/Zoom_5352_Quick_Start.pdf",
+      "date": null,
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "Zoom 5352",
+      "url": "https://deviwiki.com/wiki/Zoom_5352",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDN1103WL  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

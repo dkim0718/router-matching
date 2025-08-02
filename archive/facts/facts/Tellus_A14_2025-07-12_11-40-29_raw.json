@@ -1,0 +1,65 @@
+{
+  "id": "4dc5ad8d-08be-4125-916e-8c24d3cd31ce",
+  "model": "sonar-pro",
+  "created": 1752334829,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 21,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.mouser.lt/pdfDocs/LEXI-R520_DataSheet.pdf",
+    "https://fcc.report/FCC-ID/2BDWL2417248"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": null,
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] LEXI-R520 - \u201eMouser Electronics\u201c Lietuva",
+      "url": "https://www.mouser.lt/pdfDocs/LEXI-R520_DataSheet.pdf",
+      "date": "2024-03-14",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "FCC ID 2BDWL2417248",
+      "url": "https://fcc.report/FCC-ID/2BDWL2417248",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

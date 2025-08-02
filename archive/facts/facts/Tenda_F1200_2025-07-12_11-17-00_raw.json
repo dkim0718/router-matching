@@ -1,0 +1,65 @@
+{
+  "id": "76b8b66a-271b-406c-ab1b-9dee58fbdb68",
+  "model": "sonar-pro",
+  "created": 1752333420,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_FH1202",
+    "https://fcc.report/FCC-ID/V7TF1200",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://fccid.io/V7TF1200",
+    "https://fcc.report/FCC-ID/V7TAC23"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda FH1202 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_FH1202",
+      "date": "2014-07-15",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "V7TF1200 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TF1200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a Tenda device",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID V7TF1200 Wireless AC1200 Dual-band Router by ...",
+      "url": "https://fccid.io/V7TF1200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V7TAC23 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TAC23",
+      "date": "2020-03-10",
+      "last_updated": "2025-05-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TF1200  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "da57b59c-3ca1-4f06-a9b3-3f7be580c511",
+  "model": "sonar-pro",
+  "created": 1752332373,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 31,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DSL-2640_series",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/KA2DSL-2640U"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2640 series",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2640_series",
+      "date": "2016-11-22",
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "DSL-2640U ADSL2+ 4-port Wireless Router Label Diagram ...",
+      "url": "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID KA2DSL-2640U ADSL2+ 4-port Wireless Router by D ...",
+      "url": "https://fccid.io/KA2DSL-2640U",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DSL-2640U; MSQAAM6KVIB6  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

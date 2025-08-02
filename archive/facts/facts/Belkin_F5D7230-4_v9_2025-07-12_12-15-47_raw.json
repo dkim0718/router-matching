@@ -1,0 +1,65 @@
+{
+  "id": "b61e87ba-b7bc-44d1-9ed0-7aab6e586fde",
+  "model": "sonar-pro",
+  "created": 1752336947,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v9",
+    "https://deviwiki.com/wiki/Belkin_F5D7230-4_v1",
+    "https://fcc.report/FCC-ID/K7SF5D7230-4",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7230-4_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7230-4_v6"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D7230-4 v9",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v9",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "Belkin F5D7230-4 v1",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D7230-4_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF5D7230-4",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7230-4",
+      "date": "2004-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D7230-4 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7230-4_v2",
+      "date": "2004-09-12",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "Belkin F5D7230-4 v6 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7230-4_v6",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7230E  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

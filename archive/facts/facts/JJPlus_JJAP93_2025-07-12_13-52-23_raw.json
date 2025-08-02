@@ -1,0 +1,65 @@
+{
+  "id": "3fdaf82f-0a81-49af-bf37-e769f16488ab",
+  "model": "sonar-pro",
+  "created": 1752342743,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.keylessentryremotefob.com/blog/where-is-the-part-number-on-my-key-fob-a-stepbystep-guide-to-ordering-the-right-key-fob/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://fccid.io",
+    "https://www.fcc.gov/licensing-databases/search-fcc-databases"
+  ],
+  "search_results": [
+    {
+      "title": "Where is the Part Number on My Key Fob? A Step-by- ...",
+      "url": "https://www.keylessentryremotefob.com/blog/where-is-the-part-number-on-my-key-fob-a-stepbystep-guide-to-ordering-the-right-key-fob/",
+      "date": "2025-01-20",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Search FCC Databases",
+      "url": "https://www.fcc.gov/licensing-databases/search-fcc-databases",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TFB-AP93  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

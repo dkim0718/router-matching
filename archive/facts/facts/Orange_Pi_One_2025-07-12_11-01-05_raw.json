@@ -1,0 +1,65 @@
+{
+  "id": "29aa0259-1513-4fac-a782-dc59462b79d0",
+  "model": "sonar-pro",
+  "created": 1752332465,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 101,
+    "total_tokens": 159,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Orange_Pi_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://forum.armbian.com/topic/6012-solved-orange-pi-zero-usb-dongle-cant-be-detect/",
+    "https://fccid.io/2AQ9Y-ZEROLTS"
+  ],
+  "search_results": [
+    {
+      "title": "Orange Pi series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Orange_Pi_series",
+      "date": "2025-06-18",
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "[Solved] - Orange Pi Zero - USB dongle can't be detect",
+      "url": "https://forum.armbian.com/topic/6012-solved-orange-pi-zero-usb-dongle-cant-be-detect/",
+      "date": "2017-12-23",
+      "last_updated": "2024-11-28"
+    },
+    {
+      "title": "FCC ID 2AQ9Y-ZEROLTS Orange Pi Zero LTS by Shenzhen ...",
+      "url": "https://fccid.io/2AQ9Y-ZEROLTS",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4]\n\nNo FCCID specific to the Orange Pi One could be located in the provided results. While there are FCCIDs for other Orange Pi models like the Orange Pi 3 LTS and Zero 2W (e.g., 2AQ9Y-OPI3LTS), there is no indication that the Orange Pi One itself has an FCCID or an associated wireless module approved under its own identifier in the available sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

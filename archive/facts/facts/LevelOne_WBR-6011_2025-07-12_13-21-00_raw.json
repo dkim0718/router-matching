@@ -1,0 +1,65 @@
+{
+  "id": "e0038040-5fde-440f-bde9-6cca308d4556",
+  "model": "sonar-pro",
+  "created": 1752340860,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/LevelOne",
+    "https://wikidevi.wi-cat.ru/LevelOne_WBR-6011"
+  ],
+  "search_results": [
+    {
+      "title": "List of LevelOne Wireless Devices - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SerComm - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+      "date": "2009-08-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/LevelOne - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/LevelOne",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LevelOne WBR-6011 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/LevelOne_WBR-6011",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27IP1006RRV2  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

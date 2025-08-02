@@ -1,0 +1,65 @@
+{
+  "id": "a27ab5a2-e26d-41db-a4a2-f09a3c782913",
+  "model": "sonar-pro",
+  "created": 1752335205,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.goldenbd.com/lb-link-bl-w1200m-dual-brand-gigabit-1200mbps",
+    "https://wikidevi.wi-cat.ru/LB-LINK_BL-W1200",
+    "https://techinfodepot.shoutwiki.com/wiki/LB-LINK_BL-W1200",
+    "https://openwrt.org/toh/lb-link/bl-w1200",
+    "https://fccid.io/S8J-W1200/User-Manual/User-Manual-3072496"
+  ],
+  "search_results": [
+    {
+      "title": "LBLINK 1200M DUAL BRAND Gigabit 1200Mbps Router",
+      "url": "https://www.goldenbd.com/lb-link-bl-w1200m-dual-brand-gigabit-1200mbps",
+      "date": "2020-01-01",
+      "last_updated": "2024-12-31"
+    },
+    {
+      "title": "LB-LINK BL-W1200 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/LB-LINK_BL-W1200",
+      "date": "2020-05-18",
+      "last_updated": null
+    },
+    {
+      "title": "LB-LINK BL-W1200 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LB-LINK_BL-W1200",
+      "date": "2016-08-24",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "[OpenWrt Wiki] LB-LINK BL-W1200",
+      "url": "https://openwrt.org/toh/lb-link/bl-w1200",
+      "date": "2024-02-12",
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "W1200 1200Mbps Wireless Dual Band 11AC Gigabit Router User ...",
+      "url": "https://fccid.io/S8J-W1200/User-Manual/User-Manual-3072496",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S8J-W1200  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

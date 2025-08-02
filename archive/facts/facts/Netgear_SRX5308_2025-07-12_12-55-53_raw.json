@@ -1,0 +1,65 @@
+{
+  "id": "acc3936e-8cd7-4822-9609-b8fd78f966f7",
+  "model": "sonar-pro",
+  "created": 1752339353,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 27,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY320200498",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.downloads.netgear.com/files/GDC/datasheet/en/SRX5308.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID PY320200498",
+      "url": "https://fcc.report/FCC-ID/PY320200498",
+      "date": "2020-11-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] ProSafe\u00ae Quad WAN Gigabit SSL VPN Firewall Data Sheet SRX5308",
+      "url": "https://www.downloads.netgear.com/files/GDC/datasheet/en/SRX5308.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\n\nsources: [1], [2], [3], [4], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

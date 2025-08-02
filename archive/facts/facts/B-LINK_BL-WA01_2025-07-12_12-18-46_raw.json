@@ -1,0 +1,65 @@
+{
+  "id": "0cf81003-f8c2-4d01-b1ca-fa5bb27969d0",
+  "model": "sonar-pro",
+  "created": 1752337125,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Ralink_RT5350",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/Ralink_RT5350",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/B-LINK_BL-WA01"
+  ],
+  "search_results": [
+    {
+      "title": "Ralink RT5350 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Ralink_RT5350",
+      "date": "2018-02-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Ralink RT5350",
+      "url": "https://wikidevi.wi-cat.ru/Ralink_RT5350",
+      "date": "2018-02-07",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "B-LINK BL-WA01 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/B-LINK_BL-WA01",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X2NBL-WAXX  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "817a19ff-525a-4ea7-85a7-a381cbce4fd5",
+  "model": "sonar-pro",
+  "created": 1752343515,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 48,
+    "total_tokens": 114,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7r_wdr7500_v2_cn",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR7500_v2.x",
+    "https://deviwiki.com/wiki/TP-LINK",
+    "https://wikidevi.wi-cat.ru/TP-LINK"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Archer C7R WDR7500 v2.0 (CN) - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7r_wdr7500_v2_cn",
+      "date": "2025-05-13",
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK TL-WDR7500 v2.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR7500_v2.x",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK",
+      "date": "2018-03-12",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK",
+      "date": "2023-01-23",
+      "last_updated": "2025-05-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The TP-LINK TL-WDR7500 v2.x does not have an FCCID, as confirmed by TechInfoDepot, which explicitly states \"Has FCC ID. No\"[3].\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

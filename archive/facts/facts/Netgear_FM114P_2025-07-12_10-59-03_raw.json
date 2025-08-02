@@ -1,0 +1,65 @@
+{
+  "id": "338b4d1d-dac8-4231-bad3-1e21d7b18fe5",
+  "model": "sonar-pro",
+  "created": 1752332343,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PY3FWG114PV2",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_FM114P",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/netgear"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID PY3FWG114PV2 ProSafe 802.11g Wireless Firewall/Print ...",
+      "url": "https://fccid.io/PY3FWG114PV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear FM114P - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_FM114P",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "NETGEAR Device Database",
+      "url": "https://device.report/netgear",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O6M-WM300  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

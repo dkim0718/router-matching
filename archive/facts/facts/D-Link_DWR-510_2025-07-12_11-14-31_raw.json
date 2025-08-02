@@ -1,0 +1,65 @@
+{
+  "id": "9f9a39d9-dfc5-4d43-a0bc-c00a1b2e264d",
+  "model": "sonar-pro",
+  "created": 1752333271,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://dlinkmea.com/upload/downloadable/DWR_510_A1_Manual_v1_10_WW__57e228fb30a4a.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/KA2WR510A1/1508861.pdf",
+    "https://fccid.io/KA2DWL-510A1",
+    "https://fcc.report/FCC-ID/KA2WR510A1/1508854.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] D-Link DWR-510 User Manual",
+      "url": "https://dlinkmea.com/upload/downloadable/DWR_510_A1_Manual_v1_10_WW__57e228fb30a4a.pdf",
+      "date": null,
+      "last_updated": "2025-04-02"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2WR510A1/1508861.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID KA2DWL-510A1 802.1 lb WIRELESS PCI ADAPTOR ...",
+      "url": "https://fccid.io/KA2DWL-510A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Photographs of EUT 2. Internal Photograph of EUT - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2WR510A1/1508854.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WR510A1  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

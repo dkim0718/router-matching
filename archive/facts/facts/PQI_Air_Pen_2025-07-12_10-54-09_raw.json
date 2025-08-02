@@ -1,0 +1,65 @@
+{
+  "id": "7695e0aa-1240-4a9e-b9b4-237280147d00",
+  "model": "sonar-pro",
+  "created": 1752332049,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 124,
+    "total_tokens": 183,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.exploit-db.com/exploits/39659",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "http://www.akcesoriapc.pl/instr/pqi_air-pen_um.pdf",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "PQI Air Pen Express 6W51-0000R2/6W51-0000R2XXX - Exploit-DB",
+      "url": "https://www.exploit-db.com/exploits/39659",
+      "date": "2016-04-04",
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] PQI Air Pen - User's Manual - AkcesoriaPC",
+      "url": "http://www.akcesoriapc.pl/instr/pqi_air-pen_um.pdf",
+      "date": null,
+      "last_updated": "2025-04-25"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no direct FCC ID listed for the PQI Air Pen in the provided search results. Source [4] (the user manual) states the device complies with FCC regulations but does not display the actual FCC ID. However, in the context of exploit documentation for the PQI Air Pen Express, there is a model number\u20146W51-0000R2/6W51-0000R2XXX\u2014which sometimes forms part of an FCC ID, but this alone does not constitute a confirmed FCC ID for regulatory lookup[1][4].\n\nsources: [1]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

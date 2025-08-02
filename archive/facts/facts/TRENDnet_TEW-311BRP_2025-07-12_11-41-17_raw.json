@@ -1,0 +1,65 @@
+{
+  "id": "a350f133-c3e3-454c-8dec-006fd7fd216a",
+  "model": "sonar-pro",
+  "created": 1752334877,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 33,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.trendnet.com/products/TEW-311BRP",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/XU8TEW831DR",
+    "https://router-network.com/trendnet/tew-311brp",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-231BRP_V1"
+  ],
+  "search_results": [
+    {
+      "title": "Wireless Broadband Router + Access Point - TRENDnet TEW-311BRP",
+      "url": "https://www.trendnet.com/products/TEW-311BRP",
+      "date": null,
+      "last_updated": "2024-08-17"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "XU8TEW831DR - FCC ID",
+      "url": "https://fcc.report/FCC-ID/XU8TEW831DR",
+      "date": "2020-07-20",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TRENDnet - TEW-311BRP Default Login and Password",
+      "url": "https://router-network.com/trendnet/tew-311brp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-231BRP V1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-231BRP_V1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in provided search results; none listed for TRENDnet TEW-311BRP.\n\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

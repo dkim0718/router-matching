@@ -1,0 +1,65 @@
+{
+  "id": "60c47403-caeb-43fe-8574-8ffd8f17ab79",
+  "model": "sonar-pro",
+  "created": 1752342881,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 151,
+    "total_tokens": 213,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://pcengines.ch/apu3a2.htm",
+    "https://pcengines.ch/pdf/apu2.pdf",
+    "https://voidst.one/posts/comprehensive-guide-to-pc-engines-apu-2-part-1-hardware/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/hwdata/pcengines/pcengines_apu2e0"
+  ],
+  "search_results": [
+    {
+      "title": "PC Engines apu3a2 product file",
+      "url": "https://pcengines.ch/apu3a2.htm",
+      "date": null,
+      "last_updated": "2024-01-07"
+    },
+    {
+      "title": "PC Engines apu2 series system board",
+      "url": "https://pcengines.ch/pdf/apu2.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Comprehensive Guide to PC Engines APU2 - Part 1 (Hardware)",
+      "url": "https://voidst.one/posts/comprehensive-guide-to-pc-engines-apu-2-part-1-hardware/",
+      "date": "2020-11-01",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PC Engines APU2E0 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/pcengines/pcengines_apu2e0",
+      "date": "2025-02-15",
+      "last_updated": "2025-03-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][5]\n\nBased on the available search results, there is no direct mention of an FCCID for the PC Engines APU3A2. Official product and documentation pages for the APU3A2 and related models do not list an FCCID, and references to the similar APU2 series also do not provide an FCCID. The OpenWrt Wiki entry for a related device (APU2E0) links to an FCCID for a different manufacturer (KA2/IR505A1), which does not correspond to PC Engines products. Therefore, there is no evidence of an FCCID for the PC Engines APU3A2 in the provided sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

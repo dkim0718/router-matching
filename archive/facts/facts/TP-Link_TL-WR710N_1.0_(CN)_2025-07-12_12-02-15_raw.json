@@ -1,0 +1,65 @@
+{
+  "id": "a402ced7-8a25-4e55-b72a-79a0c8c2e334",
+  "model": "sonar-pro",
+  "created": 1752336135,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 19,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR710N_v1.0",
+    "https://fccid.io/TE7WR710N/Letter/TL-WR710N-FCC-DOC-Letter-Rev1-2075256",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr710n_v2.1",
+    "https://fccid.io/TE7WR710N/Internal-Photos/TL-WR710N-Int-Photo-2075259",
+    "https://static.tp-link.com/res/down/doc/TL-WR710N(US)_V1_QIG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR710N v1.0",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR710N_v1.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "TP-Link Technologies 150Mbps Wireless N Mini Pocket Router",
+      "url": "https://fccid.io/TE7WR710N/Letter/TL-WR710N-FCC-DOC-Letter-Rev1-2075256",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link TL-WR710N v2.1 (EU)",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr710n_v2.1",
+      "date": "2025-05-17",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "TP-Link Technologies 150Mbps Wireless N Mini Pocket Router",
+      "url": "https://fccid.io/TE7WR710N/Internal-Photos/TL-WR710N-Int-Photo-2075259",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TL-WR710N(US) | TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WR710N(US)_V1_QIG.pdf",
+      "date": null,
+      "last_updated": "2025-05-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR710N  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

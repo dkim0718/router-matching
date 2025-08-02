@@ -1,0 +1,65 @@
+{
+  "id": "658d2357-5ff9-4685-ba88-8d09ba3ac1d1",
+  "model": "sonar-pro",
+  "created": 1752338778,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Lava_LR-25G001",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://git.openwrt.org/?p=openwrt%2Fopenwrt.git%3Ba%3Dlog%3Bh%3D53cdf9bf330bbffb0d41ec0fe9635c1a25ccf008",
+    "https://fcc.report/company/Lava-I-N-T-L-T-D",
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/009f8afe06258adff30d83e936d097e42d5501ca?page=3"
+  ],
+  "search_results": [
+    {
+      "title": "Lava LR-25G001 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Lava_LR-25G001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "openwrt/openwrt.git/log - git.openwrt.org Git",
+      "url": "https://git.openwrt.org/?p=openwrt%2Fopenwrt.git%3Ba%3Dlog%3Bh%3D53cdf9bf330bbffb0d41ec0fe9635c1a25ccf008",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LAVA INTERNATIONAL (H.K) LIMITED FCC Filings",
+      "url": "https://fcc.report/company/Lava-I-N-T-L-T-D",
+      "date": "2024-08-29",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "hurricos/openwrt-mirror",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/009f8afe06258adff30d83e936d097e42d5501ca?page=3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

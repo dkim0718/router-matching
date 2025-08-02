@@ -1,0 +1,65 @@
+{
+  "id": "acf916e9-6513-4b65-8807-be573af4d416",
+  "model": "sonar-pro",
+  "created": 1752343207,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q87-WVC54GCA",
+    "https://wikidevi.wi-cat.ru/Gemtek_WMIA-194GN",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54G_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.linksysinfo.org/index.php?resources%2Fautopsy-linksys-wrt54g-and-wrt54gs-hardware-versions-under-the-knife.39%2F"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Q87-WVC54GCA Wireless-G Internet Home Monitoring ...",
+      "url": "https://fccid.io/Q87-WVC54GCA",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek WMIA-194GN",
+      "url": "https://wikidevi.wi-cat.ru/Gemtek_WMIA-194GN",
+      "date": "2020-08-28",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys WRT54G series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54G_series",
+      "date": "2022-09-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT54G and WRT54GS Hardware Versions Under the Knife",
+      "url": "https://www.linksysinfo.org/index.php?resources%2Fautopsy-linksys-wrt54g-and-wrt54gs-hardware-versions-under-the-knife.39%2F",
+      "date": "2019-07-07",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WVC54GCA  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "580e7425-d7eb-484e-8981-d1f4b435427e",
+  "model": "sonar-pro",
+  "created": 1752338723,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://wikidevi.wi-cat.ru/Belkin_F5D7231-4_v3",
+    "https://www.belkin.com/support-article/?articleNum=5181",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7231-4_v3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/K7SF5D7231C/852562.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D7231-4 v3 - WikiDevi.Wi-Cat.RU",
+      "url": "http://wikidevi.wi-cat.ru/Belkin_F5D7231-4_v3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "F5D7231-4 Downloads - SUPPORT",
+      "url": "https://www.belkin.com/support-article/?articleNum=5181",
+      "date": "2011-01-05",
+      "last_updated": "2024-10-16"
+    },
+    {
+      "title": "Belkin F5D7231-4 v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7231-4_v3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] We, Belkin International Inc. Hereby, certify and ... - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7231C/852562.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7231C  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "291c0f39-c04d-49a3-86b9-44c013401e42",
+  "model": "sonar-pro",
+  "created": 1752341376,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Amazon_Dash_Wand_1_Gen_(OR83YV)",
+    "https://wikidevi.wi-cat.ru/Amazon_Dash_Button_1_Gen_(JK76PL)",
+    "https://wikidevi.wi-cat.ru/Talk:Amazon_Echo_Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Amazon_Dash_Button_1_Gen_(JK76PL)"
+  ],
+  "search_results": [
+    {
+      "title": "Amazon Dash Wand 1 Gen (OR83YV) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Amazon_Dash_Wand_1_Gen_(OR83YV)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Amazon Dash Button 1 Gen (JK76PL) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Dash_Button_1_Gen_(JK76PL)",
+      "date": "2020-01-17",
+      "last_updated": "2024-12-08"
+    },
+    {
+      "title": "Talk:Amazon Echo Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Talk:Amazon_Echo_Devices",
+      "date": "2024-02-22",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Amazon Dash Button 1 Gen (JK76PL) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Amazon_Dash_Button_1_Gen_(JK76PL)",
+      "date": "2018-03-04",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABD7-5363  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

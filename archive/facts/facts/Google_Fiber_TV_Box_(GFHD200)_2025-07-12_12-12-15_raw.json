@@ -1,0 +1,65 @@
+{
+  "id": "a546ba9b-3207-4010-87c5-22e665ebd496",
+  "model": "sonar-pro",
+  "created": 1752336735,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://9to5google.com/2014/06/18/new-google-fiber-tv-box-passes-through-the-fcc/",
+    "https://fcc.report/company/Google-Fiber-Inc",
+    "https://device.report/google/gfhd200",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Google_Fiber_TV_Box_(GFHD100)"
+  ],
+  "search_results": [
+    {
+      "title": "New Google Fiber TV box passes through the FCC - 9to5Google",
+      "url": "https://9to5google.com/2014/06/18/new-google-fiber-tv-box-passes-through-the-fcc/",
+      "date": "2014-06-18",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "Google Fiber, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Google-Fiber-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Google LLC GFHD200 - device.report",
+      "url": "https://device.report/google/gfhd200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Google Fiber TV Box (GFHD100) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Google_Fiber_TV_Box_(GFHD100)",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A4RGFHD200  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

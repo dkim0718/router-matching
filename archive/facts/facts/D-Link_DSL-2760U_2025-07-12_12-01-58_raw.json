@@ -1,0 +1,65 @@
+{
+  "id": "2320ede9-ea59-4910-ada7-c5862abf8ead",
+  "model": "sonar-pro",
+  "created": 1752336118,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 93,
+    "total_tokens": 156,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2DSL-2750U",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+    "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+    "https://fccid.io/KA2DSL-2750U",
+    "https://fcc.report/company/D-Link-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "KA2DSL-2750U - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DSL-2750U",
+      "date": "2011-03-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSL-2640 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DSL-2640U ADSL2+ 4-port Wireless Router Label Diagram 2640B ...",
+      "url": "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link ADSL2+ 4-port Wireless Router DSL-2750U FCC ID KA2DSL ...",
+      "url": "https://fccid.io/KA2DSL-2750U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5]\n\nThe search did not yield a direct FCCID for D-Link DSL-2760U. Several related models (e.g., DSL-2750U, DSL-2640U) have FCCIDs such as KA2DSL-2750U and KA2DSL-2640U, but there is no FCCID specifically listed for the DSL-2760U in the available sources[5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

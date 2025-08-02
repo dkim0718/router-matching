@@ -1,0 +1,65 @@
+{
+  "id": "02d4c384-4dec-4d6d-a11f-6b2ca45ebb44",
+  "model": "sonar-pro",
+  "created": 1752337700,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 35,
+    "total_tokens": 98,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.newegg.com/rosewill-rplc-200pkit-up-to-200mbps/p/N82E16833166093",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/company/Rosewill-Inc",
+    "https://wikidevi.wi-cat.ru/Rosewill_RPLC-200",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Rosewill"
+  ],
+  "search_results": [
+    {
+      "title": "Rosewill RPLC-200PKIT Powerline AV+ Pass-Through ...",
+      "url": "https://www.newegg.com/rosewill-rplc-200pkit-up-to-200mbps/p/N82E16833166093",
+      "date": "2013-09-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Rosewill Inc. FCC Filings",
+      "url": "https://fcc.report/company/Rosewill-Inc",
+      "date": "2021-11-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Rosewill RPLC-200 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Rosewill_RPLC-200",
+      "date": "2020-01-16",
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Rosewill - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Rosewill",
+      "date": "2020-12-24",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No definitive FCCID found in the search results for the Rosewill RPLC-200P.\n\nsources: [3][5][4][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

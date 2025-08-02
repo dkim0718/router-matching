@@ -1,0 +1,65 @@
+{
+  "id": "06b2f5d1-bf93-44a3-94bd-76b9c3056fb5",
+  "model": "sonar-pro",
+  "created": 1752334311,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D9231A/967465.pdf",
+    "https://www.belkin.com/support-article/?articleNum=8064",
+    "https://fccid.io/K7SF5D8231-4E",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D9231-4_v1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] belkin - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D9231A/967465.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Finding the model, version, and serial number of your Belkin device",
+      "url": "https://www.belkin.com/support-article/?articleNum=8064",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin , . N1 Wireless Router F5D8231-4E FCC ID K7SF5D8231-4E",
+      "url": "https://fccid.io/K7SF5D8231-4E",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Belkin",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D9231-4 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D9231-4_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D9231A  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

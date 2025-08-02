@@ -1,0 +1,65 @@
+{
+  "id": "ff586060-1d99-463a-84fe-1d6a6f8dc8b9",
+  "model": "sonar-pro",
+  "created": 1752335182,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/D6XWM5030OD",
+    "https://fccid.io/D6XWL502X/Test-Report/Test-Report-337951",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "D6XWM5030OD - FCC ID",
+      "url": "https://fcc.report/FCC-ID/D6XWM5030OD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WL502X 802.11b Wireless LAN Card-Bus Card Test Report ...",
+      "url": "https://fccid.io/D6XWL502X/Test-Report/Test-Report-337951",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: D6XWM5030OD\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

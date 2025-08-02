@@ -1,0 +1,65 @@
+{
+  "id": "9eb2eccd-707b-44ae-bb91-726d61d53a64",
+  "model": "sonar-pro",
+  "created": 1752342309,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Roku_2_HD_(3000X)",
+    "https://support.roku.com/article/360010968833",
+    "https://techinfodepot.shoutwiki.com/wiki/Roku_2_(XS,_XD,_HD)_Wireless_Module",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Roku"
+  ],
+  "search_results": [
+    {
+      "title": "Roku 2 HD (3000X) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku_2_HD_(3000X)",
+      "date": "2011-06-29",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku ...",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "Roku 2 (XS, XD, HD) Wireless Module - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku_2_(XS,_XD,_HD)_Wireless_Module",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Roku",
+      "url": "https://wikidevi.wi-cat.ru/Roku",
+      "date": "2024-08-06",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC23100X  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b2e3cc79-024a-455d-9f6c-b569ce22292d",
+  "model": "sonar-pro",
+  "created": 1752340634,
+  "usage": {
+    "prompt_tokens": 73,
+    "completion_tokens": 94,
+    "total_tokens": 167,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://qemu-project.gitlab.io/qemu/system/target-mips.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://launchpad.net/ubuntu/jammy/+package/qemu-system-mips",
+    "https://github.com/qemu/qemu/blob/master/docs/system/target-mips.rst",
+    "https://packages.debian.org/sid/qemu-system-mips"
+  ],
+  "search_results": [
+    {
+      "title": "MIPS System emulator \u2014 QEMU documentation",
+      "url": "https://qemu-project.gitlab.io/qemu/system/target-mips.html",
+      "date": "2018-01-01",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "qemu-system-mips : Jammy (22.04) : Ubuntu - Launchpad",
+      "url": "https://launchpad.net/ubuntu/jammy/+package/qemu-system-mips",
+      "date": "2022-01-01",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "qemu/docs/system/target-mips.rst at master - GitHub",
+      "url": "https://github.com/qemu/qemu/blob/master/docs/system/target-mips.rst",
+      "date": "2012-08-11",
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "Debian -- Details of package qemu-system-mips in sid",
+      "url": "https://packages.debian.org/sid/qemu-system-mips",
+      "date": null,
+      "last_updated": "2025-05-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [1][3][4][5]\n\nThe QEMU Malta (qemu-system-mips/el 0.12.5) is a software emulator and not a physical wireless device. FCC IDs are assigned only to radio frequency transmitting hardware subject to FCC certification. Since QEMU is an emulator that runs on general-purpose computers and does not itself transmit radio signals, it does not require or have an FCC ID[2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

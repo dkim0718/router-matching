@@ -1,0 +1,65 @@
+{
+  "id": "004e424d-7bba-4045-a1b9-60809b8c3094",
+  "model": "sonar-pro",
+  "created": 1752333978,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://fcc.report/FCC-ID/PY321100533",
+    "https://www.downloads.netgear.com/files/GDC/CM1000/CM1000_UM_EN.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-05-02",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "PY321100533 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY321100533",
+      "date": "2021-06-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] High Speed Cable Modem Model CM1000 User Manual - Netgear",
+      "url": "https://www.downloads.netgear.com/files/GDC/CM1000/CM1000_UM_EN.pdf",
+      "date": null,
+      "last_updated": "2025-01-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY319300309  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

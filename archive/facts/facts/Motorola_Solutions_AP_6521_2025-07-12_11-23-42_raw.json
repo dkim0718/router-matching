@@ -1,0 +1,65 @@
+{
+  "id": "d4c18393-d832-4d0a-abb5-44ec8ee3c2f6",
+  "model": "sonar-pro",
+  "created": 1752333822,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.intesiscon.com/ficheros/manuales-tecnicos/34-MN000034A01.pdf",
+    "https://fccid.io/ANATEL/02238-11-01699/Manual/58E21CA7-43CB-44CB-B794-FB3FFEEC6B21",
+    "https://techinfodepot.shoutwiki.com/wiki/Motorola_Solutions_AP_6521",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Motorola-Solutions-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] AP-6521 Access Point Installation Guide - intesiscon.com",
+      "url": "https://www.intesiscon.com/ficheros/manuales-tecnicos/34-MN000034A01.pdf",
+      "date": null,
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "Manual Manual AP6521, AP621, Motorola Solutions, Inc.",
+      "url": "https://fccid.io/ANATEL/02238-11-01699/Manual/58E21CA7-43CB-44CB-B794-FB3FFEEC6B21",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Motorola Solutions AP 6521 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Motorola_Solutions_AP_6521",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Motorola Solutions, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Motorola-Solutions-Inc",
+      "date": null,
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UZ7AP6  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e3378948-8e2f-4fe0-8ddd-e1658104450d",
+  "model": "sonar-pro",
+  "created": 1752334792,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 29,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DWL-900AP+_rev_C",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://docs.rs-online.com/a2bf/0900766b8034d0fd.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link",
+    "https://www.dlink.com/it/it/-/media/consumer_products/dwl/dwl-900ap-plus/quick_installation_guide/dwl900applus_qig_en_uk.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-900AP+ rev C - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-900AP+_rev_C",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] D-Link AirPlus DWL-900AP+ - RS Online",
+      "url": "https://docs.rs-online.com/a2bf/0900766b8034d0fd.pdf",
+      "date": null,
+      "last_updated": "2024-04-10"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/D-Link - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] DWL-900AP+ - D-Link",
+      "url": "https://www.dlink.com/it/it/-/media/consumer_products/dwl/dwl-900ap-plus/quick_installation_guide/dwl900applus_qig_en_uk.pdf",
+      "date": null,
+      "last_updated": "2025-05-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2ACX100; O7J-GL2422MP-MT\nsources: [1]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

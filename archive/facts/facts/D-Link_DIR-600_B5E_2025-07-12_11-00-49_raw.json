@@ -1,0 +1,65 @@
+{
+  "id": "4e47f75a-267b-4fa3-b117-58b40127ad93",
+  "model": "sonar-pro",
+  "created": 1752332449,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_series",
+    "http://www.dlink.com/uk/en/-/media/consumer_products/dir/dir-600/datasheet/dir_600_b5_datasheet_en.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-600"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-600 rev B1/B2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "D-Link DIR-600 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] DIR-600 B5 Datasheet (source files).indd - D-Link",
+      "url": "http://www.dlink.com/uk/en/-/media/consumer_products/dir/dir-600/datasheet/dir_600_b5_datasheet_en.pdf",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-600 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-600",
+      "date": "2020-04-09",
+      "last_updated": "2024-10-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR600B5  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

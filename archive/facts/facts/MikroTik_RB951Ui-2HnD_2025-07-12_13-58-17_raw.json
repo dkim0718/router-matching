@@ -1,0 +1,65 @@
+{
+  "id": "4e46f899-8f01-4990-b634-a84feb5aeab2",
+  "model": "sonar-pro",
+  "created": 1752343097,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 19,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.netxl.com/mikrotik/docs/mikrotik-routerboard-rb951ui-2nd-user-manual.pdf",
+    "https://fccid.io/TV7RB951U-2HND/User-Manual/User-Manual-2065789",
+    "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rb951ui-2nd",
+    "http://www.mitracendekia.com/wp-content/uploads/2017/09/rb951Ui-2HnD-qg.pdf",
+    "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rb951ui-2hnd"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] mikrotik-routerboard-rb951ui-2nd-user-manual.pdf - NetXL",
+      "url": "https://www.netxl.com/mikrotik/docs/mikrotik-routerboard-rb951ui-2nd-user-manual.pdf",
+      "date": "2024-02-07",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "Mikrotikls SIA MIMO BROADBAND DIGITAL TRANSMISSION SYSTEM",
+      "url": "https://fccid.io/TV7RB951U-2HND/User-Manual/User-Manual-2065789",
+      "date": "2013-09-09",
+      "last_updated": "2024-10-03"
+    },
+    {
+      "title": "MikroTik RB951Ui-2nD (hAP) - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rb951ui-2nd",
+      "date": "2025-05-17",
+      "last_updated": "2025-04-13"
+    },
+    {
+      "title": "[PDF] RouterBOARD 951Ui-\u20102HnD - PT Sinar Mitra Cendekia",
+      "url": "http://www.mitracendekia.com/wp-content/uploads/2017/09/rb951Ui-2HnD-qg.pdf",
+      "date": "2013-03-08",
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "MikroTik RB951Ui-2HnD - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rb951ui-2hnd",
+      "date": "2025-05-17",
+      "last_updated": "2025-02-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB951U-2HND  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

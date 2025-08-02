@@ -1,0 +1,65 @@
+{
+  "id": "8150d342-b8f6-4745-b589-6782b26af79d",
+  "model": "sonar-pro",
+  "created": 1752337861,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 27,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+    "https://portforward.com/billion/passwords/",
+    "https://fcc.report/FCC-ID/QI3BIL-7404VGOXC/1270891.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Conexant",
+    "https://fccid.io/QI3BIL-7404VGOXC"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Billion - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Billion Passwords",
+      "url": "https://portforward.com/billion/passwords/",
+      "date": "2024-11-05",
+      "last_updated": "2024-11-17"
+    },
+    {
+      "title": "[PDF] Attestation - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QI3BIL-7404VGOXC/1270891.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Conexant - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Conexant",
+      "date": "2009-11-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID QI3BIL-7404VGOXC 3G / VoIP/ 802.11g ADSL2+ VPN ...",
+      "url": "https://fccid.io/QI3BIL-7404VGOXC",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3BIL-7404VGOXC  \nsources: [1], [3], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

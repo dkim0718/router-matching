@@ -1,0 +1,65 @@
+{
+  "id": "911eab39-6783-4759-aff0-85aa392a738b",
+  "model": "sonar-pro",
+  "created": 1752339843,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 109,
+    "total_tokens": 176,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Askey-Computer-Corp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/H8NTCG220",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT"
+  ],
+  "search_results": [
+    {
+      "title": "Askey Computer Corp - FCC Report",
+      "url": "https://fcc.report/company/Askey-Computer-Corp",
+      "date": "2025-01-26",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "H8NTCG220 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/H8NTCG220",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices - DD-WRT | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][5]\n\nThere is no explicit FCCID for the Askey RT2206D RT2206D D56 in the available search results. The referenced lists and device tables mention Askey and related models but do not provide a matching FCCID for RT2206D or its D56 variant. If you have physical access to the device, the FCCID is usually printed on its label, or you can try an advanced search on the FCC\u2019s official site with additional identifiers."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

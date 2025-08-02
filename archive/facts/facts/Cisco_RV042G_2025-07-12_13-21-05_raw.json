@@ -1,0 +1,65 @@
+{
+  "id": "abc074bf-f1c0-45e9-906b-1b339fe370b9",
+  "model": "sonar-pro",
+  "created": 1752340865,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 128,
+    "total_tokens": 187,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_RV220W",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.cisco.com/c/dam/en/us/td/docs/routers/csbr/rv0xx/quick_start/guide/RV0xx_QSG_78-19481.pdf",
+    "https://www.cisco.com/c/en/us/support/docs/smb/routers/cisco-rv-series-small-business-routers/smb526-connectivity-diagnostic-test-on-rv016-rv042-rv042g-and-rv082.html",
+    "https://www.cisco.com/c/dam/en/us/td/docs/routers/csbr/rv0xx/administration/guide/rv0xx_AG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco RV220W - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_RV220W",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Quick Start Guide - RV0xx Series Routers - Cisco",
+      "url": "https://www.cisco.com/c/dam/en/us/td/docs/routers/csbr/rv0xx/quick_start/guide/RV0xx_QSG_78-19481.pdf",
+      "date": null,
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "Connectivity Diagnostic Test on RV016, RV042, RV042G ... - Cisco",
+      "url": "https://www.cisco.com/c/en/us/support/docs/smb/routers/cisco-rv-series-small-business-routers/smb526-connectivity-diagnostic-test-on-rv016-rv042-rv042g-and-rv082.html",
+      "date": "2017-08-17",
+      "last_updated": "2025-01-11"
+    },
+    {
+      "title": "[PDF] Cisco RV0xx Series Administration Guide",
+      "url": "https://www.cisco.com/c/dam/en/us/td/docs/routers/csbr/rv0xx/administration/guide/rv0xx_AG.pdf",
+      "date": null,
+      "last_updated": "2025-05-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available / not applicable for Cisco RV042G  \nsources: [1][2][3][4][5]\n\nNo FCC ID could be found for the Cisco RV042G in the provided sources or via official FCC documentation. This is likely because the Cisco RV042G is a VPN router that does not contain a wireless radio module, and such Ethernet-only network devices generally do not require FCC ID labeling since they do not emit radio frequencies subject to FCC certification requirements. If you need regulatory compliance information for this model, consult Cisco documentation or regulatory compliance statements, but an FCC ID is not applicable for this device class."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

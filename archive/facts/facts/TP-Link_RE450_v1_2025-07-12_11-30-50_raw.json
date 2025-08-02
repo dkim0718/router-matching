@@ -1,0 +1,65 @@
+{
+  "id": "4b3ff099-c5c3-4678-8773-d19bae141e9a",
+  "model": "sonar-pro",
+  "created": 1752334250,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_RE450",
+    "https://www.tp-link.com/us/user-guides/re450_v4&re550_v1/authentication",
+    "https://deviwiki.com/wiki/TP-LINK_RE450",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://device.report/tp-link/re450"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK RE450 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_RE450",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-07"
+    },
+    {
+      "title": "RE450 V4 & RE550 V1 User Guide | TP-Link",
+      "url": "https://www.tp-link.com/us/user-guides/re450_v4&re550_v1/authentication",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK RE450 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_RE450",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "tp-link re450 wlan repeater ac1750 - device.report",
+      "url": "https://device.report/tp-link/re450",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7RE450  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

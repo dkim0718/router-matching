@@ -1,0 +1,65 @@
+{
+  "id": "aec58a30-1a01-4d84-94e9-11b0fe1b918b",
+  "model": "sonar-pro",
+  "created": 1752332331,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/Comtrend_AR-5387un",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/comtrend/ar-5387un",
+    "https://fccid.io",
+    "https://techinfodepot.shoutwiki.com/wiki/Comtrend"
+  ],
+  "search_results": [
+    {
+      "title": "Comtrend AR-5387un - TechInfoDepot",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/Comtrend_AR-5387un",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] Comtrend AR-5387un",
+      "url": "https://openwrt.org/toh/comtrend/ar-5387un",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-22"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Comtrend - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Comtrend",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

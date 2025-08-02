@@ -1,0 +1,65 @@
+{
+  "id": "b5319482-ab3a-404a-8351-d1dba727ab27",
+  "model": "sonar-pro",
+  "created": 1752333954,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.de/di/di-604/documentation/DI-604_qig_revdf_QuickInstallationGuide_en.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://hri.sourceforge.net/hw/index.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-604_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "DI-604 - DLink FTP",
+      "url": "https://ftp.dlink.de/di/di-604/documentation/DI-604_qig_revdf_QuickInstallationGuide_en.pdf",
+      "date": null,
+      "last_updated": "2025-01-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Hardware Reviews",
+      "url": "https://hri.sourceforge.net/hw/index.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Global Sun - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-604 rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-604_rev_A1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: GKWRT-4GO  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

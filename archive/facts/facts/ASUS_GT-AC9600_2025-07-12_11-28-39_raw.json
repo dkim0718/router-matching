@@ -1,0 +1,65 @@
+{
+  "id": "4592b3b9-7bec-46e2-9732-9bb7dee0aa46",
+  "model": "sonar-pro",
+  "created": 1752334119,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 26,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_GT-AC5300",
+    "https://deviwiki.com/wiki/ASUS_GT-AC9600",
+    "https://wikidevi.wi-cat.ru/ASUS_GT-AC9600",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+    "https://fcc.report/FCC-ID/MSQ-RTG03H/3388542.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS GT-AC5300 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_GT-AC5300",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-04"
+    },
+    {
+      "title": "ASUS GT-AC9600 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_GT-AC9600",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS GT-AC9600 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_GT-AC9600",
+      "date": "2024-03-27",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "ASUS PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "[PDF] ASUSTeK COMPUTER INC. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTG03H/3388542.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTG03H  \nsources: [2]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "eb9d8e1d-3ca9-4e9b-83c3-fceaefeace7d",
+  "model": "sonar-pro",
+  "created": 1752331353,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9562281102/1523290.pdf",
+    "https://wikidevi.wi-cat.ru/Edimax_BR-6226n",
+    "https://openwrt.org/toh/hwdata/edimax/edimax_3g-6200n",
+    "https://fccid.io/ANATEL/02388-09-02692/Manual-do-usuario/25FF94C4-CD22-4A7E-832E-6B9E4B82C19A",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/NDD9562281102/1523290.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6226n",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_BR-6226n",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Edimax 3g-6200n - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/edimax/edimax_3g-6200n",
+      "date": "2025-05-15",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "Manual do usu\u00e1rio Manual 3G-6200n, Edimax Technology Co ...",
+      "url": "https://fccid.io/ANATEL/02388-09-02692/Manual-do-usuario/25FF94C4-CD22-4A7E-832E-6B9E4B82C19A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Edimax Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562381108  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

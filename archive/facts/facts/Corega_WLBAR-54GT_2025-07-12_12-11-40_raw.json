@@ -1,0 +1,65 @@
+{
+  "id": "2733fb49-9280-4dc1-9fa3-a4599d870786",
+  "model": "sonar-pro",
+  "created": 1752336700,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 88,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/allied-telesis",
+    "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+    "https://deviwiki.com/wiki/Brecis",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://manuals.plus/m/38d7b3412a9b236801c6f8dccf1387883d822e7314d4fecaf4b0b7facba098c4"
+  ],
+  "search_results": [
+    {
+      "title": "Allied Telesis Holdings K.K. Device Database",
+      "url": "https://device.report/allied-telesis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SerComm - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+      "date": "2009-08-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Brecis",
+      "url": "https://deviwiki.com/wiki/Brecis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "25IE0087-HO-1 FCC15 247 Test report",
+      "url": "https://manuals.plus/m/38d7b3412a9b236801c6f8dccf1387883d822e7314d4fecaf4b0b7facba098c4",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][5]\n\nThe available search results do not provide a specific FCCID for the Corega WLBAR-54GT. Multiple sources reference the device but either leave the FCCID field empty, unspecified, or do not associate a valid FCCID with this model. If more certainty is needed, a direct FCC database search or review of the physical device label is recommended."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

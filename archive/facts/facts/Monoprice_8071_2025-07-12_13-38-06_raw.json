@@ -1,0 +1,65 @@
+{
+  "id": "c7f00cda-346f-4e6a-8adc-05379eb04165",
+  "model": "sonar-pro",
+  "created": 1752341886,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 100,
+    "total_tokens": 161,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Monoprice-Inc",
+    "https://fcc.report/FCC-ID/2ADDH-30878",
+    "https://fcc.report/FCC-ID/2ADDH-33834-1",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Monoprice, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Monoprice-Inc",
+      "date": "2023-08-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "2ADDH-30878 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2ADDH-30878",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2ADDH-33834-1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2ADDH-33834-1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]\n\nThere is no explicit listing or match for \"Monoprice 8071\" among the identified Monoprice FCC filings in the search results. None of the results directly reference an FCC ID associated with the Monoprice 8071. If the device is wireless and should have an FCC ID, you may need to check the physical label on the product or the original packaging for this specific information."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2151fa0a-1a7c-42e2-9f25-f0d6b8a004ca",
+  "model": "sonar-pro",
+  "created": 1752340605,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/3Com_3CRWE754G72-A",
+    "https://techinfodepot.shoutwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0",
+    "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWE754G72-A",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWE254G72"
+  ],
+  "search_results": [
+    {
+      "title": "3Com 3CRWE754G72-A - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/3Com_3CRWE754G72-A",
+      "date": "2021-01-18",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "Wippies (BeWAN) BWA iBox V1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0",
+      "date": "2022-03-07",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "3Com 3CRWE754G72-A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWE754G72-A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "3Com 3CRWE254G72 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWE254G72",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7630-4A  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

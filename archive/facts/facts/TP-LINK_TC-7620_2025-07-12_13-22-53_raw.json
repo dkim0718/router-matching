@@ -1,0 +1,65 @@
+{
+  "id": "aa8ad98f-b76f-46cf-91da-a29533e91866",
+  "model": "sonar-pro",
+  "created": 1752340973,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://static.tp-link.com/res/down/doc/TC-7620(US)_V1_UG.pdf",
+    "https://www.walmart.com/ip/Tp-Link-TC-7620-Docsis-3-0-High-performance-Cable-Modem/50892433",
+    "https://static.tp-link.com/TC-7620(US)_V2_User_Guide._1481271208089w.pdf",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://www.exxactcorp.com/TP-LINK-TC-7620-E443529"
+  ],
+  "search_results": [
+    {
+      "title": "TC-7620 DOCSIS 3.0 High Speed Cable Modem - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TC-7620(US)_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "TP-LINK DOCSIS 3.0 High Speed 16x 4-Channel Cable Modem-TC ...",
+      "url": "https://www.walmart.com/ip/Tp-Link-TC-7620-Docsis-3-0-High-performance-Cable-Modem/50892433",
+      "date": "2016-02-23",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "TC-7620(US)_V2_User Guide. - TP-Link",
+      "url": "https://static.tp-link.com/TC-7620(US)_V2_User_Guide._1481271208089w.pdf",
+      "date": null,
+      "last_updated": "2025-06-23"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK TC-7620 DOCSIS 3.0 High Speed Cable Modem",
+      "url": "https://www.exxactcorp.com/TP-LINK-TC-7620-E443529",
+      "date": "2024-10-03",
+      "last_updated": "2024-12-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TC7620  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4efff5ff-f775-4577-b6da-870595b9e65f",
+  "model": "sonar-pro",
+  "created": 1752335476,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Proxim_ORiNOCO_AP-4000",
+    "https://proxim.my.site.com/s/article/1250",
+    "https://docs.fcc.gov/public/attachments/DA-09-146A1.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Proxim"
+  ],
+  "search_results": [
+    {
+      "title": "Proxim ORiNOCO AP-4000 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Proxim_ORiNOCO_AP-4000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ORiNOCO\u00ae AP-4000 Downloads - Login",
+      "url": "https://proxim.my.site.com/s/article/1250",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Federal Communications Commission DA 09-146 Before the ...",
+      "url": "https://docs.fcc.gov/public/attachments/DA-09-146A1.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Proxim - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Proxim",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IXMAPAGAT02  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "567621cd-f14d-4467-8aef-239dc2d87ca7",
+  "model": "sonar-pro",
+  "created": 1752332546,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/FDI-09102110-0/Letter/POA-1623991.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://fccid.io/FDI-09102110-0/User-Manual/User-manual-1623994",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://moonirah.com/products/buffalo_wpl-05g300_powerline_airstation"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Untitled - FCC ID",
+      "url": "https://fccid.io/FDI-09102110-0/Letter/POA-1623991.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "09102110-0 Powerline 500AV Wireless-N Router User ... - FCC ID",
+      "url": "https://fccid.io/FDI-09102110-0/User-Manual/User-manual-1623994",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Buffalo WPL-05G300 Powerline AirStation - moonirah.com",
+      "url": "https://moonirah.com/products/buffalo_wpl-05g300_powerline_airstation",
+      "date": "2020-09-17",
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09102110-0  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

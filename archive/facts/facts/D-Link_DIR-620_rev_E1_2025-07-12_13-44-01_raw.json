@@ -1,0 +1,65 @@
+{
+  "id": "3bfdd286-f8b4-48ad-a619-5cac363f34e4",
+  "model": "sonar-pro",
+  "created": 1752342241,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 12,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-620_rev_A1",
+    "https://openwrt.org/toh/hwdata/d-link/d-link_dir-620_d1",
+    "https://deviwiki.com/wiki/D-Link_DIR-620_rev_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-620_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-620_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-620 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-620_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-620 D1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/d-link/d-link_dir-620_d1",
+      "date": "2025-04-27",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "D-Link DIR-620 rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-620_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D-Link DIR-620 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-620_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-620 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-620_series",
+      "date": "2021-03-07",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

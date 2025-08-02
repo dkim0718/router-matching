@@ -1,0 +1,65 @@
+{
+  "id": "fd58bc30-4ba0-4812-8327-d686724b8ca6",
+  "model": "sonar-pro",
+  "created": 1752341008,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://dl.ubnt.com/guides/edgemax/EdgeRouter_PoE_5_QSG.pdf",
+    "https://dl.ubnt.com/qsg/ERPoe-5/ERPoe-5_EN.html",
+    "https://www.youtube.com/watch?v=fyvXqtL_g4I",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Ubiquiti-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] EdgeRouter PoE 5-Port | Quick Start Guide - Ubiquiti",
+      "url": "https://dl.ubnt.com/guides/edgemax/EdgeRouter_PoE_5_QSG.pdf",
+      "date": null,
+      "last_updated": "2025-04-04"
+    },
+    {
+      "title": "ERPoe-5 Quick Start Guide",
+      "url": "https://dl.ubnt.com/qsg/ERPoe-5/ERPoe-5_EN.html",
+      "date": null,
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "EdgeRouter POE - Fixing my Home Network with Ubiquiti ... - YouTube",
+      "url": "https://www.youtube.com/watch?v=fyvXqtL_g4I",
+      "date": "2018-10-15",
+      "last_updated": "2024-07-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ubiquiti Networks, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Ubiquiti-Inc",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-ERPOE5  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

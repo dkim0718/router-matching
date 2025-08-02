@@ -1,0 +1,65 @@
+{
+  "id": "d104d2ef-3520-486a-a9a8-71c7ef0457ae",
+  "model": "sonar-pro",
+  "created": 1752336407,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/linksys/linksys_wrt32x_v1_venom",
+    "https://deviwiki.com/wiki/Linksys_WRT32X",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT3200ACM",
+    "https://fcc.report/FCC-ID/2AYRA-08321",
+    "https://fcc.report/FCC-ID/Q87-WRT3200ACM"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: Linksys WRT32X v1 (venom)",
+      "url": "https://openwrt.org/toh/hwdata/linksys/linksys_wrt32x_v1_venom",
+      "date": "2025-06-05",
+      "last_updated": "2025-05-04"
+    },
+    {
+      "title": "Linksys WRT32X",
+      "url": "https://deviwiki.com/wiki/Linksys_WRT32X",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-10"
+    },
+    {
+      "title": "Linksys WRT3200ACM",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT3200ACM",
+      "date": "2021-04-26",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "2AYRA-08321 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AYRA-08321",
+      "date": "2022-02-28",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Q87-WRT3200ACM",
+      "url": "https://fcc.report/FCC-ID/Q87-WRT3200ACM",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WRT3200ACM  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ede5f99a-1f69-4bc5-90a0-25ee1d899072",
+  "model": "sonar-pro",
+  "created": 1752342772,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Apotop_Wi-Copy_DW21",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Apotop_Wi-Copy_DW21",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Apotop_Wi-Backup_DW23"
+  ],
+  "search_results": [
+    {
+      "title": "Apotop Wi-Copy DW21",
+      "url": "https://wikidevi.wi-cat.ru/Apotop_Wi-Copy_DW21",
+      "date": "2014-10-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Apotop Wi-Copy DW21 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Apotop_Wi-Copy_DW21",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Apotop Wi-Backup DW23 - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Apotop_Wi-Backup_DW23",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9578212030  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

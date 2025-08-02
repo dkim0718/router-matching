@@ -1,0 +1,65 @@
+{
+  "id": "6fde3a5d-b8b6-4db0-b2de-323b580d2d4c",
+  "model": "sonar-pro",
+  "created": 1752334936,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Huawei_HG255s",
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG256s",
+    "https://fcc.report/FCC-ID/QISHG532S",
+    "https://wikidevi.wi-cat.ru/Huawei",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei HG255s",
+      "url": "https://wikidevi.wi-cat.ru/Huawei_HG255s",
+      "date": "2021-02-08",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "Huawei HG256s - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG256s",
+      "date": "2012-04-16",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "qishg532s - FCC ID",
+      "url": "https://fcc.report/FCC-ID/QISHG532S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Huawei - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei",
+      "date": "2020-08-26",
+      "last_updated": "2024-09-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

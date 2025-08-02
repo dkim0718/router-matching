@@ -1,0 +1,65 @@
+{
+  "id": "68a1f1d3-5bbc-4954-bead-730efb1896a4",
+  "model": "sonar-pro",
+  "created": 1752339184,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.hardreset.info/devices/wevo/wevo-11ac-air-extender/faq/admin-page/admin-page/",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wdi-xc5.rfwel.com/wireless-devices-info/wevo-11ac-nas-router.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/Z3WAIR4960/Label/Label-Info-4710840"
+  ],
+  "search_results": [
+    {
+      "title": "Open Admin Page on WeVO 11AC Air Extender",
+      "url": "https://www.hardreset.info/devices/wevo/wevo-11ac-air-extender/faq/admin-page/admin-page/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WeVO 11AC NAS Router",
+      "url": "https://wdi-xc5.rfwel.com/wireless-devices-info/wevo-11ac-nas-router.html",
+      "date": null,
+      "last_updated": "2025-03-06"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AirTies Air 4960 AIR4960 5400 Mbps 11ax Wi-Fi Mesh ...",
+      "url": "https://fccid.io/Z3WAIR4960/Label/Label-Info-4710840",
+      "date": null,
+      "last_updated": "2023-11-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

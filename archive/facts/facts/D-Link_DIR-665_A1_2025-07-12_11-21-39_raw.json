@@ -1,0 +1,65 @@
+{
+  "id": "5f518fc2-690c-4239-a927-2b040147d1b6",
+  "model": "sonar-pro",
+  "created": 1752333699,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-665_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-665_rev_A1",
+    "https://wikidevi.wi-cat.ru/Ubicom",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/first-test-d-link-dir-665-xtreme-n-450-gigabit-router/"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-665 rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-665_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-665 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-665_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubicom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubicom",
+      "date": "2019-03-01",
+      "last_updated": null
+    },
+    {
+      "title": "First Test: D-Link DIR-665 Xtreme N 450 Gigabit Router",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/first-test-d-link-dir-665-xtreme-n-450-gigabit-router/",
+      "date": null,
+      "last_updated": "2025-04-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR665A1  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

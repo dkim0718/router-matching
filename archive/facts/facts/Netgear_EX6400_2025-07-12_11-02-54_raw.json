@@ -1,0 +1,65 @@
+{
+  "id": "dcaf9216-6b6f-4fb0-a93f-3b15d9f229bd",
+  "model": "sonar-pro",
+  "created": 1752332574,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.snbforums.com/threads/netgear-ex6400-ac1900-range-extender.31432/",
+    "https://openwrt.org/toh/hwdata/netgear/netgear_ex6400",
+    "https://fcc.report/FCC-ID/PY318300422/4133314",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX6400v2"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear EX6400 AC1900 Range Extender - SNBForums",
+      "url": "https://www.snbforums.com/threads/netgear-ex6400-ac1900-range-extender.31432/",
+      "date": "2016-03-31",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "NETGEAR EX6400 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/netgear/netgear_ex6400",
+      "date": "2025-02-15",
+      "last_updated": "2025-02-16"
+    },
+    {
+      "title": "User Manual-EX6400 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PY318300422/4133314",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear EX6400v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX6400v2",
+      "date": "2019-01-20",
+      "last_updated": "2025-03-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY315300322; PY318300422\n\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

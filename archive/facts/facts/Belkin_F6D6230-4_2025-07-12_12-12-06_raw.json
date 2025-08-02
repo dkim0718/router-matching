@@ -1,0 +1,65 @@
+{
+  "id": "dad6885f-1bac-41a8-b7bd-e096c644871a",
+  "model": "sonar-pro",
+  "created": 1752336726,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 27,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF6D4630V1",
+    "https://fcc.report/FCC-ID/K7SF8J234",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F6D6230-4",
+    "https://fccid.io/ANATEL/01965-10-03880/Manual/F4ED3BD1-5BB5-4A07-8222-5DAD8773F790",
+    "https://fccid.io/K7SF5D9230-4"
+  ],
+  "search_results": [
+    {
+      "title": "K7SF6D4630V1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF6D4630V1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF8J234",
+      "url": "https://fcc.report/FCC-ID/K7SF8J234",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F6D6230-4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F6D6230-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Manual Manual F6D4230-4 v1, Belkin International Inc. - FCC ID",
+      "url": "https://fccid.io/ANATEL/01965-10-03880/Manual/F4ED3BD1-5BB5-4A07-8222-5DAD8773F790",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF5D9230-4 Wireless G Plus MIMO Router by ...",
+      "url": "https://fccid.io/K7SF5D9230-4",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in search results for Belkin F6D6230-4.\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

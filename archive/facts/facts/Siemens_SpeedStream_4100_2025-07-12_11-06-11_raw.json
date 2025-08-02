@@ -1,0 +1,65 @@
+{
+  "id": "c8244b50-aa8e-4bfe-8a91-34ea4739d76e",
+  "model": "sonar-pro",
+  "created": 1752332771,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ANATEL/00011-05-01501/Certificado-NCC-2215-04_M1/D204546F-977B-404E-953A-6833B1CB624A",
+    "https://deviwiki.com/wiki/Siemens_SpeedStream_4100",
+    "https://fcc.report/FCC-ID/SRQZ2332CC/4247404.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/ORiNOCO",
+    "https://techinfodepot.shoutwiki.com/wiki/Siemens_SpeedStream_4100"
+  ],
+  "search_results": [
+    {
+      "title": "Certificado NCC 2215/04_M1 Certificado de Conformidade ... - FCC ID",
+      "url": "https://fccid.io/ANATEL/00011-05-01501/Certificado-NCC-2215-04_M1/D204546F-977B-404E-953A-6833B1CB624A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siemens SpeedStream 4100 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Siemens_SpeedStream_4100",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC SAR Test Report",
+      "url": "https://fcc.report/FCC-ID/SRQZ2332CC/4247404.pdf",
+      "date": "2019-04-19",
+      "last_updated": null
+    },
+    {
+      "title": "ORiNOCO - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ORiNOCO",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siemens SpeedStream 4100 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Siemens_SpeedStream_4100",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None available\nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

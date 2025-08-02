@@ -1,0 +1,65 @@
+{
+  "id": "39e0d4e5-9b92-43df-8171-55aaab520b74",
+  "model": "sonar-pro",
+  "created": 1752335138,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 32,
+    "total_tokens": 99,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/T-Com",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W721V",
+    "https://wifi-blocker.com/router-model/deutsche-telekom-speedport-w-724v-type-a/",
+    "https://www.nextag.de/shopping/products?search=plustek&page=7"
+  ],
+  "search_results": [
+    {
+      "title": "T-Com - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/T-Com",
+      "date": "2023-07-18",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "T-Com Speedport W721V - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W721V",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Deutsche Telekom Speedport W 724V typ a - WiFi Blocker",
+      "url": "https://wifi-blocker.com/router-model/deutsche-telekom-speedport-w-724v-type-a/",
+      "date": "2020-12-01",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "Plustek | Machen Sie den Preisvergleich bei Nextag",
+      "url": "https://www.nextag.de/shopping/products?search=plustek&page=7",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable (no FCC ID found for T-Com / Telekom Speedport W 721V)\n\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

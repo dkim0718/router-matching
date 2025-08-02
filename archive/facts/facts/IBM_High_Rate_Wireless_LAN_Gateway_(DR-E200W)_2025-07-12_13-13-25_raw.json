@@ -1,0 +1,65 @@
+{
+  "id": "073657e6-f690-4087-922f-15ea45ae8c56",
+  "model": "sonar-pro",
+  "created": 1752340405,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Best_Data_WL400-RAP",
+    "https://techinfodepot.shoutwiki.com/wiki/Best_Data_WL400-RAP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Kingston_KNW-PCM11",
+    "https://deviwiki.com/wiki/Z-Com_XI-300"
+  ],
+  "search_results": [
+    {
+      "title": "Best Data WL400-RAP",
+      "url": "https://wikidevi.wi-cat.ru/Best_Data_WL400-RAP",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Best Data WL400-RAP - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Best_Data_WL400-RAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Kingston KNW-PCM11 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Kingston_KNW-PCM11",
+      "date": "2013-11-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Z-Com XI-300",
+      "url": "https://deviwiki.com/wiki/Z-Com_XI-300",
+      "date": "2017-09-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-XI-300  \nsources: [1][2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

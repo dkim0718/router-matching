@@ -1,0 +1,65 @@
+{
+  "id": "45b39a98-b496-4997-bfd9-18429cf18be3",
+  "model": "sonar-pro",
+  "created": 1752336467,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 91,
+    "total_tokens": 153,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AC47-WG259/4737492.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/ZBT_WE1326",
+    "https://fccid.io/2AC47-ZBT-WE1326/Test-Report/RF-Test-Report-3860653",
+    "https://deviwiki.com/wiki/ZBT_WE826"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FCC Part 15C Test Report FCC ID: 2AC47-WG259",
+      "url": "https://fcc.report/FCC-ID/2AC47-WG259/4737492.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZBT WE1326 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZBT_WE1326",
+      "date": "2021-04-26",
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "SHENZHEN ZHIBOTONG ELECTRONICS. wireless router",
+      "url": "https://fccid.io/2AC47-ZBT-WE1326/Test-Report/RF-Test-Report-3860653",
+      "date": "2018-05-23",
+      "last_updated": null
+    },
+    {
+      "title": "ZBT WE826 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZBT_WE826",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine the exact FCCID for ZBT WG2626 03 from the provided search results. No direct match for \"WG2626\" or \"WG2626 03\" was found in the sources. Related ZBT models use FCC IDs such as 2AC47-ZBT-WE1326[3][4], but this does not correspond directly to your requested model.\n\nsources: [3], [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

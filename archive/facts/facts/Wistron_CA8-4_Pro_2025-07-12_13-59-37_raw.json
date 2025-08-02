@@ -1,0 +1,65 @@
+{
+  "id": "16110378-aa40-480e-997c-6596c196080c",
+  "model": "sonar-pro",
+  "created": 1752343177,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Wistron_NeWeb",
+    "https://fcc.report/company/Wistron-Corp",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://fccid.io",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb_CA8-4_Pro"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Wistron NeWeb",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Wistron_NeWeb",
+      "date": "2020-08-04",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "Wistron NeWeb Corporation FCC Filings",
+      "url": "https://fcc.report/company/Wistron-Corp",
+      "date": "2025-06-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Wistron NeWeb CA8-4 Pro - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb_CA8-4_Pro",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

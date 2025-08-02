@@ -1,0 +1,65 @@
+{
+  "id": "2c79096d-2a42-4d82-aabf-2dbc5c7f836f",
+  "model": "sonar-pro",
+  "created": 1752331398,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet/802dot11g",
+    "https://downloads.trendnet.com/TPL-210AP/",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TPL-210AP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.trendnet.com/products/proddetail?prod=120_TPL-210AP"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet/802dot11g ...",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet/802dot11g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "downloads.trendnet.com - /TPL-210AP/",
+      "url": "https://downloads.trendnet.com/TPL-210AP/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TPL-210AP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TPL-210AP",
+      "date": "2018-03-17",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "85Mbps Powerline Wireless Access Point - TRENDnet TPL-210AP",
+      "url": "https://www.trendnet.com/products/proddetail?prod=120_TPL-210AP",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPHPW1001  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

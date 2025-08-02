@@ -1,0 +1,65 @@
+{
+  "id": "feb02566-1a39-428a-ba0d-c97c300fa00b",
+  "model": "sonar-pro",
+  "created": 1752339911,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Conexant",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://router-network.com/default-ip-addresses",
+    "https://deviwiki.com/wiki/Conexant",
+    "https://wikidevi.wi-cat.ru/Conexant"
+  ],
+  "search_results": [
+    {
+      "title": "Conexant - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Conexant",
+      "date": "2009-11-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Default IP Addresses - Router Network",
+      "url": "https://router-network.com/default-ip-addresses",
+      "date": "2010-10-10",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "Conexant - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Conexant",
+      "date": "2017-05-14",
+      "last_updated": "2024-10-29"
+    },
+    {
+      "title": "Conexant - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Conexant",
+      "date": "2022-09-29",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

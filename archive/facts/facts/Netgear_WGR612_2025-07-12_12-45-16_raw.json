@@ -1,0 +1,65 @@
+{
+  "id": "aca64266-7b66-4607-8525-199c519119c8",
+  "model": "sonar-pro",
+  "created": 1752338716,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WGR612",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=663788",
+    "https://fcc.report/FCC-ID/PY306100036/645576.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear WGR612 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WGR612",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "View topic - DD-WRT on WGR612",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=663788",
+      "date": "2011-03-22",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] netgear - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY308400101  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

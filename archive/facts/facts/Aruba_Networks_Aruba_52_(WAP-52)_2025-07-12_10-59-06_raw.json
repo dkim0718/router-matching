@@ -1,0 +1,65 @@
+{
+  "id": "31c5975d-448b-48eb-a160-0936c6ae335f",
+  "model": "sonar-pro",
+  "created": 1752332346,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 23,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q9DARUBA52/User-Manual/Users-Manual-Revised-363212",
+    "https://deviwiki.com/wiki/Aruba_Networks_WAP-52",
+    "https://device.report/m/5560ac97e7b0172861e482b8b9bcbaadea1b5e8983dba00d422df3e4a91c3b7d.pdf",
+    "https://fccid.io/Q9DAP104",
+    "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks_WAP-52"
+  ],
+  "search_results": [
+    {
+      "title": "ARUBA52 WLAN Dual Band Access Point User Manual Aruba ...",
+      "url": "https://fccid.io/Q9DARUBA52/User-Manual/Users-Manual-Revised-363212",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks WAP-52",
+      "url": "https://deviwiki.com/wiki/Aruba_Networks_WAP-52",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Aruba Networks FCC ID: Q9DAPINH205 Channel Plan Bandwidth ...",
+      "url": "https://device.report/m/5560ac97e7b0172861e482b8b9bcbaadea1b5e8983dba00d422df3e4a91c3b7d.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q9DAP104 Aruba Networks Access Point by Hewlett ...",
+      "url": "https://fccid.io/Q9DAP104",
+      "date": "2012-11-01",
+      "last_updated": "2025-01-06"
+    },
+    {
+      "title": "Aruba Networks WAP-52 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks_WAP-52",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DARUBA52\nsources: [1];[2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

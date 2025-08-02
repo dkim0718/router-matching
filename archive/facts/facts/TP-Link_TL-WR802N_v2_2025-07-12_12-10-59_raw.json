@@ -1,0 +1,65 @@
+{
+  "id": "8415014c-725c-4ac8-9a87-827cfa03fec3",
+  "model": "sonar-pro",
+  "created": 1752336659,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR802N_v1.0",
+    "https://device.report/tp-link/tl-wr802n",
+    "https://device.report/tp-link-technologies/wr802n",
+    "https://fcc.report/FCC-ID/TE7WR802NV4",
+    "https://static.tp-link.com/res/down/doc/TL-WR802N_V1_User_Guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR802N v1.0",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR802N_v1.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "tp-link tl-wr802n wlan router n300 - device.report",
+      "url": "https://device.report/tp-link/tl-wr802n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TL-WR802N - TP-Link Technologies Co., Ltd., China",
+      "url": "https://device.report/tp-link-technologies/wr802n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TE7WR802NV4 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR802NV4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TL-WR802N - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WR802N_V1_User_Guide.pdf",
+      "date": null,
+      "last_updated": "2024-07-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR802NV2  \nsources: ;[1];[2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

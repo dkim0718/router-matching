@@ -1,0 +1,65 @@
+{
+  "id": "1fe1f24b-2e6f-4d33-90fc-a372af85834e",
+  "model": "sonar-pro",
+  "created": 1752332595,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+    "https://wiki.dd-wrt.com/wiki/index.php/Buffalo_WLI-TX4-G54HP",
+    "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Buffalo_WLI-TX4-AG300N"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo AirStation",
+      "url": "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+      "date": "2007-12-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "Buffalo WLI-TX4-G54HP - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Buffalo_WLI-TX4-G54HP",
+      "date": "2012-06-22",
+      "last_updated": "2024-12-14"
+    },
+    {
+      "title": "Default SSID (2.4GHz) - FC MODEL: WHR-HP-G54",
+      "url": "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Buffalo WLI-TX4-AG300N",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WLI-TX4-AG300N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101577-0  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

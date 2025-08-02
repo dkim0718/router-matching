@@ -1,0 +1,65 @@
+{
+  "id": "2e4518c7-a92e-47c3-888a-3d5a67992d4d",
+  "model": "sonar-pro",
+  "created": 1752338651,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_E",
+    "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_I",
+    "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_C",
+    "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_D",
+    "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_C"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec MI424WR rev E",
+      "url": "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_E",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Actiontec MI424WR rev I",
+      "url": "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_I",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Actiontec MI424WR rev C",
+      "url": "https://deviwiki.com/wiki/Actiontec_MI424WR_rev_C",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Actiontec MI424WR rev D",
+      "url": "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_D",
+      "date": "2020-10-24",
+      "last_updated": null
+    },
+    {
+      "title": "Actiontec MI424WR rev C",
+      "url": "https://wikidevi.wi-cat.ru/Actiontec_MI424WR_rev_C",
+      "date": "2020-10-24",
+      "last_updated": "2025-03-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQ802MAG  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

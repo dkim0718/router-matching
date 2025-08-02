@@ -1,0 +1,65 @@
+{
+  "id": "8977e96b-2b8f-4e55-b484-dcd30e305858",
+  "model": "sonar-pro",
+  "created": 1752342586,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 127,
+    "total_tokens": 195,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://foss-for-synopsys-dwc-arc-processors.github.io/platforms.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.synopsys.com/articles/top-5-features.html",
+    "https://embarc.org/project/arc-axs101-software-development-platform/",
+    "https://raw.githubusercontent.com/wiki/foss-for-synopsys-dwc-arc-processors/ARC-Development-Systems-Forum/docs/AXC001_User_Guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ARC EM Software Development Platform (SDP)",
+      "url": "https://foss-for-synopsys-dwc-arc-processors.github.io/platforms.html",
+      "date": null,
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Top 5 Software Development Platform Features | Synopsys IP",
+      "url": "https://www.synopsys.com/articles/top-5-features.html",
+      "date": "2014-04-21",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "ARC AXS101 Software Development Platform - embARC.org",
+      "url": "https://embarc.org/project/arc-axs101-software-development-platform/",
+      "date": null,
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "DesignWare ARC AXC001 CPU Card - GitHub",
+      "url": "https://raw.githubusercontent.com/wiki/foss-for-synopsys-dwc-arc-processors/ARC-Development-Systems-Forum/docs/AXC001_User_Guide.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][4][5]\n\nThe provided search results do not contain any information indicating that the Synopsys AXS101 Software Development Platform 1.1 has an FCC ID. It is possible that this device is not certified for radio frequency transmission and thus does not have an FCC ID, or that the FCC ID is not published in publicly available documentation. If wireless modules (such as Wi-Fi or Bluetooth) are added via expansion, those modules would have their own FCC IDs, but the core platform itself is not listed in the FCC ID database according to the available sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

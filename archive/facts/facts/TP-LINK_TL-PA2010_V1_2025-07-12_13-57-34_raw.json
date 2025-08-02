@@ -1,0 +1,65 @@
+{
+  "id": "68241b00-0602-4dfe-bd0f-7554d796f444",
+  "model": "sonar-pro",
+  "created": 1752343054,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_WPA_series",
+    "https://www.tp-link.com/support/faq/46/?app=tether",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Powerline_series",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK WPA series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_WPA_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/support/faq/46/?app=tether",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK Powerline series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Powerline_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "List of PowerLine Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7P7  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

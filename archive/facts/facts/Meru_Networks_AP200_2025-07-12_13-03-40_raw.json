@@ -1,0 +1,65 @@
+{
+  "id": "6eedb38c-1659-4eb9-a18d-05a42b95fd1a",
+  "model": "sonar-pro",
+  "created": 1752339820,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RE7-AP200R2",
+    "https://wikidevi.wi-cat.ru/Meru_Networks_AP320",
+    "https://fccid.io/RE7-AP200/User-Manual/User-Manual-495789",
+    "https://device.report/meru-networks",
+    "https://fcc.report/company/Meru-Networks-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "RE7-AP200R2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RE7-AP200R2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Meru Networks AP320 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Meru_Networks_AP320",
+      "date": "2022-09-19",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "AP200 802.11 a/b/g Wireless Access Point User Manual AP_Install ...",
+      "url": "https://fccid.io/RE7-AP200/User-Manual/User-Manual-495789",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Meru Networks Inc. - device.report",
+      "url": "https://device.report/meru-networks",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Meru Networks Inc. - FCC Report",
+      "url": "https://fcc.report/company/Meru-Networks-Inc",
+      "date": "2015-02-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RE7-AP200\n\nsources: [3][5][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "18ea14d1-d453-47fd-9b8d-d54fae5c1b69",
+  "model": "sonar-pro",
+  "created": 1752342442,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 22,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.buygreen.de/en/telekom-media-receiver-mr-303-type-a-entertain-tv.html",
+    "https://fccid.io/XJ6-MT-303/Label/FCC-ID-Label-3497976",
+    "https://www.telekom.com/resource/blob/320158/1aa279457571572adeb0b0bb669b2cf5/dl-media-receiver-303-pdf-data.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Telekom Media Receiver MR 303 Type A Entertain TV ... - BuyGreen",
+      "url": "https://www.buygreen.de/en/telekom-media-receiver-mr-303-type-a-entertain-tv.html",
+      "date": null,
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "shanghai merit technology corp. 3 ch 2.4 ghz fhss radio control system",
+      "url": "https://fccid.io/XJ6-MT-303/Label/FCC-ID-Label-3497976",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Media Receiver 303",
+      "url": "https://www.telekom.com/resource/blob/320158/1aa279457571572adeb0b0bb669b2cf5/dl-media-receiver-303-pdf-data.pdf",
+      "date": null,
+      "last_updated": "2024-11-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the provided results.\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

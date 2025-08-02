@@ -1,0 +1,58 @@
+{
+  "id": "eeabb4b8-6f57-4d20-9f62-b9bccc88e5b2",
+  "model": "sonar-pro",
+  "created": 1752332038,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 24,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/YHYPTI-7011N",
+    "https://fccid.io/YHYPTI-7011N/Letter/DoC-letter-1647350",
+    "https://fccid.io/YHYPTI-7011N/RF-Exposure-Info/RF-exposure-info-1647280.pdf",
+    "https://fcc.report/FCC-ID/YHYPTI-7011N/1647282.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "yhypti-7011n - FCC ID",
+      "url": "https://fcc.report/FCC-ID/YHYPTI-7011N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PTI-7011N iDEA+ Docking Station Cover Letter Paradigm ... - FCC ID",
+      "url": "https://fccid.io/YHYPTI-7011N/Letter/DoC-letter-1647350",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RF Exposure Evaluation declaration - FCC ID",
+      "url": "https://fccid.io/YHYPTI-7011N/RF-Exposure-Info/RF-exposure-info-1647280.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "paradigm technology inc.",
+      "url": "https://fcc.report/FCC-ID/YHYPTI-7011N/1647282.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YHYPTI-7011N  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

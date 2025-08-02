@@ -1,0 +1,65 @@
+{
+  "id": "3dc1401e-9353-43f3-b428-f157bdc665dc",
+  "model": "sonar-pro",
+  "created": 1752337497,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/GlobalScale_SMILE_Plug-23Feeling_Technology_FP6163-3B",
+    "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+    "https://deviwiki.com/wiki/Wistron_NeWeb_DNXA-G1",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/GlobalScale",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "GlobalScale SMILE Plug - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/GlobalScale_SMILE_Plug-23Feeling_Technology_FP6163-3B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User:Omega/List of Wireless Modules Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/User:Omega/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wistron NeWeb DNXA-G1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Wistron_NeWeb_DNXA-G1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/GlobalScale",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/GlobalScale",
+      "date": null,
+      "last_updated": "2024-03-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NKRDNXM-C2  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

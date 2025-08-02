@@ -1,0 +1,65 @@
+{
+  "id": "9a8358a1-7119-4010-9943-65d090f6bcdf",
+  "model": "sonar-pro",
+  "created": 1752332844,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 28,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EAP300_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/U2M-EAP300/1547828.pdf",
+    "https://device.report/engenius",
+    "https://wikidevi.wi-cat.ru/EnGenius_EAP300_v2"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius EAP300 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EAP300_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] EAP300 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/U2M-EAP300/1547828.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Technologies, Inc. Device Database",
+      "url": "https://device.report/engenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius EAP300 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_EAP300_v2",
+      "date": "2019-10-05",
+      "last_updated": "2025-06-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-EAP300A; A8J-EAP300A  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

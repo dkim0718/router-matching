@@ -1,0 +1,65 @@
+{
+  "id": "1dca32ae-48e9-4bc4-bd4b-a68c1daac611",
+  "model": "sonar-pro",
+  "created": 1752342210,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_Orbi_Devices",
+    "https://fccid.io/PY320100484",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Pro_Router_(SRR60)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://community.netgear.com/t5/Orbi-Pro-WiFi-for-Small-Business/I-need-to-obtain-the-FCC-ID-for-the-ORBI-Pro-SRK60/m-p/1921760"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear Orbi Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_Orbi_Devices",
+      "date": "2024-02-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID PY320100484 - Netgear Incorporated",
+      "url": "https://fccid.io/PY320100484",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Orbi Pro Router (SRR60) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Pro_Router_(SRR60)",
+      "date": "2017-09-06",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Re: I need to obtain the FCC ID for the ORBI Pro SRK60",
+      "url": "https://community.netgear.com/t5/Orbi-Pro-WiFi-for-Small-Business/I-need-to-obtain-the-FCC-ID-for-the-ORBI-Pro-SRK60/m-p/1921760",
+      "date": "2020-05-28",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY318300335  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

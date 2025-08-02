@@ -1,0 +1,65 @@
+{
+  "id": "94068c44-abd4-4ca8-90f8-65d2ddd68d98",
+  "model": "sonar-pro",
+  "created": 1752336126,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-815_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-815_rev_C1",
+    "https://fcc.report/FCC-ID/KA2IR815D1/3587827.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/fi/fi/-/media/consumer_products/dir/dir-815/manual/dir815a1manualuk.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-815 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-815_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-815 rev C1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-815_rev_C1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2IR815D1/3587827.pdf",
+      "date": "2017-09-15",
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] D-Link DIR-815 User Manual",
+      "url": "https://www.dlink.com/fi/fi/-/media/consumer_products/dir/dir-815/manual/dir815a1manualuk.pdf",
+      "date": null,
+      "last_updated": "2024-10-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR815A1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

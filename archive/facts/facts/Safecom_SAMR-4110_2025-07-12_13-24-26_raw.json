@@ -1,0 +1,65 @@
+{
+  "id": "6829a039-704a-4025-8327-1d91f488ecf8",
+  "model": "sonar-pro",
+  "created": 1752341066,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Safecom_SAMR-4110",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://picclick.de/Computer-Tablets-Netzwerk/Notebook-Desktop-Zubeh%C3%B6r/Notebook-Steckkarten/Notebook-Netzwerkkarten/",
+    "https://wikidevi.wi-cat.ru/Conexant"
+  ],
+  "search_results": [
+    {
+      "title": "Safecom SAMR-4110 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Safecom_SAMR-4110",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Notebook-Netzwerkkarten - PicClick DE",
+      "url": "https://picclick.de/Computer-Tablets-Netzwerk/Notebook-Desktop-Zubeh%C3%B6r/Notebook-Steckkarten/Notebook-Netzwerkkarten/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Conexant - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Conexant",
+      "date": "2022-09-29",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

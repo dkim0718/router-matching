@@ -1,0 +1,65 @@
+{
+  "id": "932d1e1f-84a0-4ac4-bffd-673a093af5df",
+  "model": "sonar-pro",
+  "created": 1752331626,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/senao",
+    "https://locksmithkeyless.answerbase.com/4039736/Where-can-I-find-the-FCC-ID-PART-",
+    "https://techinfodepot.shoutwiki.com/wiki/Senao_SL-2000",
+    "https://deviwiki.com/files/archive/djnetbsd_old/Conexant%20(formerly%20Harris%20Intersil)%20PRISM%20II%202.5%203.html",
+    "https://device.report/fccid/ni3-sl-2000"
+  ],
+  "search_results": [
+    {
+      "title": "Senao Networks, Inc. Device Database",
+      "url": "https://device.report/senao",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Where can I find the FCC ID & PART # ? () - Locksmith Keyless Q&A",
+      "url": "https://locksmithkeyless.answerbase.com/4039736/Where-can-I-find-the-FCC-ID-PART-",
+      "date": "2022-05-27",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "Senao SL-2000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Senao_SL-2000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Conexant (formerly Harris/Intersil) PRISM II/2.5/3",
+      "url": "https://deviwiki.com/files/archive/djnetbsd_old/Conexant%20(formerly%20Harris%20Intersil)%20PRISM%20II%202.5%203.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wall mounted access point - device.report",
+      "url": "https://device.report/fccid/ni3-sl-2000",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-SL-2000  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

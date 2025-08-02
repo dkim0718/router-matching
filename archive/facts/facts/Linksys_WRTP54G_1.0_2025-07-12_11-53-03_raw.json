@@ -1,0 +1,65 @@
+{
+  "id": "6c2e661f-3693-42f3-ab36-3c670295bfd3",
+  "model": "sonar-pro",
+  "created": 1752335583,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q87-WRT54G2V1",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GS_1.0,_1.1,_2.0",
+    "https://deviwiki.com/wiki/Linksys_WRT54G_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54G_series"
+  ],
+  "search_results": [
+    {
+      "title": "Q87-WRT54G2V1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WRT54G2V1",
+      "date": "2008-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys WRT54GS series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GS_1.0,_1.1,_2.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT54G series - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_WRT54G_series",
+      "date": "2019-05-07",
+      "last_updated": "2024-09-17"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Linksys WRT54G series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54G_series",
+      "date": "2022-09-15",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PKW-WRTP54G\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

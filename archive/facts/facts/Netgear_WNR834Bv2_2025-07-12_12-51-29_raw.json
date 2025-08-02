@@ -1,0 +1,65 @@
+{
+  "id": "e00a7880-5069-4fd4-90a5-418d0ff3b05c",
+  "model": "sonar-pro",
+  "created": 1752339089,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://infodepot.fandom.com/wiki/Netgear_WNR834B_v2.0",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=1281910&sid=84a39066247e1500229ef73d6aa6e415",
+    "https://fcc.report/FCC-ID/PY323300611",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://wikidevi.wi-cat.ru/Netgear_WNR834Bv2"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNR834B v2.0 - InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Netgear_WNR834B_v2.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WNR834Bv2 Repeater Bridge wi-fi clients can't connect to VAP",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=1281910&sid=84a39066247e1500229ef73d6aa6e415",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY323300611 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY323300611",
+      "date": null,
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear WNR834Bv2",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WNR834Bv2",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY307100061  \nsources: [1];[2];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "5f754766-e67c-434a-8275-2cfbad548926",
+  "model": "sonar-pro",
+  "created": 1752333918,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 96,
+    "total_tokens": 158,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Rosewill-Inc",
+    "https://fcc.report/FCC-ID/W6RRNX-AC1900PCE",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manuals.co.uk/rosewill/rplc-200kit/manual",
+    "https://www.newegg.com/rosewill-rplc-200pkit-up-to-200mbps/p/N82E16833166093"
+  ],
+  "search_results": [
+    {
+      "title": "Rosewill Inc. FCC Filings",
+      "url": "https://fcc.report/company/Rosewill-Inc",
+      "date": "2021-11-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "W6RRNX-AC1900PCE - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W6RRNX-AC1900PCE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Rosewill RPLC-200KIT user manual (English - 29 pages)",
+      "url": "https://www.manuals.co.uk/rosewill/rplc-200kit/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Rosewill RPLC-200PKIT Powerline AV+ Pass-Through Adapter ...",
+      "url": "https://www.newegg.com/rosewill-rplc-200pkit-up-to-200mbps/p/N82E16833166093",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][4][5]\n\nThere is no FCCID listed for the Rosewill RPLC-200 in the available search results. None of the provided sources reference an FCCID for this specific product. The FCC filings for Rosewill Inc. cited in [1] do not include the RPLC-200 model, and product listings/manuals in [4] and [5] also do not provide FCC certification details."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b603a056-0689-4666-afc0-4b7a78595892",
+  "model": "sonar-pro",
+  "created": 1752343293,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 95,
+    "total_tokens": 162,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.prodimex.ch/docs/68151_en.pdf",
+    "https://www.routerdefaults.org/avm/fritzbox-7570",
+    "https://at.avm.de/fileadmin/user_upload/DE/Handbuecher/FRITZ_Box/Weitere_Box/Handbuch_FRITZ_Box_Fon_WLAN_7570.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://router-network.com/avm/fritz-box-fon-wlan-7570"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FRITZ!Box Fon WLAN 7570 VDSL",
+      "url": "https://www.prodimex.ch/docs/68151_en.pdf",
+      "date": null,
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "Default settings of the AVM FRITZ!Box 7570",
+      "url": "https://www.routerdefaults.org/avm/fritzbox-7570",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FRITZ!Box Fon WLAN 7570 vDSL",
+      "url": "https://at.avm.de/fileadmin/user_upload/DE/Handbuecher/FRITZ_Box/Weitere_Box/Handbuch_FRITZ_Box_Fon_WLAN_7570.pdf",
+      "date": null,
+      "last_updated": "2025-06-19"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "AVM - FRITZ!Box Fon WLAN 7570 Default Login and Password",
+      "url": "https://router-network.com/avm/fritz-box-fon-wlan-7570",
+      "date": null,
+      "last_updated": "2025-06-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available  \nsources: [1][2][3][5]\n\nThere is no evidence in the provided search results that an FCC ID exists for the AVM FRITZ!Box Fon WLAN 7570. This device appears to be primarily marketed in Europe and may not have been certified for sale or use in the United States, which would require an FCC ID. No FCC ID is shown in the manuals, product documentation, or summary sources provided."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

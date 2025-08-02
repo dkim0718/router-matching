@@ -1,0 +1,65 @@
+{
+  "id": "76bbce07-8225-4722-9ad2-388aecdfed10",
+  "model": "sonar-pro",
+  "created": 1752343449,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/LG",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/LG",
+    "https://www.eiwellspring.org/tech/FCC_ID.htm",
+    "https://icecat.biz/p/lg/n1t1dd1-b/nas+-+storage+servers-n1t1-6424971.html"
+  ],
+  "search_results": [
+    {
+      "title": "LG - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/LG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LG - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/LG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.htm",
+      "date": "2004-12-01",
+      "last_updated": "2025-01-17"
+    },
+    {
+      "title": "Specs LG N1T1 0.125 GB DDR2 1 TB (N1T1DD1-B) - Icecat",
+      "url": "https://icecat.biz/p/lg/n1t1dd1-b/nas+-+storage+servers-n1t1-6424971.html",
+      "date": "2022-10-21",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

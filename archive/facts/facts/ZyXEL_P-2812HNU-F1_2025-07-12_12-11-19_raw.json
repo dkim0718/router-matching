@@ -1,0 +1,65 @@
+{
+  "id": "3cba55e3-5cad-4949-99ff-2cb4924670e3",
+  "model": "sonar-pro",
+  "created": 1752336679,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://router-network.com/zyxel/p-2812hnu-f1",
+    "https://wikidevi.wi-cat.ru/ZyXEL_P-2812HNU-F1_vT",
+    "https://seclists.org/fulldisclosure/2017/Sep/76",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL - P-2812HNU-F1 Default Login and Password",
+      "url": "https://router-network.com/zyxel/p-2812hnu-f1",
+      "date": null,
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "ZyXEL P-2812HNU-F1 vT - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P-2812HNU-F1_vT",
+      "date": "2021-01-21",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "Zyxel P-2812HNU-F1 DSL router - command injection",
+      "url": "https://seclists.org/fulldisclosure/2017/Sep/76",
+      "date": "2017-09-28",
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of ZyXEL Devices - Wireless Routers",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+      "date": "2019-02-10",
+      "last_updated": "2025-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88P2812HNUF1\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b7dd3af9-3b43-4392-a9b6-f063e2d008a4",
+  "model": "sonar-pro",
+  "created": 1752338407,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/FDI-09101577-0/569038.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=266279",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-RS-G54"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] EMI TEST REPORT - FCC Report",
+      "url": "https://fcc.report/FCC-ID/FDI-09101577-0/569038.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Buffalo AirStation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+      "date": "2007-12-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "Cfe collection project -See Pg 9 for FTP server info - DD-WRT Forum",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=266279",
+      "date": "2009-02-20",
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WZR-RS-G54 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-RS-G54",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in provided results.\n\nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

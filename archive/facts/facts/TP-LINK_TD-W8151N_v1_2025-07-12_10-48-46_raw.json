@@ -1,0 +1,65 @@
+{
+  "id": "752713c1-c6b0-49b0-b5f9-0d74105d58d4",
+  "model": "sonar-pro",
+  "created": 1752331726,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TD-W8151N_Series",
+    "https://fccid.io/TE7TDW8151N/Label/TD-W8151N-FCC-ID-Label-rev1-1345945",
+    "https://static.tp-link.com/res/down/doc/TD-W8151N_V5_UG.pdf",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fccid.io/TE7TDW8151N/User-Manual/TD-W8151N-User-Guide-rev2-1345946"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TD-W8151N Series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TD-W8151N_Series",
+      "date": "2016-12-08",
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Technologies 150Mbps Wireless N ADSL2+ Modem ...",
+      "url": "https://fccid.io/TE7TDW8151N/Label/TD-W8151N-FCC-ID-Label-rev1-1345945",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] TD-W8151N - 150Mbps Wireless N ADSL2+ Modem Router - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TD-W8151N_V5_UG.pdf",
+      "date": null,
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-Link Technologies 150Mbps Wireless N ADSL2+ Modem Router",
+      "url": "https://fccid.io/TE7TDW8151N/User-Manual/TD-W8151N-User-Guide-rev2-1345946",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW8151N  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

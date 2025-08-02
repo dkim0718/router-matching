@@ -1,0 +1,65 @@
+{
+  "id": "aa60e056-1650-4835-a6a1-2e355e3a94ea",
+  "model": "sonar-pro",
+  "created": 1752332996,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Netgear-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_XAV1201",
+    "https://fcc.report/FCC-ID/PY320100478",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+    "https://www.netgear.com/support/product/xav1201/"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-05-02",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "Netgear XAV1201 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_XAV1201",
+      "date": "2013-05-21",
+      "last_updated": "2025-06-12"
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of PowerLine Devices - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "XAV1201 \u2013 200 Mbps Powerline Ethernet Adapter",
+      "url": "https://www.netgear.com/support/product/xav1201/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY311300176  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

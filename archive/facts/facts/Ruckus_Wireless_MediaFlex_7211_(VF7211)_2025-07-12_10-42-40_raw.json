@@ -1,0 +1,65 @@
+{
+  "id": "f06d55a0-16e5-423d-b42f-8604bbe0fe0a",
+  "model": "sonar-pro",
+  "created": 1752331360,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 22,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Ruckus_Wireless",
+    "https://www.4gon.co.uk/documents/ruckus_mediaflex_7211_user_guide.pdf",
+    "https://fcc.report/FCC-ID/S9GVX2XX1",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ruckus_Wireless"
+  ],
+  "search_results": [
+    {
+      "title": "Ruckus Wireless - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Ruckus Wireless\u2122 MediaFlex\u2122 7211 Smart Wi-Fi Gateway - 4Gon",
+      "url": "https://www.4gon.co.uk/documents/ruckus_mediaflex_7211_user_guide.pdf",
+      "date": null,
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID S9GVX2XX1",
+      "url": "https://fcc.report/FCC-ID/S9GVX2XX1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Ruckus Wireless",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9GMF7211  \nsources: [1]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

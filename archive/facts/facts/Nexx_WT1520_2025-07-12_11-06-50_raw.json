@@ -1,0 +1,65 @@
+{
+  "id": "b220256a-621e-47a6-b17d-f07b10f83f5a",
+  "model": "sonar-pro",
+  "created": 1752332810,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 68,
+    "total_tokens": 128,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Nexx_WT1520",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/a74fd570a23f2226afcf63f92f22bcb9df37beee/target?page=2",
+    "https://deviwiki.com/wiki/Nexx_WT1520",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Nexx WT1520 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Nexx_WT1520",
+      "date": "2019-10-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "hurricos/openwrt-mirror - Git your Tea @ LaboratoryB",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/a74fd570a23f2226afcf63f92f22bcb9df37beee/target?page=2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Nexx WT1520 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Nexx_WT1520",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found. No FCC ID for the Nexx WT1520 is provided in the available sources. The related Nexx WT1510U has FCC ID: N28WT1510U, but there is no evidence this applies to the WT1520[1][4].\n\nsources: [1]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

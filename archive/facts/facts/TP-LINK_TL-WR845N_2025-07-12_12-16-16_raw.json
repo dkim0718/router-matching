@@ -1,0 +1,65 @@
+{
+  "id": "031b0856-c775-4dc8-8c71-d47d66149b82",
+  "model": "sonar-pro",
+  "created": 1752336976,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 31,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR845N_v3.x",
+    "https://fccid.io/TE7WR845NV3",
+    "https://fcc.report/FCC-ID/TE7WR845NV3",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://fccid.io/TE7WR845N/Label/TL-WR845N-Label-3106049"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR845N v3.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR845N_v3.x",
+      "date": "2025-03-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID TE7WR845NV3 - TP-Link Technologies Co., Ltd.",
+      "url": "https://fccid.io/TE7WR845NV3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7WR845NV3",
+      "url": "https://fcc.report/FCC-ID/TE7WR845NV3",
+      "date": "2017-02-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TP-Link Technologies 300Mbps Wireless N Router - FCC ID",
+      "url": "https://fccid.io/TE7WR845N/Label/TL-WR845N-Label-3106049",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR845NV3; TE7WR845N  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "06a78348-6ad1-42d1-956c-08e408d6a548",
+  "model": "sonar-pro",
+  "created": 1752333132,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 17,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR743ND_v1.1",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr743nd_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://fccid.io/TE7WR743NDV2"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR743ND v1.1",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR743ND_v1.1",
+      "date": "2019-07-05",
+      "last_updated": "2024-04-29"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link TL-WR743ND v2",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr743nd_v2",
+      "date": "2025-05-17",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TP-Link Technologies 150Mbps Wireless AP/Client Router ... - FCC ID",
+      "url": "https://fccid.io/TE7WR743NDV2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR743ND  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

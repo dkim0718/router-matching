@@ -1,0 +1,65 @@
+{
+  "id": "fdc3e972-bfe7-4a56-83ff-2713bea86b99",
+  "model": "sonar-pro",
+  "created": 1752340013,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 30,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://datacommexpress.com/product/arcflex-freestation-5/",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.aerial.net/shop/product/1106/arc-wireless-freestation-5-outdoor-mimo.html",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/ARC_Wireless_FreeStation_5"
+  ],
+  "search_results": [
+    {
+      "title": "Arcflex Freestation 5",
+      "url": "https://datacommexpress.com/product/arcflex-freestation-5/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FreeStation 5 - Outdoor MIMO Dual Radio - 2.4Ghz AP/5 ...",
+      "url": "https://www.aerial.net/shop/product/1106/arc-wireless-freestation-5-outdoor-mimo.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ARC Wireless FreeStation 5",
+      "url": "https://deviwiki.com/wiki/ARC_Wireless_FreeStation_5",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Z2B-AFM1; Z2B-AFM2; Z9W-CM1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

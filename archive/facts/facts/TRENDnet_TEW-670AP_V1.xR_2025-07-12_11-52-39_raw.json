@@ -1,0 +1,65 @@
+{
+  "id": "66a652d8-5ab4-45e7-a89b-33b67958ca32",
+  "model": "sonar-pro",
+  "created": 1752335559,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=d2lrG-VHZdQ",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-670AP_V1.xR",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/XU8TEW670AP/Test-Report/Test-Rpt-15-247-1336383"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-670AP WiFi N Access Point Introduction - YouTube",
+      "url": "https://www.youtube.com/watch?v=d2lrG-VHZdQ",
+      "date": "2011-10-11",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "TRENDnet TEW-670AP V1.xR - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-670AP_V1.xR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TEW670AP Dual Band Wireless N Router Test Report Test ... - FCC ID",
+      "url": "https://fccid.io/XU8TEW670AP/Test-Report/Test-Rpt-15-247-1336383",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW670AP  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

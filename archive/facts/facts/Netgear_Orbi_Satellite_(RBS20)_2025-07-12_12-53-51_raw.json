@@ -1,0 +1,65 @@
+{
+  "id": "eb134e44-c252-4ff8-8aeb-82be16124fa8",
+  "model": "sonar-pro",
+  "created": 1752339231,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 28,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_Orbi_Satellite_(RBS20)",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Router_(RBR20)",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Satellite_(RBS20)",
+    "https://fccid.io/PY317300393",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Satellite_(RBS20)_Gen2"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear Orbi Satellite (RBS20) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_Orbi_Satellite_(RBS20)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-10"
+    },
+    {
+      "title": "Netgear Orbi Router (RBR20) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Router_(RBR20)",
+      "date": "2018-03-15",
+      "last_updated": "2025-06-26"
+    },
+    {
+      "title": "Netgear Orbi Satellite (RBS20) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Satellite_(RBS20)",
+      "date": "2017-09-15",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "FCC ID PY317300393 Orbi Router, Orbi Satellite by Netgear ...",
+      "url": "https://fccid.io/PY317300393",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Orbi Satellite (RBS20) Gen2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Satellite_(RBS20)_Gen2",
+      "date": "2017-09-15",
+      "last_updated": "2025-04-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY317300393; PY317400402  \nsources: [1]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

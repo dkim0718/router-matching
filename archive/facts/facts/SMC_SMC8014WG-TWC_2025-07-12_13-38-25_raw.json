@@ -1,0 +1,65 @@
+{
+  "id": "846ee4f7-4a23-4ed3-98cf-d895102c9452",
+  "model": "sonar-pro",
+  "created": 1752341905,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMC8014WG-TWC",
+    "https://www.modem.tools/router/smc/smc8014wg-twc",
+    "http://gditechnology.com/manuals/SMC_SMC8014WG-Data-Sheet.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC8014WG-TWC"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC8014WG-TWC",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMC8014WG-TWC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC8014WG-TWC SMC Default Router Login and Password",
+      "url": "https://www.modem.tools/router/smc/smc8014wg-twc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC8014WG-BIZ www.smc.com",
+      "url": "http://gditechnology.com/manuals/SMC_SMC8014WG-Data-Sheet.pdf",
+      "date": null,
+      "last_updated": "2024-09-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMC8014WG-TWC - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC8014WG-TWC",
+      "date": "2008-12-11",
+      "last_updated": "2025-02-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWN4403A  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

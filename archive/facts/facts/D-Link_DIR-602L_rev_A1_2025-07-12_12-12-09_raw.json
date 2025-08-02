@@ -1,0 +1,65 @@
+{
+  "id": "e18510df-3900-40bf-90bc-d031dd4ddfbb",
+  "model": "sonar-pro",
+  "created": 1752336729,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-602_rev_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.192-168-0-1login.org/router/d-link/dir-602l-rev-a1/3753/"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-605L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-602 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-602_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-602L rev A1 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/d-link/dir-602l-rev-a1/3753/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR602A1\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

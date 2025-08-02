@@ -1,0 +1,51 @@
+{
+  "id": "495bab1e-d3f2-4a7b-9a12-9ccfb8134ff6",
+  "model": "sonar-pro",
+  "created": 1752339123,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 15,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/9e9fe2392e4ce902745737d4dc379c4fda1f2534",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Single-board_computers"
+  ],
+  "search_results": [
+    {
+      "title": "hurricos/openwrt-mirror - Git your Tea @ LaboratoryB",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/9e9fe2392e4ce902745737d4dc379c4fda1f2534",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of Single-board computers - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Single-board_computers",
+      "date": "2023-11-01",
+      "last_updated": "2025-06-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR902AC\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

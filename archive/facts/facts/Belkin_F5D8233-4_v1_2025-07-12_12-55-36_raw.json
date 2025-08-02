@@ -1,0 +1,65 @@
+{
+  "id": "5179a79a-d21a-41e8-b6a5-316415efd391",
+  "model": "sonar-pro",
+  "created": 1752339336,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 21,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8233-4_v1",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8233-4_v3",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8233-4_v4",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=34320",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?t=33964&sid=5d8b9e1047f417c7ee60616e67cabe7e"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D8233-4 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8233-4_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8233-4 v3",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8233-4_v3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "Belkin F5D8233-4 v4",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8233-4_v4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - Belkin F5D8233 supported?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=34320",
+      "date": "2008-07-03",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin N Wireless Router - F5D8233 - Already running linux.",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?t=33964&sid=5d8b9e1047f417c7ee60616e67cabe7e",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8233-4  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

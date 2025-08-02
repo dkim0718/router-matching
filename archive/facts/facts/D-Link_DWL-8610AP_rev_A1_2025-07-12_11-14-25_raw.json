@@ -1,0 +1,65 @@
+{
+  "id": "98c0b76a-7968-436f-9759-db2716201a66",
+  "model": "sonar-pro",
+  "created": 1752333265,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 19,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/uk/en/products/dwl-8610ap-wireless-ac1750-dual-band-unified-access-point",
+    "https://device.report/manual/728118",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/Access_Points",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://openwrt.org/toh/hwdata/d-link/d-link_dwl-8610ap_a1"
+  ],
+  "search_results": [
+    {
+      "title": "DWL-8610AP Wireless AC1750 Dual-Band Unified Access Point",
+      "url": "https://www.dlink.com/uk/en/products/dwl-8610ap-wireless-ac1750-dual-band-unified-access-point",
+      "date": "2020-06-20",
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "D-Link DWL-X8630AP Unified AX3600 Dual Band PoE Access Point ...",
+      "url": "https://device.report/manual/728118",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices/Access Points - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/Access_Points",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DWL-8610AP A1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/d-link/d-link_dwl-8610ap_a1",
+      "date": "2025-04-20",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WL8610APA1  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

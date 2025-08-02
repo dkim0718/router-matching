@@ -1,0 +1,65 @@
+{
+  "id": "752947a3-97a1-490a-b679-77f4f1e72207",
+  "model": "sonar-pro",
+  "created": 1752339746,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 15,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/HP",
+    "https://fcc.report/company/Hp-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.archive.openwrt.org/viewtopic.php?id=33652",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP"
+  ],
+  "search_results": [
+    {
+      "title": "HP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP Inc. FCC Filings",
+      "url": "https://fcc.report/company/Hp-Inc",
+      "date": "2025-05-26",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Topic: Zyxel NBG-5715 is running OpenWRT",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=33652",
+      "date": "2011-12-22",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/HP",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: B9450920115  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

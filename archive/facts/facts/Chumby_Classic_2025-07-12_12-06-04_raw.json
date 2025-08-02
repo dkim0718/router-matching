@@ -1,0 +1,65 @@
+{
+  "id": "53d9b6f1-d007-42ff-aae3-3d05d236a43e",
+  "model": "sonar-pro",
+  "created": 1752336364,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 13,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Chumby_One",
+    "https://fccid.io/IFYCFD-20",
+    "https://techinfodepot.shoutwiki.com/wiki/Chumby_Classic",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.sharetechnote.com/html/Electronics_FCC_Search.html"
+  ],
+  "search_results": [
+    {
+      "title": "Chumby One - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Chumby_One",
+      "date": "2009-01-01",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "Colby Systems Floppy Disk Drive CFD-20 FCC ID IFYCFD-20",
+      "url": "https://fccid.io/IFYCFD-20",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Chumby Classic - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Chumby_Classic",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Electronics",
+      "url": "https://www.sharetechnote.com/html/Electronics_FCC_Search.html",
+      "date": null,
+      "last_updated": "2025-05-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VDCAA  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

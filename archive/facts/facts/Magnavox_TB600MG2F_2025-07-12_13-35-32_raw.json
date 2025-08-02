@@ -1,0 +1,65 @@
+{
+  "id": "3c099bea-a97e-4e55-9857-8cd761cdf2eb",
+  "model": "sonar-pro",
+  "created": 1752341732,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Magnavox_TB600MG2F",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.anderic.com/products/magnavox-nb930-streaming-remote-control",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/Arcadyan_WN7111A-FI"
+  ],
+  "search_results": [
+    {
+      "title": "Magnavox TB600MG2F - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Magnavox_TB600MG2F",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Magnavox NB930 Streaming Remote Control - Anderic",
+      "url": "https://www.anderic.com/products/magnavox-nb930-streaming-remote-control",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Arcadyan WN7111A-FI - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Arcadyan_WN7111A-FI",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWN7111A  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

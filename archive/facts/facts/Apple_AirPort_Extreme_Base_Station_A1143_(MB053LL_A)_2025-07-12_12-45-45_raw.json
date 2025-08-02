@@ -1,0 +1,65 @@
+{
+  "id": "2d6efa53-ed46-4531-b3ec-6edb5f70de8d",
+  "model": "sonar-pro",
+  "created": 1752338745,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 21,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Apple_AirPort_Extreme_Base_Station_A1143_(MB053LL/A)",
+    "https://deviwiki.com/wiki/Apple_AirPort_Extreme_Base_Station_A1143_(MA073LL/A)",
+    "https://discussions.apple.com/thread/251715755",
+    "https://wikidevi.wi-cat.ru/Apple",
+    "https://wikidevi.wi-cat.ru/Apple_AirPort_Extreme_Base_Station_A1143_(MA073LL/A)"
+  ],
+  "search_results": [
+    {
+      "title": "Apple AirPort Extreme Base Station A1143 (MB053LL/A)",
+      "url": "https://wikidevi.wi-cat.ru/Apple_AirPort_Extreme_Base_Station_A1143_(MB053LL/A)",
+      "date": "2021-05-30",
+      "last_updated": "2025-01-31"
+    },
+    {
+      "title": "Apple AirPort Extreme Base Station A1143 (MA073LL/A)",
+      "url": "https://deviwiki.com/wiki/Apple_AirPort_Extreme_Base_Station_A1143_(MA073LL/A)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Need AirPort Extreme (1st gen) RAW firmwa\u2026",
+      "url": "https://discussions.apple.com/thread/251715755",
+      "date": "2020-08-21",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Apple - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Apple",
+      "date": "2019-02-05",
+      "last_updated": "2024-12-16"
+    },
+    {
+      "title": "Apple AirPort Extreme Base Station A1143 (MA073LL/A)",
+      "url": "https://wikidevi.wi-cat.ru/Apple_AirPort_Extreme_Base_Station_A1143_(MA073LL/A)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BCGA1143  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

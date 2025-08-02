@@ -1,0 +1,65 @@
+{
+  "id": "62be5701-cdd2-4f98-ad00-3218360a4c85",
+  "model": "sonar-pro",
+  "created": 1752340420,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/9b02d32e34df2bb8821ec6f08f525bee22d0d1ba",
+    "https://git-01.infra.openwrt.org/?p=openwrt%2Fstaging%2Fynezz.git%3Ba%3Dlog%3Bh%3D4c88b3b5dc4cae62f40fdf5adc0f32885eac7f9b",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR4300",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WDR4300"
+  ],
+  "search_results": [
+    {
+      "title": "hurricos/openwrt-mirror - Git your Tea @ LaboratoryB",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/9b02d32e34df2bb8821ec6f08f525bee22d0d1ba",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "openwrt/staging/ynezz.git/log - git.openwrt.org Git",
+      "url": "https://git-01.infra.openwrt.org/?p=openwrt%2Fstaging%2Fynezz.git%3Ba%3Dlog%3Bh%3D4c88b3b5dc4cae62f40fdf5adc0f32885eac7f9b",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WDR4300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR4300",
+      "date": "2012-06-13",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TP-LINK TL-WDR4300 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WDR4300",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR902AC; KA2IR615E3\nsources: [1]; [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

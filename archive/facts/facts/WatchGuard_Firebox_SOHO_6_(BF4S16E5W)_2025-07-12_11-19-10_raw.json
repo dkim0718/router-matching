@@ -1,0 +1,65 @@
+{
+  "id": "1d9677d0-51aa-4f8f-8bca-69d06d790ab4",
+  "model": "sonar-pro",
+  "created": 1752333550,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 32,
+    "total_tokens": 103,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/WatchGuard",
+    "https://deviwiki.com/wiki/Linksys_WMA11B",
+    "https://fccid.io/Q6G-BF4S16E5W/User-Manual/Manual-333128",
+    "https://wikidevi.wi-cat.ru/WatchGuard_Firebox_Edge_XTM_22",
+    "https://device.report/data/so"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/WatchGuard ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/WatchGuard",
+      "date": "2020-11-14",
+      "last_updated": "2024-09-28"
+    },
+    {
+      "title": "Linksys WMA11B - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_WMA11B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WatchGuard Technologies, . SOHO6 Wireless, BF4S16E5W - FCC ID",
+      "url": "https://fccid.io/Q6G-BF4S16E5W/User-Manual/Manual-333128",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WatchGuard Firebox Edge XTM 22 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/WatchGuard_Firebox_Edge_XTM_22",
+      "date": "2024-07-16",
+      "last_updated": "2025-05-27"
+    },
+    {
+      "title": "Data Locker SO - device.report",
+      "url": "https://device.report/data/so",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q6G-BF4S16E5W; M4Y-03251  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

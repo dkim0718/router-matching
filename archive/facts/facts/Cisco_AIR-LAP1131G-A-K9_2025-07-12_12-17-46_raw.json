@@ -1,0 +1,65 @@
+{
+  "id": "4869f492-a059-42c9-b388-0a89c2fc0f5c",
+  "model": "sonar-pro",
+  "created": 1752337066,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.plchardware.com/Products/CS-AIR-AP1131G-A-K9-UPP.aspx",
+    "https://fccid.io/LDK102099",
+    "https://www.mobileidsolutions.com/resources/product-info/cisco/1130ag.pdf",
+    "https://device.report/fccid/ldk102054",
+    "https://www.cisco.com/c/en/us/products/collateral/wireless/aironet-1000-series/prod_end-of-life_notice0900aecd806c0c29.html"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco AIR-AP1131G-A-K9, Used PLCH Packaging - PLC Hardware",
+      "url": "https://www.plchardware.com/Products/CS-AIR-AP1131G-A-K9-UPP.aspx",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID LDK102099 Cisco Aironet 802.11ac Dual Band ...",
+      "url": "https://fccid.io/LDK102099",
+      "date": null,
+      "last_updated": "2024-06-03"
+    },
+    {
+      "title": "[PDF] CISCO AIRONET 1130AG SERIES IEEE 802.11A/B/G ACCESS POINT",
+      "url": "https://www.mobileidsolutions.com/resources/product-info/cisco/1130ag.pdf",
+      "date": null,
+      "last_updated": "2024-10-30"
+    },
+    {
+      "title": "802.11 a/b/g Access Point",
+      "url": "https://device.report/fccid/ldk102054",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EOS/EOL Announcement for the Cisco Aironet 1000 Series Access ...",
+      "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/aironet-1000-series/prod_end-of-life_notice0900aecd806c0c29.html",
+      "date": null,
+      "last_updated": "2025-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102054  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

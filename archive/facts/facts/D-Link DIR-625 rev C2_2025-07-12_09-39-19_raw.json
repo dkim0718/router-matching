@@ -1,0 +1,65 @@
+{
+  "id": "2fbd6686-b5bf-4922-baa9-168908837e73",
+  "model": "sonar-pro",
+  "created": 1752327559,
+  "usage": {
+    "prompt_tokens": 45,
+    "completion_tokens": 16,
+    "total_tokens": 61,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-625_rev_C2",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-625_rev_A2",
+    "https://deviwiki.com/wiki/D-Link_DIR-625_rev_A2",
+    "https://fccid.io/KA2DIR625C1/User-Manual/Manual-Part1-770940",
+    "https://deviwiki.com/wiki/D-Link_DIR-625_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-625 rev C2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-625_rev_C2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-625 rev A2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-625_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-625 rev A2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-625_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DIR625C1 D-Link DIR-625 RANGEBOOSTER N ROUTER User ...",
+      "url": "https://fccid.io/KA2DIR625C1/User-Manual/Manual-Part1-770940",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-625 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-625_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR615B2  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

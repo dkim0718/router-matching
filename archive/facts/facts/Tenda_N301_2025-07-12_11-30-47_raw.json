@@ -1,0 +1,65 @@
+{
+  "id": "3f35356e-7d99-434a-8266-e6952a84790b",
+  "model": "sonar-pro",
+  "created": 1752334247,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 23,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Tenda_N301",
+    "https://fccid.io/V7TN301",
+    "https://fcc.report/FCC-ID/V7TN301/2081571.pdf",
+    "https://fcc.report/FCC-ID/V7TN301",
+    "https://wikidevi.wi-cat.ru/List_of_Tenda_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda N301 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Tenda_N301",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-09"
+    },
+    {
+      "title": "FCC ID V7TN301 Wireless N301 Easy Setup Router by SHENZHEN ...",
+      "url": "https://fccid.io/V7TN301",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC Radio Test Report",
+      "url": "https://fcc.report/FCC-ID/V7TN301/2081571.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V7TN301 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TN301",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Tenda Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Tenda_Wireless_Devices",
+      "date": "2025-01-25",
+      "last_updated": "2025-02-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TN301  \nsources: [1]; [2]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

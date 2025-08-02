@@ -1,0 +1,65 @@
+{
+  "id": "4622ff85-755e-4fc9-ae08-34c273c97f29",
+  "model": "sonar-pro",
+  "created": 1752335512,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 26,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C1200_v3.x",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fccid.io/TE7C1200V3/Internal-Photos/Internal-Photograph-2017-07-07-3464216",
+    "https://fcc.report/FCC-ID/TE7C1200V3/3464270",
+    "https://wikidevi.wi-cat.ru/2357"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer C1200 v3.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C1200_v3.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-Link Technologies AC1200 Wireless Dual Band Gigabit ...",
+      "url": "https://fccid.io/TE7C1200V3/Internal-Photos/Internal-Photograph-2017-07-07-3464216",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Archer C1200-User Manual-FCC-2017-07-13",
+      "url": "https://fcc.report/FCC-ID/TE7C1200V3/3464270",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/2357",
+      "date": "2023-01-23",
+      "last_updated": "2025-06-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C1200V3  \nsources: [1]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

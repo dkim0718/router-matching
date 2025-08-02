@@ -1,0 +1,65 @@
+{
+  "id": "2069c891-27e9-4a4b-a1b2-210f8d82d03b",
+  "model": "sonar-pro",
+  "created": 1752335909,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 19,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-N12",
+    "https://deviwiki.com/wiki/ASUS_RT-N12+_B1",
+    "https://openwrt.org/toh/hwdata/asus/asus_rt-n12plus_b1",
+    "https://fccid.io/MSQ-RTN12",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Asus RT-N12 - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-N12",
+      "date": "2023-06-03",
+      "last_updated": "2024-04-09"
+    },
+    {
+      "title": "ASUS RT-N12+ B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N12+_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "ASUS RT-N12+ B1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/asus/asus_rt-n12plus_b1",
+      "date": "2025-05-27",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "FCC ID MSQ-RTN12 ASUS WIRELESS SUPERSPEEDN ROUTER ...",
+      "url": "https://fccid.io/MSQ-RTN12",
+      "date": null,
+      "last_updated": "2024-08-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RT1P00  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

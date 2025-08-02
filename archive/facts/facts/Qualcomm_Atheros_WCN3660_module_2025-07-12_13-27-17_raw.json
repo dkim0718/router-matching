@@ -1,0 +1,65 @@
+{
+  "id": "cf463832-26eb-4971-ae45-6c37649ac22e",
+  "model": "sonar-pro",
+  "created": 1752341237,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ANATEL/02612-12-06534/Manual-para-Refer/4CEE173A-3B93-4491-8BAE-E2FB86D6F761/PDF",
+    "https://fcc.report/company/Qualcomm-Atheros-Inc",
+    "https://www.192-168-1-1-ip.co/manuals/3707.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.qualcomm.com/news/releases/2011/05/qualcomm-atheros-announces-highly-integrated-connectivity-solution-superior"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Model WCN3660 - FCC ID",
+      "url": "https://fccid.io/ANATEL/02612-12-06534/Manual-para-Refer/4CEE173A-3B93-4491-8BAE-E2FB86D6F761/PDF",
+      "date": null,
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "Qualcomm Atheros, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Qualcomm-Atheros-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] WCN3660 Split Modular Certification",
+      "url": "https://www.192-168-1-1-ip.co/manuals/3707.pdf",
+      "date": "2012-09-19",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Qualcomm Atheros Announces Highly Integrated Connectivity ...",
+      "url": "https://www.qualcomm.com/news/releases/2011/05/qualcomm-atheros-announces-highly-integrated-connectivity-solution-superior",
+      "date": "2011-05-30",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PPD-WCN3660\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

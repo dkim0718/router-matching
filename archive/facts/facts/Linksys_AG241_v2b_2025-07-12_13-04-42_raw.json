@@ -1,0 +1,65 @@
+{
+  "id": "f65b1d6a-a6a4-4497-8f28-b970d9e24ef2",
+  "model": "sonar-pro",
+  "created": 1752339882,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://device.report/linksys/wag325n",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+    "https://fcc.report/company/Cisco-Linksys-L-L-C"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys/Linksys Page 3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys, LLC WAG325N - device.report",
+      "url": "https://device.report/linksys/wag325n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Linksys Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco-Linksys, LLC - FCC Report",
+      "url": "https://fcc.report/company/Cisco-Linksys-L-L-C",
+      "date": "2003-05-30",
+      "last_updated": "2025-04-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found for Linksys AG241 v2b\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

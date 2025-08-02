@@ -1,0 +1,65 @@
+{
+  "id": "57e4e993-67e6-455f-b549-d7b208861938",
+  "model": "sonar-pro",
+  "created": 1752334288,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pmctelecom.co.uk/media/attachment/file/ps7d002vw7-1394630147.pdf",
+    "https://fccid.io/V4FY-CAM/User-Manual/USERS-MANUAL-922931",
+    "https://fcc.report/FCC-ID/V4FCUBE/1911913.pdf",
+    "https://fcc.report/FCC-ID/V4FY-CAMEVO",
+    "https://www.youtube.com/watch?v=gSjo7f5A5_M"
+  ],
+  "search_results": [
+    {
+      "title": "Y-cam Cube - User Manual",
+      "url": "https://www.pmctelecom.co.uk/media/attachment/file/ps7d002vw7-1394630147.pdf",
+      "date": null,
+      "last_updated": "2024-11-28"
+    },
+    {
+      "title": "User Manual - y-cam solutions . network camera - FCC ID",
+      "url": "https://fccid.io/V4FY-CAM/User-Manual/USERS-MANUAL-922931",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Y-cam QSG.indd",
+      "url": "https://fcc.report/FCC-ID/V4FCUBE/1911913.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID V4FY-CAMEVO",
+      "url": "https://fcc.report/FCC-ID/V4FY-CAMEVO",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Y-cam Cube - Professional IP Network Camera Overview",
+      "url": "https://www.youtube.com/watch?v=gSjo7f5A5_M",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V4FCUBE\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

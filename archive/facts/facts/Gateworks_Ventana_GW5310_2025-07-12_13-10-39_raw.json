@@ -1,0 +1,65 @@
+{
+  "id": "c39bcc9c-d260-417f-b405-de68ae88cc67",
+  "model": "sonar-pro",
+  "created": 1752340239,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 115,
+    "total_tokens": 177,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Gateworks_Ventana_GW5310",
+    "https://trac.gateworks.com/wiki/fcc",
+    "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5100-single-board-computer/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Freescale"
+  ],
+  "search_results": [
+    {
+      "title": "Gateworks Ventana GW5310 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Gateworks_Ventana_GW5310",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "fcc - Gateworks Wiki",
+      "url": "https://trac.gateworks.com/wiki/fcc",
+      "date": "2021-06-18",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "Ventana GW5100 Single Board Computer - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5100-single-board-computer/",
+      "date": "2024-07-08",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Freescale - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Freescale",
+      "date": "2021-10-28",
+      "last_updated": "2025-03-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not determinable from provided sources\n\nsources: [1][2][5]\n\nThe provided search results do not list a specific FCCID for the Gateworks Ventana GW5310. None of the sources directly reference a unique FCC certification ID for this model, nor do they link to an official FCC database record for the GW5310. If you need the FCCID, you may need to check the physical label on the device itself or use the FCC's official advanced search tool to look up Gateworks-related entries, as described in source [4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d3b56d41-08a7-4cfa-a206-4777038e25c5",
+  "model": "sonar-pro",
+  "created": 1752337327,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 21,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.dlink.com/resource/PRODUCTS/DWL-G730AP/REVA/DWL-G730AP_QIG_1.00_EN.PDF",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G730AP_rev_B1",
+    "https://setuprouter.com/router/dlink/dwl-g730ap/login.htm",
+    "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DWL-G730AP - D-Link Support",
+      "url": "https://support.dlink.com/resource/PRODUCTS/DWL-G730AP/REVA/DWL-G730AP_QIG_1.00_EN.PDF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DWL-G730AP rev B1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G730AP_rev_B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Dlink DWL-G730AP Login Instructions - SetupRouter.com",
+      "url": "https://setuprouter.com/router/dlink/dwl-g730ap/login.htm",
+      "date": "2022-09-23",
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": "2016-02-27",
+      "last_updated": "2025-05-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWLG730APB1  \nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

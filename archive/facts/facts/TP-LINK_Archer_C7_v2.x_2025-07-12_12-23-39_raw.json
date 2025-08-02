@@ -1,0 +1,65 @@
+{
+  "id": "a2f41adf-fb41-448a-87f7-2877aad4c15d",
+  "model": "sonar-pro",
+  "created": 1752337419,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7C7V2",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C7_v5.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C7_v2.x",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7_ac1750_v2.0",
+    "https://wikidevi.wi-cat.ru/2357"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID TE7C7V2 AC1750 Wireless Dual Band Gigabit Router by TP ...",
+      "url": "https://fccid.io/TE7C7V2",
+      "date": "2017-10-08",
+      "last_updated": "2024-10-24"
+    },
+    {
+      "title": "TP-LINK Archer C7 v5.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C7_v5.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-05"
+    },
+    {
+      "title": "TP-LINK Archer C7 v2.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C7_v2.x",
+      "date": "2021-01-22",
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "TP-Link Archer C7 AC1750 v2, v2.1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7_ac1750_v2.0",
+      "date": "2025-04-12",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/2357",
+      "date": "2023-01-23",
+      "last_updated": "2025-06-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C7V2  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

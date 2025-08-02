@@ -1,0 +1,65 @@
+{
+  "id": "7d492321-7cd1-4df6-bc85-0c75056ee437",
+  "model": "sonar-pro",
+  "created": 1752332197,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 90,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Encore_ENUWI-G2_v2",
+    "https://www.kelv.net/programming/ndiswrapper_cards_CtoF.php",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.eiwellspring.org/tech/FCC_ID.htm",
+    "https://techinfodepot.shoutwiki.com/wiki/Encore_ENLWI-G"
+  ],
+  "search_results": [
+    {
+      "title": "Encore ENUWI-G2 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore_ENUWI-G2_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ndiswrapper - List of cards supported - C to F - Kelv.net",
+      "url": "https://www.kelv.net/programming/ndiswrapper_cards_CtoF.php",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.htm",
+      "date": "2004-12-01",
+      "last_updated": "2025-01-17"
+    },
+    {
+      "title": "Encore ENLWI-G - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Encore_ENLWI-G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to locate definitive FCCID for Encore ENHWI-G in the search results provided. Most sources reference other Encore model numbers (such as ENUWI-G, ENUWI-G2, and ENLWI-G) with FCCIDs like KA2DWLG122B1 and NHPWLG1203, but none explicitly confirm an FCCID for the ENHWI-G model.\n\nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

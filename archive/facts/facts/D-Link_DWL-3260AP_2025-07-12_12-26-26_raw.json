@@ -1,0 +1,65 @@
+{
+  "id": "f303d264-0669-45ed-b991-05e9df66a2ca",
+  "model": "sonar-pro",
+  "created": 1752337586,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-3260AP",
+    "https://fccid.io/KA2WL8630APA1/Label/Label-and-label-location-DWL-8630APE-4708282",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://deviwiki.com/wiki/D-Link_DWL-3260AP"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-3260AP",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-3260AP",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link Unified AX Dual-Band PoE Access Point - FCC ID",
+      "url": "https://fccid.io/KA2WL8630APA1/Label/Label-and-label-location-DWL-8630APE-4708282",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DWL-3260AP",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-3260AP",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WL3230APA1\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ba548577-37ff-406e-b7f8-aa055e292971",
+  "model": "sonar-pro",
+  "created": 1752339859,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-815_rev_C1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://deviwiki.com/wiki/D-Link_DIR-815_rev_D1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-815_rev_C1",
+    "https://fcc.report/FCC-ID/KA2IR815D1/3587827.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-815 rev C1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-815_rev_C1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-815 rev D1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-815_rev_D1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-815 rev C1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-815_rev_C1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2IR815D1/3587827.pdf",
+      "date": "2017-09-15",
+      "last_updated": "2025-03-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR815D1  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "5c4976ee-9d17-4156-938b-fd858b538973",
+  "model": "sonar-pro",
+  "created": 1752340383,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 20,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Olimex_A13-OLinuXino_WIFI",
+    "https://www.mouser.com/pdfdocs/Olimex_A13OLINUXINO_user_guide.pdf",
+    "https://fcc.report/FCC-ID/Q8Y-FR1213C3",
+    "https://linux-sunxi.org/Olimex_A13-OLinuXino",
+    "https://deviwiki.com/wiki/CastleNet_RTL8188CTV"
+  ],
+  "search_results": [
+    {
+      "title": "Olimex A13-OLinuXino WIFI - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Olimex_A13-OLinuXino_WIFI",
+      "date": "2020-06-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] A13-OLinuXino and A13-OLinuXino-WIFI - Mouser Electronics",
+      "url": "https://www.mouser.com/pdfdocs/Olimex_A13OLINUXINO_user_guide.pdf",
+      "date": "2012-09-19",
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "Q8Y-FR1213C3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q8Y-FR1213C3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Olimex A13-OLinuXino - linux-sunxi.org",
+      "url": "https://linux-sunxi.org/Olimex_A13-OLinuXino",
+      "date": "2016-11-23",
+      "last_updated": "2024-06-28"
+    },
+    {
+      "title": "CastleNet RTL8188CTV - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/CastleNet_RTL8188CTV",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RK9-RTL8188CTV  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

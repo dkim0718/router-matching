@@ -1,0 +1,65 @@
+{
+  "id": "87ecf587-2bc8-4cc1-adf0-1cdfc7145b30",
+  "model": "sonar-pro",
+  "created": 1752332341,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.smartthings.com/t/logitech-harmony-hub-different-models/132143?page=2",
+    "https://techinfodepot.shoutwiki.com/wiki/Logitech_Harmony_Ultimate_Hub",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://support.myharmony.com/en-us/ultimate",
+    "https://support.myharmony.com/en-us/compatibility"
+  ],
+  "search_results": [
+    {
+      "title": "Logitech Harmony Hub different models? - Page 2",
+      "url": "https://community.smartthings.com/t/logitech-harmony-hub-different-models/132143?page=2",
+      "date": "2018-07-28",
+      "last_updated": null
+    },
+    {
+      "title": "Logitech Harmony Ultimate Hub - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Logitech_Harmony_Ultimate_Hub",
+      "date": "2013-04-03",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Harmony Ultimate",
+      "url": "https://support.myharmony.com/en-us/ultimate",
+      "date": null,
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "Device Compatibility",
+      "url": "https://support.myharmony.com/en-us/compatibility",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JNZOR0004  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

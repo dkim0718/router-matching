@@ -1,0 +1,65 @@
+{
+  "id": "d8da62a9-a10b-4514-aae4-996cd6235a28",
+  "model": "sonar-pro",
+  "created": 1752336881,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 96,
+    "total_tokens": 156,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_SmartAX_MT880",
+    "https://wikidevi.wi-cat.ru/Huawei_SmartAX_MT880",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Huawei"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Huawei SmartAX MT880 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_SmartAX_MT880",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Huawei SmartAX MT880 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei_SmartAX_MT880",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Huawei - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei",
+      "date": "2020-08-26",
+      "last_updated": "2024-09-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2]; [3]; [5]\n\nI could not locate an FCCID for the **Huawei SmartAX MT880** in the provided search results. The information available lists other Huawei FCC IDs and details about the device, but none specifically reference an FCCID for the MT880 model. This may indicate that the device was not certified for the U.S. FCC market or is not a wireless device subject to FCC ID requirements."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

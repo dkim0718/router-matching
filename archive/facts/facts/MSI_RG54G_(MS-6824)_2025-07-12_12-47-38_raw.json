@@ -1,0 +1,65 @@
+{
+  "id": "a0c82a29-0634-4bae-9210-d9cfd999f160",
+  "model": "sonar-pro",
+  "created": 1752338858,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/MSI_RG54G3",
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54GS2",
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54GS_(MS-6822)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54G3"
+  ],
+  "search_results": [
+    {
+      "title": "MSI RG54G3 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MSI_RG54G3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "MSI RG54GS2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54GS2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSI RG54GS (MS-6822) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54GS_(MS-6822)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MSI RG54G3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54G3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PBLWIC228  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

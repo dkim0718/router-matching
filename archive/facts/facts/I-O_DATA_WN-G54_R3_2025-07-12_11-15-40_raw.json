@@ -1,0 +1,65 @@
+{
+  "id": "1c6fc6cc-e07d-4db2-b459-0bfd86fd9780",
+  "model": "sonar-pro",
+  "created": 1752333340,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/UIDG54/Test-Report/Test-Report-6G-5-8-Part-6-6605288",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/UIDG54",
+    "https://www.hardreset.info/devices/i-o-data/i-o-data-wn-g54r3/faq/connect-router/connect-router/",
+    "https://router-network.com/i-o-data/wn-g54-r3"
+  ],
+  "search_results": [
+    {
+      "title": "G54 Cable Modem Test Report ARRIS - FCC ID",
+      "url": "https://fccid.io/UIDG54/Test-Report/Test-Report-6G-5-8-Part-6-6605288",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID UIDG54",
+      "url": "https://fcc.report/FCC-ID/UIDG54",
+      "date": "2023-07-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Connect to the I-O DATA WN-G54/R3 router, How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/i-o-data/i-o-data-wn-g54r3/faq/connect-router/connect-router/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I-O DATA - WN-G54/R3 Default Login and Password - Router Network",
+      "url": "https://router-network.com/i-o-data/wn-g54-r3",
+      "date": null,
+      "last_updated": "2025-03-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

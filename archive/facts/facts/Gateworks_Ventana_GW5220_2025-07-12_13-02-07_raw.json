@@ -1,0 +1,65 @@
+{
+  "id": "28692d8e-de58-4d2e-a3f7-e6a6dd53319a",
+  "model": "sonar-pro",
+  "created": 1752339727,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 86,
+    "total_tokens": 148,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Gateworks_Ventana_GW5220",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5520-single-board-computer/",
+    "https://techinfodepot.shoutwiki.com/wiki/Freescale",
+    "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5200-single-board-computer/"
+  ],
+  "search_results": [
+    {
+      "title": "Gateworks Ventana GW5220 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateworks_Ventana_GW5220",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ventana GW5520 Single Board Computer - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5520-single-board-computer/",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "Freescale - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Freescale",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ventana GW5200 Single Board Computer - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5200-single-board-computer/",
+      "date": null,
+      "last_updated": "2025-05-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the provided search results. No direct FCC ID is available for the Gateworks Ventana GW5220 based on the sources provided. The references mention the device and its features but do not state an FCC ID[1][4]. If you require the FCC ID, it is recommended to search the FCC database directly or contact Gateworks for certification details.\n\nsources: [1]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

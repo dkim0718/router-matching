@@ -1,0 +1,65 @@
+{
+  "id": "e3f19b23-cbb0-40eb-a5d1-2801317f0b37",
+  "model": "sonar-pro",
+  "created": 1752337524,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 92,
+    "total_tokens": 156,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/NEC_Aterm_WR9500N",
+    "http://wikidevi.wi-cat.ru/NEC",
+    "https://wikidevi.wi-cat.ru/NEC",
+    "https://techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb",
+    "https://paypayfleamarket.yahoo.co.jp/item/o1180164527"
+  ],
+  "search_results": [
+    {
+      "title": "NEC Aterm WR9500N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NEC_Aterm_WR9500N",
+      "date": "2011-06-10",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "NEC - WikiDevi.Wi-Cat.RU",
+      "url": "http://wikidevi.wi-cat.ru/NEC",
+      "date": "2019-04-08",
+      "last_updated": null
+    },
+    {
+      "title": "NEC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/NEC",
+      "date": "2019-04-08",
+      "last_updated": "2024-09-17"
+    },
+    {
+      "title": "Wistron NeWeb - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb",
+      "date": "2020-08-14",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "Intel \u7121\u7ddaLAN\u30ab\u30fc\u30c9 N 6300 Ultimate-N 6300 Mini PCI-E WiFi ...",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/o1180164527",
+      "date": "2025-06-16",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the provided sources. However, NEC Aterm WR8170N-HP is referenced as a device manufactured by Wistron NeWeb, and related NEC routers often use FCC IDs starting with WBV- (e.g., WBV-AP230 for similar routers), but there is no direct evidence for WR8170N-HP itself[2][3][4].\n\nsources: [2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

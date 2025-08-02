@@ -1,0 +1,65 @@
+{
+  "id": "9ce8cbde-ba20-427f-968b-439808594d64",
+  "model": "sonar-pro",
+  "created": 1752340595,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 23,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-AGL300NH_V01",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Buffalo",
+    "https://modemly.com/Buffalo-WZR-AGL300NH-router-setup",
+    "https://wiki.dd-wrt.com/wiki/index.php/Buffalo_WZR-HP-G300NH"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WZR-AGL300NH v01 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-AGL300NH_V01",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Buffalo - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo",
+      "date": "2022-12-03",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "Buffalo WZR-AGL300NH Router Login and Password - Modemly",
+      "url": "https://modemly.com/Buffalo-WZR-AGL300NH-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WZR-HP-G300NH - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Buffalo_WZR-HP-G300NH",
+      "date": "2021-09-24",
+      "last_updated": "2025-02-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified for Buffalo WZR-AGL300NH V01\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

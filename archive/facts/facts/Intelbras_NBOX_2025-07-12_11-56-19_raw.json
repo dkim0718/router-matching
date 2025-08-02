@@ -1,0 +1,65 @@
+{
+  "id": "50995b4b-544a-4626-a9ea-d6e8aa4fb435",
+  "model": "sonar-pro",
+  "created": 1752335779,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 96,
+    "total_tokens": 155,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Ralink_RT3352",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Ralink RT3352 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ralink_RT3352",
+      "date": "2012-10-02",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No definitive FCCID found in the provided sources. However, based on search result [2], the Intelbras NBOX is associated with the Ralink RT3352 chipset, and a referenced FCC ID for a similar device with this chipset is MSQ-RTN65U[2]. This may not be the exact FCCID for the Intelbras NBOX, so verification on the device label or through the FCC database is recommended.\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

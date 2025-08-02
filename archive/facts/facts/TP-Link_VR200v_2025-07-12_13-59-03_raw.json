@@ -1,0 +1,65 @@
+{
+  "id": "91537c21-e8f9-4c32-b985-052ab28a3e7f",
+  "model": "sonar-pro",
+  "created": 1752343143,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7HS200",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fcc.report/FCC-ID/2AXJ4AX12",
+    "https://wikidevi.wi-cat.ru/TP-LINK",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_VR200v_v2"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID TE7HS200 - TP-Link Technologies Co., Ltd.",
+      "url": "https://fccid.io/TE7HS200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "FCC ID 2AXJ4AX12",
+      "url": "https://fcc.report/FCC-ID/2AXJ4AX12",
+      "date": "2023-05-22",
+      "last_updated": "2025-05-03"
+    },
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK",
+      "date": "2023-01-23",
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "TP-LINK Archer VR200v v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_VR200v_v2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed (no FCC ID found for TP-Link VR200v)\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

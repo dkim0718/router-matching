@@ -1,0 +1,65 @@
+{
+  "id": "e1d86035-87a8-457b-90d0-a4459a5f2339",
+  "model": "sonar-pro",
+  "created": 1752338255,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 93,
+    "total_tokens": 153,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://remotesandkeys.com/products/2000-plymouth-voyager-regular-remote-3110",
+    "https://northcoastkeyless.com/product/1999-2000-plymouth-voyager-3-button-keyless-entry-remote-fob-fcc-id-gq43vt13t-pn-04686481/",
+    "https://wikidevi.wi-cat.ru/Atmel/Atmel_AT76C502A_(503A,505,505A)_based_wireless_PCMCIA_(USB)_devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "2000 Plymouth Voyager Remote FCC ID: GQ43VT13T, GQ43VT17T",
+      "url": "https://remotesandkeys.com/products/2000-plymouth-voyager-regular-remote-3110",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "1999-2000 Plymouth Voyager 3-Button Key Fob Remote (FCC",
+      "url": "https://northcoastkeyless.com/product/1999-2000-plymouth-voyager-3-button-keyless-entry-remote-fob-fcc-id-gq43vt13t-pn-04686481/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Atmel/Atmel AT76C502A (503A,505505A) based wireless ... - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Atmel/Atmel_AT76C502A_(503A,505,505A)_based_wireless_PCMCIA_(USB)_devices",
+      "date": "2020-12-11",
+      "last_updated": "2024-12-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\n\nsources: [3]\n\nNone of the provided search results list a specific FCCID for the **BT Voyager 2000**. Source [3] lists FCCIDs for other models in the BT Voyager series (1010 and 1020) but does not mention the 2000. If you require the FCCID for regulatory or compliance purposes, searching the FCC database directly or checking the device label is recommended."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "381b7613-85bd-482b-a4d7-7f308b0ca42f",
+  "model": "sonar-pro",
+  "created": 1752337897,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 32,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Huawei_EG8245H",
+    "https://wikidevi.wi-cat.ru/Huawei",
+    "https://fcc.report/FCC-ID/QISEG8245HE/3594885.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Huawei_EchoLife_EG8245H"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei EG8245H - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei_EG8245H",
+      "date": "2024-04-21",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "Huawei - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei",
+      "date": "2020-08-26",
+      "last_updated": "2024-09-27"
+    },
+    {
+      "title": "[PDF] EchoLife EG8245H GPON Terminal - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QISEG8245HE/3594885.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Huawei EchoLife EG8245H - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Huawei_EchoLife_EG8245H",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISEG8245H; QISEG8245HE  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

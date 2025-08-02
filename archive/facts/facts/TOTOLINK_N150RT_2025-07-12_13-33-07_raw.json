@@ -1,0 +1,65 @@
+{
+  "id": "404b9656-329a-4879-8c73-144ad03ff169",
+  "model": "sonar-pro",
+  "created": 1752341587,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TOTOLINK_N150RT",
+    "https://techinfodepot.shoutwiki.com/wiki/TOTOLINK_A2004NS",
+    "https://fcc.report/FCC-ID/W6RRNX-N150RT",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/TOTOLINK"
+  ],
+  "search_results": [
+    {
+      "title": "TOTOLINK N150RT - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TOTOLINK_N150RT",
+      "date": "2013-06-27",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "TOTOLINK A2004NS - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TOTOLINK_A2004NS",
+      "date": "2015-01-31",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "W6RRNX-N150RT - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W6RRNX-N150RT",
+      "date": "2011-04-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TOTOLINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TOTOLINK",
+      "date": "2024-12-30",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found for TOTOLINK N150RT[1].  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

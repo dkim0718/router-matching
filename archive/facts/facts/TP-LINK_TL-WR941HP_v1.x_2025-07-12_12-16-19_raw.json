@@ -1,0 +1,65 @@
+{
+  "id": "a08bb6f0-5d9c-43bc-bbd2-f7c448f1cb9a",
+  "model": "sonar-pro",
+  "created": 1752336979,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr941hp_v1",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://fccid.io/TE7WR941HP/Label/TL-WR941HP-Label-Info-2978966",
+    "https://fccid.io/TE7WR941HP/Test-Report/TL-WR941HP-TestRpt-DTS-0503-2978967",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR941HP_v1.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-WR941HP v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr941hp_v1",
+      "date": "2025-02-15",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "WR941HP 450Mbps High Power Wireless N Router Label Diagram ...",
+      "url": "https://fccid.io/TE7WR941HP/Label/TL-WR941HP-Label-Info-2978966",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WR941HP 450Mbps High Power Wireless N Router Test Report TL ...",
+      "url": "https://fccid.io/TE7WR941HP/Test-Report/TL-WR941HP-TestRpt-DTS-0503-2978967",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR941HP v1.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR941HP_v1.x",
+      "date": "2024-10-02",
+      "last_updated": "2025-07-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR941HP  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

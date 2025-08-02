@@ -1,0 +1,65 @@
+{
+  "id": "45b926ac-0b07-402c-b00e-2a1637860716",
+  "model": "sonar-pro",
+  "created": 1752331178,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.att.com/support_media/images/pdf/uverse/ATT_U-verse_Wireless_Receiver_Manual_-_Cisco_IPN7005.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/UDX-600200010",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_ISB7005_Wireless_Module"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Installation Manual for Cisco IPTV Receivers - AT&T",
+      "url": "https://www.att.com/support_media/images/pdf/uverse/ATT_U-verse_Wireless_Receiver_Manual_-_Cisco_IPN7005.pdf",
+      "date": null,
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID UDX-600200010 Cisco Wireless 9178I Series Wi-Fi 7 ...",
+      "url": "https://fccid.io/UDX-600200010",
+      "date": "2024-09-24",
+      "last_updated": "2024-11-13"
+    },
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "Cisco ISB7005 Wireless Module - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_ISB7005_Wireless_Module",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NKR-DCT3840; sources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

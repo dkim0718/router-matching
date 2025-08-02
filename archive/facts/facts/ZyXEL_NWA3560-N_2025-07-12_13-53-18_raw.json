@@ -1,0 +1,65 @@
+{
+  "id": "eec4253e-2fde-4797-bf91-3f3747e9ebbd",
+  "model": "sonar-pro",
+  "created": 1752342798,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NWA3560-N",
+    "https://deviwiki.com/wiki/ZyXEL_NWA3560-N",
+    "https://www.zyxelguard.com/NWA3560-N.asp",
+    "https://device.report/zyxel-communications/nwa-3160",
+    "https://device.report/zyxel-communications/wac6552d-s"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL NWA3560-N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NWA3560-N",
+      "date": "2012-12-02",
+      "last_updated": "2025-06-06"
+    },
+    {
+      "title": "ZyXEL NWA3560-N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_NWA3560-N",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Zyxel NWA3560N 802.11a/b/g/n Dual Radio Business AP ...",
+      "url": "https://www.zyxelguard.com/NWA3560-N.asp",
+      "date": null,
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "nwa 3160 - Zyxel Communications Corporation - device.report",
+      "url": "https://device.report/zyxel-communications/nwa-3160",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Communications Corporation WAC6552D S - device.report",
+      "url": "https://device.report/zyxel-communications/wac6552d-s",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-AN622V01\nsources: [1];[2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

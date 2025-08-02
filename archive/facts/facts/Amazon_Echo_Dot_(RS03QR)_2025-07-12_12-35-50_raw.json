@@ -1,0 +1,65 @@
+{
+  "id": "8edcc9f1-c72d-471b-a602-f0107144e0aa",
+  "model": "sonar-pro",
+  "created": 1752338150,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_Dot_(RS03QR)",
+    "https://wikidevi.wi-cat.ru/Amazon_Echo_Dot_(S04WQR)",
+    "https://deviwiki.com/wiki/Amazon_Echo_Dot_(RS03QR)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Amazon_Echo_Dot_(RS03QR)"
+  ],
+  "search_results": [
+    {
+      "title": "Amazon Echo Dot (RS03QR) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_Dot_(RS03QR)",
+      "date": "2024-03-11",
+      "last_updated": "2024-12-04"
+    },
+    {
+      "title": "Amazon Echo Dot (S04WQR) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Amazon_Echo_Dot_(S04WQR)",
+      "date": "2024-03-11",
+      "last_updated": "2024-10-15"
+    },
+    {
+      "title": "Amazon Echo Dot (RS03QR) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Amazon_Echo_Dot_(RS03QR)",
+      "date": "2017-10-19",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Amazon Echo Dot (RS03QR) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Amazon_Echo_Dot_(RS03QR)",
+      "date": "2017-10-15",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AHSE-2045  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

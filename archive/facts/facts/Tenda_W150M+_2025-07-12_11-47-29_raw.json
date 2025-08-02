@@ -1,0 +1,65 @@
+{
+  "id": "a1a8702c-5bdc-429c-8ba4-d9686cbada80",
+  "model": "sonar-pro",
+  "created": 1752335249,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manua.ls/tenda/w150m/manual",
+    "https://fcc.report/FCC-ID/V7T3G150M",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://fcc.report/FCC-ID/V7TW150D",
+    "https://fccid.io/V7T"
+  ],
+  "search_results": [
+    {
+      "title": "User manual Tenda W150M+ (English - 99 pages)",
+      "url": "https://www.manua.ls/tenda/w150m/manual",
+      "date": "2016-12-10",
+      "last_updated": "2025-05-11"
+    },
+    {
+      "title": "V7T3G150M - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7T3G150M",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a Tenda device",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "V7TW150D - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TW150D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SHENZHEN TENDA TECHNOLOGY CO., LTD. FCC ID Applications ...",
+      "url": "https://fccid.io/V7T",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TW150M\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

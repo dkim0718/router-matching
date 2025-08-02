@@ -1,0 +1,65 @@
+{
+  "id": "56817ab4-790f-48bf-a079-82b786fe175f",
+  "model": "sonar-pro",
+  "created": 1752332489,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TE7TDW8960N",
+    "https://fccid.io/TE7TDW8960NV3/User-Manual/TD-W8960N-User-Guide-1576299",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link%20td-w8960n%20v3",
+    "https://fccid.io/TE7TDW8960NV6/User-Manual/TD-W8960N-User-Guide-2616955",
+    "https://fccid.io/TE7TDW8960NV3"
+  ],
+  "search_results": [
+    {
+      "title": "TE7TDW8960N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7TDW8960N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TDW8960NV3 300Mbps Wireless N ADSL2+ Modem Router ...",
+      "url": "https://fccid.io/TE7TDW8960NV3/User-Manual/TD-W8960N-User-Guide-1576299",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link TD-W8960N v3 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link%20td-w8960n%20v3",
+      "date": "2025-06-06",
+      "last_updated": null
+    },
+    {
+      "title": "TDW8960NV6 300Mbps Wireless N ADSL2+ Modem Router ...",
+      "url": "https://fccid.io/TE7TDW8960NV6/User-Manual/TD-W8960N-User-Guide-2616955",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7TDW8960NV3 300Mbps Wireless N ADSL2+ Modem ...",
+      "url": "https://fccid.io/TE7TDW8960NV3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW8960NV3\nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

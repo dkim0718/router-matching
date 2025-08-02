@@ -1,0 +1,65 @@
+{
+  "id": "db3a4fa5-1e5c-451b-a3cc-d3af6151b627",
+  "model": "sonar-pro",
+  "created": 1752332847,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.techinfodepot.shoutwiki.com/wiki/Z-Com_XN-2050",
+    "https://techinfodepot.shoutwiki.com/wiki/Z-Com_XN-625",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Z-Com",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Z-Com_XN-625"
+  ],
+  "search_results": [
+    {
+      "title": "Z-Com XN-2050 - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Z-Com_XN-2050",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Z-Com XN-625 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Z-Com_XN-625",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Z-Com",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Z-Com",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Z-Com XN-625 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Z-Com_XN-625",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-0001250A  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

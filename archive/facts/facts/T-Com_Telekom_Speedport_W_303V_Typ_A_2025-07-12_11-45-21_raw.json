@@ -1,0 +1,65 @@
+{
+  "id": "ed93d29b-d06f-4e31-90b1-67b163174a1a",
+  "model": "sonar-pro",
+  "created": 1752335121,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 21,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W303V_Typ_B",
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.libble.eu/telekom-speedport-w-303v-typ-a/c680768/",
+    "https://openwrt.org/toh/hwdata/t-comtelekom/start"
+  ],
+  "search_results": [
+    {
+      "title": "T-Com Speedport W303V Typ B - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W303V_Typ_B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Telekom Speedport W 303V Typ A User Manual - Libble.eu",
+      "url": "https://www.libble.eu/telekom-speedport-w-303v-typ-a/c680768/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] T-Com / Telekom",
+      "url": "https://openwrt.org/toh/hwdata/t-comtelekom/start",
+      "date": "2024-03-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified in available sources  \nsources: [1][2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

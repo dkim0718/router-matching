@@ -1,0 +1,65 @@
+{
+  "id": "11b03518-d911-43ab-ac1d-ba803bd74304",
+  "model": "sonar-pro",
+  "created": 1752339384,
+  "usage": {
+    "prompt_tokens": 73,
+    "completion_tokens": 16,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/cloud_engines/pogoplug_pogoplugmobilev4",
+    "https://forum.doozan.com/read.php?3%2C1382421917%2Colder",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)"
+  ],
+  "search_results": [
+    {
+      "title": "Cloud Engines Pogoplug Mobile POGO-V4-A1-01 - OpenWRT",
+      "url": "https://openwrt.org/toh/hwdata/cloud_engines/pogoplug_pogoplugmobilev4",
+      "date": "2025-02-15",
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "[SOLVED] Help Recovering Pogoplug v4 ( reflash origianl firmware )",
+      "url": "https://forum.doozan.com/read.php?3%2C1382421917%2Colder",
+      "date": "2013-09-19",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "Cloud Engines Pogoplug V3 (POGO-P21) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

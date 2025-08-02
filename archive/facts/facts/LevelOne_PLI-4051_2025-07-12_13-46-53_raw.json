@@ -1,0 +1,65 @@
+{
+  "id": "fcb6f67b-0e02-47f3-830c-e54852ca91b2",
+  "model": "sonar-pro",
+  "created": 1752342413,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 94,
+    "total_tokens": 156,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://download.level1.info/manual/PLI-4051-V1_UM_V1.0.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.columbuschemical.com/MSDS/SDS/Phosphoric%20Acid%2085%25%20FCC%204051.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/LevelOne"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] PLI-4051 500Mbps Powerline Gigabit Adapter - LevelOne",
+      "url": "https://download.level1.info/manual/PLI-4051-V1_UM_V1.0.pdf",
+      "date": null,
+      "last_updated": "2024-05-15"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Phosphoric Acid 85% FCC 4051",
+      "url": "https://www.columbuschemical.com/MSDS/SDS/Phosphoric%20Acid%2085%25%20FCC%204051.pdf",
+      "date": "2023-10-03",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/LevelOne ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/LevelOne",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][5]\n\nNo FCCID for the LevelOne PLI-4051 was located in the provided search results. The user manual and hardware listings do not specify an FCCID for this model[1][5]. Based on typical labeling and certification practices, the FCCID is usually found on the device itself or its packaging. If you have physical access to the device, check its label for the FCCID number."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

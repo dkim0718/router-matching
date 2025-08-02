@@ -1,0 +1,65 @@
+{
+  "id": "b1d64485-d16c-4a6c-a683-afe2deca7365",
+  "model": "sonar-pro",
+  "created": 1752332376,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DSL-2640_series",
+    "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+    "https://deviwiki.com/wiki/D-Link_DSL-2640U_rev_C1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640U_rev_C2"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2640 series - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2640_series",
+      "date": "2016-11-22",
+      "last_updated": null
+    },
+    {
+      "title": "DSL-2640U ADSL2+ 4-port Wireless Router Label Diagram 2640B ...",
+      "url": "https://fccid.io/KA2DSL-2640U/Label/label-1394717",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2640 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "D-Link DSL-2640U rev C1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2640U_rev_C1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2640U rev C2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640U_rev_C2",
+      "date": null,
+      "last_updated": "2024-08-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DSL-2640U\nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

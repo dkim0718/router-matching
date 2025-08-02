@@ -1,0 +1,65 @@
+{
+  "id": "7e5d6fe7-173d-4d73-8449-2afda0b57e4e",
+  "model": "sonar-pro",
+  "created": 1752333921,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 23,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-823dru",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/TRENDnet_TEW-828DRU_V1.0R",
+    "https://www.trendnet.com/support/support-detail.asp?prod=110_TEW-823DRU",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-828DRU_V1.0R"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: TRENDnet TEW-823DRU v1.0R",
+      "url": "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-823dru",
+      "date": "2025-04-12",
+      "last_updated": "2025-02-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TRENDnet TEW-828DRU V1.0R",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-828DRU_V1.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AC1750 Dual Band Wireless Router - TRENDnet TEW-823DRU",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=110_TEW-823DRU",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-828DRU V1.0R",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-828DRU_V1.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW823824  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

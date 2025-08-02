@@ -1,0 +1,65 @@
+{
+  "id": "df47f1ce-11c9-4251-993e-6798dc62837e",
+  "model": "sonar-pro",
+  "created": 1752342932,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2ANX7CPSN1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/I88P660HNUT1V2",
+    "https://fccid.io",
+    "https://fccid.io/2AXJ4TX20UPLUS"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2ANX7CPSN1",
+      "url": "https://fcc.report/FCC-ID/2ANX7CPSN1",
+      "date": "2020-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID I88P660HNUT1V2 802.11n 2x2 Wireless ADSL2+ 4 Port ...",
+      "url": "https://fccid.io/I88P660HNUT1V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "FCC ID 2AXJ4TX20UPLUS AX1800 Dual Antennas High Gain ...",
+      "url": "https://fccid.io/2AXJ4TX20UPLUS",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88P660HNUT1V2  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

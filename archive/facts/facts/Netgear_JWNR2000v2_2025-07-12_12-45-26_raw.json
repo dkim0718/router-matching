@@ -1,0 +1,65 @@
+{
+  "id": "6a3962c1-7910-404f-b7ce-4ca2a6acfa83",
+  "model": "sonar-pro",
+  "created": 1752338726,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.downloads.netgear.com/files/JWNR2000v2_UM_prinrula_sku_11MAY2011.pdf",
+    "https://wiki.dd-wrt.com/wiki/index.php/Netgear_WNR2000V2",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_JWNR2000v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+    "https://deviwiki.com/wiki/Netgear_JWNR2000v2"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] N300 Wireless Router Model JWNR2000v2 - FTP Directory Listing",
+      "url": "https://www.downloads.netgear.com/files/JWNR2000v2_UM_prinrula_sku_11MAY2011.pdf",
+      "date": null,
+      "last_updated": "2025-01-20"
+    },
+    {
+      "title": "Netgear WNR2000V2 - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Netgear_WNR2000V2",
+      "date": "2024-01-06",
+      "last_updated": "2024-01-27"
+    },
+    {
+      "title": "Netgear JWNR2000v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_JWNR2000v2",
+      "date": "2011-03-08",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Netgear - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear",
+      "date": "2017-10-22",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "Netgear JWNR2000v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_JWNR2000v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY310400149  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

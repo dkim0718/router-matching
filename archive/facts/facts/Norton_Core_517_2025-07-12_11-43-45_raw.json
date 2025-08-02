@@ -1,0 +1,65 @@
+{
+  "id": "d520813b-3495-4da1-934d-e57866693d7f",
+  "model": "sonar-pro",
+  "created": 1752335025,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 23,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AI6F-517/User-Manual/User-Manual-3361086",
+    "https://fcc.report/FCC-ID/2AI6F-517",
+    "https://device.report/symantec/518",
+    "https://wikidevi.wi-cat.ru/105b",
+    "https://support.norton.com/sp/static/ftpdata/english_us_canada/manuals/NortonCore_UG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "517 Norton Core Secure WiFi Router User Manual \u00e6\u2013\u2021\u00e4 - FCC ID",
+      "url": "https://fccid.io/2AI6F-517/User-Manual/User-Manual-3361086",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2AI6F-517 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AI6F-517",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SYMANTEC CORPORATION 518 - Norton Core - device.report",
+      "url": "https://device.report/symantec/518",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Foxconn - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/105b",
+      "date": "2019-01-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Norton Core\u2122",
+      "url": "https://support.norton.com/sp/static/ftpdata/english_us_canada/manuals/NortonCore_UG.pdf",
+      "date": null,
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AI6F-517  \nsources: [1]; [2]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

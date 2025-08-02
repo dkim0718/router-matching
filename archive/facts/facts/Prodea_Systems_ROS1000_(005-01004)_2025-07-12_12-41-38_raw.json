@@ -1,0 +1,65 @@
+{
+  "id": "c7f3c4c3-0594-4e6f-af75-886e61dc08aa",
+  "model": "sonar-pro",
+  "created": 1752338498,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 21,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-0-1login.org/router/prodea-systems/ros1000-005-01004/91/",
+    "https://deviwiki.com/wiki/List_of_STB_devices",
+    "https://fccid.io/BJM-ROS1000A/User-Manual/005-01004-Userman-1285839",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_STB_devices"
+  ],
+  "search_results": [
+    {
+      "title": "Prodea Systems ROS1000 (005-01004) Router Login Information",
+      "url": "https://www.192-168-0-1login.org/router/prodea-systems/ros1000-005-01004/91/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of STB devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_STB_devices",
+      "date": "2018-11-10",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "ROS1000A ROS Video DMA User Manual (005-01004) Userman ...",
+      "url": "https://fccid.io/BJM-ROS1000A/User-Manual/005-01004-Userman-1285839",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of STB devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_STB_devices",
+      "date": "2018-11-10",
+      "last_updated": "2024-11-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BJM-ROS1000A  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

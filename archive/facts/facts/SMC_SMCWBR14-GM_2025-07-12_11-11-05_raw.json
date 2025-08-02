@@ -1,0 +1,65 @@
+{
+  "id": "ca707711-c5b4-4706-88c1-05085a56533b",
+  "model": "sonar-pro",
+  "created": 1752333065,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+    "https://fr.scribd.com/document/436254516/Advantek-Networks-Network-Router-Wireless-LAN-802-11g-b-54Mbps-2-pdf",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+    "https://portforward.com/smc/passwords/",
+    "https://www.abptech.com/old/products/veracity/documents/SMC_Brochure.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14S-N",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "Advantek Networks Network Router Wireless LAN 802.11g - 2 PDF",
+      "url": "https://fr.scribd.com/document/436254516/Advantek-Networks-Network-Router-Wireless-LAN-802-11g-b-54Mbps-2-pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14-GM",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+      "date": "2019-12-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC Passwords - Port Forward",
+      "url": "https://portforward.com/smc/passwords/",
+      "date": "2024-11-05",
+      "last_updated": "2024-11-13"
+    },
+    {
+      "title": "Bro_2007Q2.qxp",
+      "url": "https://www.abptech.com/old/products/veracity/documents/SMC_Brochure.pdf",
+      "date": null,
+      "last_updated": "2024-10-31"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SMW-GM-100; sources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

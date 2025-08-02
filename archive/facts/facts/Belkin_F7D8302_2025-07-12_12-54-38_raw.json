@@ -1,0 +1,65 @@
+{
+  "id": "350e7b7b-38a3-4da0-9ca5-4af8f082c9db",
+  "model": "sonar-pro",
+  "created": 1752339278,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F7D4302",
+    "https://fcc.report/company/Belkin-I-N-T-Inc",
+    "https://deviwiki.com/wiki/Belkin_F7D8302",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+    "https://wikidevi.wi-cat.ru/Belkin_F7D8302"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F7D4302",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F7D4302",
+      "date": "2022-11-09",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "Belkin International, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Belkin-I-N-T-Inc",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F7D8302",
+      "url": "https://deviwiki.com/wiki/Belkin_F7D8302",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Belkin",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+      "date": "2010-03-16",
+      "last_updated": "2025-05-31"
+    },
+    {
+      "title": "Belkin F7D8302",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F7D8302",
+      "date": "2022-11-09",
+      "last_updated": "2024-10-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF7D4302V1  \nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

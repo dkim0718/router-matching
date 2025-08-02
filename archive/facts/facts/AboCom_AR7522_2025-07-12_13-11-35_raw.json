@@ -1,0 +1,65 @@
+{
+  "id": "79c7380a-456a-47e9-b849-7c1be618c39f",
+  "model": "sonar-pro",
+  "created": 1752340295,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/AboCom",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/AboCom",
+    "https://wdi.rfwel.com/wireless-devices-info/?brand=abocom",
+    "https://deviwiki.com/wiki/List_of_802.11ac_Hardware/Wireless_Routers"
+  ],
+  "search_results": [
+    {
+      "title": "AboCom - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AboCom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/AboCom - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/AboCom",
+      "date": "2021-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "Wireless Devices Information Database | Rfwel WDI",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/?brand=abocom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of 802.11ac Hardware/Wireless Routers",
+      "url": "https://deviwiki.com/wiki/List_of_802.11ac_Hardware/Wireless_Routers",
+      "date": "2019-05-02",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

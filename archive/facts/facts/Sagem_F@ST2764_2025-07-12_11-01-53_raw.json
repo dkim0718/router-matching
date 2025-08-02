@@ -1,0 +1,65 @@
+{
+  "id": "3965d694-e1f3-4217-8c39-19a4b5d727d5",
+  "model": "sonar-pro",
+  "created": 1752332513,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 71,
+    "total_tokens": 133,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/sagem/sagem_fast2704_v2",
+    "https://fcc.report/company/Sagemcom-Broa-Nd-S-A-S",
+    "https://deviwiki.com/wiki/Sagemcom",
+    "https://device.report/sagemcom",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sagemcom"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: Sagem F@ST2704 V2",
+      "url": "https://openwrt.org/toh/hwdata/sagem/sagem_fast2704_v2",
+      "date": "2025-05-27",
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "SAGEMCOM BROADBAND SAS FCC Filings",
+      "url": "https://fcc.report/company/Sagemcom-Broa-Nd-S-A-S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sagemcom - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Sagemcom",
+      "date": "2019-09-29",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "Sagemcom Broadband SAS Device Database",
+      "url": "https://device.report/sagemcom",
+      "date": null,
+      "last_updated": "2023-11-03"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Sagemcom",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sagemcom",
+      "date": "2019-07-04",
+      "last_updated": "2025-06-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][5]\n\nThere is no explicit FCCID listed for the Sagem F@ST2764 in the provided search results. The results mention the device model, but do not provide a corresponding FCCID. If you need the exact FCCID, checking the device label or official FCC database is recommended."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

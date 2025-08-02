@@ -1,0 +1,65 @@
+{
+  "id": "73892aa0-f81d-48a7-8ad0-d8a468c6cf9d",
+  "model": "sonar-pro",
+  "created": 1752343288,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 35,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/K7SF9K1106V1/User-Manual/UserMan-K7SF9K1106V1-rev-1-1528871",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/K7SF9L1106V1",
+    "https://wikidevi.wi-cat.ru/083a",
+    "https://fccid.io/K7SF9K1106V2"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin . Dual-Band Wireless Range Extender - F9K1106V1 - FCC ID",
+      "url": "https://fccid.io/K7SF9K1106V1/User-Manual/UserMan-K7SF9K1106V1-rev-1-1528871",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID K7SF9L1106V1",
+      "url": "https://fcc.report/FCC-ID/K7SF9L1106V1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arcadyan - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/083a",
+      "date": "2025-01-30",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "Belkin , . Dual-Band Wireless Range Extender F9K1106V2 ... - FCC ID",
+      "url": "https://fccid.io/K7SF9K1106V2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF9K1106V1; K7SF9K1106V2  \nsources: [1]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

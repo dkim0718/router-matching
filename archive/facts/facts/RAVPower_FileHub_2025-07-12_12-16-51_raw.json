@@ -1,0 +1,65 @@
+{
+  "id": "0dab62bb-d20a-4754-94de-db66a674e3da",
+  "model": "sonar-pro",
+  "created": 1752337011,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 29,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/2afdgrpwd008/4072178.pdf",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://fcc.report/FCC-ID/2AFDGRP-WD009/4146796.pdf",
+    "https://manualzz.com/doc/54729862/ravpower-filehub-user-manual"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "User Guide",
+      "url": "https://fcc.report/FCC-ID/2afdgrpwd008/4072178.pdf",
+      "date": null,
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "RP-WD009",
+      "url": "https://fcc.report/FCC-ID/2AFDGRP-WD009/4146796.pdf",
+      "date": null,
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "Ravpower Filehub User Manual",
+      "url": "https://manualzz.com/doc/54729862/ravpower-filehub-user-manual",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AFDGRP-WD007; 2AFDGRP-WD009  \nsources: [5][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

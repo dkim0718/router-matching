@@ -1,0 +1,65 @@
+{
+  "id": "e6eca0dd-0486-4715-821d-db5f7edf45cd",
+  "model": "sonar-pro",
+  "created": 1752338481,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 12,
+    "total_tokens": 70,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Huawei",
+    "https://www.techinfodepot.shoutwiki.com/wiki/Huawei_HG553",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/company/Huawei-Technologies-Co-L-T-D",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Huawei - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Huawei",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Huawei HG553 - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Huawei_HG553",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Huawei Technologies Co.,Ltd FCC Filings",
+      "url": "https://fcc.report/company/Huawei-Technologies-Co-L-T-D",
+      "date": "2022-01-26",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b204df3b-dd00-4bcd-9f0d-6c86530b3d46",
+  "model": "sonar-pro",
+  "created": 1752331442,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KA2",
+    "https://fccid.io",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://camera-sdk.com/p_6662-how-to-connect-to-a-d-link-camera.html",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/D-Link_Cameras_series_DCS"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": "2021-12-18",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to connect to a D-Link camera",
+      "url": "https://camera-sdk.com/p_6662-how-to-connect-to-a-d-link-camera.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices/D-Link Cameras series DCS ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/D-Link_Cameras_series_DCS",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CS2230A1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "92fad62e-a60e-46d8-81b9-ddc85e4574c3",
+  "model": "sonar-pro",
+  "created": 1752333812,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 20,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.ru/mn/products/3/647.html",
+    "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+    "https://fccid.io/KA2DSL-2640U/User-Manual/manual-1394720",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://device.report/bru"
+  ],
+  "search_results": [
+    {
+      "title": "DSL-2540U",
+      "url": "https://www.dlink.ru/mn/products/3/647.html",
+      "date": "2000-01-01",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "D-Link DSL-2500U - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+      "date": "2019-05-01",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "DSL-2640U ADSL2+ 4-port Wireless Router User Manual ...",
+      "url": "https://fccid.io/KA2DSL-2640U/User-Manual/manual-1394720",
+      "date": null,
+      "last_updated": "2025-01-18"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "BRU AG Device Database",
+      "url": "https://device.report/bru",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

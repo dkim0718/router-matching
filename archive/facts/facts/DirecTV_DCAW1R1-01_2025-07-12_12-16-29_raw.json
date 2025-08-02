@@ -1,0 +1,65 @@
+{
+  "id": "791ac17f-d1a9-4051-9712-1ce9642ec09f",
+  "model": "sonar-pro",
+  "created": 1752336989,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 16,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/DirecTV_DCAW1R0-01",
+    "https://device.report/wistron-neweb",
+    "https://techinfodepot.shoutwiki.com/wiki/DirecTV_DCAW1R0-01_Wireless_Module",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/DirecTV_DCAW1R1-01"
+  ],
+  "search_results": [
+    {
+      "title": "DirecTV DCAW1R0-01 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/DirecTV_DCAW1R0-01",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wistron NeWeb Corporation Device Database",
+      "url": "https://device.report/wistron-neweb",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DirecTV DCAW1R0-01 Wireless Module - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/DirecTV_DCAW1R0-01_Wireless_Module",
+      "date": "2011-01-31",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DirecTV DCAW1R1-01 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/DirecTV_DCAW1R1-01",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NKR-DTVDCCK  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

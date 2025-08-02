@@ -1,0 +1,65 @@
+{
+  "id": "aed00cb0-1502-4ffd-a101-d1e43c0d91b3",
+  "model": "sonar-pro",
+  "created": 1752338994,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 16,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Proxim",
+    "https://techinfodepot.shoutwiki.com/wiki/Farallon_NetLINE_PN8581-1",
+    "https://wikidevi.wi-cat.ru/SerComm",
+    "https://techinfodepot.shoutwiki.com/wiki/Proxim_Skyline_802.11b_Wireless_Broadband_Gateway_(8584)",
+    "http://www.cyberbroker.fr/ethernet_sans-fil.htm"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Proxim - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Proxim",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Farallon NetLINE PN8581-1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Farallon_NetLINE_PN8581-1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SerComm - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SerComm",
+      "date": "2020-08-27",
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "Proxim Skyline 802.11b Wireless Broadband Gateway (8584)",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Proxim_Skyline_802.11b_Wireless_Broadband_Gateway_(8584)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ethernet sans-fil",
+      "url": "http://www.cyberbroker.fr/ethernet_sans-fil.htm",
+      "date": "2017-03-28",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [4][2][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

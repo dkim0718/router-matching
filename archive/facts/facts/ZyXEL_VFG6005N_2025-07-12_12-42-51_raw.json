@@ -1,0 +1,65 @@
+{
+  "id": "7e5b2232-524e-4b45-872f-702e1c6e754f",
+  "model": "sonar-pro",
+  "created": 1752338571,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/I88NWD670",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_VFG6005N",
+    "https://setuprouter.com/router/zyxel/vfg6005n/2196.pdf",
+    "https://wikidevi.wi-cat.ru/ZyXEL_VFG6005N"
+  ],
+  "search_results": [
+    {
+      "title": "I88NWD670 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88NWD670",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "ZyXEL VFG6005N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_VFG6005N",
+      "date": "2011-06-04",
+      "last_updated": "2025-01-18"
+    },
+    {
+      "title": "[PDF] VFG6005 Series User Guide - SetupRouter.com",
+      "url": "https://setuprouter.com/router/zyxel/vfg6005n/2196.pdf",
+      "date": null,
+      "last_updated": "2024-10-14"
+    },
+    {
+      "title": "ZyXEL VFG6005N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_VFG6005N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4WR5205G\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

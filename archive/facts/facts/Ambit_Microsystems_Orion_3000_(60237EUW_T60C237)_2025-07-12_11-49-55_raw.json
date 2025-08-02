@@ -1,0 +1,65 @@
+{
+  "id": "32d3b5f9-3b8a-42a8-bb0f-942190fb4825",
+  "model": "sonar-pro",
+  "created": 1752335395,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 20,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Ambit_Microsystems_Orion_3000_(60237EUW_/_T60C237)",
+    "https://www.192-168-1-1-ip.co/router/ambit-microsystems/orion-3000-60237euw-t60c237/4842/",
+    "https://deviwiki.com/wiki/Foxconn_Wireless_Adapters",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Ambit_Microsystems_Orion_3000_(60237EUW_/_T60C237)"
+  ],
+  "search_results": [
+    {
+      "title": "Ambit Microsystems Orion 3000 (60237EUW / T60C237) - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/Ambit_Microsystems_Orion_3000_(60237EUW_/_T60C237)",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "Ambit Microsystems Orion 3000 (60237EUW / T60C237)",
+      "url": "https://www.192-168-1-1-ip.co/router/ambit-microsystems/orion-3000-60237euw-t60c237/4842/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Foxconn Wireless Adapters - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Foxconn_Wireless_Adapters",
+      "date": "2019-05-04",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ambit Microsystems Orion 3000 (60237EUW / T60C237)",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ambit_Microsystems_Orion_3000_(60237EUW_/_T60C237)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MCLT60H625  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "cc9cbe9f-c0a5-494e-898f-80fbed4983a0",
+  "model": "sonar-pro",
+  "created": 1752338825,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://fcc.report/FCC-ID/PY326200348",
+    "https://wikidevi.wi-cat.ru/List_of_Netgear_Nighthawk_Products"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID PY326200348",
+      "url": "https://fcc.report/FCC-ID/PY326200348",
+      "date": "2017-03-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Netgear Nighthawk Products - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Netgear_Nighthawk_Products",
+      "date": "2024-11-30",
+      "last_updated": "2025-03-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY314200264\nsources: [3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

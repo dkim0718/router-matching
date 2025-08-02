@@ -1,0 +1,65 @@
+{
+  "id": "b959025e-65e5-4850-a31f-52619a6f8ddc",
+  "model": "sonar-pro",
+  "created": 1752338816,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 89,
+    "total_tokens": 158,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.ru/pub/ADSL/DSL-2500U/Data_sh/DSL-2500U_D4_DS_EN.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U/BRU/C_C1",
+    "https://icecat.biz/p/d-link/dsl-2500u-ba/wired+routers-dsl-2500u-ba-21604073.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DSL-2500U"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DSL-2500U",
+      "url": "https://ftp.dlink.ru/pub/ADSL/DSL-2500U/Data_sh/DSL-2500U_D4_DS_EN.pdf",
+      "date": null,
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DSL-2500U/BRU/C C1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U/BRU/C_C1",
+      "date": "2012-03-18",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "D-Link DSL-2500U/BA wired router Fast Ethernet Black - Icecat",
+      "url": "https://icecat.biz/p/d-link/dsl-2500u-ba/wired+routers-dsl-2500u-ba-21604073.html",
+      "date": "2022-10-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2500U - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2500U",
+      "date": "2019-05-01",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][5]\n\nThere is no FCC ID listed for the D-Link DSL-2500U/BRU/C C1 in the provided search results, nor in third-party documentation. The most relevant sources catalog the device and its hardware but do not mention FCC certification. If certification is required, you may need to check directly with the FCC database or D-Link support for further details."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

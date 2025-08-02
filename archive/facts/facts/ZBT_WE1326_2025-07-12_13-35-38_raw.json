@@ -1,0 +1,65 @@
+{
+  "id": "819dc599-ece7-4e3b-bbb6-53c8ac80a4c0",
+  "model": "sonar-pro",
+  "created": 1752341738,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 29,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AC47-ZBT-WE1326/Test-Report/RF-Test-Report-3860653",
+    "https://fccid.io/2AC47-ZBT-WE1326/User-Manual/User-Manual-3860639",
+    "https://openwrt.org/toh/hwdata/zbt/zbt_we1326",
+    "https://fcc.report/FCC-ID/2AC47-ZBT-WE1326",
+    "https://techinfodepot.shoutwiki.com/wiki/ZBT"
+  ],
+  "search_results": [
+    {
+      "title": "ZBT-WE1326 wireless router Test Report en_300328v020200a ...",
+      "url": "https://fccid.io/2AC47-ZBT-WE1326/Test-Report/RF-Test-Report-3860653",
+      "date": "2018-05-23",
+      "last_updated": null
+    },
+    {
+      "title": "ZBT-WE1326 wireless router User Manual en_300328v020200a ...",
+      "url": "https://fccid.io/2AC47-ZBT-WE1326/User-Manual/User-Manual-3860639",
+      "date": "2018-05-23",
+      "last_updated": null
+    },
+    {
+      "title": "ZBT WE1326 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zbt/zbt_we1326",
+      "date": "2025-02-15",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "2AC47-ZBT-WE1326 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AC47-ZBT-WE1326",
+      "date": "2018-05-23",
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "ZBT - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZBT",
+      "date": "2018-06-12",
+      "last_updated": "2025-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AC47-ZBT-WE1326  \nsources: [1];[2];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

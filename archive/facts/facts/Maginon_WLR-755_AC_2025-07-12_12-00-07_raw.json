@@ -1,0 +1,65 @@
+{
+  "id": "ba50ae85-aa25-4636-ab29-cd1fa9c76c0d",
+  "model": "sonar-pro",
+  "created": 1752336007,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Maginon_WLR-755_AC",
+    "https://www.manualslib.com/manual/1451581/Maginon-Wlr-755-Ac.html",
+    "https://www.youtube.com/watch?v=y4-w6hX6Jyw",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://router-network.com/maginon/wlr-755-ac"
+  ],
+  "search_results": [
+    {
+      "title": "Maginon WLR-755 AC - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Maginon_WLR-755_AC",
+      "date": "2016-07-07",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "MAGINON WLR-755 AC User Manual",
+      "url": "https://www.manualslib.com/manual/1451581/Maginon-Wlr-755-Ac.html",
+      "date": "2018-10-22",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Maginon 755 & 753 Unboxing & Set-Up - YouTube",
+      "url": "https://www.youtube.com/watch?v=y4-w6hX6Jyw",
+      "date": "2019-01-09",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Maginon - WLR-755 AC Default Login and Password - Router Network",
+      "url": "https://router-network.com/maginon/wlr-755-ac",
+      "date": null,
+      "last_updated": "2025-05-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Z5CWLR-755  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

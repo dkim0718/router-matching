@@ -1,0 +1,65 @@
+{
+  "id": "7acddcbe-88fb-42bb-9826-1cc1713589d0",
+  "model": "sonar-pro",
+  "created": 1752334103,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q3HEX5100",
+    "https://deviwiki.com/wiki/Freescale",
+    "https://fcc.report/FCC-ID/Q3HEX5100/1913967.pdf",
+    "https://fcc.report/FCC-ID/Q3HEX5500",
+    "https://fcc.report/FCC-ID/Q3HEX5500/2081063.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "AeroScout Exciter EX5100 FCC ID Q3HEX5100",
+      "url": "https://fccid.io/Q3HEX5100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Freescale - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Freescale",
+      "date": "2019-10-01",
+      "last_updated": null
+    },
+    {
+      "title": "EX-5100 \u2013 LF Exciter with internal Wi-Fi Receiver - FCC Report",
+      "url": "https://fcc.report/FCC-ID/Q3HEX5100/1913967.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Q3HEX5500 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q3HEX5500",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] EX-5500 \u2013 LF Exciter with internal Wi-Fi Receiver - FCC Report",
+      "url": "https://fcc.report/FCC-ID/Q3HEX5500/2081063.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q3HEX5100  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

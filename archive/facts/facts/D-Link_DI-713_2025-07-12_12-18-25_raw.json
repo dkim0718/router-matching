@@ -1,0 +1,65 @@
+{
+  "id": "875fbbd0-7f27-4b52-bac2-0595cf2e54fb",
+  "model": "sonar-pro",
+  "created": 1752337105,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DI-714_rev_A1",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "http://legacyfiles.us.dlink.com/DI-713/REVA/DI-713_MANUAL_1.00_EN.PDF",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/al/sq/-/media/consumer_products/dwl/dwl-650-plus/manual/dwl650plus_manual_en_uk.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-714 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-714_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DI-713 User' s Manual",
+      "url": "http://legacyfiles.us.dlink.com/DI-713/REVA/DI-713_MANUAL_1.00_EN.PDF",
+      "date": null,
+      "last_updated": "2023-11-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link AirPlus DWL-650+",
+      "url": "https://www.dlink.com/al/sq/-/media/consumer_products/dwl/dwl-650-plus/manual/dwl650plus_manual_en_uk.pdf",
+      "date": null,
+      "last_updated": "2025-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-C900525  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

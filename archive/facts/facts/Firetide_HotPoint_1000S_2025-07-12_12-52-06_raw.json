@@ -1,0 +1,65 @@
+{
+  "id": "6efd3d5e-aa14-4eb7-bf9a-1ae9ce4cb062",
+  "model": "sonar-pro",
+  "created": 1752339126,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.techinfodepot.shoutwiki.com/wiki/Firetide_HotPoint_4100",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Firetide_HotPoint_4200",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/REP-1000S-1"
+  ],
+  "search_results": [
+    {
+      "title": "Firetide HotPoint 4100 - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Firetide_HotPoint_4100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Firetide HotPoint 4200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Firetide_HotPoint_4200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "REP-1000S-1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/REP-1000S-1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: REP-1000S-1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

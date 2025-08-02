@@ -1,0 +1,65 @@
+{
+  "id": "da551cf1-5618-4a3f-a3ac-7f9aadd2890f",
+  "model": "sonar-pro",
+  "created": 1752334123,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_Conserve_Gateway_(F7C015)",
+    "https://fcc.report/FCC-ID/K7SWIB001V2",
+    "https://fcc.report/FCC-ID/K7SF7C015",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+    "https://wikidevi.wi-cat.ru/Belkin_Conserve_Gateway_(F7C001)"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin Conserve Gateway (F7C015) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_Conserve_Gateway_(F7C015)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SWIB001V2",
+      "url": "https://fcc.report/FCC-ID/K7SWIB001V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7SF7C015 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF7C015",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Belkin",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+      "date": "2010-03-16",
+      "last_updated": "2025-05-31"
+    },
+    {
+      "title": "Belkin Conserve Gateway (F7C001) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_Conserve_Gateway_(F7C001)",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF7C001  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

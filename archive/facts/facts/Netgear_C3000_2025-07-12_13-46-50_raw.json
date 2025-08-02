@@ -1,0 +1,65 @@
+{
+  "id": "cb587e75-65c1-40eb-b216-218d6df66b0f",
+  "model": "sonar-pro",
+  "created": 1752342410,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 21,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_C3000",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PY317100372",
+    "https://fcc.report/FCC-ID/PY313300241"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear C3000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_C3000",
+      "date": "2013-12-11",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear orporated Nighthawk X6S AC3000 Tri-Band WiFi ... - FCC ID",
+      "url": "https://fccid.io/PY317100372",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY313300241 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313300241",
+      "date": "2016-05-31",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY312400226; PY315100304  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "23a3a887-a777-460d-8dc3-104bcaeb31c7",
+  "model": "sonar-pro",
+  "created": 1752335309,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/MXF-R930706G/488080.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Gemtek_WRTD-117GW",
+    "https://router-network.com/gemtek/wrtd-117gw",
+    "https://www.techinfodepot.shoutwiki.com/wiki/15a9"
+  ],
+  "search_results": [
+    {
+      "title": "RF930715L19A_Wireless AP VPN Router",
+      "url": "https://fcc.report/FCC-ID/MXF-R930706G/488080.pdf",
+      "date": null,
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Gemtek WRTD-117GW - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gemtek_WRTD-117GW",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek - WRTD-117GW Default Login and Password",
+      "url": "https://router-network.com/gemtek/wrtd-117gw",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/15a9",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-R930706G  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "aecd27af-2ff3-4aa7-9923-54f74b95d9eb",
+  "model": "sonar-pro",
+  "created": 1752340219,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Arris_SBG6950-AC2",
+    "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SBG6950AC2-Locating-the-HFC-MAC-Address/?q=Select+Id%2CKnowledgeArticleId%2COwnerId%2CIsDeleted%2CValidationStatus%2CPublishStatus%2CVersionNumber%2CIsLatestVersion%2C%09IsVisibleInApp%2C%09IsVisibleInPkb%2C%09IsVisibleInCsp%2C%09IsVisibleInPrm%2CLanguage%2CTitle%2CUrlName%2C%09CurrencyIsoCode%2C%09ArchivedDate%09%2CArchivedById%2C%09Summary%2C%09ArticleNumber%09%2CFirstPublishedDate%09%2CLastPublishedDate%2C%09ArticleArchivedById%2C%09ArticleArchivedDate%2C%09ArticleCaseAttachCount%2C%09ArticleCreatedById%2C%09ArticleCreatedDate%2C%09ArticleMasterLanguage%2C%09ArticleTotalViewCount%2C%09SourceId%2CAssignedToId%09%2CAssignedById%2C%09AssignmentDate%2C%09AssignmentDueDate%2C%09AssignmentNote%2C%09MigratedToFromArticleVersion%2C%09Answer__c%2C%09Keywords__c%09%2CQuestion__c%2CChat_Answer__c%09%09%0A%0A%0AFROM+Drivers_and_Firmware__kav+WHERE+PublishStatus+%3D+%27Online%27+++AND+Language+%3D+%27en_US%27&l=en_US&fs=RelatedArticle",
+    "https://fcc.report/FCC-ID/UIDSBG6950/3330434.pdf",
+    "https://fcc.report/FCC-ID/UIDSBG6950",
+    "https://fccid.io/UIDSBG6950"
+  ],
+  "search_results": [
+    {
+      "title": "Arris SBG6950-AC2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris_SBG6950-AC2",
+      "date": "2017-03-24",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "SBG6950AC2: Locating the HFC MAC Address - Salesforce",
+      "url": "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SBG6950AC2-Locating-the-HFC-MAC-Address/?q=Select+Id%2CKnowledgeArticleId%2COwnerId%2CIsDeleted%2CValidationStatus%2CPublishStatus%2CVersionNumber%2CIsLatestVersion%2C%09IsVisibleInApp%2C%09IsVisibleInPkb%2C%09IsVisibleInCsp%2C%09IsVisibleInPrm%2CLanguage%2CTitle%2CUrlName%2C%09CurrencyIsoCode%2C%09ArchivedDate%09%2CArchivedById%2C%09Summary%2C%09ArticleNumber%09%2CFirstPublishedDate%09%2CLastPublishedDate%2C%09ArticleArchivedById%2C%09ArticleArchivedDate%2C%09ArticleCaseAttachCount%2C%09ArticleCreatedById%2C%09ArticleCreatedDate%2C%09ArticleMasterLanguage%2C%09ArticleTotalViewCount%2C%09SourceId%2CAssignedToId%09%2CAssignedById%2C%09AssignmentDate%2C%09AssignmentDueDate%2C%09AssignmentNote%2C%09MigratedToFromArticleVersion%2C%09Answer__c%2C%09Keywords__c%09%2CQuestion__c%2CChat_Answer__c%09%09%0A%0A%0AFROM+Drivers_and_Firmware__kav+WHERE+PublishStatus+%3D+%27Online%27+++AND+Language+%3D+%27en_US%27&l=en_US&fs=RelatedArticle",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] arris - FCC Report",
+      "url": "https://fcc.report/FCC-ID/UIDSBG6950/3330434.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID UIDSBG6950",
+      "url": "https://fcc.report/FCC-ID/UIDSBG6950",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ARRIS Wireless Telephony Gateway SBG6950 FCC ID UIDSBG6950",
+      "url": "https://fccid.io/UIDSBG6950",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDSBG6950  \nsources: [3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b6ebb6dc-5e50-41c2-8669-cad523d53c2d",
+  "model": "sonar-pro",
+  "created": 1752337368,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.de/dsr/dsr-150n/documentation/dsr-150N_ds_Datasheet_en.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DSR-150N",
+    "https://fccid.io/KA2DIR600C2",
+    "https://deviwiki.com/wiki/D-Link_DSR-150N"
+  ],
+  "search_results": [
+    {
+      "title": "DSR-150N Wireless VPN Security Router - DLink FTP",
+      "url": "https://ftp.dlink.de/dsr/dsr-150n/documentation/dsr-150N_ds_Datasheet_en.pdf",
+      "date": null,
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DSR-150N",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSR-150N",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID KA2DIR600C2 WIRELESS N 150 HOME ROUTER by ...",
+      "url": "https://fccid.io/KA2DIR600C2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSR-150N",
+      "url": "https://deviwiki.com/wiki/D-Link_DSR-150N",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SR150NA1  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

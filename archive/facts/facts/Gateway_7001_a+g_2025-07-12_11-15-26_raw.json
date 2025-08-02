@@ -1,0 +1,65 @@
+{
+  "id": "0f1be475-58e5-41e2-83b6-d694c57bc05d",
+  "model": "sonar-pro",
+  "created": 1752333326,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 32,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Gateway_7001_g",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/YZZGWN7001",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/fccid/y7v-7001cc1"
+  ],
+  "search_results": [
+    {
+      "title": "Gateway 7001 g - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateway_7001_g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "yzzgwn7001 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/YZZGWN7001",
+      "date": "2023-03-07",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "PCBA 7001",
+      "url": "https://device.report/fccid/y7v-7001cc1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified for Gateway 7001 a+g (no FCC ID found or listed for this device)[1].\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

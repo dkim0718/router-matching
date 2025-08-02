@@ -1,0 +1,65 @@
+{
+  "id": "4ef928b0-59e2-4353-b0dc-3adf35b2a4df",
+  "model": "sonar-pro",
+  "created": 1752337786,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 15,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWE725075A_(WL-455)",
+    "https://techinfodepot.shoutwiki.com/wiki/Accton_WA4101",
+    "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/3com-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "3Com 3CRWE725075A (WL-455) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWE725075A_(WL-455)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Accton WA4101 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Accton_WA4101",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fix Me/Fix/Embedded System - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "3Com Corporation FCC Filings",
+      "url": "https://fcc.report/company/3com-Corp",
+      "date": "2002-12-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWL463EXT  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

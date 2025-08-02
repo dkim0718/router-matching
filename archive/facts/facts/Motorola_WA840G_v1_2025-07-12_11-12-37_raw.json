@@ -1,0 +1,65 @@
+{
+  "id": "ee3eb0d7-abe2-4abf-8150-0a235fa67885",
+  "model": "sonar-pro",
+  "created": 1752333157,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Motorola_WE800G_v1",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/ACQWA840G/User-Manual/Users-Manual-379890"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola WE800G v1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Motorola_WE800G_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Motorola - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+      "date": "2020-12-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WA840G 802.11g Wireless Access Point User Manual ... - FCC ID",
+      "url": "https://fccid.io/ACQWA840G/User-Manual/Users-Manual-379890",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ACQWA840G  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

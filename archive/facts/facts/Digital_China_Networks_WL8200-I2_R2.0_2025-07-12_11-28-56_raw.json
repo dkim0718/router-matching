@@ -1,0 +1,65 @@
+{
+  "id": "22a66fed-0e94-42b6-9bd9-70ee87451050",
+  "model": "sonar-pro",
+  "created": 1752334136,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dcnindonesia.com/userfiles/post/2009195F65CD1AE02BF.pdf",
+    "https://fcc.report/FCC-ID/2ARKXWL8200-WH2",
+    "https://fccid.io/2ABKCWL8200-I2/User-Manual/User-manual-2560092",
+    "https://www.192-168-1-1-ip.co/router/digital-china-networks/wl8200-i2-r20/4594/",
+    "https://fccid.io/2ABKCWL8200-I2/Test-Setup-Photos/photos-test-setup-2559791"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] WL8200-I3(R2.0) Indoor 802.11ac Wave2 Enterprise AP",
+      "url": "https://www.dcnindonesia.com/userfiles/post/2009195F65CD1AE02BF.pdf",
+      "date": null,
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "FCC ID 2ARKXWL8200-WH2",
+      "url": "https://fcc.report/FCC-ID/2ARKXWL8200-WH2",
+      "date": null,
+      "last_updated": "2024-04-02"
+    },
+    {
+      "title": "WL8200-I2 Wireless Access Point User Manual \u00e7\u203a\u00ae \u00e5\u00bd - FCC ID",
+      "url": "https://fccid.io/2ABKCWL8200-I2/User-Manual/User-manual-2560092",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Digital China Networks WL8200-I2 R2.0 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/digital-china-networks/wl8200-i2-r20/4594/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WL8200-I2 Wireless Access Point Test Setup Photos test ... - FCC ID",
+      "url": "https://fccid.io/2ABKCWL8200-I2/Test-Setup-Photos/photos-test-setup-2559791",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABKCWL8200-I2  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

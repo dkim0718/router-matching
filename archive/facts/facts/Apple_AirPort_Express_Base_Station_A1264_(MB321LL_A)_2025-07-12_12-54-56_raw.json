@@ -1,0 +1,65 @@
+{
+  "id": "9811086c-228a-4401-baa2-e184f76e2a80",
+  "model": "sonar-pro",
+  "created": 1752339296,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 19,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Apple_AirPort_Express_Base_Station_A1264_(MB321LL/A)",
+    "https://modemly.com/Apple-AirPort-Express-Base-Station-A1264-MB321LLA-router-setup",
+    "https://wikidevi.wi-cat.ru/Apple",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Apple_AirPort_Express_Base_Station_A1264_(MB321LL/A)"
+  ],
+  "search_results": [
+    {
+      "title": "Apple AirPort Express Base Station A1264 (MB321LL/A) - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Apple_AirPort_Express_Base_Station_A1264_(MB321LL/A)",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-19"
+    },
+    {
+      "title": "Apple AirPort Express Base Station A1264 MB321LLA Router Login ...",
+      "url": "https://modemly.com/Apple-AirPort-Express-Base-Station-A1264-MB321LLA-router-setup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Apple - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Apple",
+      "date": "2019-02-05",
+      "last_updated": "2024-12-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Apple AirPort Express Base Station A1264 (MB321LL/A)",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Apple_AirPort_Express_Base_Station_A1264_(MB321LL/A)",
+      "date": "2008-03-12",
+      "last_updated": "2025-04-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BCGA1264  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ab175717-19b8-4c62-9dd4-4d9c2fc26777",
+  "model": "sonar-pro",
+  "created": 1752337037,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2APLE18300393/4163769.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/fccid/2APLE18300397",
+    "https://www.hardreset.info/devices/adt/adt-pulse-gateway-pgzng1/faq/default-login/default-login/",
+    "https://fccid.io/2APLE18300397"
+  ],
+  "search_results": [
+    {
+      "title": "ADT Pulse Gateway PGZNG1",
+      "url": "https://fcc.report/FCC-ID/2APLE18300393/4163769.pdf",
+      "date": null,
+      "last_updated": "2025-03-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ADT Pulse Gateway",
+      "url": "https://device.report/fccid/2APLE18300397",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ADT Pulse Gateway (PGZNG1) Default Login, How To",
+      "url": "https://www.hardreset.info/devices/adt/adt-pulse-gateway-pgzng1/faq/default-login/default-login/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arlo Technologies, Inc. ADT Pulse Gateway 18300397 - FCC ID",
+      "url": "https://fccid.io/2APLE18300397",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2APLE18300397  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

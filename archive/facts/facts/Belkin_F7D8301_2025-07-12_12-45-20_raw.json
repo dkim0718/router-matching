@@ -1,0 +1,65 @@
+{
+  "id": "76e1305a-4199-48ba-832a-7a7fe05124f1",
+  "model": "sonar-pro",
+  "created": 1752338720,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Belkin_F7D4301",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+    "https://wikidevi.wi-cat.ru/Belkin_F7D4301",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F7D8301"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F7D4301",
+      "url": "https://deviwiki.com/wiki/Belkin_F7D4301",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 802.11n - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+      "date": "2025-02-12",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Belkin F7D4301",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F7D4301",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "Belkin F7D8301 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F7D8301",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF7D4301V1  \nsources: [3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

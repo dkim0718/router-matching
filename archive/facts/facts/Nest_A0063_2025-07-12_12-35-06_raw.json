@@ -1,0 +1,65 @@
+{
+  "id": "c6078c82-81bf-4149-9db9-9fc6e93c9312",
+  "model": "sonar-pro",
+  "created": 1752338106,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ZQAT40",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://support.google.com/googlenest/answer/9246551",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://support.google.com/googlenest/answer/16251068"
+  ],
+  "search_results": [
+    {
+      "title": "Google Nest Thermostat E T40 FCC ID ZQAT40",
+      "url": "https://fccid.io/ZQAT40",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to tell which Nest thermostat you have - Google Help",
+      "url": "https://support.google.com/googlenest/answer/9246551",
+      "date": "2010-01-01",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Find your Nest device serial number - Google Help",
+      "url": "https://support.google.com/googlenest/answer/16251068",
+      "date": "2010-01-01",
+      "last_updated": "2025-05-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZQAT40  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

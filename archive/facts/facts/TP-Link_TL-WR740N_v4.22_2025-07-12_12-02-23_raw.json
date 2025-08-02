@@ -1,0 +1,65 @@
+{
+  "id": "74c5b5c3-abff-4653-8b48-7fbba4598694",
+  "model": "sonar-pro",
+  "created": 1752336143,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr740n_v4.20",
+    "https://fcc.report/FCC-ID/TE7WR741NXV5",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=617259&sid=67ef10e8dd481e055d4626521cb714ba",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://static.tp-link.com/res/down/doc/TL-WR741ND_V5_UG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-WR740N v4.20, v4.21, v4.22, v4.25, v4.26, ...",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr740n_v4.20",
+      "date": "2025-05-17",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "TE7WR741NXV5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR741NXV5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - tp-link wr740n v3/v4 support",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=617259&sid=67ef10e8dd481e055d4626521cb714ba",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": null
+    },
+    {
+      "title": "TL-WR740N TL-WR741ND 150Mbps Wireless N Router",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WR741ND_V5_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR741NDV4  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

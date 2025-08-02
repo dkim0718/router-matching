@@ -1,0 +1,65 @@
+{
+  "id": "4cf93c43-b66c-484d-afc6-5f8f3c1918a8",
+  "model": "sonar-pro",
+  "created": 1752336490,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 29,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/EnGenius_EOC-3220",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC-3220_EXT",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC-3220",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+    "https://deviwiki.com/wiki/Realtek_RTL8186"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius EOC-3220 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_EOC-3220",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius EOC-3220 EXT - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC-3220_EXT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius EOC-3220 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC-3220",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "Realtek RTL8186 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-OC32106001  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4c996038-9111-4413-84dd-957fb62bb3cc",
+  "model": "sonar-pro",
+  "created": 1752335009,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://mikrotik.com/product/RB750UP",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rb750",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/TV7WAPG60AD"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik Routers and Wireless - Products: RB750UP",
+      "url": "https://mikrotik.com/product/RB750UP",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "MikroTik/FCC ID",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: MikroTik RB750",
+      "url": "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rb750",
+      "date": "2025-05-17",
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TV7WAPG60AD - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TV7WAPG60AD",
+      "date": "2017-08-22",
+      "last_updated": "2025-04-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in current search results.  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

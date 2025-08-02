@@ -1,0 +1,65 @@
+{
+  "id": "456df938-05bc-433e-8372-3957fdc030b8",
+  "model": "sonar-pro",
+  "created": 1752339286,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 29,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/LevelOne_WBR-6000_v2",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/ULTWBR6006/User-Manual/User-Manual-1502778",
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "LevelOne WBR-6000 v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/LevelOne_WBR-6000_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WBR6006 150Mbps Wireless Router User Manual WBR ... - FCC ID",
+      "url": "https://fccid.io/ULTWBR6006/User-Manual/User-Manual-1502778",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+      "date": "2020-08-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ULT540564070601; K7SF5D8231-4B  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

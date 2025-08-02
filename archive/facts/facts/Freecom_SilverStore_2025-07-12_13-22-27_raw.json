@@ -1,0 +1,65 @@
+{
+  "id": "4c56130f-7428-4302-b05d-2999d9bd32d7",
+  "model": "sonar-pro",
+  "created": 1752340947,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 103,
+    "total_tokens": 162,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/Q95ER22/User-Manual/User-Manual-Warranty-4091244",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://picclick.com.au/Computers-Tablets-Networking/Drives-Storage-Blank-Media/CD-DVD-Blu-ray-Drives/"
+  ],
+  "search_results": [
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ER22 FREECOM 4+ User Manual Warranty Cardo Systems, - FCC ID",
+      "url": "https://fccid.io/Q95ER22/User-Manual/User-Manual-Warranty-4091244",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "CD, DVD & Blu-ray Drives - PicClick AU",
+      "url": "https://picclick.com.au/Computers-Tablets-Networking/Drives-Storage-Blank-Media/CD-DVD-Blu-ray-Drives/",
+      "date": "2024-11-15",
+      "last_updated": "2025-03-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][3][4]\n\nThere is no FCCID publicly listed for the Freecom SilverStore in the available search results or standard FCC databases. This may indicate that the device is not equipped with a wireless transmitter requiring FCC certification under U.S. regulations, or that it was marketed under a different model or manufacturer name. If the device contains wireless functionality, you should check the product label or manual directly for any FCCID, or consult the manufacturer for compliance documentation."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

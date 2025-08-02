@@ -1,0 +1,65 @@
+{
+  "id": "d8e5bf4c-dc9e-46bf-872f-fa9445ce86f3",
+  "model": "sonar-pro",
+  "created": 1752343271,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 21,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D7234A/467852.pdf",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v6",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v8",
+    "https://fccid.io/K7SF5D7230-4/Test-Report/TEST-REPORT-383667",
+    "https://fcc.report/FCC-ID/K7SF5D7230-4"
+  ],
+  "search_results": [
+    {
+      "title": "belkin",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7234A/467852.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7230-4 v6",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v6",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D7230-4 v8",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v8",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "F5D7230-4 WIRELESS ROUTER Test Report Belkin . - FCC ID",
+      "url": "https://fccid.io/K7SF5D7230-4/Test-Report/TEST-REPORT-383667",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF5D7230-4",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7230-4",
+      "date": "2004-01-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7230-4\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

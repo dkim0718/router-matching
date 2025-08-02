@@ -1,0 +1,65 @@
+{
+  "id": "45142e67-07bd-48da-b444-66bcf61419de",
+  "model": "sonar-pro",
+  "created": 1752331344,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Aruba_Networks",
+    "https://fccid.io/Q9DRAP3WN/Letter/Letter-of-Agency-1670776",
+    "https://wikidevi.wi-cat.ru/Aruba_Networks_RAP-3WNP",
+    "https://arubanetworking.hpe.com/techdocs/hardware/raps/rap3/Aruba%20RAP-3WN%20IG%20Rev%2007_EN.pdf",
+    "https://fccid.io/Q9DRAP3WN/User-Manual/User-Manual-1670395"
+  ],
+  "search_results": [
+    {
+      "title": "Aruba Networks",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks",
+      "date": "2024-10-17",
+      "last_updated": "2024-10-30"
+    },
+    {
+      "title": "RAP3WN Remote Access point Cover Letter Letter of Agency Aruba ...",
+      "url": "https://fccid.io/Q9DRAP3WN/Letter/Letter-of-Agency-1670776",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks RAP-3WNP",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks_RAP-3WNP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Aruba RAP-3 Remote Access Point - Installation Guide",
+      "url": "https://arubanetworking.hpe.com/techdocs/hardware/raps/rap3/Aruba%20RAP-3WN%20IG%20Rev%2007_EN.pdf",
+      "date": null,
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "RAP3WN Remote Access point User Manual Aruba RAP-3WN ...",
+      "url": "https://fccid.io/Q9DRAP3WN/User-Manual/User-Manual-1670395",
+      "date": null,
+      "last_updated": "2023-11-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DRAP3WN  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

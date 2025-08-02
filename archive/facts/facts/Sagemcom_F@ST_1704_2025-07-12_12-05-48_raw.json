@@ -1,0 +1,65 @@
+{
+  "id": "2f219ef2-05aa-4f6e-b995-b47b300f9813",
+  "model": "sonar-pro",
+  "created": 1752336348,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/fccid/vw3fast5688w",
+    "https://fcc.report/FCC-ID/VW3FAST1704",
+    "https://fccid.io/VW3FAST1704",
+    "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_1704N",
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_1704"
+  ],
+  "search_results": [
+    {
+      "title": "5G Gateway - device.report",
+      "url": "https://device.report/fccid/vw3fast5688w",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VW3FAST1704 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VW3FAST1704",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID VW3FAST1704 Wireless ADSL Router by SAGEMCOM ...",
+      "url": "https://fccid.io/VW3FAST1704",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sagemcom F@ST 1704N",
+      "url": "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_1704N",
+      "date": "2022-05-15",
+      "last_updated": null
+    },
+    {
+      "title": "Sagemcom F@ST 1704 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_1704",
+      "date": "2021-06-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VW3FAST1704\nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

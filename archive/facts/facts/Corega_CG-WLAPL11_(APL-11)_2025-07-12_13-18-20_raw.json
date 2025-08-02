@@ -1,0 +1,58 @@
+{
+  "id": "04923fef-7519-490b-bb14-055dd7ae406c",
+  "model": "sonar-pro",
+  "created": 1752340700,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 77,
+    "total_tokens": 145,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLAPL11_(APL-11)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Ubicom",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubicom"
+  ],
+  "search_results": [
+    {
+      "title": "Corega CG-WLAPL11 (APL-11) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLAPL11_(APL-11)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ubicom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubicom",
+      "date": "2019-03-01",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "Ubicom - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubicom",
+      "date": "2012-04-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][4]\n\nNone of the provided sources list a specific FCC ID for the Corega CG-WLAPL11 (APL-11), and available databases indicate \"Has FCC ID. No,\" implying the device does not have an FCC ID or is not certified for the US market[1][3][4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

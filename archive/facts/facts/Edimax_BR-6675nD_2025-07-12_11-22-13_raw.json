@@ -1,0 +1,65 @@
+{
+  "id": "80aa268c-ba09-4238-8919-499d3269a281",
+  "model": "sonar-pro",
+  "created": 1752333733,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edimax_BR-6675nD",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=701036",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Hawking"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6675nD",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_BR-6675nD",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Edimax",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "View topic - Support Request for EDIMAX BR-6675nD",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=701036",
+      "date": "2012-01-30",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Hawking - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Hawking",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9566751028  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

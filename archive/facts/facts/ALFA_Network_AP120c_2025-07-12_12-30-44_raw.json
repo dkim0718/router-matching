@@ -1,0 +1,65 @@
+{
+  "id": "880c9f1a-1b85-4a52-9207-7d595d84af40",
+  "model": "sonar-pro",
+  "created": 1752337844,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Alfa-Network-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+    "https://www.alfa.com.tw/products/ap120c-ac",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/ALFA_Network_AC1200R"
+  ],
+  "search_results": [
+    {
+      "title": "ALFA NETWORK Inc. FCC Filings",
+      "url": "https://fcc.report/company/Alfa-Network-Inc",
+      "date": "2012-10-18",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ALFA Network ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ALFA_Network",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AP120C-AC",
+      "url": "https://www.alfa.com.tw/products/ap120c-ac",
+      "date": "2020-11-11",
+      "last_updated": "2024-10-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ALFA Network AC1200R",
+      "url": "https://wikidevi.wi-cat.ru/ALFA_Network_AC1200R",
+      "date": "2021-03-03",
+      "last_updated": "2025-01-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AB87934  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

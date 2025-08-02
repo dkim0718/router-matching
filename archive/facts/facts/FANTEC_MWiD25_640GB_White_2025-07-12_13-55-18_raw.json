@@ -1,0 +1,65 @@
+{
+  "id": "194ff90c-4f68-4e84-b4c0-ab531e2d651f",
+  "model": "sonar-pro",
+  "created": 1752342918,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 14,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fantec.de/fileadmin/downloads/products/festplattengehaeuse_festplatten/MWiD25/datasheet/FANTEC_MWiD25_datasheet_en.pdf",
+    "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+    "https://fantecshop.de/en/p/fantec-mwid25-ds-white",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/FANTEC_MWiD25_White_(No_HDD)"
+  ],
+  "search_results": [
+    {
+      "title": "FANTEC MWiD25 (black)",
+      "url": "https://www.fantec.de/fileadmin/downloads/products/festplattengehaeuse_festplatten/MWiD25/datasheet/FANTEC_MWiD25_datasheet_en.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Help me compile all the Fanatec Wheelbase windows device names ...",
+      "url": "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FANTEC MWiD25-DS (white)",
+      "url": "https://fantecshop.de/en/p/fantec-mwid25-ds-white",
+      "date": "2021-08-30",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FANTEC MWiD25 White (No HDD) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/FANTEC_MWiD25_White_(No_HDD)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID specified\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7c6078e0-b089-4580-8fc9-2a09ba510f10",
+  "model": "sonar-pro",
+  "created": 1752343594,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.gateworks.com/products/econa-single-board-computer-gateworks-laguna-family/",
+    "https://openwrt.org/toh/hwdata/gateworks/gateworks%20lagunagw2382",
+    "https://trac.gateworks.com/wiki/pcn",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://techinfodepot.shoutwiki.com/wiki/Gateworks"
+  ],
+  "search_results": [
+    {
+      "title": "Laguna Single Board Computers - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/econa-single-board-computer-gateworks-laguna-family/",
+      "date": "2021-02-24",
+      "last_updated": "2024-09-29"
+    },
+    {
+      "title": "Gateworks Laguna GW2382 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/gateworks/gateworks%20lagunagw2382",
+      "date": "2025-05-26",
+      "last_updated": null
+    },
+    {
+      "title": "pcn - Gateworks Wiki",
+      "url": "https://trac.gateworks.com/wiki/pcn",
+      "date": "2024-12-19",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Gateworks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateworks",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

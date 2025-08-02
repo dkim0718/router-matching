@@ -1,0 +1,65 @@
+{
+  "id": "76061b86-2d0a-4b00-b3d8-742ac9b4aee4",
+  "model": "sonar-pro",
+  "created": 1752334591,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 19,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr810n_v2",
+    "https://fcc.report/FCC-ID/TE7WR810N/2892951",
+    "https://fcc.report/FCC-ID/TE7WR810N/2892943.pdf",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fcc.report/FCC-ID/TE7WR810N"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link TL-WR810N v2",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr810n_v2",
+      "date": "2025-05-16",
+      "last_updated": "2025-04-02"
+    },
+    {
+      "title": "1580056R-RF-FCC-RF Exposure-300Mbps Wireless N Mini Router ...",
+      "url": "https://fcc.report/FCC-ID/TE7WR810N/2892951",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "tp-link technologies co., ltd.",
+      "url": "https://fcc.report/FCC-ID/TE7WR810N/2892943.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TE7WR810N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR810N",
+      "date": "2016-02-02",
+      "last_updated": "2025-06-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR810N  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

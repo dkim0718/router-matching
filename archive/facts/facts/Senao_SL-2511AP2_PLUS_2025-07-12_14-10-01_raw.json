@@ -1,0 +1,65 @@
+{
+  "id": "2c51fe73-c86d-4825-946a-dc13a8fd6e8e",
+  "model": "sonar-pro",
+  "created": 1752343801,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 28,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Senao_SL-2511AP2_PLUS",
+    "https://techinfodepot.shoutwiki.com/wiki/Senao_SL-2511AP1_PLUS",
+    "https://wikidevi.wi-cat.ru/Senao_SL-2511AP1_PLUS",
+    "https://fcc.report/FCC-ID/NI3-2511CD-PLUS",
+    "https://fcc.report/FCC-ID/NI3-2511CD-PLUS3/262869.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Senao SL-2511AP2 PLUS",
+      "url": "https://wikidevi.wi-cat.ru/Senao_SL-2511AP2_PLUS",
+      "date": "2021-12-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Senao SL-2511AP1 PLUS - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Senao_SL-2511AP1_PLUS",
+      "date": "2013-03-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Senao SL-2511AP1 PLUS",
+      "url": "https://wikidevi.wi-cat.ru/Senao_SL-2511AP1_PLUS",
+      "date": "2021-12-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID NI3-2511CD-PLUS",
+      "url": "https://fcc.report/FCC-ID/NI3-2511CD-PLUS",
+      "date": "2002-09-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NI3-2511CD-PLUS3",
+      "url": "https://fcc.report/FCC-ID/NI3-2511CD-PLUS3/262869.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-2511AP2PLUS; NI3-2511CD-PLUS3  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

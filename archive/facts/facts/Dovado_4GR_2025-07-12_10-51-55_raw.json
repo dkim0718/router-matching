@@ -1,0 +1,65 @@
+{
+  "id": "6224b2d7-0808-4fe5-b181-a14d87d95a5c",
+  "model": "sonar-pro",
+  "created": 1752331915,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Dovado_4GR",
+    "https://fcc.report/FCC-ID/X7V6291103273",
+    "https://fcc.report/FCC-ID/X7V6291103270",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dovado"
+  ],
+  "search_results": [
+    {
+      "title": "Dovado 4GR - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Dovado_4GR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "X7V6291103273 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/X7V6291103273",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "X7V6291103270 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/X7V6291103270",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Dovado",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dovado",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X7V6291103270  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

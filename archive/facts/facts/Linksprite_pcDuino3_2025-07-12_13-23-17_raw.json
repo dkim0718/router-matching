@@ -1,0 +1,65 @@
+{
+  "id": "b9808527-2157-4686-84cc-ed482bd83b4f",
+  "model": "sonar-pro",
+  "created": 1752340997,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.linksprite.com/linksprite-pcduino3/",
+    "https://wikidevi.wi-cat.ru/List_of_Single-board_computers",
+    "https://techinfodepot.shoutwiki.com/wiki/LinkSprite_pcDuino3",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/LinkSprite_pcDuino9s"
+  ],
+  "search_results": [
+    {
+      "title": "LinkSprite pcDuino3",
+      "url": "https://www.linksprite.com/linksprite-pcduino3/",
+      "date": "2014-11-28",
+      "last_updated": "2024-09-25"
+    },
+    {
+      "title": "List of Single-board computers - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Single-board_computers",
+      "date": "2024-09-15",
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "LinkSprite pcDuino3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LinkSprite_pcDuino3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "LinkSprite pcDuino9s - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LinkSprite_pcDuino9s",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

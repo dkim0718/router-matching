@@ -1,0 +1,65 @@
+{
+  "id": "d12e7761-e7ab-4fcc-b7e0-65f5907541f1",
+  "model": "sonar-pro",
+  "created": 1752338036,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://manuals.plus/zte/mf293n-3g-4g-cpe-routers-manual",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://router-network.com/unbranded/3g-wireless-router-mifi",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "ZTE MF293N 3G 4G CPE Routers User Guide - Manuals.plus",
+      "url": "https://manuals.plus/zte/mf293n-3g-4g-cpe-routers-manual",
+      "date": null,
+      "last_updated": "2025-05-11"
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "Unbranded - 3G Wireless Router MiFi Default Login and Password",
+      "url": "https://router-network.com/unbranded/3g-wireless-router-mifi",
+      "date": null,
+      "last_updated": "2025-04-13"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SRQ-MF293N  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

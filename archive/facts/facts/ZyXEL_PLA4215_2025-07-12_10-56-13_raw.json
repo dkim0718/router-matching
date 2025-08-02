@@ -1,0 +1,65 @@
+{
+  "id": "c326e611-0432-40e7-bd85-5b3f8c48e402",
+  "model": "sonar-pro",
+  "created": 1752332173,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manua.ls/zyxel/pla4215/manual",
+    "https://fcc.report/FCC-ID/I88PLA5236",
+    "https://fccid.io/I88PLA4231",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2"
+  ],
+  "search_results": [
+    {
+      "title": "User manual ZyXEL PLA4215 (English - 58 pages)",
+      "url": "https://www.manua.ls/zyxel/pla4215/manual",
+      "date": "2024-07-08",
+      "last_updated": "2024-10-19"
+    },
+    {
+      "title": "I88PLA5236 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88PLA5236",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID I88PLA4231 500Mbps Powerline Wireless N Extender by ...",
+      "url": "https://fccid.io/I88PLA4231",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZyXEL/ZyXEL Page 2",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88PLA4215  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

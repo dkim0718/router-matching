@@ -1,0 +1,65 @@
+{
+  "id": "4768e1b9-97b7-4a24-838c-daca29ac1940",
+  "model": "sonar-pro",
+  "created": 1752337985,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 18,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7r_wdr7500_v2_cn",
+    "https://aparcar.org/openwrt-devices/devices/tp-link_archer_c7r_wdr7500_v2_cn/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-Link_Archer_C7R_WDR7500_v5.0_(CN)",
+    "https://fcc.report/FCC-ID/TE7C7V2",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C7_v1.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Archer C7R WDR7500 v2.0 (CN) - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c7r_wdr7500_v2_cn",
+      "date": "2025-05-13",
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "Info about tp-link_archer_c7r_wdr7500_v2_cn | OpenWrt devices",
+      "url": "https://aparcar.org/openwrt-devices/devices/tp-link_archer_c7r_wdr7500_v2_cn/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer C7R WDR7500 v5.0 (CN) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-Link_Archer_C7R_WDR7500_v5.0_(CN)",
+      "date": "2025-04-19",
+      "last_updated": null
+    },
+    {
+      "title": "TE7C7V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7C7V2",
+      "date": "2017-10-11",
+      "last_updated": "2025-03-06"
+    },
+    {
+      "title": "TP-LINK Archer C7 v1.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C7_v1.x",
+      "date": "2020-03-18",
+      "last_updated": "2025-04-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C7V2  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

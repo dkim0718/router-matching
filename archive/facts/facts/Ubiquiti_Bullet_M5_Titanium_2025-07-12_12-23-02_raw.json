@@ -1,0 +1,65 @@
+{
+  "id": "fd84fbd2-bf90-4a93-bf79-11f5f7d615fc",
+  "model": "sonar-pro",
+  "created": 1752337382,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://dl.ubnt.com/datasheets/bulletm/BulletM_Ti_DS.pdf",
+    "https://community.ui.com/questions/FCC-ID/3789b85a-6fcc-49e2-bf18-bd591d4bf0cf",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.4gon.co.uk/ubiquiti-bullet-m5-titanium-5ghz-zerovariable-outdoor-radio-p-5476.html",
+    "https://fcc.report/FCC-ID/SWX-M5"
+  ],
+  "search_results": [
+    {
+      "title": "Bullet Titanium Datasheet",
+      "url": "https://dl.ubnt.com/datasheets/bulletm/BulletM_Ti_DS.pdf",
+      "date": null,
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "FCC ID - Ubiquiti Community",
+      "url": "https://community.ui.com/questions/FCC-ID/3789b85a-6fcc-49e2-bf18-bd591d4bf0cf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Bullet M5 Titanium 5GHz Zero-Variable Outdoor Radio",
+      "url": "https://www.4gon.co.uk/ubiquiti-bullet-m5-titanium-5ghz-zerovariable-outdoor-radio-p-5476.html",
+      "date": null,
+      "last_updated": "2025-02-17"
+    },
+    {
+      "title": "SWX-M5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-M5",
+      "date": "2016-08-22",
+      "last_updated": "2025-06-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-M5  \nsources: [5][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

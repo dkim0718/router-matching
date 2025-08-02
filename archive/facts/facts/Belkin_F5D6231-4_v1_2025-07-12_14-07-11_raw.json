@@ -1,0 +1,65 @@
+{
+  "id": "a35bf655-7960-43cc-bd72-7c5e495d49a1",
+  "model": "sonar-pro",
+  "created": 1752343631,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 21,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D6231-4_v2",
+    "https://www.192-168-1-1-ip.co/manuals/2314.pdf",
+    "https://fcc.report/FCC-ID/K7SF5D6231-4/289401.pdf",
+    "https://fcc.report/FCC-ID/K7SF5D8231-4/",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D6231-4 v2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D6231-4_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Router - 192.168.1.1 \u2013 Wireless Router Configuration",
+      "url": "https://www.192-168-1-1-ip.co/manuals/2314.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "501, West Walnut Street, Compton CA 90220 USA Tel: 310 ...",
+      "url": "https://fcc.report/FCC-ID/K7SF5D6231-4/289401.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF5D8231-4",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8231-4/",
+      "date": "2006-05-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": "2025-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D6231-4  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

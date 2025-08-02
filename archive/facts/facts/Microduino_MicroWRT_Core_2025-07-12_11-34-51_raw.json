@@ -1,0 +1,65 @@
+{
+  "id": "d17f6278-8e0f-49c5-8364-b0c3672ef12a",
+  "model": "sonar-pro",
+  "created": 1752334491,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Microduino_MicroWRT_Core",
+    "https://fccid.io/I27MB-8600TTX/amp",
+    "https://fccid.io/2A74O-8A7DD6",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/2BG38-MC605"
+  ],
+  "search_results": [
+    {
+      "title": "Microduino MicroWRT Core - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Microduino_MicroWRT_Core",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID I27MB-8600TTX by Biostar Microtech Int'l Corp",
+      "url": "https://fccid.io/I27MB-8600TTX/amp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Morse Micro Pty Wi-Fi Halow Module 8A7DD6 FCC ID 2A74O ...",
+      "url": "https://fccid.io/2A74O-8A7DD6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID 2BG38-MC605 Micro HiFi System by Shenzhen XinWosen ...",
+      "url": "https://fccid.io/2BG38-MC605",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

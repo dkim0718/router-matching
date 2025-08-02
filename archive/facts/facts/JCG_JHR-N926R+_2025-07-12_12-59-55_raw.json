@@ -1,0 +1,65 @@
+{
+  "id": "046b4c00-3603-443c-bc98-d47f32392dc8",
+  "model": "sonar-pro",
+  "created": 1752339595,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/JCG_JHR-N926R+",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/JCG_JHR-N926R",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://deviwiki.com/wiki/JCG_JHR-N926R"
+  ],
+  "search_results": [
+    {
+      "title": "JCG JHR-N926R+ - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/JCG_JHR-N926R+",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "JCG JHR-N926R - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/JCG_JHR-N926R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "JCG JHR-N926R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/JCG_JHR-N926R",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HHOYC004  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

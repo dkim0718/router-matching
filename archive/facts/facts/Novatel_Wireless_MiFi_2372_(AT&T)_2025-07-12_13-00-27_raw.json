@@ -1,0 +1,65 @@
+{
+  "id": "1940a9f7-c3df-4b93-a16b-aba4dc9fc617",
+  "model": "sonar-pro",
+  "created": 1752339627,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.ecoustics.com/products/novatel-wireless-mifi-2372-mobile/",
+    "https://www.scribd.com/doc/30899918/MiFi-2372-User-Guide-MiFi-2372-org",
+    "https://fcc.report/FCC-ID/NBZNRM-MIFI2372/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.att.com/support_static_files/guides/ATT_MiFi_2372_QSG.PDF"
+  ],
+  "search_results": [
+    {
+      "title": "Novatel Wireless MiFi 2372 Mobile 3G Hotspot AT&T",
+      "url": "https://www.ecoustics.com/products/novatel-wireless-mifi-2372-mobile/",
+      "date": "2010-11-17",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "MiFi 2372 User Guide | PDF | Computers - Scribd",
+      "url": "https://www.scribd.com/doc/30899918/MiFi-2372-User-Guide-MiFi-2372-org",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "nbznrm-mifi2372 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NBZNRM-MIFI2372/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AT&T Mobile Hotspot - MiFi\u00ae 2372 - Quickstart",
+      "url": "https://www.att.com/support_static_files/guides/ATT_MiFi_2372_QSG.PDF",
+      "date": null,
+      "last_updated": "2025-06-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NBZNRM-MIFI2372  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

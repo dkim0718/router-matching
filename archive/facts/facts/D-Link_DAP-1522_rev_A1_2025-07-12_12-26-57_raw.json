@@ -1,0 +1,65 @@
+{
+  "id": "6e5998ed-cb1d-4866-9593-4541b71e1657",
+  "model": "sonar-pro",
+  "created": 1752337617,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DAP-1522_rev_B1",
+    "https://wikidevi.wi-cat.ru/Alpha_Networks",
+    "https://www.dlink.com/-/media/Consumer_Products/DAP/DAP%201522/Manual/DAP_1522_B1_Manual_v2_10_EU.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=658782"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1522 rev B1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DAP-1522_rev_B1",
+      "date": "2024-11-25",
+      "last_updated": "2025-06-04"
+    },
+    {
+      "title": "Alpha Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Alpha_Networks",
+      "date": "2017-09-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP-1522 User Manual",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DAP/DAP%201522/Manual/DAP_1522_B1_Manual_v2_10_EU.pdf",
+      "date": "2012-07-05",
+      "last_updated": "2024-09-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - D-Link DAP-1522, HW Ver. A1, FW ...",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=658782",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1522A1  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

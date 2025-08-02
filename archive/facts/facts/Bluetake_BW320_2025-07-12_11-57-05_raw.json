@@ -1,0 +1,65 @@
+{
+  "id": "acd01765-c17c-469e-9319-6645e9b4151b",
+  "model": "sonar-pro",
+  "created": 1752335825,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Bluetake_BW320",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/2ADZRBGW320",
+    "https://fccid.io/O6ZBGW320",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Bluetake BW320 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Bluetake_BW320",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID 2ADZRBGW320 BGW320-505 Wireless Integrated ONT ...",
+      "url": "https://fccid.io/2ADZRBGW320",
+      "date": "2020-06-05",
+      "last_updated": "2025-01-05"
+    },
+    {
+      "title": "FCC ID O6ZBGW320 BGW320-500 Wireless Integrated ONT ...",
+      "url": "https://fccid.io/O6ZBGW320",
+      "date": "2019-11-26",
+      "last_updated": "2024-09-17"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

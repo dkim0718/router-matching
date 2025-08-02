@@ -1,0 +1,65 @@
+{
+  "id": "285baf92-b216-4579-ba86-78da5c86a7c5",
+  "model": "sonar-pro",
+  "created": 1752342281,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://solidrun.atlassian.net/wiki/spaces/developer/pages/267943944/",
+    "https://github.com/nightseas/arm_applications/blob/master/doc/getting_started_with_clearfog_base.md",
+    "https://fcc.report/company/Solidrun-L-T-D",
+    "https://solidrun.atlassian.net/wiki/spaces/developer/pages/268140545/ClearFog+CN9130+Pro+Quick+Start+Guide",
+    "https://www.solid-run.com/embedded-networking/marvell-armada-family/clearfog/"
+  ],
+  "search_results": [
+    {
+      "title": "ClearFog Base - Developer Center - SolidRun",
+      "url": "https://solidrun.atlassian.net/wiki/spaces/developer/pages/267943944/",
+      "date": "2024-12-22",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "Getting Started with ClearFog Base - GitHub",
+      "url": "https://github.com/nightseas/arm_applications/blob/master/doc/getting_started_with_clearfog_base.md",
+      "date": "2017-07-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "SolidRun Ltd FCC Filings",
+      "url": "https://fcc.report/company/Solidrun-L-T-D",
+      "date": "2023-09-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ClearFog CN9130 Pro Quick Start Guide - Atlassian",
+      "url": "https://solidrun.atlassian.net/wiki/spaces/developer/pages/268140545/ClearFog+CN9130+Pro+Quick+Start+Guide",
+      "date": "2021-12-07",
+      "last_updated": "2025-04-30"
+    },
+    {
+      "title": "ClearFog A388 SBC : Fog Computing SBC Powerhouse - SolidRun",
+      "url": "https://www.solid-run.com/embedded-networking/marvell-armada-family/clearfog/",
+      "date": null,
+      "last_updated": "2024-10-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2BA24-SRG0400  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

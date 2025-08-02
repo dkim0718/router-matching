@@ -1,0 +1,65 @@
+{
+  "id": "2c639708-b9a1-47a8-89f5-cd4f4d26c198",
+  "model": "sonar-pro",
+  "created": 1752332426,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600L_rev_B1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-600_rev_C1",
+    "https://fccid.io/KA2DIR300B1/User-Manual/DIR-600-User-Man-1-1101832",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-600 rev B1/B2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "D-Link DIR-600L rev B1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600L_rev_B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-600 rev C1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-600_rev_C1",
+      "date": "2020-04-09",
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "DIR300B1 WIRELESS G ROUTER User Manual DIR 600 User ...",
+      "url": "https://fccid.io/KA2DIR300B1/User-Manual/DIR-600-User-Man-1-1101832",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-600 series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-600_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR300B1  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

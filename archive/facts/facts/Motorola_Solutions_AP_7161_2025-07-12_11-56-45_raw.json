@@ -1,0 +1,65 @@
+{
+  "id": "aed3828d-13bf-4b8e-af5d-d6299174c09b",
+  "model": "sonar-pro",
+  "created": 1752335805,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Motorola_AP-7161",
+    "https://device.report/motorola-solutions/89ft7161",
+    "https://fcc.report/FCC-ID/QJEAP716101/1519549.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.barcodesinc.com/motorola/ap7161.htm"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola Solutions AP 7161 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Motorola_AP-7161",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "89FT7161 - Motorola Solutions, Inc.",
+      "url": "https://device.report/motorola-solutions/89ft7161",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] AP-7161 Access Point Installation Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QJEAP716101/1519549.pdf",
+      "date": null,
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Motorola AP 7161 Access Point - Barcodesinc.com",
+      "url": "https://www.barcodesinc.com/motorola/ap7161.htm",
+      "date": null,
+      "last_updated": "2025-06-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QJEAP716102  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

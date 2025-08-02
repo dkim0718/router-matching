@@ -1,0 +1,65 @@
+{
+  "id": "664bd3ff-f5f9-482f-9321-4c7491e1289f",
+  "model": "sonar-pro",
+  "created": 1752333613,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Roku",
+    "https://support.roku.com/article/360010968833",
+    "https://wikidevi.wi-cat.ru/Roku",
+    "https://support.roku.com/de-de/en-au/article/360010968833",
+    "https://fccid.io/TC2-R1005/User-Manual/TempConfidential-3400-3420-User-manual-1776019.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Roku - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku",
+      "date": "2016-11-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku device",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "Roku",
+      "url": "https://wikidevi.wi-cat.ru/Roku",
+      "date": "2024-08-06",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku\u00ae device",
+      "url": "https://support.roku.com/de-de/en-au/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "Hi! Let's get started. - FCC ID",
+      "url": "https://fccid.io/TC2-R1005/User-Manual/TempConfidential-3400-3420-User-manual-1776019.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC2-R1005  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

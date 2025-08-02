@@ -1,0 +1,65 @@
+{
+  "id": "208f2510-c99d-4f70-9ea7-0ee24970d981",
+  "model": "sonar-pro",
+  "created": 1752331515,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 21,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Fortinet_FortiAP-221C_(FAP-221C)",
+    "https://fccid.io/ANATEL/03096-14-07050/Selo-Anatel/E2FF0CD5-6924-4E6F-9D9D-2740D3F4AEAF",
+    "https://www.avfirewalls.com/datasheets/FortiAP-221C.pdf",
+    "https://modemly.com/Fortinet-FortiAP-221C-FAP-221C-router-setup",
+    "https://fcc.report/FCC-ID/TVE-512178E8741"
+  ],
+  "search_results": [
+    {
+      "title": "Fortinet FortiAP-221C (FAP-221C) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fortinet_FortiAP-221C_(FAP-221C)",
+      "date": "2014-03-21",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "Selo Anatel Selo Anatel FORTIAP-223C, FORTIAP-221C, FAP-221C ...",
+      "url": "https://fccid.io/ANATEL/03096-14-07050/Selo-Anatel/E2FF0CD5-6924-4E6F-9D9D-2740D3F4AEAF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FortiAP-221C and 320C - AVFirewalls.com",
+      "url": "https://www.avfirewalls.com/datasheets/FortiAP-221C.pdf",
+      "date": null,
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "Fortinet FortiAP-221C FAP-221C Router Login and Password",
+      "url": "https://modemly.com/Fortinet-FortiAP-221C-FAP-221C-router-setup",
+      "date": null,
+      "last_updated": "2025-06-20"
+    },
+    {
+      "title": "TVE-512178E8741 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TVE-512178E8741",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TVE-121402; TVE-120502  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

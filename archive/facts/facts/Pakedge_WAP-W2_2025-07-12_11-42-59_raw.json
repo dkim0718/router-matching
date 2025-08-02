@@ -1,0 +1,65 @@
+{
+  "id": "a562548b-2636-4d25-8ec1-e312fc42161b",
+  "model": "sonar-pro",
+  "created": 1752334979,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 15,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Pakedge",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=pakedge-device-software&product=wk-2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/R33WA4200/User-Manual/User-Manual-Part-I-4535128"
+  ],
+  "search_results": [
+    {
+      "title": "pakedge - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Pakedge",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "WK-2 | 3 x 3 AC Gigabit Wireless Access Point",
+      "url": "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=pakedge-device-software&product=wk-2",
+      "date": "2018-11-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WA4200 802.11ac 4x4 Wave 2 Access Point User Manual ...",
+      "url": "https://fccid.io/R33WA4200/User-Manual/User-Manual-Part-I-4535128",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-A901023  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "03217855-c2b1-4f77-8ab4-5774725a6d93",
+  "model": "sonar-pro",
+  "created": 1752340970,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 42,
+    "total_tokens": 108,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Lucent_ORiNOCO_AS-2D2000-23_QUERYdcb75df8159f7d50e63a76f9a7ee2fb2",
+    "https://wikidevi.wi-cat.ru/ORiNOCO",
+    "https://fccid.io/NM5LUC2400E/User-Manual/Lucent-Manual-130421",
+    "http://device.report/l-com-inc/wl2401",
+    "https://fcc.report/FCC-ID/HZB-AP9100/2674716.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Lucent ORiNOCO AS-2000 - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Lucent_ORiNOCO_AS-2D2000-23_QUERYdcb75df8159f7d50e63a76f9a7ee2fb2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ORiNOCO - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ORiNOCO",
+      "date": "2024-08-21",
+      "last_updated": "2025-01-03"
+    },
+    {
+      "title": "YDI Wireless Rooftop Fixed Direct Sequence Transmission System",
+      "url": "https://fccid.io/NM5LUC2400E/User-Manual/Lucent-Manual-130421",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "L-Com, Inc. WL2401",
+      "url": "http://device.report/l-com-inc/wl2401",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] ORiNOCO 802.11n & 802.11ac Access Points - FCC Report",
+      "url": "https://fcc.report/FCC-ID/HZB-AP9100/2674716.pdf",
+      "date": null,
+      "last_updated": "2025-01-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (no FCC ID for Lucent ORiNOCO AS-2000 was located in the available sources)\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

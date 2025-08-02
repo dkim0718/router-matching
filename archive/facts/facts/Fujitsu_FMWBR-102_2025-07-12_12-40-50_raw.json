@@ -1,0 +1,65 @@
+{
+  "id": "8f6e9dca-b3e2-4dd8-a3fc-cffcea082b10",
+  "model": "sonar-pro",
+  "created": 1752338450,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/RW5UB-102/Operational-Description/Operational-description-1213687",
+    "https://fcc.report/company/Fujitsu-Network-Communications-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/Fujitsu_FMWBR-102",
+    "https://fcc.report/company/Fujitsu-L-T-D",
+    "https://fccid.io/2ABYN102"
+  ],
+  "search_results": [
+    {
+      "title": "UB-102 wireless microphone (TX) Operational Description ...",
+      "url": "https://fccid.io/RW5UB-102/Operational-Description/Operational-description-1213687",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fujitsu Network Communications, Inc.",
+      "url": "https://fcc.report/company/Fujitsu-Network-Communications-Inc",
+      "date": "2024-01-04",
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "Fujitsu FMWBR-102 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fujitsu_FMWBR-102",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fujitsu Limited FCC Filings",
+      "url": "https://fcc.report/company/Fujitsu-L-T-D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2ABYN102 Wireless Lavalier Microphone System ...",
+      "url": "https://fccid.io/2ABYN102",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

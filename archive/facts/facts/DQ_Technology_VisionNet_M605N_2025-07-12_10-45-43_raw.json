@@ -1,0 +1,65 @@
+{
+  "id": "9918b5ea-ab92-4eb1-8036-863cdd39af3f",
+  "model": "sonar-pro",
+  "created": 1752331543,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 24,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/DQ_Technology_VisionNet_M605N",
+    "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_Gongjin_Electronics",
+    "https://deviwiki.com/wiki/Shenzhen_Gongjin_Electronics",
+    "https://device.report/dq-technology",
+    "https://fcc.report/FCC-ID/QMPM605N/1526968.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "DQ Technology VisionNet M605N",
+      "url": "https://wikidevi.wi-cat.ru/DQ_Technology_VisionNet_M605N",
+      "date": "2019-12-25",
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_Gongjin_Electronics",
+      "date": "2019-08-23",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics",
+      "url": "https://deviwiki.com/wiki/Shenzhen_Gongjin_Electronics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DQ Technology, Inc. Device Database",
+      "url": "https://device.report/dq-technology",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "End User Manual",
+      "url": "https://fcc.report/FCC-ID/QMPM605N/1526968.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QMPM605N  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

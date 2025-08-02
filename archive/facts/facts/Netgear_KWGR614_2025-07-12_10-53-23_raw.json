@@ -1,0 +1,65 @@
+{
+  "id": "53ce92e6-c09c-4ef2-9287-548aa691ad3b",
+  "model": "sonar-pro",
+  "created": 1752332003,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=288403&sid=c5b833c140ea7fa05675242a3aa1fb57",
+    "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+    "https://www.myopenrouter.com/forum/wgr614l-vs-kwgr614-vs-wgr614",
+    "https://fcc.report/FCC-ID/PY3WGR614V2",
+    "https://www.downloads.netgear.com/files/KWGR614_manual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - Netgear WGR614 v9 HELP",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=288403&sid=c5b833c140ea7fa05675242a3aa1fb57",
+      "date": "2009-04-14",
+      "last_updated": null
+    },
+    {
+      "title": "netgear",
+      "url": "https://fcc.report/FCC-ID/PY306100036/645576.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WGR614L vs KWGR614 vs WGR614?",
+      "url": "https://www.myopenrouter.com/forum/wgr614l-vs-kwgr614-vs-wgr614",
+      "date": "2008-02-18",
+      "last_updated": "2025-02-23"
+    },
+    {
+      "title": "PY3WGR614V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY3WGR614V2",
+      "date": "2003-07-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "54Mbps Wireless Router Model KWGR614 Reference Manual",
+      "url": "https://www.downloads.netgear.com/files/KWGR614_manual.pdf",
+      "date": "2006-09-01",
+      "last_updated": "2025-03-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY306400057  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

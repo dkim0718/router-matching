@@ -1,0 +1,65 @@
+{
+  "id": "39fd17b2-6a04-4bad-b74a-82e444a4769d",
+  "model": "sonar-pro",
+  "created": 1752338547,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 12,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.shop.bt.com/content/uni2/documentation/74dx/5754_datasheet001.pdf",
+    "https://www.192-168-0-1login.org/router/zoom/x5-adsl-router-series-1083-model-5754/1553/",
+    "https://deviwiki.com/wiki/Zoom_X5_ADSL_Router_Series_1083,_Model_5754",
+    "https://www.192-168-1-1-ip.co/router/zoom/x5-adsl-router-series-1083-model-5754/20179/",
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/zoom/25-115-111/5654_5624_X5_2_2.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Zoom ADSL X5",
+      "url": "https://www.shop.bt.com/content/uni2/documentation/74dx/5754_datasheet001.pdf",
+      "date": null,
+      "last_updated": "2024-05-22"
+    },
+    {
+      "title": "Zoom X5 ADSL Router Series 1083, Model 5754 - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/zoom/x5-adsl-router-series-1083-model-5754/1553/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom X5 ADSL Router Series 1083, Model 5754",
+      "url": "https://deviwiki.com/wiki/Zoom_X5_ADSL_Router_Series_1083,_Model_5754",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Zoom X5 ADSL Router Series 1083, Model 5754 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/zoom/x5-adsl-router-series-1083-model-5754/20179/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Zoom ADSL X5",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/zoom/25-115-111/5654_5624_X5_2_2.pdf",
+      "date": null,
+      "last_updated": "2024-01-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none available  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

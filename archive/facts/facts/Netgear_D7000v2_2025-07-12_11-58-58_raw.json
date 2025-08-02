@@ -1,0 +1,65 @@
+{
+  "id": "3ebb369a-23e0-40a6-a19a-c7af7e9a6b84",
+  "model": "sonar-pro",
+  "created": 1752335938,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_D7000v2",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/can-i-repurpose-a-nighthawk-dsl-modem-as-a-wifi-router-attached-to-by-cable-mode/1850092/replies/1850205",
+    "https://fcc.report/FCC-ID/PY320100478"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear D7000v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_D7000v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-11"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Can I repurpose a Nighthawk DSL Modem as a Wifi Router attached ...",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/can-i-repurpose-a-nighthawk-dsl-modem-as-a-wifi-router-attached-to-by-cable-mode/1850092/replies/1850205",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316400356  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "23335c9b-3cfe-4762-83fd-a50510c1cf88",
+  "model": "sonar-pro",
+  "created": 1752338430,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ubee_U10C035.20",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Ubee",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "http://gditechnology.com/manuals/Ubee-U10C035-User-Guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Ubee U10C035.20 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubee_U10C035.20",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ubee - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubee",
+      "date": "2019-05-10",
+      "last_updated": "2024-09-27"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Ubee Interactive DOCSIS 3.0 Cable Modem Model: U10C035 User ...",
+      "url": "http://gditechnology.com/manuals/Ubee-U10C035-User-Guide.pdf",
+      "date": null,
+      "last_updated": "2025-05-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: **XCAMWUBEEU10C035**\n\nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

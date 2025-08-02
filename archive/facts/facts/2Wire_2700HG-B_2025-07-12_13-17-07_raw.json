@@ -1,0 +1,65 @@
+{
+  "id": "5042304c-565d-4487-abe6-f8470460dacb",
+  "model": "sonar-pro",
+  "created": 1752340627,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.archive.openwrt.org/viewtopic.php?id=22622",
+    "https://fccid.io",
+    "https://dsl-warehouse.com/2wire-2700hg-b-4-port-wireless-g-gateway-plus-usb-adapter-p-189/",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://fcc.report/FCC-ID/PGR2W2700RD/621027.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Topic: Help Installing OpenWRT on 2Wire 2700HG-D",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=22622",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "2Wire 2700HG-B 4-Port Wireless 'G' Gateway Plus USB Adapter",
+      "url": "https://dsl-warehouse.com/2wire-2700hg-b-4-port-wireless-g-gateway-plus-usb-adapter-p-189/",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] pdf - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PGR2W2700RD/621027.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PGR2W2700RD  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

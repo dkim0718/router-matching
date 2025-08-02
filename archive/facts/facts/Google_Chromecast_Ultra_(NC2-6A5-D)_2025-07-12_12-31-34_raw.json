@@ -1,0 +1,65 @@
+{
+  "id": "59e80cb9-cae9-4f0e-a8b6-e080f4a86572",
+  "model": "sonar-pro",
+  "created": 1752337894,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 26,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.google.com/product-documentation/answer/4541589",
+    "https://wikidevi.wi-cat.ru/Google_Chromecast_Ultra_(NC2-6A5-D)",
+    "https://device.report/google/nc2-6a5",
+    "https://9to5google.com/2018/05/04/google-re-certifies-2nd-generation-chromecast-with-fcc-to-enable-bluetooth/",
+    "https://fcc.report/FCC-ID/A4RNC2-6A5-D"
+  ],
+  "search_results": [
+    {
+      "title": "Chromecast safety, regulatory and warranty information",
+      "url": "https://support.google.com/product-documentation/answer/4541589",
+      "date": "2023-11-16",
+      "last_updated": "2025-05-30"
+    },
+    {
+      "title": "Google Chromecast Ultra (NC2-6A5-D)",
+      "url": "https://wikidevi.wi-cat.ru/Google_Chromecast_Ultra_(NC2-6A5-D)",
+      "date": "2017-09-19",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "google NC2 6A5 - Chromecast Ultra",
+      "url": "https://device.report/google/nc2-6a5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Google re-certifies 2nd-generation Chromecast with FCC ...",
+      "url": "https://9to5google.com/2018/05/04/google-re-certifies-2nd-generation-chromecast-with-fcc-to-enable-bluetooth/",
+      "date": "2018-05-04",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "FCC ID A4RNC2-6A5-D",
+      "url": "https://fcc.report/FCC-ID/A4RNC2-6A5-D",
+      "date": "2016-10-18",
+      "last_updated": "2025-02-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A4RNC2-6A5-D  \nsources: [1];[2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

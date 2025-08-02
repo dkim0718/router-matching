@@ -1,0 +1,65 @@
+{
+  "id": "d9b04cb7-4eb0-457d-8430-49a5948d93a1",
+  "model": "sonar-pro",
+  "created": 1752327599,
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 21,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.wifi-stock.com/details/mikrotik_rb750upr2.html",
+    "https://www.getic.de/files/catalogue/950/usermanualshexpoelite-65097b2818aba.pdf",
+    "https://www.wavonline.com/hEX-PoE-lite",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://www.cticonnect.com/RB750UPr2"
+  ],
+  "search_results": [
+    {
+      "title": "MIKROTIK hEX POE Lite (RB750UPr2) (RouterOS Level 4)",
+      "url": "https://www.wifi-stock.com/details/mikrotik_rb750upr2.html",
+      "date": "2025-01-01",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "[PDF] User Manuals - hEX PoE lite - Getic.de",
+      "url": "https://www.getic.de/files/catalogue/950/usermanualshexpoelite-65097b2818aba.pdf",
+      "date": null,
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "MikroTik RouterBOARD 750UPr2 hEX PoE Lite - WAV",
+      "url": "https://www.wavonline.com/hEX-PoE-lite",
+      "date": "2010-01-01",
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "MikroTik/FCC ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RB750UPr2 hEX PoE lite - CTIconnect",
+      "url": "https://www.cticonnect.com/RB750UPr2",
+      "date": null,
+      "last_updated": "2025-06-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB750UPR2  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

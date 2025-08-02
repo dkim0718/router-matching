@@ -1,0 +1,65 @@
+{
+  "id": "af357257-eae1-4a10-8df0-eb006a2b204f",
+  "model": "sonar-pro",
+  "created": 1752331494,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-816L_rev_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "http://legacyfiles.us.dlink.com/DIR-816L/REVB/DIR-816L_REVB_DATASHEET_1.00_EN.PDF",
+    "https://ftp.dlink.de/dir/dir-816l/documentation/DIR-816L_man_revb_Manual_en.pdf",
+    "https://deviwiki.com/wiki/D-Link_DIR-816L_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-816L rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-816L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Wireless AC750 Dual Band Cloud Router - D-Link",
+      "url": "http://legacyfiles.us.dlink.com/DIR-816L/REVB/DIR-816L_REVB_DATASHEET_1.00_EN.PDF",
+      "date": null,
+      "last_updated": "2023-11-15"
+    },
+    {
+      "title": "User Manual - DLink FTP",
+      "url": "https://ftp.dlink.de/dir/dir-816l/documentation/DIR-816L_man_revb_Manual_en.pdf",
+      "date": "2015-03-31",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-816L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-816L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR816LA1  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

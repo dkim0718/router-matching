@@ -1,0 +1,65 @@
+{
+  "id": "45b697d1-329c-4bbc-bf3c-059d4397e2dc",
+  "model": "sonar-pro",
+  "created": 1752335577,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/LNQC3000A",
+    "https://www.snbforums.com/threads/c1000a-or-dir-655-for-streaming-hd.14026/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Actiontec_C3000A",
+    "https://fcc.report/FCC-ID/LNQWPB3000/2094043.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID LNQC3000A 802.11n and 802.11ac Wi-Fi Router by ...",
+      "url": "https://fccid.io/LNQC3000A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "C1000A or DIR-655? For Streaming HD - SNBForums",
+      "url": "https://www.snbforums.com/threads/c1000a-or-dir-655-for-streaming-hd.14026/",
+      "date": "2013-12-04",
+      "last_updated": "2024-08-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Actiontec C3000A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Actiontec_C3000A",
+      "date": "2011-04-03",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "[PDF] FCC Authorization Letter",
+      "url": "https://fcc.report/FCC-ID/LNQWPB3000/2094043.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQC1000A  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

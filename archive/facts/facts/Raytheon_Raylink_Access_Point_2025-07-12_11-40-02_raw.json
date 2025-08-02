@@ -1,0 +1,65 @@
+{
+  "id": "0377b812-52f7-4fcb-868c-717d28872c30",
+  "model": "sonar-pro",
+  "created": 1752334802,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Raytheon_Raylink_PC_Card_WLAN_Adapter",
+    "https://techinfodepot.shoutwiki.com/wiki/Raytheon_Raylink_Access_Point",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WebGear_Aviator_2.4",
+    "https://fcc.report/FCC-ID/KA2APX2850A1"
+  ],
+  "search_results": [
+    {
+      "title": "Raytheon Raylink PC Card WLAN Adapter - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Raytheon_Raylink_PC_Card_WLAN_Adapter",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Raytheon Raylink Access Point - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Raytheon_Raylink_Access_Point",
+      "date": "1996-12-11",
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WebGear Aviator 2.4 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/WebGear_Aviator_2.4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "KA2APX2850A1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2APX2850A1",
+      "date": "2020-12-29",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: L39G689372  \nsources: [1];[2];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7d2c4119-edb4-496c-a578-66235bea11ef",
+  "model": "sonar-pro",
+  "created": 1752331176,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://hub.sync.logitech.com/c920e/post/how-can-i-identify-the-model-of-my-logitech-webcam-vedxGtymJAO8U2w",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Ambarella",
+    "https://fccid.io",
+    "https://www.logitech.com/assets/45826/tv-cam-hd-setup-guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "How can I identify the model of my Logitech webcam?",
+      "url": "https://hub.sync.logitech.com/c920e/post/how-can-i-identify-the-model-of-my-logitech-webcam-vedxGtymJAO8U2w",
+      "date": "2024-10-10",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ambarella - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ambarella",
+      "date": "2017-10-24",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "[PDF] Logitech\u00ae TV Cam HD Setup Guide",
+      "url": "https://www.logitech.com/assets/45826/tv-cam-hd-setup-guide.pdf",
+      "date": null,
+      "last_updated": "2023-12-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JNZVR0002  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

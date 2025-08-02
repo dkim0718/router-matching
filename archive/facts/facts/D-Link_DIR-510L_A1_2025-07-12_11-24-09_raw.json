@@ -1,0 +1,65 @@
+{
+  "id": "5ba2b844-3593-4a5a-8ab4-8d380bef58e2",
+  "model": "sonar-pro",
+  "created": 1752333849,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/uk/en/products/dir-510l-wi-fi-ac750-portable-router-and-charger",
+    "https://fcc.report/FCC-ID/KA2IR842G1",
+    "https://www.youtube.com/watch?v=ppih6AB1Xvc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/d-link/dir-510l_a1"
+  ],
+  "search_results": [
+    {
+      "title": "DIR-510L Wireless AC750 Dual-Band Cloud Router | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dir-510l-wi-fi-ac750-portable-router-and-charger",
+      "date": "2019-08-19",
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "KA2IR842G1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2IR842G1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DIR-510L setup video - YouTube",
+      "url": "https://www.youtube.com/watch?v=ppih6AB1Xvc",
+      "date": "2013-11-26",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] D-Link DIR-510L",
+      "url": "https://openwrt.org/toh/d-link/dir-510l_a1",
+      "date": "2024-02-12",
+      "last_updated": "2025-03-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR510LA1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

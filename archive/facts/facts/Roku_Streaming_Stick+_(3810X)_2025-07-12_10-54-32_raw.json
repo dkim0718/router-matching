@@ -1,0 +1,65 @@
+{
+  "id": "7efe0450-f336-4553-b7d8-6ad6746cd17a",
+  "model": "sonar-pro",
+  "created": 1752332072,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.roku.com/discussions/tv-and-players/remote-does-not-activate-the-updownsidewaysok-buttons/910827",
+    "https://support.roku.com/article/360010968833",
+    "https://community.roku.com/discussions/tv-and-players/usb-power-cable-with-long-range-wireless-receiver/694868/replies/823367",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Roku"
+  ],
+  "search_results": [
+    {
+      "title": "Remote does not activate the up/down/sideways/OK buttons",
+      "url": "https://community.roku.com/discussions/tv-and-players/remote-does-not-activate-the-updownsidewaysok-buttons/910827",
+      "date": "2023-10-06",
+      "last_updated": null
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku ...",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "USB Power Cable with Long-range Wireless Receiver | Roku ...",
+      "url": "https://community.roku.com/discussions/tv-and-players/usb-power-cable-with-long-range-wireless-receiver/694868/replies/823367",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Roku - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku",
+      "date": "2024-08-06",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC2-R1018  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

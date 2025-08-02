@@ -1,0 +1,65 @@
+{
+  "id": "e8f9aceb-39ba-41e9-b010-a9e3bf216404",
+  "model": "sonar-pro",
+  "created": 1752331503,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-868l-wireless-ac1750-dual-band-gigabit-cloud-router-reviewed/",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/KA2SM260A1/1964499.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-868L Wireless AC1750 Dual Band Gigabit ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-868l-wireless-ac1750-dual-band-gigabit-cloud-router-reviewed/",
+      "date": "2022-10-21",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "\u0192\u0192\u00c9 (DIR\u2013508L)",
+      "url": "https://fcc.report/FCC-ID/KA2SM260A1/1964499.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR508LA1  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

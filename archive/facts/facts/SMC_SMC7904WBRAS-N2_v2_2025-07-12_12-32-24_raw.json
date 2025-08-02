@@ -1,0 +1,65 @@
+{
+  "id": "56292ea9-c772-4bdc-af81-d3419ddf2f8e",
+  "model": "sonar-pro",
+  "created": 1752337944,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 22,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7904WBRA-N2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/YZK7904WBRAS-N2V2",
+    "https://device.report/smc",
+    "https://device.report/smc/r"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC7904WBRA-N2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7904WBRA-N2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID YZK7904WBRAS-N2V2 4-Port ADSL/ADSL2+ Wireless ...",
+      "url": "https://fccid.io/YZK7904WBRAS-N2V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC Networks Device Database",
+      "url": "https://device.report/smc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "smc_networks R - device.report",
+      "url": "https://device.report/smc/r",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YZK7904WBRAS-N2V2\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

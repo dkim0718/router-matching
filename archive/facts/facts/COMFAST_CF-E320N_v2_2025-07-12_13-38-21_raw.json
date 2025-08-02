@@ -1,0 +1,65 @@
+{
+  "id": "3527a69a-a56f-4478-b3ab-dfccaa30fa28",
+  "model": "sonar-pro",
+  "created": 1752341901,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.alibaba.com/product-detail/Comfast-CF-E320N-V2-indoor-wireless_62349456001.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/COMFAST",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/COMFAST"
+  ],
+  "search_results": [
+    {
+      "title": "Comfast CF-E320N V2 - Indoor Wifi Access Point - 300mbps",
+      "url": "https://www.alibaba.com/product-detail/Comfast-CF-E320N-V2-indoor-wireless_62349456001.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "COMFAST - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/COMFAST",
+      "date": "2024-12-07",
+      "last_updated": "2024-12-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "COMFAST - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/COMFAST",
+      "date": null,
+      "last_updated": "2024-09-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided sources\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

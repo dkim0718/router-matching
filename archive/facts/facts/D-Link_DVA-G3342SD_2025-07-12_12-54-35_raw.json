@@ -1,0 +1,65 @@
+{
+  "id": "445c7dc8-6009-45cf-8402-c336d9809ced",
+  "model": "sonar-pro",
+  "created": 1752339275,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 24,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DVA-G3342SD",
+    "https://deviwiki.com/wiki/Alpha_Networks_WMP-G09",
+    "https://wikidevi.wi-cat.ru/D-Link_DVA-G3342SD",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/D-Link_TM-G5240"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DVA-G3342SD",
+      "url": "https://deviwiki.com/wiki/D-Link_DVA-G3342SD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Alpha Networks WMP-G09 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Alpha_Networks_WMP-G09",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DVA-G3342SD",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DVA-G3342SD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link TM-G5240",
+      "url": "https://deviwiki.com/wiki/D-Link_TM-G5240",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK2004110167-1  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

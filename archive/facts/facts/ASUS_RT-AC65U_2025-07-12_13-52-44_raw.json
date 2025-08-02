@@ -1,0 +1,65 @@
+{
+  "id": "cb68cc9b-c72b-4490-8b36-0bc1eb890dc8",
+  "model": "sonar-pro",
+  "created": 1752342764,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/msqrtachn00/4160191.pdf",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=762288",
+    "https://fccid.io/NCC/CCAH17LP1360T1",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC_series",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC65U"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Model Names Declaration - FCC Report",
+      "url": "https://fcc.report/FCC-ID/msqrtachn00/4160191.pdf",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "DD-WRT :: View topic - ASUS RT-N65U",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=762288",
+      "date": "2012-09-30",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC86U NCC CCAH17LP1360T1 - FCC ID",
+      "url": "https://fccid.io/NCC/CCAH17LP1360T1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC65U - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC65U",
+      "date": null,
+      "last_updated": "2025-03-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9568791701  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

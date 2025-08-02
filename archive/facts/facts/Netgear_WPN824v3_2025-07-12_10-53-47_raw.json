@@ -1,0 +1,65 @@
+{
+  "id": "9190b86f-fc9f-4863-b924-7de7b5d41023",
+  "model": "sonar-pro",
+  "created": 1752332027,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY320100478",
+    "https://fcc.report/FCC-ID/PY319200447",
+    "https://wikidevi.wi-cat.ru/Netgear_WPN824v2",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://www.downloads.netgear.com/files/GDC/WPN824V1/wpn824_ref_manual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PY319200447 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY319200447",
+      "date": null,
+      "last_updated": "2024-05-26"
+    },
+    {
+      "title": "Netgear WPN824v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WPN824v2",
+      "date": "2022-09-14",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Reference Manual for the RangeMax Wireless Router WPN824",
+      "url": "https://www.downloads.netgear.com/files/GDC/WPN824V1/wpn824_ref_manual.pdf",
+      "date": "2005-03-01",
+      "last_updated": "2025-03-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY307300071  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

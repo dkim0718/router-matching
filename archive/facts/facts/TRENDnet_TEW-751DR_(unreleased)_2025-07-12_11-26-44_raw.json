@@ -1,0 +1,65 @@
+{
+  "id": "112b6855-448e-4f53-8e5c-1c6405d91153",
+  "model": "sonar-pro",
+  "created": 1752334004,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-751DR_V1.0R",
+    "https://www.trendnet.com/support/supportdetail.asp?prod=165_TEW-751DR",
+    "https://www.trendnet.com/products/product-detail?prod=165_RB-TEW-751DR",
+    "https://fcc.report/company/Trendnet-Inc",
+    "https://fcc.report/FCC-ID/XU8TEW831DR"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-751DR V1.0R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-751DR_V1.0R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "N600 Dual Band Wireless Router - TRENDnet TEW-751DR",
+      "url": "https://www.trendnet.com/support/supportdetail.asp?prod=165_TEW-751DR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "N600 Dual Band Wireless Router (Certified Refurbished) - TRENDnet",
+      "url": "https://www.trendnet.com/products/product-detail?prod=165_RB-TEW-751DR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDNET, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Trendnet-Inc",
+      "date": "2024-01-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "XU8TEW831DR - FCC ID",
+      "url": "https://fcc.report/FCC-ID/XU8TEW831DR",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW751DR2\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

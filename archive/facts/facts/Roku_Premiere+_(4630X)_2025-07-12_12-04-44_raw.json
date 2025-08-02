@@ -1,0 +1,65 @@
+{
+  "id": "8cd32260-e324-4e1c-9ba3-59897293f04b",
+  "model": "sonar-pro",
+  "created": 1752336284,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.roku.com/t5/Remotes/UPDATE-Did-your-Roku-remote-lose-volume-and-TV-control-after-the-latest-update-Check-here/m-p/725796",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Roku",
+    "https://fccid.io/TC2-R1013/User-Manual/Users-Manual-Statement-3144895",
+    "https://wikidevi.wi-cat.ru/Roku"
+  ],
+  "search_results": [
+    {
+      "title": "Re: UPDATE: Did your Roku remote lose volume and T... - Page 59",
+      "url": "https://community.roku.com/t5/Remotes/UPDATE-Did-your-Roku-remote-lose-volume-and-TV-control-after-the-latest-update-Check-here/m-p/725796",
+      "date": "2021-09-25",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Roku - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku",
+      "date": "2016-11-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "R1013 4640X, 4630X, 4620X User Manual 4100000300 ... - FCC ID",
+      "url": "https://fccid.io/TC2-R1013/User-Manual/Users-Manual-Statement-3144895",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Roku - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku",
+      "date": "2024-08-06",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC2-R1013  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

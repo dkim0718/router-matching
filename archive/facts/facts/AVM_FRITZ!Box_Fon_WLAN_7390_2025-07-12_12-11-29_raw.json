@@ -1,0 +1,65 @@
+{
+  "id": "1d1ac013-8f69-43e3-9249-9b44b8f64c56",
+  "model": "sonar-pro",
+  "created": 1752336689,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.voipon.co.uk/documents/avm_fritzbox_fon_wlan_7390_datasheet.pdf",
+    "https://en.fritz.com/fileadmin/user_upload/EN/Manuals/FRITZ_Box/Manual_FRITZBox_Fon_WLAN_7390.pdf",
+    "https://openwrt.org/toh/avm/fritz.box.wlan.7390",
+    "https://router-network.com/avm/fritz-box-fon-wlan-7390",
+    "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_Fon_WLAN_7390"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FRITZ!Box Fon WLAN 7390",
+      "url": "https://www.voipon.co.uk/documents/avm_fritzbox_fon_wlan_7390_datasheet.pdf",
+      "date": null,
+      "last_updated": "2025-06-19"
+    },
+    {
+      "title": "[PDF] FRITZ!Box Fon WLAN 7390",
+      "url": "https://en.fritz.com/fileadmin/user_upload/EN/Manuals/FRITZ_Box/Manual_FRITZBox_Fon_WLAN_7390.pdf",
+      "date": null,
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] AVM FRITZ!Box Fon WLAN 7390",
+      "url": "https://openwrt.org/toh/avm/fritz.box.wlan.7390",
+      "date": "2023-03-04",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "AVM - FRITZ!Box Fon WLAN 7390 Default Login and Password",
+      "url": "https://router-network.com/avm/fritz-box-fon-wlan-7390",
+      "date": null,
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "AVM FRITZ!Box Fon WLAN 7390 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_Fon_WLAN_7390",
+      "date": "2011-10-29",
+      "last_updated": "2025-06-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XNA-FB7390  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e69b49d8-3055-424f-a52a-8c7a4455fa19",
+  "model": "sonar-pro",
+  "created": 1752337255,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/asus/rt-n56u",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://dlcdnet.asus.com/pub/ASUS/wireless/RT-N56U_B1/E10347_RT_N56U_B1_Manual.pdf",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-N56U_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "asus RT N56U - device.report",
+      "url": "https://device.report/asus/rt-n56u",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Asus routers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] RT-N56U B1 - ASUS",
+      "url": "https://dlcdnet.asus.com/pub/ASUS/wireless/RT-N56U_B1/E10347_RT_N56U_B1_Manual.pdf",
+      "date": null,
+      "last_updated": "2025-05-29"
+    },
+    {
+      "title": "ASUS PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "ASUS RT-N56U rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-N56U_rev_B1",
+      "date": "2015-07-28",
+      "last_updated": "2025-06-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTN56UV2\nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

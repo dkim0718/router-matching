@@ -1,0 +1,65 @@
+{
+  "id": "a7c1d22c-1fd0-485d-a4a7-5e6d6df03220",
+  "model": "sonar-pro",
+  "created": 1752331266,
+  "usage": {
+    "prompt_tokens": 73,
+    "completion_tokens": 23,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/MikroTik_RouterBOARD_SXT_Lite_2_(SXT2nDr2)",
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik",
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_SXT_Lite_2_(SXT2nDr2)",
+    "https://modemly.com/MikroTik-RouterBOARD-SXT-Lite-2-SXT2nDr2-router-setup",
+    "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rbsxt5ndr2_sxt_lite_5"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik RouterBOARD SXT Lite 2 (SXT2nDr2) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik_RouterBOARD_SXT_Lite_2_(SXT2nDr2)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik",
+      "date": "2018-08-02",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "MikroTik RouterBOARD SXT Lite 2 (SXT2nDr2) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_SXT_Lite_2_(SXT2nDr2)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RouterBOARD SXT Lite 2 SXT2nDr2 router setup & security",
+      "url": "https://modemly.com/MikroTik-RouterBOARD-SXT-Lite-2-SXT2nDr2-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RBSXT5nDr2 (SXT Lite 5) - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rbsxt5ndr2_sxt_lite_5",
+      "date": "2025-05-17",
+      "last_updated": "2025-04-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7SXT-2ND  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

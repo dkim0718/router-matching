@@ -1,0 +1,65 @@
+{
+  "id": "00bf3697-d106-44ca-9c34-ca200f095838",
+  "model": "sonar-pro",
+  "created": 1752340312,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_Omni_II",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL",
+    "https://fcc.report/FCC-ID/2BFMH-KN-1012",
+    "https://www.zyxel.com/global/en/support/how-to-find-model",
+    "https://openwrt.org/toh/hwdata/zyxel/zyxel_keenetic_omni_ii"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL Keenetic Omni II - TechInfoDepot",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_Omni_II",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZyXEL",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL",
+      "date": "2024-07-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "2BFMH-KN-1012 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2BFMH-KN-1012",
+      "date": "2024-11-19",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "How to find my Zyxel product's model number?",
+      "url": "https://www.zyxel.com/global/en/support/how-to-find-model",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Keenetic Omni II - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zyxel/zyxel_keenetic_omni_ii",
+      "date": "2025-02-15",
+      "last_updated": "2025-02-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

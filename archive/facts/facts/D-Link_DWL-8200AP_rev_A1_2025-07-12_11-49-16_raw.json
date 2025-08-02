@@ -1,0 +1,65 @@
+{
+  "id": "ddd89bdc-b3f5-4333-8e18-bc437860adfa",
+  "model": "sonar-pro",
+  "created": 1752335356,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 21,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://files.dlink.com.au/Products/DWL-8200AP/REV_B/Manuals/DWL-8200AP_Manual_v2.20.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-8200AP_rev_A1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://www.dlink.com/uk/en/products/dwl-8200ap-indoor-airpremier-54-108m-802-11a-g-wireless-managed-access-point-w-poe"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] D-Link DWL-8200AP User Manual 1",
+      "url": "https://files.dlink.com.au/Products/DWL-8200AP/REV_B/Manuals/DWL-8200AP_Manual_v2.20.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Alpha Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-8200AP rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-8200AP_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "DWL-8200AP 802.11a/g Enterprise Access Point with PoE ... - D-Link",
+      "url": "https://www.dlink.com/uk/en/products/dwl-8200ap-indoor-airpremier-54-108m-802-11a-g-wireless-managed-access-point-w-poe",
+      "date": "2017-08-07",
+      "last_updated": "2025-04-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWL8200APA1  \nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a9c8464c-9da7-4860-b19f-87cec9b1d86a",
+  "model": "sonar-pro",
+  "created": 1752335759,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL_series",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2750U",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.bitsight.com/groma-explorer/dlink/dsl-2640b/e1"
+  ],
+  "search_results": [
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DSL series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL_series",
+      "date": "2024-12-09",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "D-Link DSL-2750U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2750U",
+      "date": "2020-08-24",
+      "last_updated": "2025-01-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link Dsl 2640b e1 Observation Footprint",
+      "url": "https://www.bitsight.com/groma-explorer/dlink/dsl-2640b/e1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2640BB3  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

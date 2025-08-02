@@ -1,0 +1,65 @@
+{
+  "id": "f474bbbc-cbc4-4671-b8ab-8b779771636f",
+  "model": "sonar-pro",
+  "created": 1752334324,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.libertysystems.com/assets/pdf/manuals/symbol_ap4131_prg.pdf",
+    "https://fcc.report/FCC-ID/NSQLAP4200A/234650.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Symbol_AP-4131",
+    "https://www.barcodesinc.com/symbol/ap4131.htm"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] AP-4131 Access Point - Liberty Systems",
+      "url": "https://www.libertysystems.com/assets/pdf/manuals/symbol_ap4131_prg.pdf",
+      "date": null,
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "[PDF] FCC Part 15 Subpart C Section 15.247",
+      "url": "https://fcc.report/FCC-ID/NSQLAP4200A/234650.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Symbol AP-4131 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Symbol_AP-4131",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Symbol AP 4131 Access Point - Barcodesinc.com",
+      "url": "https://www.barcodesinc.com/symbol/ap4131.htm",
+      "date": null,
+      "last_updated": "2025-06-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H9PLA4131M  \nsources: [2];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

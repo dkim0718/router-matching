@@ -1,0 +1,65 @@
+{
+  "id": "5324bb0e-70d7-4c41-a735-22e7ed1473c8",
+  "model": "sonar-pro",
+  "created": 1752342213,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Planet_WAP-4000",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.mondoplast.ro/download/planet/wap-4000/EM-WAP4Kv2.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Global_Sun_GL2454AP-QA",
+    "https://wikidevi.wi-cat.ru/Planet_WAP-4000"
+  ],
+  "search_results": [
+    {
+      "title": "Planet WAP-4000 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Planet_WAP-4000",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] 802.11g Wireless Access Point /Bridge WAP-4000 User's Manual",
+      "url": "https://www.mondoplast.ro/download/planet/wap-4000/EM-WAP4Kv2.pdf",
+      "date": null,
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "Global Sun GL2454AP-QA - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Global_Sun_GL2454AP-QA",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Planet WAP-4000 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Planet_WAP-4000",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7J-GL2454AP-QA  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "1445ac63-b175-413e-935d-c963c06829f8",
+  "model": "sonar-pro",
+  "created": 1752335491,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 33,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://webresources.ruckuswireless.com/pdf/datasheets/ds-ruckus-r700.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+    "https://deviwiki.com/wiki/Ruckus_Wireless_ZoneFlex_R700",
+    "https://fcc.report/company/Ruckus-Wireless-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_R700"
+  ],
+  "search_results": [
+    {
+      "title": "R700",
+      "url": "https://webresources.ruckuswireless.com/pdf/datasheets/ds-ruckus-r700.pdf",
+      "date": null,
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "Ruckus Wireless - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless ZoneFlex R700",
+      "url": "https://deviwiki.com/wiki/Ruckus_Wireless_ZoneFlex_R700",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless, Inc. - FCC Report",
+      "url": "https://fcc.report/company/Ruckus-Wireless-Inc",
+      "date": "2023-12-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Ruckus Wireless ZoneFlex R700 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_R700",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9G-MPE2N33A; S9G-MPE5AC33A  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

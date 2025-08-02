@@ -1,0 +1,65 @@
+{
+  "id": "4863be70-b0e3-4d49-9df7-c43fd9820493",
+  "model": "sonar-pro",
+  "created": 1752342694,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 99,
+    "total_tokens": 160,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-G624T_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://portforward.com/d-link/passwords/",
+    "https://support.dlink.com/resource/products/DSL-504CZ/REVA/DSL-504CZ_MANUAL_2.0_EN.PDF"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-G624T rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-G624T_rev_A1",
+      "date": "2024-12-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link Passwords - Port Forward",
+      "url": "https://portforward.com/d-link/passwords/",
+      "date": "2024-11-05",
+      "last_updated": "2024-11-10"
+    },
+    {
+      "title": "[PDF] DSL-504 ADSL Router User's Guide - D-Link Support",
+      "url": "https://support.dlink.com/resource/products/DSL-504CZ/REVA/DSL-504CZ_MANUAL_2.0_EN.PDF",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][4]\n\nThe FCC ID for the **D-Link DSL-504** does not appear in the provided search results. None of the sources explicitly list an FCC ID for this specific model, and the official FCC report database and product listings referenced do not return a matching FCCID for DSL-504. If you need the exact FCC ID, you may need to check the device's label or contact D-Link support directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

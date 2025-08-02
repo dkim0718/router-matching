@@ -1,0 +1,65 @@
+{
+  "id": "7c5a7cd5-57e1-4752-acf9-0af1150d5a12",
+  "model": "sonar-pro",
+  "created": 1752341598,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Doodle-Labs-Sg-Pte-L-T-D",
+    "https://fccid.io/XP8DLM108/User-Manual/manual-1310993",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Doodle_Labs"
+  ],
+  "search_results": [
+    {
+      "title": "Doodle Labs (SG) Pte Ltd",
+      "url": "https://fcc.report/company/Doodle-Labs-Sg-Pte-L-T-D",
+      "date": "2024-06-14",
+      "last_updated": "2025-01-16"
+    },
+    {
+      "title": "DLM108 mini-PCI radio Module User Manual manual Doodle Labs ...",
+      "url": "https://fccid.io/XP8DLM108/User-Manual/manual-1310993",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Doodle Labs",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Doodle_Labs",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AG87DLM168-3  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

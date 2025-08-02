@@ -1,0 +1,65 @@
+{
+  "id": "dcbe82e1-530e-4ece-857a-c91682966d9f",
+  "model": "sonar-pro",
+  "created": 1752337517,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.voipon.co.uk/documents/avm_fritzbox-7360-datasheet.pdf",
+    "https://router-network.com/avm/fritz-box-fon-wlan-7360-v1",
+    "https://openwrt.org/toh/avm/avm_fritz_box_7360_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_Fon_WLAN_7360_SL"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FRITZ!Box 7360 - VoIPon",
+      "url": "https://www.voipon.co.uk/documents/avm_fritzbox-7360-datasheet.pdf",
+      "date": null,
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "AVM - FRITZ!Box Fon WLAN 7360 v1 Default Login and Password",
+      "url": "https://router-network.com/avm/fritz-box-fon-wlan-7360-v1",
+      "date": null,
+      "last_updated": "2025-06-01"
+    },
+    {
+      "title": "[OpenWrt Wiki] AVM FRITZ!Box 7360 v2",
+      "url": "https://openwrt.org/toh/avm/avm_fritz_box_7360_v2",
+      "date": "2024-02-12",
+      "last_updated": "2025-05-18"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AVM FRITZ!Box Fon WLAN 7360 SL - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_Fon_WLAN_7360_SL",
+      "date": "2012-03-27",
+      "last_updated": "2025-06-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

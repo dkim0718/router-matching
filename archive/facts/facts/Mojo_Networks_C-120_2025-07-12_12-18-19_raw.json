@@ -1,0 +1,65 @@
+{
+  "id": "c0024dc3-06dc-44fa-aeb9-b2b5f359e89a",
+  "model": "sonar-pro",
+  "created": 1752337099,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 13,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TOR-C120/User-Manual/Users-Manual-3010247",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://mojonetworks.si/wp-content/uploads/2016/07/mojo-c-120-datasheet.pdf",
+    "https://forum.openwrt.org/t/adding-support-for-arista-c-130-mojo-c-130-watchguard-ap420/117925"
+  ],
+  "search_results": [
+    {
+      "title": "C120 802.11a/b/g/n/ac AP User Manual Mojo Networks, .",
+      "url": "https://fccid.io/TOR-C120/User-Manual/Users-Manual-3010247",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "C-120 - Mojo Networks",
+      "url": "http://mojonetworks.si/wp-content/uploads/2016/07/mojo-c-120-datasheet.pdf",
+      "date": null,
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "Adding support for Arista C-130 / Mojo C-130 / WatchGuard ...",
+      "url": "https://forum.openwrt.org/t/adding-support-for-arista-c-130-mojo-c-130-watchguard-ap420/117925",
+      "date": "2022-01-21",
+      "last_updated": "2025-04-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TOR-C120  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

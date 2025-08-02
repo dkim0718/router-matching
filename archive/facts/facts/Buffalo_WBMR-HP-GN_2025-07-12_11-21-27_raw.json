@@ -1,0 +1,65 @@
+{
+  "id": "9ee1fba2-7335-4653-8072-3dbf1ae0b926",
+  "model": "sonar-pro",
+  "created": 1752333687,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_whr-hp-gn_v1",
+    "https://www.manual.nz/buffalo/wbmr-hp-gn/manual",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WBMR-HP-GNV2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://reports.fccidlookup.com/fcc-id/FDI/-09101556-0/1095402.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WHR-HP-GN v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_whr-hp-gn_v1",
+      "date": "2025-05-16",
+      "last_updated": "2025-02-26"
+    },
+    {
+      "title": "Buffalo WBMR-HP-GN manual (English - 39 pages)",
+      "url": "https://www.manual.nz/buffalo/wbmr-hp-gn/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WBMR-HP-GNV2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WBMR-HP-GNV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Untitled - FCC ID Lookup",
+      "url": "https://reports.fccidlookup.com/fcc-id/FDI/-09101556-0/1095402.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101556-0  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

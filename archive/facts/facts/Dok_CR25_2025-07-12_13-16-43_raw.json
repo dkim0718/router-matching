@@ -1,0 +1,65 @@
+{
+  "id": "e9804e8f-2d89-4c0c-aa7c-87861ccffb53",
+  "model": "sonar-pro",
+  "created": 1752340603,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 12,
+    "total_tokens": 70,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "http://www.doksolution.com/files/manuals/CR25_EN_Manual.pdf",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://dl.ui.com/compliance/finding_products_FCC_ID.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] 5 Port Universal Charger with Amazon Voice Service - DOK Solution",
+      "url": "http://www.doksolution.com/files/manuals/CR25_EN_Manual.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "[PDF] Finding a Product's FCC ID",
+      "url": "https://dl.ui.com/compliance/finding_products_FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2025-03-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

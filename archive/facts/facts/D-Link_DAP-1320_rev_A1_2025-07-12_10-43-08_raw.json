@@ -1,0 +1,65 @@
+{
+  "id": "34505654-056f-4748-9398-8177d5c19817",
+  "model": "sonar-pro",
+  "created": 1752331388,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DAP-1320_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=2NtG2j7r8xE",
+    "https://fcc.report/company/D-Link-Corp",
+    "http://legacyfiles.us.dlink.com/DAP-1320/REVA/DAP-1320_QIG_1.00_EN.PDF"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1320 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1320_rev_A1",
+      "date": "2014-06-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-1320 Wireless N Range Extender Unboxing ... - YouTube",
+      "url": "https://www.youtube.com/watch?v=2NtG2j7r8xE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Quick Install Guide - D-Link",
+      "url": "http://legacyfiles.us.dlink.com/DAP-1320/REVA/DAP-1320_QIG_1.00_EN.PDF",
+      "date": null,
+      "last_updated": "2024-06-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1320A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

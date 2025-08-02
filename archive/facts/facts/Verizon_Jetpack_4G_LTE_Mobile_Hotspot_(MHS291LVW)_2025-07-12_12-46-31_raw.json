@@ -1,0 +1,65 @@
+{
+  "id": "bb6881c6-1173-4fa7-abe1-9c352f355600",
+  "model": "sonar-pro",
+  "created": 1752338791,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 23,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manualslib.com/manual/1551967/Pantech-Mhs291lvw.html",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Verizon",
+    "https://techinfodepot.shoutwiki.com/wiki/Verizon",
+    "https://mobitech.com.ua/download/docs/manuals/pantech/pantech_jetpack_mhs291l.pdf",
+    "https://verizon.manymanuals.com/routers/mhs291l/users-guide-19805/74"
+  ],
+  "search_results": [
+    {
+      "title": "Pantech MHS291LVW User Manual - Wireless Router",
+      "url": "https://www.manualslib.com/manual/1551967/Pantech-Mhs291lvw.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Verizon - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Verizon",
+      "date": "2021-04-04",
+      "last_updated": null
+    },
+    {
+      "title": "Verizon - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Verizon",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MHS291L",
+      "url": "https://mobitech.com.ua/download/docs/manuals/pantech/pantech_jetpack_mhs291l.pdf",
+      "date": null,
+      "last_updated": "2024-10-18"
+    },
+    {
+      "title": "Verizon MHS291L User's Guide download pdf (Page 74)",
+      "url": "https://verizon.manymanuals.com/routers/mhs291l/users-guide-19805/74",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JYCORBIT  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4a139620-a73c-49bc-adcf-a45760e3716c",
+  "model": "sonar-pro",
+  "created": 1752338174,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 25,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC2804WBR_v1",
+    "https://wikidevi.wi-cat.ru/Wippies_(BeWAN)_BWA_iBox_V1.0",
+    "https://wikidevi.wi-cat.ru/SMC_SMC2804WBR_v1",
+    "https://router-network.com/smc/smc2804wbr",
+    "https://deviwiki.com/wiki/SMC_SMC2804WBR_v1"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC2804WBR v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC2804WBR_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wippies (BeWAN) BWA iBox V1.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Wippies_(BeWAN)_BWA_iBox_V1.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMC2804WBR v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMC2804WBR_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC - SMC2804WBR Default Login and Password - Router Network",
+      "url": "https://router-network.com/smc/smc2804wbr",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMC2804WBR v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMC2804WBR_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWG4005ACC  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

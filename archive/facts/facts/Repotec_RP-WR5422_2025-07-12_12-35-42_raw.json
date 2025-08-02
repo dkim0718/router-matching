@@ -1,0 +1,65 @@
+{
+  "id": "02b009b7-5eff-4348-b64e-d860c738585d",
+  "model": "sonar-pro",
+  "created": 1752338142,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Repotec_RP-WR5422",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+    "https://infodepot.fandom.com/wiki/Repotec_RP-WR5422"
+  ],
+  "search_results": [
+    {
+      "title": "Repotec RP-WR5422 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Repotec_RP-WR5422",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices 802.11n - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+      "date": "2025-02-12",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "Repotec RP-WR5422 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Repotec_RP-WR5422",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

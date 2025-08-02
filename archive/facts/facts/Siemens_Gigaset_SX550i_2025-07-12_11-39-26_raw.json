@@ -1,0 +1,65 @@
+{
+  "id": "e6a53a36-f954-4860-b866-18459e5ecf4f",
+  "model": "sonar-pro",
+  "created": 1752334766,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Siemens_Gigaset_SX550i",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/gigaset-communications"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Siemens Gigaset SX550i - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Siemens_Gigaset_SX550i",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "gigaset communications g m b h Device Database",
+      "url": "https://device.report/gigaset-communications",
+      "date": null,
+      "last_updated": "2023-11-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

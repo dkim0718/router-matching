@@ -1,0 +1,65 @@
+{
+  "id": "eae7ed6c-d8fb-47eb-b980-da64d90770f6",
+  "model": "sonar-pro",
+  "created": 1752332419,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=643382",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://ftp.dlink.de/dir/dir-685/documentation/DIR-685_reva_man_en_Manual.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "DD-WRT :: View topic - DIR-685 Support?",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=643382",
+      "date": "2009-11-20",
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "D-Link DIR-685 User Manual - DLink FTP",
+      "url": "https://ftp.dlink.de/dir/dir-685/documentation/DIR-685_reva_man_en_Manual.pdf",
+      "date": "2009-03-12",
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-WMPND02A1  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "eefe681a-9cfc-420e-a81f-2c38b11df810",
+  "model": "sonar-pro",
+  "created": 1752343403,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Motorola_WR850G_v3",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://fcc.report/FCC-ID/AZ489FT7143",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+    "https://deviwiki.com/wiki/Motorola_WR850G_v3"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola WR850G v3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Motorola_WR850G_v3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "AZ489FT7143 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/AZ489FT7143",
+      "date": "2024-08-16",
+      "last_updated": "2025-05-03"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Motorola - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+      "date": "2020-12-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Motorola WR850G v3 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Motorola_WR850G_v3",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ACQWR850GV2  \nsources: [1];[5];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

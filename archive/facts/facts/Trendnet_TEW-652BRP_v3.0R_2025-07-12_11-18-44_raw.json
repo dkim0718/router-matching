@@ -1,0 +1,65 @@
+{
+  "id": "23a484d5-b1f4-465b-ab5c-bd622ff9c198",
+  "model": "sonar-pro",
+  "created": 1752333524,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 21,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-652BRP",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-652BRP_V3.xR",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_TRENDnet_Devices_-_Wireless_Router"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-652BRP 1.0R, 1.1R - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+      "date": "2025-05-16",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TRENDnet TEW-652BRP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-652BRP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-652BRP V3.xR - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-652BRP_V3.xR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of TRENDnet Devices - Wireless Router - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_TRENDnet_Devices_-_Wireless_Router",
+      "date": "2015-05-01",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW652BRPV3  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "5fb1d3e2-3564-4f40-b08e-a0cac66a9446",
+  "model": "sonar-pro",
+  "created": 1752331548,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AX4YR08",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dovado",
+    "https://www.youtube.com/watch?v=CtfdS8SDfKY",
+    "https://techinfodepot.shoutwiki.com/wiki/Dovado_GO_(DGO)"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2AX4YR08",
+      "url": "https://fcc.report/FCC-ID/2AX4YR08",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-17",
+      "last_updated": "2024-06-17"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Dovado",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dovado",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the FCC ID & change the battery for your 3 Btn Dodge ...",
+      "url": "https://www.youtube.com/watch?v=CtfdS8SDfKY",
+      "date": "2017-04-30",
+      "last_updated": null
+    },
+    {
+      "title": "Dovado GO (DGO) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Dovado_GO_(DGO)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: X7V6291103273  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

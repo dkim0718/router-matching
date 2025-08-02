@@ -1,0 +1,65 @@
+{
+  "id": "44320ed6-1425-437a-b57b-2f3a4dec4618",
+  "model": "sonar-pro",
+  "created": 1752336322,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-AC68P",
+    "https://fccid.io/MSQ-RTAC68UV2",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC68_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/msqrtachn00/4160191.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC68P - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC68P",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "FCC ID MSQ-RTAC68UV2 Wireless-AC1900 Dual Band Gigabit ...",
+      "url": "https://fccid.io/MSQ-RTAC68UV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC68 series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC68_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Model Names Declaration - FCC Report",
+      "url": "https://fcc.report/FCC-ID/msqrtachn00/4160191.pdf",
+      "date": null,
+      "last_updated": "2025-07-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTAC68UV2  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

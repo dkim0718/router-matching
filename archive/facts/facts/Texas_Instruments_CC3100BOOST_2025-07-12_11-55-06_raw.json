@@ -1,0 +1,65 @@
+{
+  "id": "69519901-7e59-45d6-b470-7c474aa7a819",
+  "model": "sonar-pro",
+  "created": 1752335706,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.ti.com/product/CC3100BOOST/part-details/CC3100BOOST",
+    "https://fcc.report/FCC-ID/Z64-CC3100MODR1",
+    "https://fcc.report/FCC-ID/Z64-CC310XKIT/2224448.pdf",
+    "https://www.digikey.com/en/products/detail/texas-instruments/CC3100BOOST/4862810",
+    "https://device.report/fccid/z64-cc310xkit"
+  ],
+  "search_results": [
+    {
+      "title": "CC3100BOOST | Buy TI Parts | TI.com",
+      "url": "https://www.ti.com/product/CC3100BOOST/part-details/CC3100BOOST",
+      "date": "2014-01-21",
+      "last_updated": "2025-04-30"
+    },
+    {
+      "title": "Z64-CC3100MODR1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Z64-CC3100MODR1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] CC3100BOOST Operating Description - FCC Report",
+      "url": "https://fcc.report/FCC-ID/Z64-CC310XKIT/2224448.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CC3100BOOST Texas Instruments",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/CC3100BOOST/4862810",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Evaluation board - Texas Instruments Incorporated - device.report",
+      "url": "https://device.report/fccid/z64-cc310xkit",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Z64-CC310XKIT  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

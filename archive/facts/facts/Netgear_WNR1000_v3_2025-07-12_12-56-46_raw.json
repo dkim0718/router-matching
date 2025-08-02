@@ -1,0 +1,65 @@
+{
+  "id": "3e9edffd-8f03-43fb-b19d-a4383dbea03a",
+  "model": "sonar-pro",
+  "created": 1752339406,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.downloads.netgear.com/files/GDC/WNR1000V3/WNR1000v3h2_UM_21OCT2010.pdf",
+    "https://www.downloads.netgear.com/files/GDC/WNR1000V3/WNR1000v3_SM_24SEPT2010.pdf",
+    "https://fccid.io/PY309300117/User-Manual/User-Manual-1199914"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] N150 Wireless Router WNR1000v3h2 - FTP Directory Listing",
+      "url": "https://www.downloads.netgear.com/files/GDC/WNR1000V3/WNR1000v3h2_UM_21OCT2010.pdf",
+      "date": null,
+      "last_updated": "2025-04-04"
+    },
+    {
+      "title": "[PDF] N150 Wireless Router WNR1000v3 Setup Manual - Netgear",
+      "url": "https://www.downloads.netgear.com/files/GDC/WNR1000V3/WNR1000v3_SM_24SEPT2010.pdf",
+      "date": "2010-09-01",
+      "last_updated": null
+    },
+    {
+      "title": "09300117 Wireless-N 150 Router / Wireless-G Router User Manual ...",
+      "url": "https://fccid.io/PY309300117/User-Manual/User-Manual-1199914",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY309300117  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

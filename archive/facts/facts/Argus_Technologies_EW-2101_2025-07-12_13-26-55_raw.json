@@ -1,0 +1,65 @@
+{
+  "id": "e41ea13e-24b7-4e51-8b14-8e3fe6cb73b6",
+  "model": "sonar-pro",
+  "created": 1752341215,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Argus_Technologies",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Argus_Technologies_EW-2101",
+    "https://fcc.report/FCC-ID/2AYHE-2101A",
+    "https://device.report/argus-technologies"
+  ],
+  "search_results": [
+    {
+      "title": "Argus Technologies - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Argus_Technologies",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Argus Technologies EW-2101 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Argus_Technologies_EW-2101",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "2AYHE-2101A - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AYHE-2101A",
+      "date": null,
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "Argus Technologies Co Ltd - device.report",
+      "url": "https://device.report/argus-technologies",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NYT-WL200103  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

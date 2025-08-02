@@ -1,0 +1,65 @@
+{
+  "id": "fae3952e-ea33-4bb5-8efb-c1ce9b172bab",
+  "model": "sonar-pro",
+  "created": 1752343185,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Gemtek_WL-316C",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-1000W",
+    "https://deviwiki.com/wiki/D-Link_DCS-1000W",
+    "https://wikidevi.wi-cat.ru/D-Link_DCS-1000W",
+    "https://fccid.io/I4L"
+  ],
+  "search_results": [
+    {
+      "title": "Gemtek WL-316C - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gemtek_WL-316C",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DCS-1000W - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCS-1000W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DCS-1000W",
+      "url": "https://deviwiki.com/wiki/D-Link_DCS-1000W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DCS-1000W",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCS-1000W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Micro-Star Int'l Co.,Ltd. FCC ID Applications (I4L)",
+      "url": "https://fccid.io/I4L",
+      "date": "1998-04-15",
+      "last_updated": "2025-01-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I4L-MS6811  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

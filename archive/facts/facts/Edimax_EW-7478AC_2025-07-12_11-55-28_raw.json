@@ -1,0 +1,65 @@
+{
+  "id": "28a3a29e-a954-485e-856d-4c68d52b366c",
+  "model": "sonar-pro",
+  "created": 1752335728,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9574781603/3052421.pdf",
+    "https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/me/wi-fi_range_extenders_ac1200/ew-7478ac/",
+    "https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/id/wi-fi_range_extenders_ac1200/ew-7478ac/",
+    "https://openwrt.org/toh/edimax/ew-7478ac",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/NDD9574781603/3052421.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Smart AC1200 Dual-Band Wi-Fi Extender/Access Point/ ...",
+      "url": "https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/me/wi-fi_range_extenders_ac1200/ew-7478ac/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Smart AC1200 Dual-Band Wi-Fi Extender/Access Point/Wi-Fi Bridge",
+      "url": "https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/id/wi-fi_range_extenders_ac1200/ew-7478ac/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Edimax EW-7478AC",
+      "url": "https://openwrt.org/toh/edimax/ew-7478ac",
+      "date": "2024-02-12",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "List of Edimax Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9574781603  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

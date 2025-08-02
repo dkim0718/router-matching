@@ -1,0 +1,65 @@
+{
+  "id": "7525b804-790c-4e51-af0a-e4e3a8c0c850",
+  "model": "sonar-pro",
+  "created": 1752331994,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_D6300",
+    "https://wikidevi.wi-cat.ru/List_of_Netgear_Wireless_Devices",
+    "https://device.report/netgear"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netgear D6300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_D6300",
+      "date": "2013-01-01",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "List of Netgear Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Netgear_Wireless_Devices",
+      "date": "2025-01-28",
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "NETGEAR Device Database",
+      "url": "https://device.report/netgear",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for Netgear D6300[3]\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

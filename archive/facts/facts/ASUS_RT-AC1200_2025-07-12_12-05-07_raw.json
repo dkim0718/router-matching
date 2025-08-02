@@ -1,0 +1,65 @@
+{
+  "id": "f8033a5a-8a04-4325-aef9-dc484045601f",
+  "model": "sonar-pro",
+  "created": 1752336307,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 28,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC1200",
+    "https://fccid.io/MSQ-RT1D00",
+    "https://deviwiki.com/wiki/ASUS_RT-AC1200_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/MSQ-RT1E00"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC1200 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC1200",
+      "date": "2020-04-30",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "FCC ID MSQ-RT1D00 Wireless-AC1200 Dual Band USB Router by ...",
+      "url": "https://fccid.io/MSQ-RT1D00",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC1200 v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC1200_v2",
+      "date": "2019-09-20",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSQ-RT1E00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RT1E00",
+      "date": "2016-05-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RT1D00; MSQ-RTAC4A00\n\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

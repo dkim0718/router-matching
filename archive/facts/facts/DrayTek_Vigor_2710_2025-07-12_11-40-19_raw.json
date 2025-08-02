@@ -1,0 +1,65 @@
+{
+  "id": "9b9a83e7-65ce-4db8-a1e1-58771310a3e9",
+  "model": "sonar-pro",
+  "created": 1752334819,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/DrayTek_Vigor_2710ne",
+    "https://fcc.report/company/Draytek-Corp",
+    "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2710ne",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/DrayTek_Vigor_2710ne"
+  ],
+  "search_results": [
+    {
+      "title": "DrayTek Vigor 2710ne - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/DrayTek_Vigor_2710ne",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Draytek Corporation FCC Filings",
+      "url": "https://fcc.report/company/Draytek-Corp",
+      "date": "2025-03-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DrayTek Vigor 2710ne - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2710ne",
+      "date": "2022-09-06",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DrayTek Vigor 2710ne - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/DrayTek_Vigor_2710ne",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VGYV2710NE  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

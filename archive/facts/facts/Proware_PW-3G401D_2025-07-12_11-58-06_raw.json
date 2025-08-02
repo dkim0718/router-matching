@@ -1,0 +1,65 @@
+{
+  "id": "56262b0f-d3c8-42c0-bd71-9397e4771bf4",
+  "model": "sonar-pro",
+  "created": 1752335886,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/WWM3G401XV2/1834712",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/WWM3G401XV1/1436997.pdf",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://deviwiki.com/wiki/Proware_PW-3G401D"
+  ],
+  "search_results": [
+    {
+      "title": "PW-3G401D_label&Label Location - WWM3G401XV2 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/WWM3G401XV2/1834712",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] AUDIX Technology (Shenzhen) Co., Ltd. FCC PART 15C TEST ...",
+      "url": "https://fcc.report/FCC-ID/WWM3G401XV1/1436997.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Proware PW-3G401D - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Proware_PW-3G401D",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WWM3G401XV1  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "66148adc-2fe1-465d-bcf4-566f7f8cbdca",
+  "model": "sonar-pro",
+  "created": 1752340342,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/D-Link_DSR-150N",
+    "https://fccid.io/KA2IR610A1/Label/Label-and-Location-1679625",
+    "https://wikidevi.wi-cat.ru/D-Link_DSR-150_rev_A2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/uk/en/products/dsr-150n-wireless-vpn-security-router"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSR-150N - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/D-Link_DSR-150N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "IR610A1 WIRELESS N 150 HOME ROUTER Label ... - FCC ID",
+      "url": "https://fccid.io/KA2IR610A1/Label/Label-and-Location-1679625",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSR-150 rev A2",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSR-150_rev_A2",
+      "date": "2021-05-22",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DSR-150N Wireless VPN Security Router",
+      "url": "https://www.dlink.com/uk/en/products/dsr-150n-wireless-vpn-security-router",
+      "date": "2022-04-10",
+      "last_updated": "2025-05-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SR150NA1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

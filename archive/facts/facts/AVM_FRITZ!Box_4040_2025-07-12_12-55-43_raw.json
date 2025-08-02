@@ -1,0 +1,65 @@
+{
+  "id": "e326092e-f698-463e-a070-ce1309a16c68",
+  "model": "sonar-pro",
+  "created": 1752339343,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://gzhls.at/blob/ldb/8/3/2/8/16a775a629d4822d6578c920de8bf66aced0.pdf",
+    "https://boxmatrix.info/wiki/FRITZ!Box_4040",
+    "https://wiki.azotel.com/2018-3q-network-genieacs-and-fritz-box-support",
+    "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_7490",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "FRITZ!Box 4040 Manual - Geizhals Static Content",
+      "url": "https://gzhls.at/blob/ldb/8/3/2/8/16a775a629d4822d6578c920de8bf66aced0.pdf",
+      "date": null,
+      "last_updated": "2025-04-12"
+    },
+    {
+      "title": "FRITZ!Box 4040",
+      "url": "https://boxmatrix.info/wiki/FRITZ!Box_4040",
+      "date": "2025-05-26",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "2018 3Q: Network: GenieACS and AVM Fritz!Box 4040 support",
+      "url": "https://wiki.azotel.com/2018-3q-network-genieacs-and-fritz-box-support",
+      "date": "2025-07-01",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "AVM FRITZ!Box 7490 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AVM_FRITZ!Box_7490",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XQN-WLAN4040  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

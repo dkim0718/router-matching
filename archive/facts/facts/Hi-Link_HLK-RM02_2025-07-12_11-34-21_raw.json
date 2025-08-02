@@ -1,0 +1,65 @@
+{
+  "id": "fc45ef3f-6736-4673-b22a-92332eff72ad",
+  "model": "sonar-pro",
+  "created": 1752334461,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Hi-Link_HLK-RM02",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://rajguruelectronics.com/Product/746/Wireless%20Router%20Module%20HLK-RM02.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://dwmzone.com/en/wifi-module/61-dwm-hlk-rm02-wireless-router-module.html"
+  ],
+  "search_results": [
+    {
+      "title": "Hi-Link HLK-RM02 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Hi-Link_HLK-RM02",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Wireless Router Module HLK-RM02 - Rajguru electronics",
+      "url": "https://rajguruelectronics.com/Product/746/Wireless%20Router%20Module%20HLK-RM02.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DWM-HLK-RM02 wireless router module - Dwmzone",
+      "url": "https://dwmzone.com/en/wifi-module/61-dwm-hlk-rm02-wireless-router-module.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the provided search results.\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

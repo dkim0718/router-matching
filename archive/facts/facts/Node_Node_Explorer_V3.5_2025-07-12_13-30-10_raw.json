@@ -1,0 +1,65 @@
+{
+  "id": "5b11e8d9-402d-4b32-b41a-c186d4aa018e",
+  "model": "sonar-pro",
+  "created": 1752341410,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AAP5-NODERFV30",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Node_Node_Explorer_V3.5",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/advantech"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2AAP5-NODERFV30 Rain Bird RF Card",
+      "url": "https://fccid.io/2AAP5-NODERFV30",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "node Node Explorer V3.5 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Node_Node_Explorer_V3.5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Advantech Co., Ltd. Device Database",
+      "url": "https://device.report/advantech",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LUB-80211GCF  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

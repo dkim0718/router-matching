@@ -1,0 +1,65 @@
+{
+  "id": "a1b42c79-9c04-4126-a40b-5c27270bc29f",
+  "model": "sonar-pro",
+  "created": 1752332646,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 28,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TV7LHG5NDM",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://fccid.io/RR-TRQ-RBM33G",
+    "https://manualmachine.com/mikrotik/rbd53gr5hacd2hndr11elte6/8089095-manual/",
+    "https://wikidevi.wi-cat.ru/MikroTik"
+  ],
+  "search_results": [
+    {
+      "title": "TV7LHG5NDM - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TV7LHG5NDM",
+      "date": "2017-10-26",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "MikroTik/FCC ID",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "RR-TRQ-RBM33G Wired router - FCC ID",
+      "url": "https://fccid.io/RR-TRQ-RBM33G",
+      "date": "2020-05-22",
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RBD53GR-5HacD2HnD&R11e-LTE6 User Manual",
+      "url": "https://manualmachine.com/mikrotik/rbd53gr5hacd2hndr11elte6/8089095-manual/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik",
+      "date": "2024-07-27",
+      "last_updated": "2025-05-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for MikroTik RB435G in the provided sources.\nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

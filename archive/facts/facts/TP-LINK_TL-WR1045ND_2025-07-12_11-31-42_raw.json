@@ -1,0 +1,65 @@
+{
+  "id": "938ebc6c-d092-4150-9bfe-0ed62e2f5409",
+  "model": "sonar-pro",
+  "created": 1752334302,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 27,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR1045ND",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v9.x",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR1045ND",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://fcc.report/FCC-ID/TE7WR1043NDV3/"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR1045ND - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR1045ND",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR841N v9.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v9.x",
+      "date": "2023-07-26",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "TP-LINK TL-WR1045ND - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR1045ND",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TE7WR1043NDV3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR1043NDV3/",
+      "date": "2015-06-11",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR1043NDV3  \nsources: [1]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

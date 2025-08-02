@@ -1,0 +1,65 @@
+{
+  "id": "b98fd756-575e-48f1-b518-0b9370399e9e",
+  "model": "sonar-pro",
+  "created": 1752343193,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/KCC-CMM-MMC-MW5150AP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/MMC_Technology_MW-5155AP",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://fccid.io/PWD"
+  ],
+  "search_results": [
+    {
+      "title": "KCC-CMM-MMC-MW5150AP Indoor Dualband AP - FCC ID",
+      "url": "https://fccid.io/KCC-CMM-MMC-MW5150AP",
+      "date": "2011-08-24",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MMC Technology MW-5155AP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MMC_Technology_MW-5155AP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MMC Technology Inc. FCC ID Applications (PWD)",
+      "url": "https://fccid.io/PWD",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

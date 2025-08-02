@@ -1,0 +1,65 @@
+{
+  "id": "966e1c93-b835-4001-ac31-e4ec9a064432",
+  "model": "sonar-pro",
+  "created": 1752337539,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_WS831_(Honor_Cube)",
+    "https://www.hardreset.info/devices/huawei/huawei-ws831-honor-cube/faq/default-password/default-huawei-password/",
+    "https://deviwiki.com/wiki/Huawei_WS860s_(Honor_Cube)",
+    "https://fcc.report/FCC-ID/2AYGCCHL-LX1",
+    "https://deviwiki.com/wiki/Huawei_Honor_Pro2_(Honor_Cube)"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei WS831 (Honor Cube) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_WS831_(Honor_Cube)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HUAWEI WS831 (Honor Cube) Default Password, How To",
+      "url": "https://www.hardreset.info/devices/huawei/huawei-ws831-honor-cube/faq/default-password/default-huawei-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Huawei WS860s (Honor Cube) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Huawei_WS860s_(Honor_Cube)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AYGCCHL-LX1",
+      "url": "https://fcc.report/FCC-ID/2AYGCCHL-LX1",
+      "date": "2021-03-10",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "Huawei Honor Pro2 (Honor Cube) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Huawei_Honor_Pro2_(Honor_Cube)",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QIS-WS831  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

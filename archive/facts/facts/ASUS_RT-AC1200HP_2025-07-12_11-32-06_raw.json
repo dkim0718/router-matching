@@ -1,0 +1,65 @@
+{
+  "id": "c792b6e4-a6ba-44e3-9294-52799837a425",
+  "model": "sonar-pro",
+  "created": 1752334326,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC1200",
+    "https://fccid.io/MSQ-RT1E00",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC1200HP",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC1200_v2"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC1200 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC1200",
+      "date": "2020-04-30",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "FCC ID MSQ-RT1E00 RT-AC1200G Dual Band 2x2 Wireless ...",
+      "url": "https://fccid.io/MSQ-RT1E00",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC1200HP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC1200HP",
+      "date": "2015-05-29",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "ASUS PCB ID - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC1200 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC1200_v2",
+      "date": "2024-10-02",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTN54U  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

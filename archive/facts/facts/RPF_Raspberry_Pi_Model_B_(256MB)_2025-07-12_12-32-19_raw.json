@@ -1,0 +1,65 @@
+{
+  "id": "147e31e1-75d0-4fbe-b581-c29cac495cf7",
+  "model": "sonar-pro",
+  "created": 1752337939,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_series",
+    "https://forums.raspberrypi.com/viewtopic.php?t=96665",
+    "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_3_Model_B",
+    "https://fccid.io/2ABCB-RPI3BP",
+    "https://deviwiki.com/wiki/RPF_Raspberry_Pi_3_Model_B+"
+  ],
+  "search_results": [
+    {
+      "title": "RPF Raspberry Pi series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_series",
+      "date": "2025-05-10",
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "B+ FCC ID? - Raspberry Pi Forums",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=96665",
+      "date": "2015-01-14",
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "RPF Raspberry Pi 3 Model B - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/RPF_Raspberry_Pi_3_Model_B",
+      "date": "2024-02-02",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "FCC ID 2ABCB-RPI3BP Single Board Computer by Raspberry Pi ...",
+      "url": "https://fccid.io/2ABCB-RPI3BP",
+      "date": "2018-03-13",
+      "last_updated": "2024-12-04"
+    },
+    {
+      "title": "RPF Raspberry Pi 3 Model B+ - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/RPF_Raspberry_Pi_3_Model_B+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABCB-RPI21  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

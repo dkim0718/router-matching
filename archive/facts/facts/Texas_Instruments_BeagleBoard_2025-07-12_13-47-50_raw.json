@@ -1,0 +1,65 @@
+{
+  "id": "1fd8d754-64c3-49b2-94c9-7fed17e619ec",
+  "model": "sonar-pro",
+  "created": 1752342470,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 32,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/457281/fcc-id-for-evaluation-boards",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://beagleboard.org/static/BBxMSRM_latest.pdf",
+    "https://fcc.report/FCC-ID/2ATUT-BBONE-AI",
+    "https://wikidevi.wi-cat.ru/BeagleBoard_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID for evaluation boards - Power management forum - TI E2E",
+      "url": "https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/457281/fcc-id-for-evaluation-boards",
+      "date": "2015-10-05",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] BeagleBoard-xM Rev C System Reference Manual",
+      "url": "https://beagleboard.org/static/BBxMSRM_latest.pdf",
+      "date": "2010-04-04",
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "2atut-bbone-ai - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2ATUT-BBONE-AI",
+      "date": "2019-07-23",
+      "last_updated": "2025-06-10"
+    },
+    {
+      "title": "BeagleBoard Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/BeagleBoard_Devices",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ATUT-BBONE-AI; Z4T-BM3301-1313  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

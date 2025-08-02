@@ -1,0 +1,65 @@
+{
+  "id": "926840de-60c4-4484-9190-14ee286804be",
+  "model": "sonar-pro",
+  "created": 1752340826,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 46,
+    "total_tokens": 108,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_RV220W",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://fcc.report/company/Cisco-Systems-Inc",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://wikidevi.wi-cat.ru/Cisco"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco RV220W - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_RV220W",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "Cisco Systems Inc FCC Filings",
+      "url": "https://fcc.report/company/Cisco-Systems-Inc",
+      "date": "2024-08-16",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "Cisco - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cisco",
+      "date": "2024-11-11",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available (Cisco RV0041 / Linksys does not have a published FCCID; it is a wired-only device and typically such routers do not require an FCCID)[2]\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

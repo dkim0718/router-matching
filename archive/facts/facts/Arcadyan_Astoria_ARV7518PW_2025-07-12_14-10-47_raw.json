@@ -1,0 +1,65 @@
+{
+  "id": "559655a6-4d65-4a7b-9219-1468c30e02b9",
+  "model": "sonar-pro",
+  "created": 1752343847,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv7518pw",
+    "https://openwrt.org/toh/astoria/arv7518pw",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+    "https://wikidevi.wi-cat.ru/Arcadyan",
+    "https://deviwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan / Astoria ARV7518PW - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv7518pw",
+      "date": "2025-05-14",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "[OpenWrt Wiki] Astoria networks ARV7518PW",
+      "url": "https://openwrt.org/toh/astoria/arv7518pw",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Arcadyan - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arcadyan",
+      "date": "2025-01-30",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "Wippies (BeWAN) BWA iBox V1.0 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Wippies_(BeWAN)_BWA_iBox_V1.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\n\nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f79234f8-b340-40a8-a2f7-d81d426f9034",
+  "model": "sonar-pro",
+  "created": 1752339762,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Roku",
+    "https://wikidevi.wi-cat.ru/Roku_Express_(3700X)",
+    "https://fcc.report/FCC-ID/TC2-R1027",
+    "https://support.roku.com/article/360010968833",
+    "https://techinfodepot.shoutwiki.com/wiki/Roku_Express_(3900X)"
+  ],
+  "search_results": [
+    {
+      "title": "Roku - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku",
+      "date": "2024-08-06",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "Roku Express (3700X) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku_Express_(3700X)",
+      "date": "2019-08-28",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TC2-R1027 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TC2-R1027",
+      "date": "2019-09-19",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku device",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "Roku Express (3900X) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Roku_Express_(3900X)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC2-R1019  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

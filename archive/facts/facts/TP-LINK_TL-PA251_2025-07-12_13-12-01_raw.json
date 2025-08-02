@@ -1,0 +1,65 @@
+{
+  "id": "4dfc9cdd-5d87-464e-8379-3b12bf22e7cc",
+  "model": "sonar-pro",
+  "created": 1752340321,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7",
+    "https://device.report/tp-link",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Powerline_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.tp-link.com/ph/support/faq/46/"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Technologies Co., Ltd. FCC ID Applications (TE7)",
+      "url": "https://fccid.io/TE7",
+      "date": "2005-06-22",
+      "last_updated": "2025-01-02"
+    },
+    {
+      "title": "TP-Link Device Database",
+      "url": "https://device.report/tp-link",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Powerline series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Powerline_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

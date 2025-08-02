@@ -1,0 +1,65 @@
+{
+  "id": "ddcc5194-a695-4ccc-85b3-42143940973a",
+  "model": "sonar-pro",
+  "created": 1752333376,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 24,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://onion.io/compliance/",
+    "https://fccid.io/2AJVP-OMEGA2/Test-Report/Test-report-3159027",
+    "https://openwrt.org/toh/hwdata/onion/onion_omega2plus",
+    "https://fcc.report/FCC-ID/2AJVP-OMEGA2",
+    "https://fccid.io/2AJVP-OMEGA2"
+  ],
+  "search_results": [
+    {
+      "title": "Compliance - Onion.io",
+      "url": "https://onion.io/compliance/",
+      "date": "2017-06-01",
+      "last_updated": "2025-01-14"
+    },
+    {
+      "title": "OMEGA2 Omega 2 Test Report Onion - FCC ID",
+      "url": "https://fccid.io/2AJVP-OMEGA2/Test-Report/Test-report-3159027",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Onion Omega2+ - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/onion/onion_omega2plus",
+      "date": "2025-02-15",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "FCC ID 2AJVP-OMEGA2",
+      "url": "https://fcc.report/FCC-ID/2AJVP-OMEGA2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Onion Omega 2 OMEGA2 FCC ID 2AJVP-OMEGA2",
+      "url": "https://fccid.io/2AJVP-OMEGA2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AJVP-OMEGA2  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

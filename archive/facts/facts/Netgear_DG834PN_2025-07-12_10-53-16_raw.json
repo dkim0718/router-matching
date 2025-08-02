@@ -1,0 +1,65 @@
+{
+  "id": "f01abf02-0a26-41cd-bde6-fb6ff1533cf0",
+  "model": "sonar-pro",
+  "created": 1752331996,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY313300241",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=437345",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_DG834PN",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "PY313300241 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313300241",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Netgear DG834PN RangeMax Router [Pics Included]",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=437345",
+      "date": "2009-01-09",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear DG834PN - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_DG834PN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-05-02",
+      "last_updated": "2025-05-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY305300016  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

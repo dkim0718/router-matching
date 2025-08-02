@@ -1,0 +1,65 @@
+{
+  "id": "910d26e3-559f-480b-ba3d-6fc2b6b8e01f",
+  "model": "sonar-pro",
+  "created": 1752343768,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 31,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/SparkLAN/802dot11n",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_SparkLAN_Wireless_Devices",
+    "https://fcc.report/FCC-ID/RYK-WPEQ261ACNIBT",
+    "https://deviwiki.com/wiki/List_of_SparkLAN_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/SparkLAN/802dot11n ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/SparkLAN/802dot11n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of SparkLAN Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_SparkLAN_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ryk-wpeq261acnibt - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RYK-WPEQ261ACNIBT",
+      "date": "2020-12-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of SparkLAN Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_SparkLAN_Wireless_Devices",
+      "date": "2016-09-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for SparkLAN WAPA-250N in provided sources.\n\nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

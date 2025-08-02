@@ -1,0 +1,65 @@
+{
+  "id": "cf430ed2-7053-42d3-bf79-399c5f5974a6",
+  "model": "sonar-pro",
+  "created": 1752336147,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 20,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr740n_v4.20",
+    "https://openwrt.org/toh/tp-link/tl-wr741nd",
+    "https://device.report/tp-link/tl-wr740n",
+    "https://fcc.report/FCC-ID/TE7WR741NXV5/2483655",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR740N_v4.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-WR740N v4.20, v4.21, v4.22, v4.25, v4.26, ...",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr740n_v4.20",
+      "date": "2025-05-17",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "[OpenWrt Wiki] TP-Link TL-WR741ND",
+      "url": "https://openwrt.org/toh/tp-link/tl-wr741nd",
+      "date": "2024-02-12",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "tp-link TL WR740N",
+      "url": "https://device.report/tp-link/tl-wr740n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TL-WR740N-FCC ID(2.4G)_Test Report Part 1 Rev 1",
+      "url": "https://fcc.report/FCC-ID/TE7WR741NXV5/2483655",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR740N v4.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR740N_v4.x",
+      "date": "2018-06-09",
+      "last_updated": "2025-06-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR741NDV4  \nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

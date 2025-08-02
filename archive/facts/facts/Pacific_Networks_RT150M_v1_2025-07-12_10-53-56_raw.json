@@ -1,0 +1,65 @@
+{
+  "id": "8d594a42-34cb-4b5f-8c75-62ee2902b441",
+  "model": "sonar-pro",
+  "created": 1752332036,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Pacific-Networks-Corp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.fcc.gov/document/fcc-revokes-pacific-networks-comnets-telecom-service-authority-0",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://www.tripleoxygen.net/wiki/routers/pn-rt150m"
+  ],
+  "search_results": [
+    {
+      "title": "Pacific Networks Corp. - FCC Report",
+      "url": "https://fcc.report/company/Pacific-Networks-Corp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC Revokes Pacific Networks' & ComNet's Telecom Service Authority",
+      "url": "https://www.fcc.gov/document/fcc-revokes-pacific-networks-comnets-telecom-service-authority-0",
+      "date": null,
+      "last_updated": "2025-05-07"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Pacific Network PN-RT150M - O3 Labs",
+      "url": "https://www.tripleoxygen.net/wiki/routers/pn-rt150m",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

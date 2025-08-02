@@ -1,0 +1,65 @@
+{
+  "id": "38136885-9f61-4ffa-ad11-39efcc0abc48",
+  "model": "sonar-pro",
+  "created": 1752339263,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+    "https://community.ui.com/questions/Device-Information-from-Web-UI-or-CLI/cb930c23-0706-4bf5-84bd-7cb69e626eb3",
+    "https://fccid.io/ANATEL/00319-14-08356/Manual/6BA84DB1-73F4-4FF7-8AB3-9CBEF3EE4EE2",
+    "https://dl.ubnt.com/guides/edgemax/EdgeRouter_Lite_QSG.pdf",
+    "https://www.ui.com/compliance/"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+      "date": "2019-05-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Device Information from Web UI or CLI? - Ubiquiti Community",
+      "url": "https://community.ui.com/questions/Device-Information-from-Web-UI-or-CLI/cb930c23-0706-4bf5-84bd-7cb69e626eb3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Manual Manual EdgeRouter Lite, Ubiquiti Networks Ltd. - FCC ID",
+      "url": "https://fccid.io/ANATEL/00319-14-08356/Manual/6BA84DB1-73F4-4FF7-8AB3-9CBEF3EE4EE2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] EdgeRouter Lite Quick Start Guide - Ubiquiti",
+      "url": "https://dl.ubnt.com/guides/edgemax/EdgeRouter_Lite_QSG.pdf",
+      "date": null,
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "Compliance - Ubiquiti",
+      "url": "https://www.ui.com/compliance/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-ERLITE3  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

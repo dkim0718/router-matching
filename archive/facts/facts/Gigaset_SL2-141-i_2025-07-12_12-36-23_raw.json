@@ -1,0 +1,65 @@
+{
+  "id": "89dccbf8-0514-47f2-b5a0-897957645260",
+  "model": "sonar-pro",
+  "created": 1752338183,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 79,
+    "total_tokens": 141,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/L82-1408/172899.pdf",
+    "https://picclick.de/Computer-Tablets-Netzwerk/Heimnetzwerke-Zubeh%C3%B6r/Kabelgebundene-Router/",
+    "https://www.scribd.com/document/729427861/user-manual-1688789"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "The following Type Approval numbers are expected for ...",
+      "url": "https://fcc.report/FCC-ID/L82-1408/172899.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Kabelgebundene Router, Heimnetzwerke & Zubeh\u00f6r, Computer ...",
+      "url": "https://picclick.de/Computer-Tablets-Netzwerk/Heimnetzwerke-Zubeh%C3%B6r/Kabelgebundene-Router/",
+      "date": "2024-02-01",
+      "last_updated": "2025-04-13"
+    },
+    {
+      "title": "User Manual 1688789 | PDF | Ieee 802.11",
+      "url": "https://www.scribd.com/document/729427861/user-manual-1688789",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nI could not locate a specific FCC ID for the Gigaset SL2-141-i in the provided search results. None of the sources list this particular model or its FCC certification. If you require the FCC ID, I recommend searching directly in the FCC database using the official search tool referenced in the results[1]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

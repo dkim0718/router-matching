@@ -1,0 +1,65 @@
+{
+  "id": "2dd40aca-3bea-4568-82c2-606ee54c0fbb",
+  "model": "sonar-pro",
+  "created": 1752334769,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNDR3400",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://wikidevi.wi-cat.ru/Netgear_WNDR3400",
+    "https://fcc.report/FCC-ID/PY308300092",
+    "https://fcc.report/FCC-ID/PY313200233"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNDR3400 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNDR3400",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNDR3400 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WNDR3400",
+      "date": "2021-11-19",
+      "last_updated": null
+    },
+    {
+      "title": "PY308300092 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY308300092",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY313200233 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY313200233",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY313200233\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

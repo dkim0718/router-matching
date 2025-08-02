@@ -1,0 +1,65 @@
+{
+  "id": "2a3eed1b-f134-4723-824f-ca5351400297",
+  "model": "sonar-pro",
+  "created": 1752338286,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 23,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZBT_WE1326",
+    "https://fccid.io/2AC47-ZBT-WE1326/Test-Report/RF-Test-Report-3860653",
+    "https://openwrt.org/toh/hwdata/zbt/zbt_wg3526_16m",
+    "https://techinfodepot.shoutwiki.com/wiki/ZBT_WG3526_32M",
+    "https://openwrt.org/toh/hwdata/zbt/zbt_we1326"
+  ],
+  "search_results": [
+    {
+      "title": "ZBT WE1326 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZBT_WE1326",
+      "date": "2021-04-26",
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "ZBT-WE1326 wireless router Test Report en_300328v020200a ...",
+      "url": "https://fccid.io/2AC47-ZBT-WE1326/Test-Report/RF-Test-Report-3860653",
+      "date": "2018-05-23",
+      "last_updated": null
+    },
+    {
+      "title": "ZBT WG3526 16M - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zbt/zbt_wg3526_16m",
+      "date": "2025-02-15",
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "ZBT WG3526 (32M) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZBT_WG3526_32M",
+      "date": "2014-10-03",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "ZBT WE1326 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zbt/zbt_we1326",
+      "date": "2025-02-15",
+      "last_updated": "2025-04-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified in available sources for ZBT WE3526\n\nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

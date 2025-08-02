@@ -1,0 +1,65 @@
+{
+  "id": "da65fc41-7996-4a66-ad09-36975fc080c3",
+  "model": "sonar-pro",
+  "created": 1752334011,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 18,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://manuals.plus/wp-content/sideloads/zoom-5363-cable-modem-plus-dual-band-wireless-ac-router-manual-optimized.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Zoom_5363",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.cox.com/residential/support/zoom-5363.html",
+    "https://wikidevi.wi-cat.ru/Zoom_5363"
+  ],
+  "search_results": [
+    {
+      "title": "Cable Modem/Router",
+      "url": "https://manuals.plus/wp-content/sideloads/zoom-5363-cable-modem-plus-dual-band-wireless-ac-router-manual-optimized.pdf",
+      "date": null,
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "Zoom 5363 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zoom_5363",
+      "date": "2013-12-31",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Zoom 5363",
+      "url": "https://www.cox.com/residential/support/zoom-5363.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom 5363",
+      "url": "https://wikidevi.wi-cat.ru/Zoom_5363",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDN1106WL  \nsources: [2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

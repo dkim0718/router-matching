@@ -1,0 +1,65 @@
+{
+  "id": "38184701-687b-406b-8b30-fcda7b2493eb",
+  "model": "sonar-pro",
+  "created": 1752331600,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 21,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Buffalo_WZR-300HP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g300nh_v1",
+    "https://wikidevi.wi-cat.ru/List_of_Buffalo_Devices_-_Wireless_Routers",
+    "https://router-network.com/buffalo/wzr-300hp"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WZR-300HP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WZR-300HP",
+      "date": "2025-01-13",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Buffalo WZR-HP-G300NH v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g300nh_v1",
+      "date": "2025-07-04",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "List of Buffalo Devices - Wireless Routers",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Buffalo_Devices_-_Wireless_Routers",
+      "date": "2021-03-01",
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo - WZR-300HP Default Login and Password - Router Network",
+      "url": "https://router-network.com/buffalo/wzr-300hp",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101896-0  \nsources: [1];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

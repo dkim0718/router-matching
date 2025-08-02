@@ -1,0 +1,65 @@
+{
+  "id": "6b338d78-3ede-4171-ad4a-bc1165bc2ab2",
+  "model": "sonar-pro",
+  "created": 1752338303,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54G_series",
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54GL_v1.1",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GL_v1.0",
+    "https://openwrt.org/toh/hwdata/linksys/linksys_wrt54gl",
+    "https://en.wikipedia.org/wiki/Linksys_WRT54G_series"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRT54G series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54G_series",
+      "date": "2022-09-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys WRT54GL v1.1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54GL_v1.1",
+      "date": "2019-10-05",
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "Linksys WRT54GL v1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GL_v1.0",
+      "date": "2010-08-02",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "Linksys WRT54GL 1.0, 1.1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/linksys/linksys_wrt54gl",
+      "date": "2025-05-15",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "Linksys WRT54G series - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Linksys_WRT54G_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WT54GV40  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

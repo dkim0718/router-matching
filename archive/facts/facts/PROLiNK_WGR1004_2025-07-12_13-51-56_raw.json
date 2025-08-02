@@ -1,0 +1,65 @@
+{
+  "id": "199e7c56-1a3f-482a-b43d-5467225436da",
+  "model": "sonar-pro",
+  "created": 1752342715,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.speedguide.net/routers/prolink-wgr1004-4-port-wireless-g-broadband-router-1952",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/PROLiNK_WGR1004",
+    "https://techinfodepot.shoutwiki.com/wiki/AboCom",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "SG :: Prolink WGR1004 Wireless Router",
+      "url": "https://www.speedguide.net/routers/prolink-wgr1004-4-port-wireless-g-broadband-router-1952",
+      "date": "2011-05-15",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "PROLiNK WGR1004 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/PROLiNK_WGR1004",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AboCom - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AboCom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

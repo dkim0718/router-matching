@@ -1,0 +1,65 @@
+{
+  "id": "b8ab04ea-c6b0-4d78-9761-16c730a3406b",
+  "model": "sonar-pro",
+  "created": 1752342145,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 36,
+    "total_tokens": 101,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-855_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-855_rev_A1",
+    "https://fccid.io/KA2IR855LA1/User-Manual/User-Manual-1874165",
+    "http://legacyfiles.us.dlink.com/DIR-855L/REVA/DIR-855L_REVA_QIG_1.00_EN.PDF",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/late-expensive-worth-itd-link-dir-855-reviewed/"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-855 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-855_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-855 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-855_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Wireless N900 Dual Band Gigabit Router / Cloud Router 3000",
+      "url": "https://fccid.io/KA2IR855LA1/User-Manual/User-Manual-1874165",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Quick Install Guide",
+      "url": "http://legacyfiles.us.dlink.com/DIR-855L/REVA/DIR-855L_REVA_QIG_1.00_EN.PDF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Late, Expensive, Worth It?:D-Link DIR-855 reviewed - SmallNetBuilder",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/late-expensive-worth-itd-link-dir-855-reviewed/",
+      "date": "2008-06-12",
+      "last_updated": "2024-10-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR855A1; PPD-AR5BMB71; PPD-AR5BMB72  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

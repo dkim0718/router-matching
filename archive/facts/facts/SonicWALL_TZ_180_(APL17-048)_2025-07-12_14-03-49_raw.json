@@ -1,0 +1,65 @@
+{
+  "id": "90e3dee6-8e94-44eb-9485-1448d98dd5fa",
+  "model": "sonar-pro",
+  "created": 1752343429,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SonicWALL_TZ_180_(APL17-048)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/SonicWALL_TZ_180_Wireless_(APL17-049)",
+    "https://techinfodepot.shoutwiki.com/wiki/SonicWALL_TZ_180_Wireless_(APL17-049)",
+    "https://techinfodepot.shoutwiki.com/wiki/SonicWALL_TZ_180_(APL17-048)"
+  ],
+  "search_results": [
+    {
+      "title": "SonicWALL TZ 180 (APL17-048)",
+      "url": "https://wikidevi.wi-cat.ru/SonicWALL_TZ_180_(APL17-048)",
+      "date": "2021-11-20",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SonicWALL TZ 180 Wireless (APL17-049)",
+      "url": "https://deviwiki.com/wiki/SonicWALL_TZ_180_Wireless_(APL17-049)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SonicWALL TZ 180 Wireless (APL17-049) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SonicWALL_TZ_180_Wireless_(APL17-049)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SonicWALL TZ 180 (APL17-048) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SonicWALL_TZ_180_(APL17-048)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QWU-046  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

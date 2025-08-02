@@ -1,0 +1,65 @@
+{
+  "id": "b77cf996-b7c8-4ed2-8558-f563497f4400",
+  "model": "sonar-pro",
+  "created": 1752335696,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-2100AP_rev_A4",
+    "https://fccid.io/ANATEL/00329-05-02441/Manual-DWL-2100AP-parte-1/491210B9-279A-47F1-B68E-FE0142572693",
+    "https://www.dlink.com/uk/en/products/dwl-2100ap-xtremeg-108m-wireless-access-point",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.bhphotovideo.com/c/product/408241-REG/D_Link_DWL_2100AP_AirPlus_Xtreme_G_DWL_2100AP.html"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-2100AP rev A4 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-2100AP_rev_A4",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "DWL-2100AP, D-Link Corporation - FCC ID",
+      "url": "https://fccid.io/ANATEL/00329-05-02441/Manual-DWL-2100AP-parte-1/491210B9-279A-47F1-B68E-FE0142572693",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DWL-2100AP XtremeG 108M Wireless Access Point | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dwl-2100ap-xtremeg-108m-wireless-access-point",
+      "date": "2016-04-22",
+      "last_updated": "2025-02-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link AirPlus Xtreme G DWL-2100AP High-Speed Wireless - B&H",
+      "url": "https://www.bhphotovideo.com/c/product/408241-REG/D_Link_DWL_2100AP_AirPlus_Xtreme_G_DWL_2100AP.html",
+      "date": "2025-02-26",
+      "last_updated": "2025-02-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK2004042018-1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

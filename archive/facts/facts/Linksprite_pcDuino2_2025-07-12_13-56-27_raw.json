@@ -1,0 +1,65 @@
+{
+  "id": "e3648e06-b9be-476f-a9ae-34333ad7ad1e",
+  "model": "sonar-pro",
+  "created": 1752342987,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 90,
+    "total_tokens": 151,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://linux-sunxi.org/LinkSprite_pcDuino2",
+    "https://techinfodepot.shoutwiki.com/wiki/Allwinner",
+    "https://cdn.sparkfun.com/datasheets/Dev/PCDuino/pcDuino+V2.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/LinkSprite_pcDuino9s"
+  ],
+  "search_results": [
+    {
+      "title": "LinkSprite pcDuino2 - linux-sunxi.org",
+      "url": "https://linux-sunxi.org/LinkSprite_pcDuino2",
+      "date": "2025-05-25",
+      "last_updated": "2024-08-24"
+    },
+    {
+      "title": "Allwinner - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Allwinner",
+      "date": "2017-11-27",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "[PDF] pcDuino V2 - Sparkfun",
+      "url": "https://cdn.sparkfun.com/datasheets/Dev/PCDuino/pcDuino+V2.pdf",
+      "date": null,
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LinkSprite pcDuino9s - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LinkSprite_pcDuino9s",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nThe provided search results do not list an FCC ID for the Linksprite pcDuino2. Detailed technical documentation and listings for related models, such as the pcDuino9s, also do not specify any FCC certification or ID. None of the referenced resources, including specification sheets and technical wikis, assign an FCCID to the LinkSprite pcDuino2."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

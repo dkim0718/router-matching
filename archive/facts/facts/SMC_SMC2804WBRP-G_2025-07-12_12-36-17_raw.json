@@ -1,0 +1,65 @@
+{
+  "id": "b62d0151-d90f-4e88-92c7-d863d1249bd4",
+  "model": "sonar-pro",
+  "created": 1752338177,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMC2804WBRP-G",
+    "https://deviwiki.com/wiki/Arcadyan_WN4401A",
+    "https://techinfodepot.shoutwiki.com/wiki/Intersil_ISL3893",
+    "https://fcc.report/company/Smc-Networks-Inc",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC2804WBRP-G",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMC2804WBRP-G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arcadyan WN4401A - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Arcadyan_WN4401A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intersil ISL3893 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intersil_ISL3893",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC Networks Inc - FCC Report",
+      "url": "https://fcc.report/company/Smc-Networks-Inc",
+      "date": "2015-04-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC SMCWBR14-GM",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+      "date": "2019-12-14",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWN4401AARC  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

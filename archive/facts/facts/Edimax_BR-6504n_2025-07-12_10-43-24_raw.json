@@ -1,0 +1,65 @@
+{
+  "id": "29578fd8-46ee-4a97-9d81-70a22cb04b10",
+  "model": "sonar-pro",
+  "created": 1752331404,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/NetComm_NP740n",
+    "https://fcc.report/FCC-ID/NDD9564751027",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6504n",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/MSI_RG70SE"
+  ],
+  "search_results": [
+    {
+      "title": "NetComm NP740n",
+      "url": "https://wikidevi.wi-cat.ru/NetComm_NP740n",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "NDD9564751027 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564751027",
+      "date": "2011-06-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax BR-6504n - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6504n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MSI RG70SE",
+      "url": "https://deviwiki.com/wiki/MSI_RG70SE",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9565040710\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "0b8b0ba2-6280-48f1-9686-4ea89dd82c52",
+  "model": "sonar-pro",
+  "created": 1752331597,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Phicomm_FWR-734N",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.cleancss.com/router-default/PHICOMM/FWR-734N",
+    "https://www.192-168-1-1-ip.co/router/phicomm/fwr-734n/4156/",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Phicomm FWR-734N - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Phicomm_FWR-734N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "PHICOMM FWR-734N Default Router Login and Password",
+      "url": "https://www.cleancss.com/router-default/PHICOMM/FWR-734N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PHICOMM FWR-734N Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/phicomm/fwr-734n/4156/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YJYWR203OA  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

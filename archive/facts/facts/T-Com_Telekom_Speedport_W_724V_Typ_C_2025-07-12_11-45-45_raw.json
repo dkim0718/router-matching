@@ -1,0 +1,65 @@
+{
+  "id": "18146885-9619-422e-824f-7755aa7642f8",
+  "model": "sonar-pro",
+  "created": 1752335145,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 12,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.telekom.com/resource/blob/327860/2dccd39dcdaf2d937ea2433e14a99993/dl-datenblatt-speedport-w724v-data.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W724V_Typ_C",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W724V_Typ_Ci",
+    "https://portforward.com/telekom/speedport-w-724v/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] SPEEDPORT W 724V",
+      "url": "https://www.telekom.com/resource/blob/327860/2dccd39dcdaf2d937ea2433e14a99993/dl-datenblatt-speedport-w724v-data.pdf",
+      "date": null,
+      "last_updated": "2025-01-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "T-Com Speedport W724V Typ C - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W724V_Typ_C",
+      "date": "2020-10-07",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "T-Com Speedport W724V Typ Ci - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W724V_Typ_Ci",
+      "date": "2025-05-01",
+      "last_updated": null
+    },
+    {
+      "title": "Fastest Telekom Speedport W 724V Router Port Forwarding",
+      "url": "https://portforward.com/telekom/speedport-w-724v/",
+      "date": "2021-10-18",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

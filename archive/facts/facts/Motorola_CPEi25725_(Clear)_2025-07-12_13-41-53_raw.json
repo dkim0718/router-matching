@@ -1,0 +1,65 @@
+{
+  "id": "6d02d27d-01df-4c23-a32c-c77258622419",
+  "model": "sonar-pro",
+  "created": 1752342113,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/IHDT56XQ5",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/VYO-CPE25725/1186975.pdf",
+    "https://deviwiki.com/wiki/WiMAX_USB_Dongles",
+    "https://fccid.io/VYO-CPE25725/User-Manual/User-Manual-1186982"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola Mobility Mobile Cellular Phone T56XQ5 FCC ID IHDT56XQ5",
+      "url": "https://fccid.io/IHDT56XQ5",
+      "date": "2018-11-15",
+      "last_updated": "2024-12-09"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] * 73.2 * 19.3 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/VYO-CPE25725/1186975.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WiMAX USB Dongles - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/WiMAX_USB_Dongles",
+      "date": "2019-01-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "User Manual - Nokia Solutions and Networks WiMAX CPE - FCC ID",
+      "url": "https://fccid.io/VYO-CPE25725/User-Manual/User-Manual-1186982",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VYO-CPE25725  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

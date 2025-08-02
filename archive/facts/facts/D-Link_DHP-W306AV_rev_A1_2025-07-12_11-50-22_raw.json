@@ -1,0 +1,65 @@
+{
+  "id": "40792165-e458-4c2f-b5f6-54142e3cbbae",
+  "model": "sonar-pro",
+  "created": 1752335422,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DHP-W310AV",
+    "https://device.report/d-link/dap-1350",
+    "https://www.dlink.com/uk/en/products/dhp-w306av-powerline-av-wireless-n-extender",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "http://files.dlink.com.au/products/DHP-W306AV/Manuals/DHP-W306AV_A1_Manual_v1.00(WW).pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DHP-W310AV - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DHP-W310AV",
+      "date": "2018-07-03",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "d-link DAP 1350 - device.report",
+      "url": "https://device.report/d-link/dap-1350",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DHP-W306AV Powerline AV Wireless N Extender",
+      "url": "https://www.dlink.com/uk/en/products/dhp-w306av-powerline-av-wireless-n-extender",
+      "date": "2015-08-28",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": null
+    },
+    {
+      "title": "Manual for DHP-W306AV",
+      "url": "http://files.dlink.com.au/products/DHP-W306AV/Manuals/DHP-W306AV_A1_Manual_v1.00(WW).pdf",
+      "date": null,
+      "last_updated": "2024-04-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2HPW306AVA1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

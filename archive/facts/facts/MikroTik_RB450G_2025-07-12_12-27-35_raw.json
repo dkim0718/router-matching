@@ -1,0 +1,65 @@
+{
+  "id": "899d93a5-65a3-496f-bef3-e5b9db3db1d6",
+  "model": "sonar-pro",
+  "created": 1752337655,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 100,
+    "total_tokens": 162,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TV7WAPG60AD",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://fcc.report/FCC-ID/TV7LR9/4514080.pdf",
+    "https://www.snbforums.com/threads/asus-locking-down-routers-to-comply-with-new-fcc-rules.18762/post-155743"
+  ],
+  "search_results": [
+    {
+      "title": "TV7WAPG60AD - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TV7WAPG60AD",
+      "date": "2017-08-22",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MikroTik/FCC ID",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "R11e-LoRa9",
+      "url": "https://fcc.report/FCC-ID/TV7LR9/4514080.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Asus locking down routers to comply with new FCC rules",
+      "url": "https://www.snbforums.com/threads/asus-locking-down-routers-to-comply-with-new-fcc-rules.18762/post-155743",
+      "date": "2014-08-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [3][5]\n\nThe search results do not provide a definitive FCCID for the MikroTik RB450G. The most relevant tables and listings either do not reference this model directly, or do not specify an FCCID. Some forum references mention the device but do not provide the FCCID number. If exact FCCID verification is required, consult the device label, manufacturer's official documentation, or perform an advanced search as described in [2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

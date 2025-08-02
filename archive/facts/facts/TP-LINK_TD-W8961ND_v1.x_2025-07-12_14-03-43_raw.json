@@ -1,0 +1,65 @@
+{
+  "id": "e6656dca-951e-4b83-9109-4fc5fa17c47b",
+  "model": "sonar-pro",
+  "created": 1752343423,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 21,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7TDW8961ND/User-Manual/TD-W8961ND-User-Guide-rev1-1342895",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TD_series",
+    "https://deviwiki.com/wiki/TP-LINK_TD-W8961ND_v1.x",
+    "https://fcc.report/FCC-ID/TE7TDW8961NDV2",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TD-W8961ND_v1.x"
+  ],
+  "search_results": [
+    {
+      "title": "TDW8961ND 300Mbps Wireless N ADSL2+ Modem Router ...",
+      "url": "https://fccid.io/TE7TDW8961ND/User-Manual/TD-W8961ND-User-Guide-rev1-1342895",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TD series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TD_series",
+      "date": "2021-10-17",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "TP-LINK TD-W8961ND v1.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TD-W8961ND_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TE7TDW8961NDV2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7TDW8961NDV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TD-W8961ND v1.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TD-W8961ND_v1.x",
+      "date": "2021-03-19",
+      "last_updated": "2025-03-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW8961ND  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

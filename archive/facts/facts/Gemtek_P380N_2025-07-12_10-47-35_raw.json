@@ -1,0 +1,65 @@
+{
+  "id": "6cc9d806-b597-4f2e-91d6-af1d929f3b3a",
+  "model": "sonar-pro",
+  "created": 1752331655,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/MXF-R950829G",
+    "https://wikidevi.wi-cat.ru/Gemtek_P380N",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/MXF-WVRTM127ACN",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "MXF-R950829G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MXF-R950829G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek P380N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Gemtek_P380N",
+      "date": "2021-11-08",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "mxf-wvrtm127acn - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MXF-WVRTM127ACN",
+      "date": "2017-11-20",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-R911129  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

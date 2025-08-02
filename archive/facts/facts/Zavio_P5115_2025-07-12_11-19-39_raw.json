@@ -1,0 +1,65 @@
+{
+  "id": "fc95d8c8-aece-41fd-a3b0-0cd26e8e5a81",
+  "model": "sonar-pro",
+  "created": 1752333579,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 35,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Zavio_P5115",
+    "https://techinfodepot.shoutwiki.com/wiki/SparkLAN_WL-850R",
+    "https://fccid.io/WOR-5115P",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/WOR-W115F/User-Manual/user-manual-1232058"
+  ],
+  "search_results": [
+    {
+      "title": "Zavio P5115",
+      "url": "https://wikidevi.wi-cat.ru/Zavio_P5115",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "SparkLAN WL-850R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SparkLAN_WL-850R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZAVIO . Wireless IP CAM 5115P FCC ID WOR-5115P",
+      "url": "https://fccid.io/WOR-5115P",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "W115F IP Camera User Manual F511E F51W QIG 16.04 ZAVIO .",
+      "url": "https://fccid.io/WOR-W115F/User-Manual/user-manual-1232058",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WOR-5115P; RYK-WL850R; W3Q-WL850R  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

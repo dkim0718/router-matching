@@ -1,0 +1,44 @@
+{
+  "id": "0f4bf500-f6e0-4ddb-9bc0-03dccf954adb",
+  "model": "sonar-pro",
+  "created": 1752343712,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 26,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ZBT"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZBT - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZBT",
+      "date": "2018-06-12",
+      "last_updated": "2025-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No specific FCCID found for ZBT CPE102 in the provided sources. \n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

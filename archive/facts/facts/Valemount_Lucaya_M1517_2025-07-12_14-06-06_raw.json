@@ -1,0 +1,65 @@
+{
+  "id": "3f879ec6-b4e3-4bed-a0f3-5411ed41e924",
+  "model": "sonar-pro",
+  "created": 1752343566,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_X4000",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_M1517",
+    "https://infodepot.fandom.com/wiki/Valemount_Lucaya_M1517",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT"
+  ],
+  "search_results": [
+    {
+      "title": "Valemount Lucaya X4000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_X4000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Valemount Lucaya M1517 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Valemount_Lucaya_M1517",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Valemount Lucaya M1517 | InfoDepot Wiki | Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Valemount_Lucaya_M1517",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [3][1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

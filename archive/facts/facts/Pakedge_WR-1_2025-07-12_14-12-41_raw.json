@@ -1,0 +1,65 @@
+{
+  "id": "4ac5c7ca-4154-472f-9943-1fd9002fbca4",
+  "model": "sonar-pro",
+  "created": 1752343961,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Pakedge_WR-1",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.snapav.com/shop/en/snapav/WR-1-A",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "pakedge WR-1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Pakedge_WR-1",
+      "date": "2017-09-07",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Pakedge\u00ae WR-1 Wireless Router with OvrC - Snap AV",
+      "url": "https://www.snapav.com/shop/en/snapav/WR-1-A",
+      "date": "2005-07-01",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SLYWR1X22  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

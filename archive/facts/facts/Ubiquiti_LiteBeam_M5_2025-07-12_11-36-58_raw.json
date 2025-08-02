@@ -1,0 +1,65 @@
+{
+  "id": "ed3ebf2c-b5e2-4034-ac31-2abe328de3d9",
+  "model": "sonar-pro",
+  "created": 1752334618,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/SWX-M5G",
+    "https://community.ui.com/questions/Help-with-FCC-ID-and-frequency/bbc0ce15-8c18-41b9-84e2-db57bb2cd042",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_LiteBeam_M5",
+    "https://www.youtube.com/watch?v=19d8QW2CIRw",
+    "https://device.report/fccid/SWXM5G"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks, . LiteBeam M5-23 M5G FCC ID SWX-M5G",
+      "url": "https://fccid.io/SWX-M5G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Help with FCC ID and frequency",
+      "url": "https://community.ui.com/questions/Help-with-FCC-ID-and-frequency/bbc0ce15-8c18-41b9-84e2-db57bb2cd042",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks LiteBeam M5 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_LiteBeam_M5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to configure Ubiquiti Litebeam M5 as AP and ...",
+      "url": "https://www.youtube.com/watch?v=19d8QW2CIRw",
+      "date": "2017-01-13",
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "LiteBeam M5-23 - device.report",
+      "url": "https://device.report/fccid/SWXM5G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-M5G  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

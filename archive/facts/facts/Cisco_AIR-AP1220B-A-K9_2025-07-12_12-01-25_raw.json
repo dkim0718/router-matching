@@ -1,0 +1,65 @@
+{
+  "id": "e73d92e2-b11a-4d48-9150-c353d59cf964",
+  "model": "sonar-pro",
+  "created": 1752336085,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_AIR-LAP1252AG-A-K9",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_AIR-MP20B",
+    "https://www.allhdd.com/product/cisco-air-ap1220b-a-k9-access-point/",
+    "https://fcc.report/FCC-ID/RO5IWAPINTERFACEG/425958.pdf",
+    "https://www.pcliquidations.com/p62677-cisco-air-ap1220b-a"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco AIR-LAP1252AG-A-K9 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_AIR-LAP1252AG-A-K9",
+      "date": "2019-12-31",
+      "last_updated": null
+    },
+    {
+      "title": "Cisco AIR-MP20B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_AIR-MP20B",
+      "date": "2001-05-30",
+      "last_updated": "2025-02-11"
+    },
+    {
+      "title": "Cisco AIR-AP1220B-A-K9 Refurbished - ALLHDD",
+      "url": "https://www.allhdd.com/product/cisco-air-ap1220b-a-k9-access-point/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Detail Schematic Diagram",
+      "url": "https://fcc.report/FCC-ID/RO5IWAPINTERFACEG/425958.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco AIR-AP1220B-A-K9 1-Port 10/100 Wireless Access Point",
+      "url": "https://www.pcliquidations.com/p62677-cisco-air-ap1220b-a",
+      "date": "2025-03-11",
+      "last_updated": "2025-03-25"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102042  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

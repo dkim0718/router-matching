@@ -1,0 +1,65 @@
+{
+  "id": "8e3c3890-953d-428e-ab90-822fde551ce4",
+  "model": "sonar-pro",
+  "created": 1752331191,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 20,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tendacn.com/faq/3545.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Tenda_D302",
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_D302",
+    "https://fccid.io/V7TD302"
+  ],
+  "search_results": [
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a ...",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Tenda D302",
+      "url": "https://deviwiki.com/wiki/Tenda_D302",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Tenda D302 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_D302",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID V7TD302 Wireless N300 ADSL2+ Modem Router by ...",
+      "url": "https://fccid.io/V7TD302",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TD302  \nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

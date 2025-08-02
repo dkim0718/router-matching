@@ -1,0 +1,65 @@
+{
+  "id": "82d31ac5-bf51-4b88-8b74-dde2007ab033",
+  "model": "sonar-pro",
+  "created": 1752338929,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 24,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N16",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N16",
+    "https://fcc.report/FCC-ID/MSQ-RTBE7L00",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N16 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N16",
+      "date": "2022-09-17",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "List of Asus routers - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS DSL-N16 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N16",
+      "date": "2018-11-12",
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "MSQ-RTBE7L00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTBE7L00",
+      "date": "2024-07-26",
+      "last_updated": "2025-01-10"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified (no FCC ID assigned for ASUS DSL-N16)[3]\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

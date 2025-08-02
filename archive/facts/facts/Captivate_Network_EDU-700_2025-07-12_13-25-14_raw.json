@@ -1,0 +1,65 @@
+{
+  "id": "46e9d716-cc4d-473a-89ce-57b51ba40754",
+  "model": "sonar-pro",
+  "created": 1752341114,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.viewsonic.com/ap/education/products/projectors/VC10",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://docs.fcc.gov/public/attachments/DOC-331990A2.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "VC10 - Wireless Presentation Dongle - ViewSonic",
+      "url": "https://www.viewsonic.com/ap/education/products/projectors/VC10",
+      "date": "2019-11-13",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Fix Me/Fix/Embedded System - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Service Provider Handset Maker Model Name (s) FCC ID (s) Starting ...",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-331990A2.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QGC-6F127021  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "53573a74-26d9-4e05-a727-f1e94ea547f1",
+  "model": "sonar-pro",
+  "created": 1752333830,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edimax_EW-7206APg_v1",
+    "https://deviwiki.com/wiki/Edimax_EW-7206APg_v4",
+    "https://deviwiki.com/wiki/Edimax_EW-7206APg_v1",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7206APg_v1"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax EW-7206APg v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_EW-7206APg_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax EW-7206APg v4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_EW-7206APg_v4",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Edimax EW-7206APg v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_EW-7206APg_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Edimax",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "Edimax EW-7206APg v1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7206APg_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9572060508  \nsources: [1];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

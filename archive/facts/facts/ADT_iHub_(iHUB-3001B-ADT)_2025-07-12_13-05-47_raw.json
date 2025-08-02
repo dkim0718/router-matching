@@ -1,0 +1,65 @@
+{
+  "id": "6b1a173b-68c6-448a-b14c-c456f8079e50",
+  "model": "sonar-pro",
+  "created": 1752339947,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 27,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ADT_iHub_(iHUB-3001B-ADT)",
+    "https://wikidevi.wi-cat.ru/ADT_iHub_(iHUB-3001B-ADT)",
+    "https://fcc.report/FCC-ID/S23-IHUB3001B/1717256.pdf",
+    "https://www.manualslib.com/manual/1215178/Adt-Pulse-Ihub-3001b.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Z-Wave"
+  ],
+  "search_results": [
+    {
+      "title": "ADT iHub (iHUB-3001B-ADT) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ADT_iHub_(iHUB-3001B-ADT)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ADT iHub (iHUB-3001B-ADT)",
+      "url": "https://wikidevi.wi-cat.ru/ADT_iHub_(iHUB-3001B-ADT)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "iControl Networks Inc.",
+      "url": "https://fcc.report/FCC-ID/S23-IHUB3001B/1717256.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ADT Pulse iHUB-3001B Installation Manual",
+      "url": "https://www.manualslib.com/manual/1215178/Adt-Pulse-Ihub-3001b.html",
+      "date": "2017-01-29",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "Z-Wave - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Z-Wave",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S23-IHUB3001B  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

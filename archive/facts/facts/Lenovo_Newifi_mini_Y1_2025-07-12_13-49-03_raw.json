@@ -1,0 +1,65 @@
+{
+  "id": "7147ba1d-9154-44cf-b4d1-46b9acc58ed5",
+  "model": "sonar-pro",
+  "created": 1752342543,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/lenovo/lenovo_newifi_y1s",
+    "https://www.lenovo.com/us/en/glossary/fcc-id/",
+    "https://techinfodepot.shoutwiki.com/wiki/Lenovo_Newifi_mini",
+    "https://fcc.report/FCC-ID/O57YB1X91F",
+    "https://techinfodepot.shoutwiki.com/wiki/Lenovo_Newifi_1"
+  ],
+  "search_results": [
+    {
+      "title": "Lenovo Newifi Y1S - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/lenovo/lenovo_newifi_y1s",
+      "date": "2025-05-13",
+      "last_updated": "2024-11-27"
+    },
+    {
+      "title": "Why is FCC ID important?",
+      "url": "https://www.lenovo.com/us/en/glossary/fcc-id/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Lenovo Newifi mini - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Lenovo_Newifi_mini",
+      "date": "2009-01-01",
+      "last_updated": "2025-05-04"
+    },
+    {
+      "title": "O57YB1X91F - FCC ID",
+      "url": "https://fcc.report/FCC-ID/O57YB1X91F",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Lenovo Newifi 1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Lenovo_Newifi_1",
+      "date": "2009-01-01",
+      "last_updated": "2025-05-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

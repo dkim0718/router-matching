@@ -1,0 +1,65 @@
+{
+  "id": "5b0daf68-b744-4d9e-975e-0b660f078085",
+  "model": "sonar-pro",
+  "created": 1752338410,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 30,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/List_of_STB_devices",
+    "https://wikidevi.wi-cat.ru/List_of_STB_devices",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/BJM-ROS1000A"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of STB devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_STB_devices",
+      "date": "2018-11-10",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "List of STB devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_STB_devices",
+      "date": "2018-11-10",
+      "last_updated": "2024-11-08"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "BJM-ROS1000A - FCC ID",
+      "url": "https://fcc.report/FCC-ID/BJM-ROS1000A",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BJM-ROS1000; BJM-ROS1000A  \nsources: [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

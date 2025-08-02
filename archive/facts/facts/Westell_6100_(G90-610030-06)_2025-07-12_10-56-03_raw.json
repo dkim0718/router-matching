@@ -1,0 +1,65 @@
+{
+  "id": "3b2f3b77-0217-484e-a318-43f72fad1207",
+  "model": "sonar-pro",
+  "created": 1752332163,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 37,
+    "total_tokens": 105,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Westell_C90-510030-06",
+    "https://techinfodepot.shoutwiki.com/wiki/Westell_ProLine_6100_(G90-610030-06)",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Westell",
+    "https://picclick.fr/Informatique-r%C3%A9seaux/R%C3%A9seau-connectivit%C3%A9-domestiq/Modems/",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Westell C90-510030-06 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Westell_C90-510030-06",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Westell ProLine 6100 (G90-610030-06) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Westell_ProLine_6100_(G90-610030-06)",
+      "date": "2007-04-06",
+      "last_updated": "2025-02-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Westell - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Westell",
+      "date": "2020-12-21",
+      "last_updated": null
+    },
+    {
+      "title": "Modems, R\u00e9seau, connectivit\u00e9 domestiq., Informatique, r\u00e9seaux",
+      "url": "https://picclick.fr/Informatique-r%C3%A9seaux/R%C3%A9seau-connectivit%C3%A9-domestiq/Modems/",
+      "date": "2020-08-07",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found in the provided results for the Westell 6100 (G90-610030-06).\n\nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

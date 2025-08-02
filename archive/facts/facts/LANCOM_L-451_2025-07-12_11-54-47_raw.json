@@ -1,0 +1,65 @@
+{
+  "id": "befe6a62-f936-4d99-8271-2a164834017c",
+  "model": "sonar-pro",
+  "created": 1752335687,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 80,
+    "total_tokens": 140,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2AME4-TOP-4512AC"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "2AME4-TOP-4512AC - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AME4-TOP-4512AC",
+      "date": "2022-08-09",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]\n\nNo FCCID corresponding to the LANCOM L-451 could be identified based on the provided search results. If you have access to the physical device, you may try to locate the FCCID on its label, in its user manual, or by searching the FCC database directly as suggested in the sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

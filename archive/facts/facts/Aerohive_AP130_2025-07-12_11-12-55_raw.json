@@ -1,0 +1,65 @@
+{
+  "id": "564d2541-f70b-4c46-a88e-57843192d165",
+  "model": "sonar-pro",
+  "created": 1752333175,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 24,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/WBV-AP130/Test-Report/DFS-Test-Report-2633920",
+    "https://techinfodepot.shoutwiki.com/wiki/Aerohive_AP130",
+    "https://fcc.report/company/Aerohive-Networks-Inc",
+    "https://www.itbargaincenter.com/products/ah-ap-130-ac-fcc-rf",
+    "https://fccid.io/WBV-AP130/User-Manual/Users-Manual-2531235"
+  ],
+  "search_results": [
+    {
+      "title": "AP130 Access Point Test Report DFS Aerohive Networks, .",
+      "url": "https://fccid.io/WBV-AP130/Test-Report/DFS-Test-Report-2633920",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aerohive AP130 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Aerohive_AP130",
+      "date": null,
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "Aerohive Networks, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Aerohive-Networks-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Refurb'd - AH-AP-130-AC-FCC - Extreme Networks AP130 ...",
+      "url": "https://www.itbargaincenter.com/products/ah-ap-130-ac-fcc-rf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User Manual - Aerohive Networks, . Access Point - FCC ID",
+      "url": "https://fccid.io/WBV-AP130/User-Manual/Users-Manual-2531235",
+      "date": "2015-02-11",
+      "last_updated": "2024-09-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WBV-AP130  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

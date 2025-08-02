@@ -1,0 +1,65 @@
+{
+  "id": "7a32b79f-79d9-44e1-bf21-314dbdd25420",
+  "model": "sonar-pro",
+  "created": 1752333854,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edimax_EW-7438RPn_v1",
+    "https://edimax.freshdesk.com/support/solutions/articles/14000032335-setup-or-reconfigure-ew-7438rpn-series-n300-wifi-extender",
+    "https://deviwiki.com/wiki/Edimax_EW-7438RPn_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7438RPn_v1"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax EW-7438RPn v1",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_EW-7438RPn_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Setup or Reconfigure EW-7438RPn Series N300 WiFi Extender",
+      "url": "https://edimax.freshdesk.com/support/solutions/articles/14000032335-setup-or-reconfigure-ew-7438rpn-series-n300-wifi-extender",
+      "date": "2016-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax EW-7438RPn v2",
+      "url": "https://deviwiki.com/wiki/Edimax_EW-7438RPn_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Edimax",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "Edimax EW-7438RPn v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7438RPn_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9574381114  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "8850fdd6-2609-4322-9256-fc9efe173c17",
+  "model": "sonar-pro",
+  "created": 1752339388,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WPSM54G_v1.1",
+    "https://fccid.io/Q87-WPS54G/Test-Report/Part-2-472187",
+    "https://wikidevi.wi-cat.ru/Linksys_WPS54GU2",
+    "https://www.linksysinfo.org/index.php?threads%2Fwhich-version-is-my-wrt54g-router.5811%2Flatest",
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Linksys/802dot11g"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WPSM54G v1.1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WPSM54G_v1.1",
+      "date": "2007-07-12",
+      "last_updated": "2024-12-28"
+    },
+    {
+      "title": "WPS54G Wireless-G Print Server Test Report FI04083001-A LINKSYS",
+      "url": "https://fccid.io/Q87-WPS54G/Test-Report/Part-2-472187",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WPS54GU2",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WPS54GU2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Which version is my WRT54G Router - LinksysInfo.org",
+      "url": "https://www.linksysinfo.org/index.php?threads%2Fwhich-version-is-my-wrt54g-router.5811%2Flatest",
+      "date": "2005-06-21",
+      "last_updated": null
+    },
+    {
+      "title": "DeviWiki:Network/Hardware Specific/Linksys/802dot11g",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Linksys/802dot11g",
+      "date": "2016-12-30",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WPS54G  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

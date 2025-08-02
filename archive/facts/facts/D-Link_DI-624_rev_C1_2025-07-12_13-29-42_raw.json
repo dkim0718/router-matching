@@ -1,0 +1,65 @@
+{
+  "id": "27761acf-85ea-48f6-a0fc-906ae23415af",
+  "model": "sonar-pro",
+  "created": 1752341382,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DI-624_rev_E1",
+    "https://fcc.report/FCC-ID/KA2DI624E1",
+    "https://fcc.report/FCC-ID/RRK-AWLH3026T/704412.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-624_rev_C1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-624 rev E1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-624_rev_E1",
+      "date": null,
+      "last_updated": "2024-08-28"
+    },
+    {
+      "title": "KA2DI624E1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DI624E1",
+      "date": "2005-12-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] D-Link AirPlus Xtreme G DWL-G510 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RRK-AWLH3026T/704412.pdf",
+      "date": null,
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DI-624 rev C1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-624_rev_C1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI624VC1  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

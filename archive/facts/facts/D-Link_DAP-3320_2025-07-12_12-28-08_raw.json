@@ -1,0 +1,65 @@
+{
+  "id": "85b5f1b0-fb34-49cb-8a77-402a441a1502",
+  "model": "sonar-pro",
+  "created": 1752337688,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.secureswitches.com/DAP-3320.asp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/-/media/business_products/dap/dap-3320/manual/dap_3320_a1_manual_v1_00_eu.pdf",
+    "https://fccid.io/KA2",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-3320 Wireless PoE Outdoor Access Point",
+      "url": "https://www.secureswitches.com/DAP-3320.asp",
+      "date": null,
+      "last_updated": "2024-12-18"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DAP-3320 User Manual",
+      "url": "https://www.dlink.com/-/media/business_products/dap/dap-3320/manual/dap_3320_a1_manual_v1_00_eu.pdf",
+      "date": "2015-06-30",
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "D-Link Corporation FCC ID Applications (KA2)",
+      "url": "https://fccid.io/KA2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP3320A1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "94568073-fb86-4b16-8ec4-1e41c346a8ee",
+  "model": "sonar-pro",
+  "created": 1752342180,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 13,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/GlobespanVirata",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/WQTAR4520",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/GlobespanVirata"
+  ],
+  "search_results": [
+    {
+      "title": "GlobespanVirata - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/GlobespanVirata",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "KAONMEDIA AP Router AR4520 FCC ID WQTAR4520",
+      "url": "https://fccid.io/WQTAR4520",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "GlobespanVirata - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/GlobespanVirata",
+      "date": "2020-10-31",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

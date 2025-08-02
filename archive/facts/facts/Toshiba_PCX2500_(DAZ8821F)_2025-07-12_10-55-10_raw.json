@@ -1,0 +1,65 @@
+{
+  "id": "f75ad593-7c22-4c7d-b8ec-0a1b778d22ce",
+  "model": "sonar-pro",
+  "created": 1752332110,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 32,
+    "total_tokens": 98,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.simplehelp.net/2006/07/01/cable-modem-troubleshooting-toshiba-pcx2500/",
+    "https://www.manualslib.com/products/Toshiba-Pcx2500-Daz8821f-S-3014977.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Toshiba_PCX2500_(DAZ8821F)",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_DOCSIS_Cable_Modems",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Toshiba/802dot11b"
+  ],
+  "search_results": [
+    {
+      "title": "Cable Modem Troubleshooting: Toshiba PCX2500 - Simple Help",
+      "url": "https://www.simplehelp.net/2006/07/01/cable-modem-troubleshooting-toshiba-pcx2500/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Toshiba PCX2500 DAZ8821F/S Manuals - ManualsLib",
+      "url": "https://www.manualslib.com/products/Toshiba-Pcx2500-Daz8821f-S-3014977.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Toshiba PCX2500 (DAZ8821F) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Toshiba_PCX2500_(DAZ8821F)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of DOCSIS Cable Modems - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_DOCSIS_Cable_Modems",
+      "date": "2017-11-09",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Toshiba/802dot11b",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Toshiba/802dot11b",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly specified for Toshiba PCX2500 (DAZ8821F) in the available sources.\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

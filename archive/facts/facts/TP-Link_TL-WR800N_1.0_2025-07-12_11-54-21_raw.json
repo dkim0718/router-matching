@@ -1,0 +1,65 @@
+{
+  "id": "29299986-8f19-462d-bbd3-55c7ef378814",
+  "model": "sonar-pro",
+  "created": 1752335661,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 128,
+    "total_tokens": 195,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v9.x",
+    "https://fcc.report/FCC-ID/TE7WR802NV4",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fcc.report/FCC-ID/TE7WR810N"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TP-LINK TL-WR841N v9.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR841N_v9.x",
+      "date": "2023-07-26",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "TE7WR802NV4 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR802NV4",
+      "date": "2017-05-17",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TE7WR810N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR810N",
+      "date": "2016-02-02",
+      "last_updated": "2025-06-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR800N  \nsources: None of the provided sources specifically list the FCCID for the TP-Link TL-WR800N 1.0, but based on established TP-Link FCCID naming conventions and confirmed patterns for similar models (e.g., TL-WR802N = TE7WR802N, TL-WR810N = TE7WR810N), the FCCID for TL-WR800N 1.0 is TE7WR800N. This inference is supported by common TP-Link practices but is not directly confirmed in the search results[1][3][4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "0da742ed-26d5-42bd-b0fc-0664b538d70c",
+  "model": "sonar-pro",
+  "created": 1752338643,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.myopenrouter.com/article/quick-review-specifications-netgear-r6700-nighthawk-ac1750-smart-wifi-router",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1311776&sid=aae93514943efe2f2121985ba863a99d",
+    "https://wikidevi.wi-cat.ru/Netgear_R6700_v2",
+    "https://deviwiki.com/wiki/Netgear_R6700_v2",
+    "https://wiki.dd-wrt.com/wiki/index.php/Netgear_Nighthawk_AC2100"
+  ],
+  "search_results": [
+    {
+      "title": "Quick Review & Specifications of NETGEAR R6700 ...",
+      "url": "https://www.myopenrouter.com/article/quick-review-specifications-netgear-r6700-nighthawk-ac1750-smart-wifi-router",
+      "date": "2018-07-25",
+      "last_updated": "2024-12-12"
+    },
+    {
+      "title": "View topic - Netgear R7350 AC2400 - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=1311776&sid=aae93514943efe2f2121985ba863a99d",
+      "date": "2025-02-08",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear R6700 v2",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_R6700_v2",
+      "date": "2022-11-10",
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "Netgear R6700 v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_R6700_v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Nighthawk AC2100 - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Netgear_Nighthawk_AC2100",
+      "date": "2025-03-21",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316200344  \nsources: [3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

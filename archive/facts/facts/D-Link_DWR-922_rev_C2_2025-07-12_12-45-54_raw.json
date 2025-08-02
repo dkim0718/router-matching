@@ -1,0 +1,65 @@
+{
+  "id": "b14d1481-602b-4218-a544-36eb815ce889",
+  "model": "sonar-pro",
+  "created": 1752338754,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2WR922C2",
+    "https://fccid.io/KA2WR922C2/Label/Label-Sample-3366713",
+    "https://fccid.io/KA2WR922C2",
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://fccid.io/KA2WR922C2/Test-Report/Test-Report-Specification-3366716"
+  ],
+  "search_results": [
+    {
+      "title": "KA2WR922C2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR922C2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WR922C2 4G LTE Router Label Diagram Label Sample D Link",
+      "url": "https://fccid.io/KA2WR922C2/Label/Label-Sample-3366713",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link 4G LTE Router WR922C2 FCC ID KA2WR922C2",
+      "url": "https://fccid.io/KA2WR922C2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "WR922C2 4G LTE Router Test Report Specification D Link - FCC ID",
+      "url": "https://fccid.io/KA2WR922C2/Test-Report/Test-Report-Specification-3366716",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WR922C2  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

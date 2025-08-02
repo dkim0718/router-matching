@@ -1,0 +1,65 @@
+{
+  "id": "2085dc44-498a-48b0-859f-bfb99ed63f55",
+  "model": "sonar-pro",
+  "created": 1752338766,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 70,
+    "total_tokens": 130,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=269620&sid=7710684a7345ea2b180ea72b0bbf7ce0",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "View topic - Support: Ligowave LGO2AGN = Lanready ... - DD-WRT",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=269620&sid=7710684a7345ea2b180ea72b0bbf7ce0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Supported Devices - DD-WRT | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][5][3]\n\nNo FCC ID could be located for the Tonze AP-425 in the available sources. Both community device lists and technical forums relating to this model do not list an FCC ID, indicating it may not have been certified with the FCC or the information is not publicly accessible."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f3f3064b-78bf-498e-b21f-2dbdf259439d",
+  "model": "sonar-pro",
+  "created": 1752337341,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/XKB-AXIDOCKBT/4211072.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/BT_Home_Hub_1.0",
+    "https://fccid.io/2AF4S-STH-ETH-300/User-Manual/User-Manual-3832121",
+    "http://wikidevi.wi-cat.ru/Askey_RTA1435VW"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] 900038713 R40 000 01 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/XKB-AXIDOCKBT/4211072.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "BT Home Hub 1.0 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BT_Home_Hub_1.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SAM JIN Smart HUB(BT(LE), Thread, Zigbee, Z-Wave, WLAN)",
+      "url": "https://fccid.io/2AF4S-STH-ETH-300/User-Manual/User-Manual-3832121",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Askey RTA1435VW - WikiDevi.Wi-Cat.RU",
+      "url": "http://wikidevi.wi-cat.ru/Askey_RTA1435VW",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8NRTA1435VW\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

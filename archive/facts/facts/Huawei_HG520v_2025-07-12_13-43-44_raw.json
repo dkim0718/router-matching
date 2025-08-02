@@ -1,0 +1,65 @@
+{
+  "id": "93e149c1-ccac-44d6-9b31-eef306d31bf8",
+  "model": "sonar-pro",
+  "created": 1752342224,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 25,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/QIS-HG520C/Label/ID-Label-Info-1166424",
+    "https://www.keylessentryremotefob.com/blog/where-is-the-part-number-on-my-key-fob-a-stepbystep-guide-to-ordering-the-right-key-fob/",
+    "https://fccid.io/QISHG520B/User-Manual/user-manual-1248954",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Huawei-Technologies-Co-L-T-D"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei Technologies Home Gateway - HG520C - FCC ID",
+      "url": "https://fccid.io/QIS-HG520C/Label/ID-Label-Info-1166424",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Where is the Part Number on My Key Fob? A Step-by- ...",
+      "url": "https://www.keylessentryremotefob.com/blog/where-is-the-part-number-on-my-key-fob-a-stepbystep-guide-to-ordering-the-right-key-fob/",
+      "date": "2025-01-20",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "HG520B Home Gateway User Manual Huawei Technologies",
+      "url": "https://fccid.io/QISHG520B/User-Manual/user-manual-1248954",
+      "date": null,
+      "last_updated": "2023-12-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Huawei Technologies Co.,Ltd FCC Filings",
+      "url": "https://fcc.report/company/Huawei-Technologies-Co-L-T-D",
+      "date": "2022-01-26",
+      "last_updated": "2025-02-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QIS-HG520C; QISHG520B\nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

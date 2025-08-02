@@ -1,0 +1,65 @@
+{
+  "id": "16ee5973-23bb-4e8d-904b-42bb25d60988",
+  "model": "sonar-pro",
+  "created": 1752339133,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 107,
+    "total_tokens": 168,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/HP_ProLiant_Gen8",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+    "http://cdn.cnetcontent.com/b0/37/b037f30a-17b7-4d70-af83-663dbbaa4b45.pdf",
+    "https://images10.newegg.com/User-Manual/User_Manual_59-108-112.pdf",
+    "https://fccid.io/MSIP-REM-HPQ-HSTNS-2147"
+  ],
+  "search_results": [
+    {
+      "title": "HP ProLiant Gen8 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HP_ProLiant_Gen8",
+      "date": null,
+      "last_updated": "2024-10-04"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/HP",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/HP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] HP ProLiant Server Setup Poster - CNET Content Solutions",
+      "url": "http://cdn.cnetcontent.com/b0/37/b037f30a-17b7-4d70-af83-663dbbaa4b45.pdf",
+      "date": null,
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "[PDF] HP ProLiant BL460c Gen8 Server Blade User Guide",
+      "url": "https://images10.newegg.com/User-Manual/User_Manual_59-108-112.pdf",
+      "date": null,
+      "last_updated": "2025-05-29"
+    },
+    {
+      "title": "MSIP-REM-HPQ-HSTNS-2147 Server / Storage - FCC ID",
+      "url": "https://fccid.io/MSIP-REM-HPQ-HSTNS-2147",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID available\n\nsources: [3][4]\n\nThe HP ProLiant Gen8 series are classified as **Class A servers**, which do **not have an FCC ID or FCC logo on the label**, unlike Class B devices that are certified for residential environments[3][4]. The regulatory compliance and identification number for the product can be found on the nameplate label, but this is not an FCC ID. If you need regulatory information, refer to the series number on the product nameplate and documentation."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b236e6ba-f5b6-4874-b76b-7e86b65bf818",
+  "model": "sonar-pro",
+  "created": 1752332535,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 12,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Turris_v1.1",
+    "https://www.hardreset.info/devices/cz-nic/cznic-turris-v1/faq/default-ip/default-ip/",
+    "https://project.turris.cz/en/hardware.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/hwdata/turris/turris_turris_omnia"
+  ],
+  "search_results": [
+    {
+      "title": "Turris v1.1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Turris_v1.1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CZ.NIC Turris v1 Default IP, How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/cz-nic/cznic-turris-v1/faq/default-ip/default-ip/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Hardware - Project:Turris",
+      "url": "https://project.turris.cz/en/hardware.html",
+      "date": null,
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Turris CZ.NIC Omnia - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/turris/turris_turris_omnia",
+      "date": "2025-06-27",
+      "last_updated": "2025-03-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "41da0ec5-da38-4ae0-8547-7e68601a3f9a",
+  "model": "sonar-pro",
+  "created": 1752341595,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Alpha-Telecom-Inc-U-S-A",
+    "https://fcc.report/company/Alpha-Telecom-Inc",
+    "https://wikidevi.wi-cat.ru/3Com_3CRWDR101B-75_(WL-552)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://router-network.com/alpha-telecom/3100-4g-v2"
+  ],
+  "search_results": [
+    {
+      "title": "Alpha Telecom,Inc.U.S.A. FCC Filings",
+      "url": "https://fcc.report/company/Alpha-Telecom-Inc-U-S-A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Alpha Telecom,Inc.USA - FCC Report",
+      "url": "https://fcc.report/company/Alpha-Telecom-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3Com 3CRWDR101B-75 (WL-552) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/3Com_3CRWDR101B-75_(WL-552)",
+      "date": "2020-08-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Alpha Telecom - 3100-4g v2 Default Login and Password",
+      "url": "https://router-network.com/alpha-telecom/3100-4g-v2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXAR4505NW  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

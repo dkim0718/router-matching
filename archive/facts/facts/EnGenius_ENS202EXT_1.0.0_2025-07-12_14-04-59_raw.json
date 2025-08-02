@@ -1,0 +1,65 @@
+{
+  "id": "01f57da4-9803-4fa3-be5a-97b767bcc8fe",
+  "model": "sonar-pro",
+  "created": 1752343499,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 18,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.engeniustech.com/engenius-products/outdoor-wireless-access-point-ens202ext/",
+    "https://fccid.io/A8J-ENS202EXTV2",
+    "https://fcc.report/FCC-ID/A8J-ENS202",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://reports.fccidlookup.com/fcc-id/A8J/-ENS202/1910630.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ENS202EXT - Outdoor 2.4 GHz Wireless Access Point/Bridge",
+      "url": "https://www.engeniustech.com/engenius-products/outdoor-wireless-access-point-ens202ext/",
+      "date": "2022-11-01",
+      "last_updated": "2025-03-30"
+    },
+    {
+      "title": "FCC ID A8J-ENS202EXTV2 - EnGenius Technologies",
+      "url": "https://fccid.io/A8J-ENS202EXTV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A8J-ENS202 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-ENS202",
+      "date": "2013-03-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] RF EXPOSURE REPORT - FCC ID Lookup",
+      "url": "https://reports.fccidlookup.com/fcc-id/A8J/-ENS202/1910630.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ENS202  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

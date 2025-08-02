@@ -1,0 +1,65 @@
+{
+  "id": "2a10c8d3-024b-4224-bcd7-fc6ed86ae0a1",
+  "model": "sonar-pro",
+  "created": 1752339364,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 29,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Roqos_Core_RC10",
+    "https://deviwiki.com/wiki/Roqos_Core_RC10",
+    "https://openwrt.org/toh/hwdata/roqos/roqos_core_rc10",
+    "https://wikidevi.wi-cat.ru/Compex_WLE200N2",
+    "https://fcc.report/FCC-ID/2AQSK-RC10"
+  ],
+  "search_results": [
+    {
+      "title": "Roqos Core RC10 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roqos_Core_RC10",
+      "date": "2022-02-08",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "Roqos Core RC10 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Roqos_Core_RC10",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "Roqos Core RC10 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/roqos/roqos_core_rc10",
+      "date": "2025-02-15",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "Compex WLE200N2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Compex_WLE200N2",
+      "date": "2020-12-02",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "2AQSK-RC10 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AQSK-RC10",
+      "date": "2018-08-17",
+      "last_updated": "2024-12-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TK4WLE900VX; TK4WLE200N2  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "91df219e-684b-4f7a-b6a5-40960dc3f92c",
+  "model": "sonar-pro",
+  "created": 1752342515,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 124,
+    "total_tokens": 190,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/astoria/arcadyan_astoria_easybox_904xdsl_r01",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://github.com/uwehermann/easybox-904-lte-firmware"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Arcadyan/Astoria Easybox 904xDSL ...",
+      "url": "https://openwrt.org/toh/astoria/arcadyan_astoria_easybox_904xdsl_r01",
+      "date": "2016-06-05",
+      "last_updated": "2024-11-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "uwehermann/easybox-904-lte-firmware: Astoria/Arcadyan ... - GitHub",
+      "url": "https://github.com/uwehermann/easybox-904-lte-firmware",
+      "date": "2014-04-26",
+      "last_updated": "2025-03-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided sources.\n\nsources: [1][3]\n\nNone of the provided sources explicitly list the FCC ID for the Arcadyan / Astoria Easybox 904 LTE. While similar Arcadyan and Astoria devices are referenced, and general instructions for finding an FCC ID are available, the specific FCC ID for the 904 LTE model is not identified in these search results. If the device has an FCC ID, it would typically be found on a label physically attached to the device or searchable via the FCC's database using the manufacturer's name and device model[2][4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

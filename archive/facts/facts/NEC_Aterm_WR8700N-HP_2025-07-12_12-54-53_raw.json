@@ -1,0 +1,65 @@
+{
+  "id": "355e20aa-6024-42da-b7f4-92fcdd0a8517",
+  "model": "sonar-pro",
+  "created": 1752339293,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 109,
+    "total_tokens": 173,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/NEC_Aterm_WR9500N",
+    "https://fccid.io/2AA5WKMP7R2BC",
+    "https://wikidevi.wi-cat.ru/NEC",
+    "https://www.192-168-0-1login.org/router/nec/aterm-wr8700n-hp/360/",
+    "https://en.ipshu.com/router/12337"
+  ],
+  "search_results": [
+    {
+      "title": "NEC Aterm WR9500N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NEC_Aterm_WR9500N",
+      "date": "2011-06-10",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "FCC ID 2AA5WKMP7R2BC Aterm MR10LN by NEC Platforms, Ltd.",
+      "url": "https://fccid.io/2AA5WKMP7R2BC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NEC - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/NEC",
+      "date": "2019-04-08",
+      "last_updated": "2024-09-17"
+    },
+    {
+      "title": "NEC Aterm WR8700N-HP Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/nec/aterm-wr8700n-hp/360/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NEC Aterm-WR8700N-HP Login Page Username Password - IPshu",
+      "url": "https://en.ipshu.com/router/12337",
+      "date": "2022-08-17",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources.\n\nsources: [3][4][5]\n\nThe available search results list the NEC Aterm WR8700N-HP among NEC devices but do not specify an FCC ID for this model. No direct FCC ID is mentioned in the associated device information pages either. If you require an FCC ID for regulatory or technical reasons, it is possible that the device was not distributed under an FCC ID (e.g., if it was marketed solely in Japan) or the FCC ID is not widely documented online."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

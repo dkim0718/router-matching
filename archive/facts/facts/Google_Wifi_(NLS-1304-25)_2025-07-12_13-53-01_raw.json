@@ -1,0 +1,65 @@
+{
+  "id": "258e9437-ead7-4591-a570-1d0b3475fd07",
+  "model": "sonar-pro",
+  "created": 1752342781,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 26,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/google/nls-1304-25",
+    "https://wdi.rfwel.com/wireless-devices-info/google-wifi-ac1200-mesh-wi-fi-router/",
+    "https://manuals.plus/google/google-nls-1304-25-wifi-system-user-manual",
+    "https://fccid.io/A4RNLS-1304-25/User-Manual/User-Guide-3185464",
+    "https://fccid.io/A4RNLS-1304-25"
+  ],
+  "search_results": [
+    {
+      "title": "NLS-1304-25 - Google Wifi - device.report",
+      "url": "https://device.report/google/nls-1304-25",
+      "date": null,
+      "last_updated": "2023-09-26"
+    },
+    {
+      "title": "Google Wifi AC1200 Mesh Wi-Fi Router - Wireless Devices",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/google-wifi-ac1200-mesh-wi-fi-router/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Google NLS-1304-25 WiFi System User Manual",
+      "url": "https://manuals.plus/google/google-nls-1304-25-wifi-system-user-manual",
+      "date": "2023-06-28",
+      "last_updated": "2025-04-13"
+    },
+    {
+      "title": "NLS-1304-25 Dual band WiFi Router User Manual User Guide Google",
+      "url": "https://fccid.io/A4RNLS-1304-25/User-Manual/User-Guide-3185464",
+      "date": null,
+      "last_updated": "2025-01-16"
+    },
+    {
+      "title": "Google Dual band WiFi Router NLS-1304-25 FCC ID A4RNLS-1304 ...",
+      "url": "https://fccid.io/A4RNLS-1304-25",
+      "date": null,
+      "last_updated": "2024-08-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A4RNLS-1304-25  \nsources: ;[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

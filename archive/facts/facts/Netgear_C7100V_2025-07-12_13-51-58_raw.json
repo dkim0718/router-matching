@@ -1,0 +1,65 @@
+{
+  "id": "95b35bf6-b799-40fb-af1f-af88ce5bcacf",
+  "model": "sonar-pro",
+  "created": 1752342718,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_C7100V",
+    "https://fcc.report/FCC-ID/PY314100252/3052730.pdf",
+    "https://wikidevi.wi-cat.ru/Netgear_C7100V",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_C7100V",
+    "https://fcc.report/FCC-ID/PY314300285"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear C7100V - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_C7100V",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] RF Exposure Report",
+      "url": "https://fcc.report/FCC-ID/PY314100252/3052730.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear C7100V - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_C7100V",
+      "date": "2020-10-27",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear C7100V - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_C7100V",
+      "date": "2017-07-29",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "PY314300285 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY314300285",
+      "date": "2016-05-31",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY314100252\nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

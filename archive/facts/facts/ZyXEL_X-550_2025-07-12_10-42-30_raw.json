@@ -1,0 +1,65 @@
+{
+  "id": "2d8a5202-10ff-4eaa-8b8a-be9c0bdee446",
+  "model": "sonar-pro",
+  "created": 1752331350,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/I88X550NHV2/1010526.pdf",
+    "https://fcc.report/company/Zyxel-Communications-Corp",
+    "https://fcc.report/FCC-ID/I88X550NHV2/1010524.pdf",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://fccid.io/I88X550NHV2"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] TEST REPORT - FCC Report",
+      "url": "https://fcc.report/FCC-ID/I88X550NHV2/1010526.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Communications Corporation FCC Filings",
+      "url": "https://fcc.report/company/Zyxel-Communications-Corp",
+      "date": null,
+      "last_updated": "2025-05-31"
+    },
+    {
+      "title": "[PDF] Maximum Permissible Exposure (MPE) Evaluation ... - FCC Report",
+      "url": "https://fcc.report/FCC-ID/I88X550NHV2/1010524.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "FCC ID I88X550NHV2 High-gain Wireless N Gigabit Router by ...",
+      "url": "https://fccid.io/I88X550NHV2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88X550NHV2\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

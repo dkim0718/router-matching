@@ -1,0 +1,65 @@
+{
+  "id": "aa4453d9-959a-4f3a-877b-23d69de5dac6",
+  "model": "sonar-pro",
+  "created": 1752339011,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 98,
+    "total_tokens": 164,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com.au/home-solutions/DSL-2890AL-dual-band-wireless-ac1750-gigabit-adsl2-modem-router",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/D-Link",
+    "https://www.dlinkmea.com/index.php/product/details?det=LzljQmF6a3c0dENlTVB0dW1IRkgvQT09",
+    "http://support.dlink.com.au/download/download.aspx?product=DSL-2890AL&revision=REV_A&filetype=Firmware",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Dual Band Wireless AC1750 Gigabit Cloud ADSL2+ ...",
+      "url": "https://www.dlink.com.au/home-solutions/DSL-2890AL-dual-band-wireless-ac1750-gigabit-adsl2-modem-router",
+      "date": null,
+      "last_updated": "2024-10-14"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/D-Link - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/D-Link",
+      "date": "2022-04-16",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "Wireless AC1750 Dual Band Gigabit Cloud ADSL2+ ... - D-Link",
+      "url": "https://www.dlinkmea.com/index.php/product/details?det=LzljQmF6a3c0dENlTVB0dW1IRkgvQT09",
+      "date": "2019-01-01",
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "Firmware",
+      "url": "http://support.dlink.com.au/download/download.aspx?product=DSL-2890AL&revision=REV_A&filetype=Firmware",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the provided sources.\n\nsources: [2]\n\nThe FCCID for the D-Link DSL-2890AL rev A1 does not appear in the supplied search results. While WikiDevi lists some D-Link models\u2019 FCC IDs, it does not specifically include the DSL-2890AL rev A1. If you need the exact FCCID, you may need to check the product label on the device itself or consult the FCC ID database directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

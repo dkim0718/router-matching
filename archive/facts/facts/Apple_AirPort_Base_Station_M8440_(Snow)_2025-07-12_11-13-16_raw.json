@@ -1,0 +1,65 @@
+{
+  "id": "cd8ccd8f-ce61-46d2-9344-b702c8abfaa1",
+  "model": "sonar-pro",
+  "created": 1752333196,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Apple_AirPort_Base_Station_M8440_(Snow)",
+    "https://www.hardreset.info/devices/apple/apple-airport-base-station-m8440-snow/faq/default-password/default-password/",
+    "https://www.mac27.net/airport-base-station-snow",
+    "https://modemly.com/Apple-AirPort-Base-Station-M8440-Snow-router-setup",
+    "https://wikidevi.wi-cat.ru/Apple"
+  ],
+  "search_results": [
+    {
+      "title": "Apple AirPort Base Station M8440 (Snow) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Apple_AirPort_Base_Station_M8440_(Snow)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "APPLE AirPort Base Station M8440 (Snow) Default Password",
+      "url": "https://www.hardreset.info/devices/apple/apple-airport-base-station-m8440-snow/faq/default-password/default-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AirPort Base Station (Snow) - mac27.net",
+      "url": "https://www.mac27.net/airport-base-station-snow",
+      "date": "2001-11-13",
+      "last_updated": "2025-06-18"
+    },
+    {
+      "title": "Apple AirPort Base Station M8440 Snow Router Login and ...",
+      "url": "https://modemly.com/Apple-AirPort-Base-Station-M8440-Snow-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Apple - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Apple",
+      "date": "2019-02-05",
+      "last_updated": "2024-12-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMRWLPC24H  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

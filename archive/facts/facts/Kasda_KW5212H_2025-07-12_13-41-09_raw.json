@@ -1,0 +1,65 @@
+{
+  "id": "f41b7df6-a577-4a57-a6ae-9163e8b7584e",
+  "model": "sonar-pro",
+  "created": 1752342069,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/OWI-KW5212/2060927.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/Kasda_KW5212H",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://deviwiki.com/wiki/Kasda_KA1750"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] KW5212H - Multi-mode DSL, 2.4G 11N and 3FE and GE BCM63168 ...",
+      "url": "https://fcc.report/FCC-ID/OWI-KW5212/2060927.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Kasda KW5212H - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Kasda_KW5212H",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Kasda KA1750 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Kasda_KA1750",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: OWI-KW5212  \nsources: [3][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

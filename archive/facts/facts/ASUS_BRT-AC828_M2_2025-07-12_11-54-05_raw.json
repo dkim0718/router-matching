@@ -1,0 +1,65 @@
+{
+  "id": "ec7a2385-588e-44f9-b380-9c1dc8b73e5c",
+  "model": "sonar-pro",
+  "created": 1752335645,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_BRT-AC828/M2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/asustek-computer/rt0v00",
+    "https://www.asus.com/us/support/faq/1034970/",
+    "https://wikidevi.wi-cat.ru/ASUS_BRT-AC828/M2"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS BRT-AC828/M2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_BRT-AC828/M2",
+      "date": "2019-07-05",
+      "last_updated": "2024-09-17"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ASUSTeK Computer Inc RT0V00 - device.report",
+      "url": "https://device.report/asustek-computer/rt0v00",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to set up RADIUS Server \u2013 BRT Series - ASUS",
+      "url": "https://www.asus.com/us/support/faq/1034970/",
+      "date": "2024-07-22",
+      "last_updated": null
+    },
+    {
+      "title": "ASUS BRT-AC828/M2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_BRT-AC828/M2",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RT0V00  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "479fdcdd-a3eb-479d-8c43-f921c0dd4a9e",
+  "model": "sonar-pro",
+  "created": 1752343541,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://download.level1.info/manual/WBR-6003_UM_V1.0.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://www.192-168-0-1login.org/router/levelone/wbr-6003-v1/4772/",
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6003_v1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] LevelOne - User Manual - DIGITAL DATA",
+      "url": "https://download.level1.info/manual/WBR-6003_UM_V1.0.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LevelOne WBR-6003 v1 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/levelone/wbr-6003-v1/4772/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LevelOne WBR-6003 v1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6003_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified\n\nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

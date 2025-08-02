@@ -1,0 +1,65 @@
+{
+  "id": "21489e68-8afe-4e4d-92f3-1ac29020de46",
+  "model": "sonar-pro",
+  "created": 1752340089,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_CG6350",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Intel/Intel_Puma",
+    "https://fcc.report/FCC-ID/2AYRA-08438"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys CG6350 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_CG6350",
+      "date": "2017-12-01",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Intel/Intel Puma - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intel/Intel_Puma",
+      "date": "2025-02-17",
+      "last_updated": "2025-02-21"
+    },
+    {
+      "title": "2AYRA-08438 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AYRA-08438",
+      "date": "2023-07-03",
+      "last_updated": "2025-04-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AYR8-CM3016  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

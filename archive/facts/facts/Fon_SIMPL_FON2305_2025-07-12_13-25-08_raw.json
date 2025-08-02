@@ -1,0 +1,65 @@
+{
+  "id": "8d7d1c4d-51e3-4b09-a685-a12e95c3d45f",
+  "model": "sonar-pro",
+  "created": 1752341108,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/FHO-L2305/6878457.pdf",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://device.report/m/6d5ca1386fbf0e3f37a07a88be0031ef6a887b7e1959104ed70e42e3bad23118_pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://support.teldat.com/images/content/docs/Teldat_dm660-I_H2_Automotive-_Installation(18).pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Certificate Number: 4902.01 Pr\u00fcfbericht-Nr.: Test ... - FCC Report",
+      "url": "https://fcc.report/FCC-ID/FHO-L2305/6878457.pdf",
+      "date": null,
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "Microsoft Word - CN23MFI5 001 TR.doc ... - device.report",
+      "url": "https://device.report/m/6d5ca1386fbf0e3f37a07a88be0031ef6a887b7e1959104ed70e42e3bad23118_pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Teldat H2 Automotive+",
+      "url": "https://support.teldat.com/images/content/docs/Teldat_dm660-I_H2_Automotive-_Installation(18).pdf",
+      "date": null,
+      "last_updated": "2025-02-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FHO-L2305  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

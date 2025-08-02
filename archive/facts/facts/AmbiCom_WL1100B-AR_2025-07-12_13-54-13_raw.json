@@ -1,0 +1,65 @@
+{
+  "id": "81f29565-f29a-4661-b8dd-927ea5b1cd7f",
+  "model": "sonar-pro",
+  "created": 1752342853,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 29,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/P5T-WL54PCIE",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://sysadmin.wiki/Sysadmin/ListeFunkkarten"
+  ],
+  "search_results": [
+    {
+      "title": "Fix Me/Fix/Embedded System - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Fix_Me/Fix/Embedded_System",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID P5T-WL54PCIE AmbiCom 802.11 Wireless PCI ...",
+      "url": "https://fccid.io/P5T-WL54PCIE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ListeFunkkarten < Sysadmin < sysadmin.wiki",
+      "url": "https://sysadmin.wiki/Sysadmin/ListeFunkkarten",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unknown (not found in provided search results; only model referenced without corresponding FCCID)  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

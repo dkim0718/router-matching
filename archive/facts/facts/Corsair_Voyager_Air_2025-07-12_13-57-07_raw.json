@@ -1,0 +1,65 @@
+{
+  "id": "489a7e48-74e5-4d22-a026-326a3f602ad6",
+  "model": "sonar-pro",
+  "created": 1752343027,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 12,
+    "total_tokens": 71,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AAFMRDA0026",
+    "https://fcc.report/FCC-ID/2AAFMRDA0047",
+    "https://images-na.ssl-images-amazon.com/images/G/01/aplus/detail-page/Corsair_Voyager_Air_User_Manual_5-23-13._V384566497_.pdf",
+    "https://help.corsair.com/hc/en-us/articles/360025378691-Customer-Service-Find-a-Serial-Number-or-Lot-Code",
+    "https://www.corsair.com/us/en/explorer/gamer/gaming-laptops/corsair-voyager/"
+  ],
+  "search_results": [
+    {
+      "title": "2aafmrda0026 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AAFMRDA0026",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AAFMRDA0047",
+      "url": "https://fcc.report/FCC-ID/2AAFMRDA0047",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Manual",
+      "url": "https://images-na.ssl-images-amazon.com/images/G/01/aplus/detail-page/Corsair_Voyager_Air_User_Manual_5-23-13._V384566497_.pdf",
+      "date": null,
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "Customer Service: Find a Serial Number or Lot Code - Corsair",
+      "url": "https://help.corsair.com/hc/en-us/articles/360025378691-Customer-Service-Find-a-Serial-Number-or-Lot-Code",
+      "date": null,
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "CORSAIR VOYAGER Manual | Quick Start Guide",
+      "url": "https://www.corsair.com/us/en/explorer/gamer/gaming-laptops/corsair-voyager/",
+      "date": "2024-10-23",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

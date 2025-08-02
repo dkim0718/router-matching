@@ -1,0 +1,65 @@
+{
+  "id": "de630699-39b4-4ee0-a0a5-5236aff8a07b",
+  "model": "sonar-pro",
+  "created": 1752334018,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 37,
+    "total_tokens": 103,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Westell_A90-9100EM15-10",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Westell_VersaLink_9100_(A90-9100EM15-10)",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Westell",
+    "https://wikidevi.wi-cat.ru/Westell_VersaLink_9150_(A90-9150V60-10)"
+  ],
+  "search_results": [
+    {
+      "title": "Westell A90-9100EM15-10 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Westell_A90-9100EM15-10",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Westell VersaLink 9100 (A90-9100EM15-10) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Westell_VersaLink_9100_(A90-9100EM15-10)",
+      "date": "2020-12-21",
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Westell - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Westell",
+      "date": "2020-12-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Westell VersaLink 9150 (A90-9150V60-10) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Westell_VersaLink_9150_(A90-9150V60-10)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: CH89100VMXX-10; CH8MXX50; H8N-WLL3090  \nsources: [1]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "22bcd05e-73f7-46e5-bf7b-72af1a9a2c25",
+  "model": "sonar-pro",
+  "created": 1752331415,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9573361403",
+    "https://deviwiki.com/wiki/WavePlus",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6104Wb",
+    "https://wikidevi.wi-cat.ru/Lexra_LX5280",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID NDD9573361403",
+      "url": "https://fcc.report/FCC-ID/NDD9573361403",
+      "date": "2016-05-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WavePlus - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/WavePlus",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6104Wb - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6104Wb",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Lexra LX5280 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Lexra_LX5280",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Edimax Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9561040401  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

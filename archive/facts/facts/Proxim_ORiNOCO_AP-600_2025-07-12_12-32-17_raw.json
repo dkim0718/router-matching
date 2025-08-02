@@ -1,0 +1,65 @@
+{
+  "id": "9863004d-ff69-48d6-ac21-96fd500a027b",
+  "model": "sonar-pro",
+  "created": 1752337937,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 145,
+    "total_tokens": 211,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://cybarcode.com/proxim/wireless/access_point/802_11a/ap-600",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Proxim",
+    "https://www.speedguide.net/routers/proxim-orinoco-ap-600-80211-abg-access-point-148",
+    "https://proxim.my.site.com/s/article/1222"
+  ],
+  "search_results": [
+    {
+      "title": "Proxim AP-600 | David E. Spence, Inc., DBA Cybarcode",
+      "url": "https://cybarcode.com/proxim/wireless/access_point/802_11a/ap-600",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Proxim - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Proxim",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Proxim ORiNOCO AP-600 Wireless Access Point - SpeedGuide.net",
+      "url": "https://www.speedguide.net/routers/proxim-orinoco-ap-600-80211-abg-access-point-148",
+      "date": "2006-03-19",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "ORiNOCO\u00ae AP-600 Downloads - Login",
+      "url": "https://proxim.my.site.com/s/article/1222",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No direct FCCID found in the provided sources. However, based on hardware-specific listings, the Proxim ORiNOCO AP-600 is frequently grouped with Proxim access points that use the FCCID prefix \"IXM\" (for example, the ORiNOCO AP-4000 is listed as FCC ID: IXMAPAGAT02)[3]. It is likely, though not certain, that the AP-600 uses an FCCID starting with \"IXM,\" but the exact product code is not confirmed in these results. For precise FCCID information, a search in the FCC database using the product name or inquiry with the manufacturer is recommended.\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

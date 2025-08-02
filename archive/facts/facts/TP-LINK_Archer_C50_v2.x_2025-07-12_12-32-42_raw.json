@@ -1,0 +1,65 @@
+{
+  "id": "81f29609-2c13-4969-9f7a-2f87e3d0053e",
+  "model": "sonar-pro",
+  "created": 1752337962,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7C50V2/RF-Exposure-Info/TE7C50V2-FCC-MPE-Report-Rev1-2957833.pdf",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C50_v2.x",
+    "https://fccid.io/TE7C50V2",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_C50_v3.x",
+    "https://wikidevi.wi-cat.ru/2357"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RF Exposure Report - FCC ID",
+      "url": "https://fccid.io/TE7C50V2/RF-Exposure-Info/TE7C50V2-FCC-MPE-Report-Rev1-2957833.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer C50 v2.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_C50_v2.x",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-09"
+    },
+    {
+      "title": "FCC ID TE7C50V2 AC1200 Wireless Dual Band Router by TP-Link ...",
+      "url": "https://fccid.io/TE7C50V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer C50 v3.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_C50_v3.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/2357",
+      "date": "2023-01-23",
+      "last_updated": "2025-06-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C50V2  \nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e264d199-ea95-49eb-bc77-ea154b1ab5ef",
+  "model": "sonar-pro",
+  "created": 1752342657,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 43,
+    "total_tokens": 109,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Conceptronic_C300BRS4A_v2",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Conceptronic",
+    "https://fccid.io/MSQ-RTBE7900",
+    "http://download.conceptronic.net/manuals/C04-213_C300BRS4_v2.0_User_Manual_ENG.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Conceptronic"
+  ],
+  "search_results": [
+    {
+      "title": "Conceptronic C300BRS4A v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Conceptronic_C300BRS4A_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Conceptronic",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Conceptronic",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID MSQ-RTBE7900 - ASUSTeK Computer Inc",
+      "url": "https://fccid.io/MSQ-RTBE7900",
+      "date": null,
+      "last_updated": "2024-07-12"
+    },
+    {
+      "title": "[PDF] CONCEPTRONIC C300BRS4 802.11n Wireless Broadband Router",
+      "url": "http://download.conceptronic.net/manuals/C04-213_C300BRS4_v2.0_User_Manual_ENG.pdf",
+      "date": null,
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Conceptronic",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Conceptronic",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified for C300BRS4A v2; the v1 model uses FCCID: RRK-C300BRS4  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

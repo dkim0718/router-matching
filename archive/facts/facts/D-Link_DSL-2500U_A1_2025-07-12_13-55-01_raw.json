@@ -1,0 +1,65 @@
+{
+  "id": "f974676f-3ff6-4bc4-a8b1-21e7b000cffd",
+  "model": "sonar-pro",
+  "created": 1752342901,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.ru/pub/ADSL/DSL-2500U%20(ANNEX%20B)/Description/DSL-2500UBRCDB_User%20Manual_v.1.0.41_05.12.11_EN.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+    "https://www.scribd.com/document/883853594/DLink-2500-Router",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/KA2SL2642B/User-Manual/User-Manual-1-924428"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DSL-2500U",
+      "url": "https://ftp.dlink.ru/pub/ADSL/DSL-2500U%20(ANNEX%20B)/Description/DSL-2500UBRCDB_User%20Manual_v.1.0.41_05.12.11_EN.pdf",
+      "date": null,
+      "last_updated": "2025-06-18"
+    },
+    {
+      "title": "D-Link DSL-2640 series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DLink 2500 Router | PDF | Ip Address | Computer Network - Scribd",
+      "url": "https://www.scribd.com/document/883853594/DLink-2500-Router",
+      "date": "2025-07-10",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SL2642B Wireless ADSL Router User Manual DSL-2500U D Link",
+      "url": "https://fccid.io/KA2SL2642B/User-Manual/User-Manual-1-924428",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2642B  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

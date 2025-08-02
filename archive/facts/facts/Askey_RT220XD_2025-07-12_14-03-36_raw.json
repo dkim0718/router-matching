@@ -1,0 +1,65 @@
+{
+  "id": "cb789de4-cd14-477c-9e8a-437949a70be5",
+  "model": "sonar-pro",
+  "created": 1752343416,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Askey-Computer-Corp",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://techinfodepot.shoutwiki.com/wiki/Askey"
+  ],
+  "search_results": [
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Askey Computer Corp - FCC Report",
+      "url": "https://fcc.report/company/Askey-Computer-Corp",
+      "date": "2025-01-26",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Askey - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Askey",
+      "date": "2018-07-30",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8NRT220XD  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ab183229-9bae-4991-a70c-e01318de2c3a",
+  "model": "sonar-pro",
+  "created": 1752333806,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 58,
+    "total_tokens": 120,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edimax_BR-6208AC_v2",
+    "https://fcc.report/FCC-ID/NDD6208AC",
+    "https://device.report/edimax-technology/9562081312",
+    "https://deviwiki.com/wiki/Edimax_BR-6208AC",
+    "https://fccid.io/NDD6208AC/User-Manual/User-Manual-3182720"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6208AC v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_BR-6208AC_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "NDD6208AC - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD6208AC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax Technology Co Ltd 9562081312 - device.report",
+      "url": "https://device.report/edimax-technology/9562081312",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6208AC",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6208AC",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "6208AC Wireless Router User Manual BR-6208AC V2 QIG_EN ...",
+      "url": "https://fccid.io/NDD6208AC/User-Manual/User-Manual-3182720",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562081312 (for BR-6208AC V1.0A); NDD6208AC (for BR-6208AC V2.0A)\nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

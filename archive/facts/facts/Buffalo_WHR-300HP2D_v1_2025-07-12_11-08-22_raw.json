@@ -1,0 +1,65 @@
+{
+  "id": "77257e0f-7e53-46b7-9581-25028ff84a47",
+  "model": "sonar-pro",
+  "created": 1752332902,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Buffalo_WHR-300HP2",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://wikidevi.wi-cat.ru/Buffalo_WHR-300HP2",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WHR-300HP2"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WHR-300HP2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Buffalo_WHR-300HP2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "Buffalo WHR-300HP2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WHR-300HP2",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "Supported Devices 802.11n - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+      "date": "2025-02-12",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Buffalo WHR-300HP2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WHR-300HP2",
+      "date": "2013-04-25",
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI000000010\nsources: [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

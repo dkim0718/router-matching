@@ -1,0 +1,65 @@
+{
+  "id": "666d757c-ba24-4711-adf2-aa0e32c83392",
+  "model": "sonar-pro",
+  "created": 1752337320,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 17,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_Lyra",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_Lyra_Voice",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/MSQ-RTBE7M00",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS Lyra - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_Lyra",
+      "date": "2017-05-29",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "ASUS Lyra Voice - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_Lyra_Voice",
+      "date": "2017-05-29",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MSQ-RTBE7M00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTBE7M00",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTACBX00  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "72535df5-361d-4145-b763-1738b5794c7f",
+  "model": "sonar-pro",
+  "created": 1752343765,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/U-S-Robotics-Corp",
+    "https://fccid.io",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://vintageapple.org/byte/pdf/198002_Byte_Magazine_Vol_05-02_Graph_Theory.pdf",
+    "https://ads.usr.com/support/product-code.asp"
+  ],
+  "search_results": [
+    {
+      "title": "U.S. Robotics Corporation FCC Filings",
+      "url": "https://fcc.report/company/U-S-Robotics-Corp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Byte Feb 1980 - Vintage Apple",
+      "url": "https://vintageapple.org/byte/pdf/198002_Byte_Magazine_Vol_05-02_Graph_Theory.pdf",
+      "date": "1980-02-06",
+      "last_updated": null
+    },
+    {
+      "title": "USRobotics Product Code Finder",
+      "url": "https://ads.usr.com/support/product-code.asp",
+      "date": "2003-01-01",
+      "last_updated": "2025-02-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

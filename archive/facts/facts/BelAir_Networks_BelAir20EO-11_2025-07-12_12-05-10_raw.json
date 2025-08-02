@@ -1,0 +1,65 @@
+{
+  "id": "f09a1acd-53d6-44e0-9219-3e36390cf8ea",
+  "model": "sonar-pro",
+  "created": 1752336310,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 15,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RAR40002001/1669281.pdf",
+    "https://wikidevi.wi-cat.ru/Atheros_AR9344",
+    "https://objects.eanixter.com/PD382999.PDF",
+    "https://en.ipshu.com/router/1744",
+    "https://deviwiki.com/wiki/BelAir_Networks_BelAir20EO-11"
+  ],
+  "search_results": [
+    {
+      "title": "BelAir20E",
+      "url": "https://fcc.report/FCC-ID/RAR40002001/1669281.pdf",
+      "date": "2012-04-02",
+      "last_updated": "2024-05-21"
+    },
+    {
+      "title": "Atheros AR9344 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Atheros_AR9344",
+      "date": "2021-03-19",
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "BelAir 20Eo",
+      "url": "https://objects.eanixter.com/PD382999.PDF",
+      "date": null,
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "BelAir Networks BelAir20EO-11 Login Page Username Password",
+      "url": "https://en.ipshu.com/router/1744",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BelAir Networks BelAir20EO-11",
+      "url": "https://deviwiki.com/wiki/BelAir_Networks_BelAir20EO-11",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAR40005011  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

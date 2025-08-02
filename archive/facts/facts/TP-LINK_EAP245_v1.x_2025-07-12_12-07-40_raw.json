@@ -1,0 +1,65 @@
+{
+  "id": "45198e98-ad65-49ed-b646-364ff32dd275",
+  "model": "sonar-pro",
+  "created": 1752336460,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 24,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_EAP245_v1.x",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://deviwiki.com/wiki/TP-LINK_EAP245_v1.x",
+    "https://fccid.io/TE7EAP245/User-Manual/EAP245-User-Manual-3220166",
+    "https://wikidevi.wi-cat.ru/TP-LINK_CPE-EAP_series"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK EAP245 v1.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_EAP245_v1.x",
+      "date": "2024-09-12",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK EAP245 v1.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_EAP245_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "EAP245 AC1750 Wireless Daul Band Gigabit Ceiling Mount ...",
+      "url": "https://fccid.io/TE7EAP245/User-Manual/EAP245-User-Manual-3220166",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK CPE-EAP series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_CPE-EAP_series",
+      "date": "2021-10-18",
+      "last_updated": "2025-04-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7EAP245  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

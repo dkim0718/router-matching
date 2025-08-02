@@ -1,0 +1,65 @@
+{
+  "id": "c20b8b16-3a59-4a1f-96cd-74904b37a39d",
+  "model": "sonar-pro",
+  "created": 1752332644,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=633479917cd414bb42ddd3e60cc7eaccca6a115b",
+    "https://www.govinfo.gov/content/pkg/FR-1966-08-03/pdf/FR-1966-08-03.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC Parts 2, 15 12-7-09_FCC Parts 2, 15 8-29-07.qxd",
+      "url": "https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=633479917cd414bb42ddd3e60cc7eaccca6a115b",
+      "date": null,
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "FEDERAL REGISTER",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1966-08-03/pdf/FR-1966-08-03.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found\n\nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

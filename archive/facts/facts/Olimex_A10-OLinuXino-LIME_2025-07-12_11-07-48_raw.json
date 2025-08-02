@@ -1,0 +1,65 @@
+{
+  "id": "96aba0ea-3696-4a12-97d3-2d960e8e9d36",
+  "model": "sonar-pro",
+  "created": 1752332868,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 125,
+    "total_tokens": 192,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-UEXT/open-source-hardware",
+    "https://linux-sunxi.org/Olimex_A10-OLinuXino-Lime",
+    "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-n4GB/resources/A10-OLinuXino-LIME_manual.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-BOX/"
+  ],
+  "search_results": [
+    {
+      "title": "A10-OLinuXino-LIME-UEXT - Open Source Hardware Board - Olimex",
+      "url": "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-UEXT/open-source-hardware",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Olimex A10-OLinuXino-Lime",
+      "url": "https://linux-sunxi.org/Olimex_A10-OLinuXino-Lime",
+      "date": "2015-10-21",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "[PDF] A10-OLinuXino-LIME user's manual - Olimex",
+      "url": "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-n4GB/resources/A10-OLinuXino-LIME_manual.pdf",
+      "date": "2014-05-30",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A10-OLinuXino-LIME-BOX - Olimex",
+      "url": "https://www.olimex.com/Products/OLinuXino/A10/A10-OLinuXino-LIME-BOX/",
+      "date": null,
+      "last_updated": "2025-04-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable\n\nsources: [1][2][3][5]\n\nBased on the search results, the Olimex A10-OLinuXino-LIME is an open-source hardware development board without any indication of integrated wireless transmitters (such as WiFi or Bluetooth modules)[2][3][1][5]. There is no evidence of an FCC ID assigned to this board, and none is listed in the official documentation. If an FCC ID is required, it would only apply if a wireless radio module (such as WiFi or Bluetooth) is integrated, which is not the case with this model."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

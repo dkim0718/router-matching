@@ -1,0 +1,65 @@
+{
+  "id": "777949e2-9846-4b9a-8b17-be5a0b7fcd04",
+  "model": "sonar-pro",
+  "created": 1752333046,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 72,
+    "total_tokens": 134,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://infodepot.fandom.com/wiki/Mikrotik_Routerboard_RB-493G",
+    "https://fccid.io/TV7",
+    "https://wikidevi.wi-cat.ru/MikroTik",
+    "https://i.mt.lv/cdn/product_files/rb493-guide_130511.pdf",
+    "https://wikidevi.wi-cat.ru/Category:MikroTik"
+  ],
+  "search_results": [
+    {
+      "title": "Mikrotik Routerboard RB-493G | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Mikrotik_Routerboard_RB-493G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Mikrotikls SIA FCC ID Applications (TV7)",
+      "url": "https://fccid.io/TV7",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik",
+      "date": "2024-07-27",
+      "last_updated": "2025-05-27"
+    },
+    {
+      "title": "[PDF] RouterBOARD 493/AH/G - MikroTik",
+      "url": "https://i.mt.lv/cdn/product_files/rb493-guide_130511.pdf",
+      "date": "2011-09-01",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "Category:MikroTik - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Category:MikroTik",
+      "date": "2016-06-12",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][5]\n\nNo definitive FCC ID for the MikroTik RB493G could be found in the provided sources. The referenced databases and product wikis do not list a specific FCCID for this model, and company-related FCC filings do not mention the RB493G variant directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

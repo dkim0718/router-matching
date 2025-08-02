@@ -1,0 +1,65 @@
+{
+  "id": "e2007cd7-bcf8-435d-aef9-71f1d4d86f71",
+  "model": "sonar-pro",
+  "created": 1752340249,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+    "https://wikidevi.wi-cat.ru/TP-LINK",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr4300",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR3300"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+      "date": "2017-10-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK",
+      "date": "2023-01-23",
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "TP-Link TL-WDR4300 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7 - OpenWRT",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr4300",
+      "date": "2025-04-12",
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TP-LINK TL-WDR3300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WDR3300",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

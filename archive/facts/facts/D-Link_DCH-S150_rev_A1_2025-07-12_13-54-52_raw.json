@@ -1,0 +1,65 @@
+{
+  "id": "979dbc1d-4375-49c3-8eb8-79b88b3f4f1e",
+  "model": "sonar-pro",
+  "created": 1752342892,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSP-W215_rev_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCH-S150_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://legacyfiles.us.dlink.com/DCH-S150/REVA/DCH-S150_REVA_DATASHEET_1.00_EN_US.PDF"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSP-W215 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSP-W215_rev_A1",
+      "date": "2013-11-28",
+      "last_updated": "2025-04-06"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DCH-S150 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DCH-S150_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wi-Fi MOTION SENSOR (DCH-S150)",
+      "url": "http://legacyfiles.us.dlink.com/DCH-S150/REVA/DCH-S150_REVA_DATASHEET_1.00_EN_US.PDF",
+      "date": "2025-05-02",
+      "last_updated": "2023-11-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CHS150A1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

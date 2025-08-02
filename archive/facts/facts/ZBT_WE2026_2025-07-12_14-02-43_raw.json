@@ -1,0 +1,65 @@
+{
+  "id": "20eb1de2-9f9d-4f73-9758-1c98512c9cb8",
+  "model": "sonar-pro",
+  "created": 1752343363,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 74,
+    "total_tokens": 134,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ZBT_WE826",
+    "https://openwrt.org/toh/hwdata/zbt/zbt_we2026",
+    "https://techinfodepot.shoutwiki.com/wiki/ZBT",
+    "https://fccid.io/2AC47-ZBT-WE1326/User-Manual/User-Manual-3860639",
+    "https://fcc.report/FCC-ID/2AC47-WG259/4737492.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ZBT WE826",
+      "url": "https://deviwiki.com/wiki/ZBT_WE826",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZBT WE2026 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zbt/zbt_we2026",
+      "date": "2025-05-15",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "ZBT - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZBT",
+      "date": "2018-06-12",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "ZBT-WE1326 wireless router User Manual ... - FCC ID",
+      "url": "https://fccid.io/2AC47-ZBT-WE1326/User-Manual/User-Manual-3860639",
+      "date": "2018-05-23",
+      "last_updated": null
+    },
+    {
+      "title": "FCC Part 15C Test Report FCC ID: 2AC47-WG259",
+      "url": "https://fcc.report/FCC-ID/2AC47-WG259/4737492.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No confirmed FCCID found for ZBT WE2026 in the provided search results. The OpenWrt Wiki lists a related FCC ID link (KA2/IR505A1), but this corresponds to a different device (D-Link DIR-505 rev A1), not the ZBT WE2026[2].\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2fa97927-7dd1-424f-9210-f98912b2d196",
+  "model": "sonar-pro",
+  "created": 1752341593,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Mercury_MAC1200R_v1.1",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "http://lists.infradead.org/pipermail/lede-commits/2018-January/005715.html",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/2AXTFMMS1200"
+  ],
+  "search_results": [
+    {
+      "title": "Mercury MAC1200R v1.1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Mercury_MAC1200R_v1.1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[openwrt/openwrt] ar71xx: add support for Teltonika RUT900",
+      "url": "http://lists.infradead.org/pipermail/lede-commits/2018-January/005715.html",
+      "date": "2018-01-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "2axtfmms1200 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AXTFMMS1200",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified in available sources[1].  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

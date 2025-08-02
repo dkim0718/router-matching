@@ -1,0 +1,65 @@
+{
+  "id": "94315eb3-e377-431c-9e2c-000f29899562",
+  "model": "sonar-pro",
+  "created": 1752343435,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 12,
+    "total_tokens": 71,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io",
+    "https://wikidevi.wi-cat.ru/List_of_Wireless_Speaker_Systems",
+    "https://techinfodepot.shoutwiki.com/wiki/Actions"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "List of Wireless Speaker Systems - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Wireless_Speaker_Systems",
+      "date": "2021-03-25",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "Actions - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Actions",
+      "date": "2018-01-01",
+      "last_updated": "2025-05-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

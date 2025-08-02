@@ -1,0 +1,65 @@
+{
+  "id": "15f501de-c700-42f5-bef4-10223124d83a",
+  "model": "sonar-pro",
+  "created": 1752334485,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q87-WRT300N",
+    "https://fccid.io/Q87-WRT300N/Internal-Photos/Internal-Photos-647826",
+    "https://device.report/manual/11388313",
+    "https://wikidevi.wi-cat.ru/List_of_Linksys_Wireless_Devices",
+    "https://fcc.report/company/Linksys-L-L-C"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Q87-WRT300N - FCC Report",
+      "url": "https://fcc.report/FCC-ID/Q87-WRT300N",
+      "date": "2006-04-17",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "LINKSYS Wireless-N Broadband Router - FCC ID",
+      "url": "https://fccid.io/Q87-WRT300N/Internal-Photos/Internal-Photos-647826",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT300N Wireless-N Broadband Router User Guide",
+      "url": "https://device.report/manual/11388313",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Linksys Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Linksys_Wireless_Devices",
+      "date": "2021-04-09",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "LINKSYS LLC FCC Filings",
+      "url": "https://fcc.report/company/Linksys-L-L-C",
+      "date": "2020-08-12",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8231-4\n\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

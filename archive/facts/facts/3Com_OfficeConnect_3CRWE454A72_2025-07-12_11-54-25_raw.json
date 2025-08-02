@@ -1,0 +1,65 @@
+{
+  "id": "26d54d68-c631-4f98-9054-e55c8f98aa53",
+  "model": "sonar-pro",
+  "created": 1752335665,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manualslib.com/manual/204359/3com-Officeconnect-3crwe454g72.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "http://www.sys2u.com/download/400871.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/3Com/33-105-302/3C16791A.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "3Com OfficeConnect 3CRWE454G72 User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/204359/3com-Officeconnect-3crwe454g72.html",
+      "date": "2012-05-22",
+      "last_updated": "2025-01-14"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] 3Com\u00ae OfficeConnect\u00ae Wireless 54 Mbps 11g Compact USB Adapter",
+      "url": "http://www.sys2u.com/download/400871.pdf",
+      "date": null,
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] 3Com\u00ae OfficeConnect\u00ae Wireless 11g Access Point, PC Card, and ...",
+      "url": "https://images10.newegg.com/UploadFilesForNewegg/itemintelligence/3Com/33-105-302/3C16791A.pdf",
+      "date": null,
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RA473GWGA-2  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

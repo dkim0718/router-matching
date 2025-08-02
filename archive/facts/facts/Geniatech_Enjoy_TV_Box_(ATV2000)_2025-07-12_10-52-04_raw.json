@@ -1,0 +1,65 @@
+{
+  "id": "69617ae4-f3cb-4f21-a436-bf12b6eadcdf",
+  "model": "sonar-pro",
+  "created": 1752331923,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 21,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+    "https://techinfodepot.shoutwiki.com/wiki/Geniatech_Enjoy_TV_Box_Nano2_(ATV500)",
+    "https://deviwiki.com/wiki/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+    "https://deviwiki.com/wiki/Amlogic",
+    "https://wikidevi.wi-cat.ru/Geniatech_Enjoy_TV_Nano_(ATV310B)"
+  ],
+  "search_results": [
+    {
+      "title": "Geniatech Enjoy TV Nano (ATV310B) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Geniatech Enjoy TV Box Nano2 (ATV500) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Geniatech_Enjoy_TV_Box_Nano2_(ATV500)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Geniatech Enjoy TV Nano (ATV310B) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Amlogic - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Amlogic",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Geniatech Enjoy TV Nano (ATV310B) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Geniatech_Enjoy_TV_Nano_(ATV310B)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZJUATV1000ATV2000\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

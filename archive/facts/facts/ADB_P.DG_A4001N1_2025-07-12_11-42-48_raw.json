@@ -1,0 +1,65 @@
+{
+  "id": "6039dcd6-e4d9-4854-85cb-635ee61b2f06",
+  "model": "sonar-pro",
+  "created": 1752334968,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ADB_P.DG_A4001N",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ADB_P.DG_AV4202N",
+    "https://wikidevi.wi-cat.ru/ADB",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=311197%2F1000"
+  ],
+  "search_results": [
+    {
+      "title": "ADB P.DG A4001N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ADB_P.DG_A4001N",
+      "date": "2020-10-08",
+      "last_updated": "2024-11-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ADB P.DG AV4202N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ADB_P.DG_AV4202N",
+      "date": "2023-05-05",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "ADB - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ADB",
+      "date": "2020-10-08",
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Build for ADB A4001N (BCM 6328)? - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=311197%2F1000",
+      "date": "2017-09-14",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RS3A4001N  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

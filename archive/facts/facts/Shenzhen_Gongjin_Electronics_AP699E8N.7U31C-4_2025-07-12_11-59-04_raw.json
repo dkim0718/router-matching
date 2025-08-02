@@ -1,0 +1,65 @@
+{
+  "id": "261d2701-00c9-4124-947a-27496407f015",
+  "model": "sonar-pro",
+  "created": 1752335944,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 24,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Shenzhen_Gongjin_Electronics_AP699E8N.7U31C-4",
+    "https://fcc.report/FCC-ID/V4VAP699E8N8U31H4",
+    "https://fcc.report/FCC-ID/V4VPI699E23",
+    "https://fccid.io/V4V",
+    "https://fccid.io/V4VAP699E8N37U31C/User-Manual/USERS-MANUAL-1-1190401"
+  ],
+  "search_results": [
+    {
+      "title": "Shenzhen Gongjin Electronics AP699E8N.7U31C-4 - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Shenzhen_Gongjin_Electronics_AP699E8N.7U31C-4",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "V4VAP699E8N8U31H4 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V4VAP699E8N8U31H4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V4VPI699E23 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V4VPI699E23",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics Co., Ltd FCC ID Applications ...",
+      "url": "https://fccid.io/V4V",
+      "date": "2012-05-22",
+      "last_updated": null
+    },
+    {
+      "title": "AP699E8N37U31C AP ROUTER User Manual 1 Shenzhen Gongjin ...",
+      "url": "https://fccid.io/V4VAP699E8N37U31C/User-Manual/USERS-MANUAL-1-1190401",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V4VAP699E8N37U31C\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

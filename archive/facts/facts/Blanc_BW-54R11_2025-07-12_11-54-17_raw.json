@@ -1,0 +1,65 @@
+{
+  "id": "7e7d3730-4184-40b5-83a7-bc0006cbcd0f",
+  "model": "sonar-pro",
+  "created": 1752335657,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/GigaFast_WF719-CAPR",
+    "https://deviwiki.com/wiki/GigaFast_WF719-CAPR",
+    "http://wikidevi.wi-cat.ru/GigaFast_WF719-CAPR",
+    "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+    "https://deviwiki.com/wiki/CC&C_WA2204A"
+  ],
+  "search_results": [
+    {
+      "title": "GigaFast WF719-CAPR - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/GigaFast_WF719-CAPR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GigaFast WF719-CAPR",
+      "url": "https://deviwiki.com/wiki/GigaFast_WF719-CAPR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GigaFast WF719-CAPR - WikiDevi.Wi-Cat.RU",
+      "url": "http://wikidevi.wi-cat.ru/GigaFast_WF719-CAPR",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Realtek RTL8186 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Realtek_RTL8186",
+      "date": "2007-02-10",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "CC&C WA2204A - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/CC&C_WA2204A",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PANWA2204A  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

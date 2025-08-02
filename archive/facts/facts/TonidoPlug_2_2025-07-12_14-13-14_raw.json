@@ -1,0 +1,65 @@
+{
+  "id": "6b9e91a9-02a3-4eb8-bd90-3b299943de4e",
+  "model": "sonar-pro",
+  "created": 1752343994,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.filecloud.com/supportdocs/display/docs/TonidoPlug+Hardware?src=sidebar",
+    "https://www.filecloud.com/supportdocs/display/docs/Can't++access+my+TonidoPlug",
+    "https://techinfodepot.shoutwiki.com/wiki/AzureWave_AW-NM313S",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "TonidoPlug Hardware - Tonido Support",
+      "url": "https://www.filecloud.com/supportdocs/display/docs/TonidoPlug+Hardware?src=sidebar",
+      "date": "2013-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Can't access my TonidoPlug - Tonido Support",
+      "url": "https://www.filecloud.com/supportdocs/display/docs/Can't++access+my+TonidoPlug",
+      "date": "2011-10-08",
+      "last_updated": "2024-12-26"
+    },
+    {
+      "title": "AzureWave AW-NM313S - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AzureWave_AW-NM313S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IXMUGNAS-P3  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

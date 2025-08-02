@@ -1,0 +1,65 @@
+{
+  "id": "438e35bb-8985-467d-8799-81023513df1d",
+  "model": "sonar-pro",
+  "created": 1752335580,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_RE400",
+    "https://fccid.io/TE7RE450",
+    "https://fcc.report/FCC-ID/2AXJ4XE75V3",
+    "https://fccid.io/2AXJ4RE815XE",
+    "https://fcc.report/FCC-ID/2AXJ4XE75"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK RE400 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_RE400",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7RE450 AC1750 Wi-Fi Range Extender by TP-Link ...",
+      "url": "https://fccid.io/TE7RE450",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AXJ4XE75V3",
+      "url": "https://fcc.report/FCC-ID/2AXJ4XE75V3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link AXE5400 Tri-Band Wi-Fi 6E Range Extender ... - FCC ID",
+      "url": "https://fccid.io/2AXJ4RE815XE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AXJ4XE75",
+      "url": "https://fcc.report/FCC-ID/2AXJ4XE75",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

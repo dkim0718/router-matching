@@ -1,0 +1,65 @@
+{
+  "id": "51852367-2f2b-444c-a469-f84ec56c1894",
+  "model": "sonar-pro",
+  "created": 1752339975,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manualslib.com/manual/2119218/Jensen-Jta-315.html",
+    "https://device.report/spectra-merchandising",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.manualslib.com/manual/1311574/Jensen-Jsb-550.html"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "JENSEN JTA-315 USER MANUAL Pdf Download | ManualsLib",
+      "url": "https://www.manualslib.com/manual/2119218/Jensen-Jta-315.html",
+      "date": "2021-08-08",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "spectra merchandising i n t inc Device Database",
+      "url": "https://device.report/spectra-merchandising",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "JENSEN JSB-550 USER MANUAL Pdf Download | ManualsLib",
+      "url": "https://www.manualslib.com/manual/1311574/Jensen-Jsb-550.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

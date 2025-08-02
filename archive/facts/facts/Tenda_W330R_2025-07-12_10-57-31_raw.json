@@ -1,0 +1,65 @@
+{
+  "id": "9c5b2f2a-dc50-4c02-bbc6-e516cd22045e",
+  "model": "sonar-pro",
+  "created": 1752332251,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tendacn.com/faq/3545.html",
+    "https://fcc.report/FCC-ID/V7TAC23",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Tenda",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Tenda_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/List_of_Tenda_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a Tenda device",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "V7TAC23 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TAC23",
+      "date": "2020-03-10",
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Tenda",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Tenda",
+      "date": "2017-12-04",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "List of Tenda Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Tenda_Wireless_Devices",
+      "date": null,
+      "last_updated": "2024-07-03"
+    },
+    {
+      "title": "List of Tenda Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Tenda_Wireless_Devices",
+      "date": "2025-01-25",
+      "last_updated": "2025-02-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TW330R  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

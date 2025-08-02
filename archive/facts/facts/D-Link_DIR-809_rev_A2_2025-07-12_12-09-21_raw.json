@@ -1,0 +1,65 @@
+{
+  "id": "383b63fc-818c-49d9-9dda-edbb25dc840e",
+  "model": "sonar-pro",
+  "created": 1752336561,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-809_rev_A2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com.br/wp-content/uploads/2018/10/DIR-809_A2_Manual_v1.00DI.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-809_rev_A1",
+    "https://fccid.io/KA2IR809A2"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-809 rev A2",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-809_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "User Manual",
+      "url": "https://www.dlink.com.br/wp-content/uploads/2018/10/DIR-809_A2_Manual_v1.00DI.pdf",
+      "date": "2015-07-31",
+      "last_updated": "2024-04-19"
+    },
+    {
+      "title": "D-Link DIR-809 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-809_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID KA2IR809A2 Wireless AC750 Dual Band Router by D ...",
+      "url": "https://fccid.io/KA2IR809A2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR809A2  \nSources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

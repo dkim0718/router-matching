@@ -1,0 +1,65 @@
+{
+  "id": "cbff8856-3b4f-4a7e-98e1-d07cee5b68ca",
+  "model": "sonar-pro",
+  "created": 1752332993,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 27,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Z-Com_ZC-3625-5-23",
+    "https://fcc.report/FCC-ID/M4Y-ZC3625-5V04",
+    "https://wikidevi.wi-cat.ru/Z-Com_ZC-3625-5-23",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Z-Com_ZC-3625-5-23"
+  ],
+  "search_results": [
+    {
+      "title": "Z-Com ZC-3625-5-23 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Z-Com_ZC-3625-5-23",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "M4Y-ZC3625-5V04 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/M4Y-ZC3625-5V04",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Z-Com ZC-3625-5-23 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Z-Com_ZC-3625-5-23",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Z-Com ZC-3625-5-23 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Z-Com_ZC-3625-5-23",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-ZC3625-5V04  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

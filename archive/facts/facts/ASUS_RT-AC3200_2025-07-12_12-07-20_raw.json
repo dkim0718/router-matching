@@ -1,0 +1,65 @@
+{
+  "id": "10ee6b55-f206-4e5d-b194-c5e4e68be3c9",
+  "model": "sonar-pro",
+  "created": 1752336440,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC3200",
+    "https://deviwiki.com/wiki/ASUS_RT-AC3200",
+    "https://fccid.io/MSQ-RT0M00/Letter/POA-2686285.pdf",
+    "https://www.snbforums.com/threads/asus-rt-ac3200-please-help-repair-solved.46556/",
+    "https://fcc.report/FCC-ID/MSQ-RTBE7900"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC3200 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC3200",
+      "date": "2025-03-15",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "ASUS RT-AC3200 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC3200",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "[PDF] Untitled - FCC ID",
+      "url": "https://fccid.io/MSQ-RT0M00/Letter/POA-2686285.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC3200 Please Help .Repair SOLVED!!!! - SNBForums",
+      "url": "https://www.snbforums.com/threads/asus-rt-ac3200-please-help-repair-solved.46556/",
+      "date": "2018-05-12",
+      "last_updated": "2024-11-08"
+    },
+    {
+      "title": "MSQ-RTBE7900 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTBE7900",
+      "date": null,
+      "last_updated": "2025-02-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RT0M00\nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

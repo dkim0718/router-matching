@@ -1,0 +1,65 @@
+{
+  "id": "5a646ba3-ef79-4c3c-8027-a0295d738eb0",
+  "model": "sonar-pro",
+  "created": 1752333795,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 19,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Apple_AirPort_Extreme_Base_Station_A1521_(ME918LL/A)",
+    "https://discussions.apple.com/thread/8267093",
+    "https://support.apple.com/en-us/112419",
+    "https://fcc.report/FCC-ID/BCGA1143/826955.pdf",
+    "https://wikidevi.wi-cat.ru/Apple"
+  ],
+  "search_results": [
+    {
+      "title": "Apple AirPort Extreme Base Station A1521 (ME918LL/A) - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/Apple_AirPort_Extreme_Base_Station_A1521_(ME918LL/A)",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-05"
+    },
+    {
+      "title": "Which model Airport Extreme Base Station \u2026 - Apple Community",
+      "url": "https://discussions.apple.com/thread/8267093",
+      "date": "2018-02-03",
+      "last_updated": "2025-06-01"
+    },
+    {
+      "title": "AirPort Extreme 802.11ac - Technical Specifications - Apple Support",
+      "url": "https://support.apple.com/en-us/112419",
+      "date": "2024-05-07",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "[PDF] AirPort Extreme - FCC Report",
+      "url": "https://fcc.report/FCC-ID/BCGA1143/826955.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Apple - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Apple",
+      "date": "2019-02-05",
+      "last_updated": "2024-12-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BCGA1521  \nsources: ;[1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

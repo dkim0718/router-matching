@@ -1,0 +1,65 @@
+{
+  "id": "58f98114-7743-4ce0-85b5-c81cf97e91ff",
+  "model": "sonar-pro",
+  "created": 1752342102,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/I88P873HNUP51B",
+    "https://fccid.io/I88NBG416N",
+    "https://fcc.report/FCC-ID/I88P870HW51AV2/",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_VMG3925-B10B",
+    "https://wikidevi.wi-cat.ru/MitraStar"
+  ],
+  "search_results": [
+    {
+      "title": "I88P873HNUP51B - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88P873HNUP51B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID I88NBG416N Wireless N-lite Home Router by ZyXEL ...",
+      "url": "https://fccid.io/I88NBG416N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID I88P870HW51AV2",
+      "url": "https://fcc.report/FCC-ID/I88P870HW51AV2/",
+      "date": "2008-12-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL VMG3925-B10B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_VMG3925-B10B",
+      "date": "2018-03-22",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "MitraStar - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MitraStar",
+      "date": "2022-01-05",
+      "last_updated": "2025-03-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88VMG3925-B10A  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

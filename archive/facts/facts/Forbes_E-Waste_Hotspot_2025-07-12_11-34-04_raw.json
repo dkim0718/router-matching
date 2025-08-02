@@ -1,0 +1,51 @@
+{
+  "id": "3372e7a3-d4a8-4a88-bea4-148754ce88fb",
+  "model": "sonar-pro",
+  "created": 1752334444,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.forbesindia.com/article/briefing/new-rules-will-make-ewaste-recycling-more-organised/32916/1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://oreoltour.ru/sites/default/files/file/b5035e28-6ba8-4183-9f2c-a93949a29d33.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "New Rules Will Make E-Waste Recycling More Organised",
+      "url": "https://www.forbesindia.com/article/briefing/new-rules-will-make-ewaste-recycling-more-organised/32916/1",
+      "date": "2012-05-10",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Untitled - Oreoltour",
+      "url": "http://oreoltour.ru/sites/default/files/file/b5035e28-6ba8-4183-9f2c-a93949a29d33.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "5dc505e3-9178-4440-9060-f444e583fb41",
+  "model": "sonar-pro",
+  "created": 1752333658,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/S9ZTEW639GR/1033648.pdf",
+    "https://www.trendnet.com/products/proddetail?prod=225_TEW-639GR",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-639GR_V1.0R",
+    "https://deviwiki.com/wiki/TRENDnet_TEW-639GR_V1.0R",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-639GR_V3.0R"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] TRENDware International Inc. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/S9ZTEW639GR/1033648.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "N300 Wireless Gigabit Router - TRENDnet TEW-639GR",
+      "url": "https://www.trendnet.com/products/proddetail?prod=225_TEW-639GR",
+      "date": null,
+      "last_updated": "2025-03-30"
+    },
+    {
+      "title": "TRENDnet TEW-639GR V1.0R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-639GR_V1.0R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-639GR V1.0R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-639GR_V1.0R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-639GR V3.0R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-639GR_V3.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW639GRV3\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

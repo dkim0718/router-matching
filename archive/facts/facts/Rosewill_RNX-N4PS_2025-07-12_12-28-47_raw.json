@@ -1,0 +1,65 @@
+{
+  "id": "8e6e4183-35d8-4bef-8a2f-45af9933e953",
+  "model": "sonar-pro",
+  "created": 1752337727,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/W6RRNX-N250PC2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Rosewill-Inc",
+    "https://wikidevi.wi-cat.ru/Senao",
+    "https://deviwiki.com/wiki/EnGenius_ESR-9750"
+  ],
+  "search_results": [
+    {
+      "title": "W6RRNX-N250PC2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/W6RRNX-N250PC2",
+      "date": "2012-05-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Rosewill Inc. FCC Filings",
+      "url": "https://fcc.report/company/Rosewill-Inc",
+      "date": "2021-11-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Senao",
+      "url": "https://wikidevi.wi-cat.ru/Senao",
+      "date": "2024-07-17",
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ESR-9750 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/EnGenius_ESR-9750",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR97908001  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

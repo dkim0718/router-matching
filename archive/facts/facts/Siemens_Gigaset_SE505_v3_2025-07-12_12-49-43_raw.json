@@ -1,0 +1,65 @@
+{
+  "id": "6559c11e-b172-4227-8150-85967e83a3e5",
+  "model": "sonar-pro",
+  "created": 1752338983,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Askey_RT480W",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Siemens_Gigaset_SE505_v2",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://gse.gigaset.com/fileadmin/legacy-assets/gigasetse505dslcable_app_manual_10_eng.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Askey RT480W - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Askey_RT480W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Siemens Gigaset SE505 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Siemens_Gigaset_SE505_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Siemens Home and Office Communication Devices GmbH ... - Gigaset",
+      "url": "https://gse.gigaset.com/fileadmin/legacy-assets/gigasetse505dslcable_app_manual_10_eng.pdf",
+      "date": null,
+      "last_updated": "2025-06-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8NRT480W\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

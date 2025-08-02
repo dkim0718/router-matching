@@ -1,0 +1,65 @@
+{
+  "id": "f3520433-c021-47b2-a912-286802c59490",
+  "model": "sonar-pro",
+  "created": 1752338005,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_MR200",
+    "https://www.tp-link.com/baltic/support/download/archer-mr200/v1/?app=decoInstallation",
+    "https://fccid.io/NCC/CCAF164G0180T9",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=328217",
+    "https://www.tp-link.com/us/support/faq/46/"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK Archer MR200 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_MR200",
+      "date": "2024-05-06",
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "Download for Archer MR200 V1 - TP-Link",
+      "url": "https://www.tp-link.com/baltic/support/download/archer-mr200/v1/?app=decoInstallation",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK Archer MR200 NCC CCAF164G0180T9 - FCC ID",
+      "url": "https://fccid.io/NCC/CCAF164G0180T9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - TP-Link Archer C1200 V1.x FCC-ID: TE7C1200 Support",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=328217",
+      "date": "2021-02-15",
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7MR200V1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

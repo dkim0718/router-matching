@@ -1,0 +1,65 @@
+{
+  "id": "019c5aeb-aa81-4097-b5fb-49b72e0da3c0",
+  "model": "sonar-pro",
+  "created": 1752339339,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6226n",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Edimax_3G-6200n",
+    "https://device.report/edimax",
+    "https://deviwiki.com/wiki/Edimax_3G-6200n"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6226n - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6226n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax 3G-6200n - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_3G-6200n",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax Technology Co., Ltd. Device Database",
+      "url": "https://device.report/edimax",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax 3G-6200n - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_3G-6200n",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562250817  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

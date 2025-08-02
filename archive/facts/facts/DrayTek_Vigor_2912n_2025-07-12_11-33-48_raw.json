@@ -1,0 +1,65 @@
+{
+  "id": "82af596e-27c2-40ef-905a-43324d422c9f",
+  "model": "sonar-pro",
+  "created": 1752334428,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/DrayTek_Vigor_2912n",
+    "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2860Vn",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek",
+    "https://fcc.report/FCC-ID/VGY2765",
+    "https://www.draytek.com/products/vigor2912/"
+  ],
+  "search_results": [
+    {
+      "title": "DrayTek Vigor 2912n - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/DrayTek_Vigor_2912n",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "DrayTek Vigor 2860Vn - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2860Vn",
+      "date": "2022-10-29",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/DrayTek",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VGY2765 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VGY2765",
+      "date": "2020-04-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Vigor2912 Series - DrayTek",
+      "url": "https://www.draytek.com/products/vigor2912/",
+      "date": "2015-08-03",
+      "last_updated": "2024-11-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VGYV2912N  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

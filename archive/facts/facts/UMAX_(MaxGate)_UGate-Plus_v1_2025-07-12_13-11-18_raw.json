@@ -1,0 +1,65 @@
+{
+  "id": "0ad94497-3ec3-44e2-862e-15e76d94e8b6",
+  "model": "sonar-pro",
+  "created": 1752340278,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 20,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/AMD",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://www.hardreset.info/devices/umax-maxgate-/umax-maxgate-umax-maxgate-ugate-plus-v1/faq/manual/manual/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://manuals.plus/m/70564e444475b618274f61730ef5b360284a0f43b9af3c59c5038fb0fc0fd56d"
+  ],
+  "search_results": [
+    {
+      "title": "AMD - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AMD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "UMAX (MaxGate) UGate-Plus v1 - Routers",
+      "url": "https://www.hardreset.info/devices/umax-maxgate-/umax-maxgate-umax-maxgate-ugate-plus-v1/faq/manual/manual/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "R13640973-S1 v2 FCC WPT MPE Report Final",
+      "url": "https://manuals.plus/m/70564e444475b618274f61730ef5b360284a0f43b9af3c59c5038fb0fc0fd56d",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in the provided search results.  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

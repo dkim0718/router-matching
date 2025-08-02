@@ -1,0 +1,65 @@
+{
+  "id": "d31c418f-774b-4d7c-8a78-f9d7f4c50f81",
+  "model": "sonar-pro",
+  "created": 1752331536,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 16,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/T7V-9420",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.mouser.com/datasheet/2/315/Panasonic_08262017_RF%20Module%20PAN9420-1196761.pdf",
+    "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2154/PAN9420_Series_NPI.pdf",
+    "https://pideu.panasonic.de/files/Documents/WM%20Documents/PAN9420/WM%20PAN9420%20Software%20Guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "T7V-9420 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/T7V-9420",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PAN9420",
+      "url": "https://www.mouser.com/datasheet/2/315/Panasonic_08262017_RF%20Module%20PAN9420-1196761.pdf",
+      "date": null,
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "PAN9420 Fully Embedded Stand-Alone Wi-Fi Module ...",
+      "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2154/PAN9420_Series_NPI.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PAN9420 - Panasonic Industrial Devices Europe GmbH",
+      "url": "https://pideu.panasonic.de/files/Documents/WM%20Documents/PAN9420/WM%20PAN9420%20Software%20Guide.pdf",
+      "date": "2019-02-20",
+      "last_updated": "2025-05-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T7V-9420  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

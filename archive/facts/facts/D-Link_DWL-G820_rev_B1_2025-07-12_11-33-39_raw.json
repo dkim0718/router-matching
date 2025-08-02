@@ -1,0 +1,65 @@
+{
+  "id": "a6f74129-a50f-440b-95ae-ffa3fb4855e9",
+  "model": "sonar-pro",
+  "created": 1752334419,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.newegg.com/d-link-dwl-g820-ethernet-port/p/N82E16833127153",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://wikidevi.wi-cat.ru/Alpha_Networks",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G820_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-G820 Ethernet Port 2.4GHz Wireless gaming ...",
+      "url": "https://www.newegg.com/d-link-dwl-g820-ethernet-port/p/N82E16833127153",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Alpha Networks",
+      "url": "https://wikidevi.wi-cat.ru/Alpha_Networks",
+      "date": "2017-09-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-G820 rev B1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G820_rev_B1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WLG820B1  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

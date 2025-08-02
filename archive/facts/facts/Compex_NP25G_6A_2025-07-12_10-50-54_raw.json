@@ -1,0 +1,65 @@
+{
+  "id": "b9a3d2b9-ca83-43b3-8596-49a79c587565",
+  "model": "sonar-pro",
+  "created": 1752331854,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+    "https://fccid.io/TK4-08-NP25G/Label/label-loc-926679",
+    "https://fccid.io/TK4WLE7002E25",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.qsl.net/kb9mwr/projects/wireless/modify.html"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Compex",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Compex",
+      "date": "2015-05-21",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "08-NP25G Wireless-G Internet Router Label Diagram label loc ...",
+      "url": "https://fccid.io/TK4-08-NP25G/Label/label-loc-926679",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TK4WLE7002E25 - Compex Systems Pte Ltd",
+      "url": "https://fccid.io/TK4WLE7002E25",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Modfied WI-Fi for ham radio",
+      "url": "https://www.qsl.net/kb9mwr/projects/wireless/modify.html",
+      "date": null,
+      "last_updated": "2024-03-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TK4-08-NP25G\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

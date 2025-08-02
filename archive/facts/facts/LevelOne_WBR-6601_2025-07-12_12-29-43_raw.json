@@ -1,0 +1,65 @@
+{
+  "id": "b46edd29-d94e-4624-8878-aa6c1eef2377",
+  "model": "sonar-pro",
+  "created": 1752337783,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 34,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+    "https://download.level1.info/manual/WBR-6001_UM.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6601"
+  ],
+  "search_results": [
+    {
+      "title": "List of LevelOne Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+      "date": "2020-08-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WBR-6001 User Manual - DIGITAL DATA",
+      "url": "https://download.level1.info/manual/WBR-6001_UM.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LevelOne WBR-6601 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6601",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified (no FCC ID found in available sources for LevelOne WBR-6601)\nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

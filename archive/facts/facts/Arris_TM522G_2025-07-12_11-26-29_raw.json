@@ -1,0 +1,65 @@
+{
+  "id": "24e1f79c-695b-4278-a7cc-fc89ea6a031c",
+  "model": "sonar-pro",
+  "created": 1752333989,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Arris_TM522G",
+    "https://fccid.io/UIDG54",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Arris",
+    "https://techinfodepot.shoutwiki.com/wiki/Arris"
+  ],
+  "search_results": [
+    {
+      "title": "Arris TM522G - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris_TM522G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ARRIS Cable Modem G54 FCC ID UIDG54",
+      "url": "https://fccid.io/UIDG54",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ARRIS Group, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Arris",
+      "date": "2023-12-21",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "Arris - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UID-WRMTM5\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

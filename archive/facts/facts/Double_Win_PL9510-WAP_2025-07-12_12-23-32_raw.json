@@ -1,0 +1,65 @@
+{
+  "id": "32e24023-f0a4-46ad-9c3b-837fb594100d",
+  "model": "sonar-pro",
+  "created": 1752337412,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 62,
+    "total_tokens": 124,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Double_Win_PL9510-WAP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Double_Win_PL9510-WAP",
+    "https://wikidevi.wi-cat.ru/Intellon",
+    "https://wikidevi.wi-cat.ru/D-Link_DCS-1000W"
+  ],
+  "search_results": [
+    {
+      "title": "Double Win PL9510-WAP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Double_Win_PL9510-WAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Double Win PL9510-WAP - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Double_Win_PL9510-WAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intellon - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intellon",
+      "date": "2018-03-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DCS-1000W - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCS-1000W",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QX4DW920290; MXF-C900924  \nSources: WikiDevi.Wi-Cat.RU[1][5], DeviWiki (ex WikiDevi)[3], and WikiDevi.Wi-Cat.RU (Intellon section)[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

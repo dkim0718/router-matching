@@ -1,0 +1,65 @@
+{
+  "id": "cafa5b7b-fbf1-4318-bb5c-e4551a1616bf",
+  "model": "sonar-pro",
+  "created": 1752336299,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Airlink+_ARW027",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-231BRP_V1",
+    "https://router-network.com/pt/default-router-passwords-list",
+    "https://techinfodepot.shoutwiki.com/wiki/Lexra_LX5280",
+    "https://fcc.report/FCC-ID/K7SWIZ020"
+  ],
+  "search_results": [
+    {
+      "title": "Airlink+ ARW027 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Airlink+_ARW027",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-231BRP V1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-231BRP_V1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Default Router Username and Password List",
+      "url": "https://router-network.com/pt/default-router-passwords-list",
+      "date": "2020-01-01",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "Lexra LX5280 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Lexra_LX5280",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7SWIZ020 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SWIZ020",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLB2203  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

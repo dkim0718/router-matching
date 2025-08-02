@@ -1,0 +1,51 @@
+{
+  "id": "8343e0f7-ec1b-49d8-ba6c-00c3998d5557",
+  "model": "sonar-pro",
+  "created": 1752337520,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 21,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/MediaTek_MT7620",
+    "https://wikidevi.wi-cat.ru/MediaTek_MT7620"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MediaTek MT7620 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MediaTek_MT7620",
+      "date": "2021-09-24",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "MediaTek MT7620 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MediaTek_MT7620",
+      "date": "2019-05-05",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XPF-REG03-UTT  \nsources: [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "68549d79-72a9-4458-8c36-22a596cdfcc9",
+  "model": "sonar-pro",
+  "created": 1752334450,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2ab5emb300v3",
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/a74fd570a23f2226afcf63f92f22bcb9df37beee/target?page=3",
+    "https://techinfodepot.shoutwiki.com/wiki/Gainstrong_MiniBox_v3.2",
+    "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR9331",
+    "https://techinfodepot.shoutwiki.com/wiki/Gainstrong_MiniBox_v1.0"
+  ],
+  "search_results": [
+    {
+      "title": "2ab5emb300v3 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2ab5emb300v3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "hurricos/openwrt-mirror",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/a74fd570a23f2226afcf63f92f22bcb9df37beee/target?page=3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gainstrong MiniBox v3.2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gainstrong_MiniBox_v3.2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Atheros AR9331 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Atheros_AR9331",
+      "date": "2018-08-01",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Gainstrong MiniBox v1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gainstrong_MiniBox_v1.0",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified\n\nsources: [5][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

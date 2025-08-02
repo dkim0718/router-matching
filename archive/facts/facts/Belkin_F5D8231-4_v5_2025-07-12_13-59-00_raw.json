@@ -1,0 +1,65 @@
+{
+  "id": "29548004-4292-40ce-8710-d5ca538ed9ef",
+  "model": "sonar-pro",
+  "created": 1752343140,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v4",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v2",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v5",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=653838",
+    "https://fcc.report/FCC-ID/K7SF5D82314/655749.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D8231-4 v4 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D8231-4 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D8231-4 v5 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8231-4_v5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - Belkin F5D8231-4 v1 - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=653838",
+      "date": "2008-08-06",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] BACK LABEL - BELKIN. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D82314/655749.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8231-4E  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "beb77dc1-24cd-4bcb-93b1-0ece2402769b",
+  "model": "sonar-pro",
+  "created": 1752331331,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+    "https://www.jjrlab.com/news/how-to-search-for-an-fcc-id.html",
+    "https://fccid.io/CJE-0241",
+    "https://ads.usr.com/support/product-code.asp",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/USRobotics"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/USRobotics ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to Search for an FCC ID | China JJR Laboratory",
+      "url": "https://www.jjrlab.com/news/how-to-search-for-an-fcc-id.html",
+      "date": "2024-12-05",
+      "last_updated": "2024-12-19"
+    },
+    {
+      "title": "U.S. Robotics Fax/Modem 0241 FCC ID CJE-0241",
+      "url": "https://fccid.io/CJE-0241",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USRobotics Product Code Finder",
+      "url": "https://ads.usr.com/support/product-code.asp",
+      "date": "2003-01-01",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/ ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/USRobotics",
+      "date": "2020-12-22",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7J-GL2422AP  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

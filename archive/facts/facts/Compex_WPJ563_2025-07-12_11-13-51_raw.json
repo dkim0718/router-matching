@@ -1,0 +1,65 @@
+{
+  "id": "3e80e9e6-187c-43b7-b150-aab3886fbe04",
+  "model": "sonar-pro",
+  "created": 1752333231,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://compex.com.sg/wp-content/uploads/2018/08/wpj563-7a03-v1.3-wh-219.pdf",
+    "https://device.report/compex",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Compex",
+    "https://wikidevi.wi-cat.ru/Compex",
+    "https://techinfodepot.shoutwiki.com/wiki/Compex_WPJ563"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] wireless embedded boards - Compex Systems",
+      "url": "https://compex.com.sg/wp-content/uploads/2018/08/wpj563-7a03-v1.3-wh-219.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "COMPEX Device Database",
+      "url": "https://device.report/compex",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Compex - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Compex",
+      "date": "2019-12-12",
+      "last_updated": "2025-03-01"
+    },
+    {
+      "title": "Compex - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Compex",
+      "date": "2024-10-24",
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "Compex WPJ563 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Compex_WPJ563",
+      "date": "2023-05-05",
+      "last_updated": "2025-01-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified (\u201cno FCC\u201d)\n\nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

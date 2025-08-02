@@ -1,0 +1,65 @@
+{
+  "id": "e9cafe11-02a6-414b-9bd6-534c4e7dced8",
+  "model": "sonar-pro",
+  "created": 1752342938,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 29,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/K7S-F5D7234V3/Label/ID-Label-Location-Info-1012081.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7234-4_v3",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+    "https://fccid.io/K7S-F5D7234V3"
+  ],
+  "search_results": [
+    {
+      "title": "Untitled - FCC ID",
+      "url": "https://fccid.io/K7S-F5D7234V3/Label/ID-Label-Location-Info-1012081.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Belkin F5D7234-4 v3 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7234-4_v3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Belkin",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Belkin",
+      "date": "2010-03-16",
+      "last_updated": "2025-05-31"
+    },
+    {
+      "title": "Belkin , . Belkin G Wireless Router F5D7234V3 FCC ID K7S ...",
+      "url": "https://fccid.io/K7S-F5D7234V3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7S-F5D7234V3  \nsources: [1]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

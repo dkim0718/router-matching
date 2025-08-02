@@ -1,0 +1,65 @@
+{
+  "id": "e52ff573-b4aa-40d3-ab36-c184edb8f10b",
+  "model": "sonar-pro",
+  "created": 1752334296,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edimax_BR-6428GnS_v2_(%3F%3F)",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.edimax.com/edimax/mw/cufiles/files/download/QIG/BR-6228nS_BR-6478nS_v3/BR-6428nS_V3_BR-6228nS_V3_QIG_English_EN.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6428GnS v2 (??) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_BR-6428GnS_v2_(%3F%3F)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Edimax",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "List of Edimax Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] BR-6428nS V3 BR-6228nS V3 Quick Installation Guide - EDIMAX",
+      "url": "https://www.edimax.com/edimax/mw/cufiles/files/download/QIG/BR-6228nS_BR-6478nS_v3/BR-6428nS_V3_BR-6228nS_V3_QIG_English_EN.pdf",
+      "date": null,
+      "last_updated": "2025-06-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564281024  \nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

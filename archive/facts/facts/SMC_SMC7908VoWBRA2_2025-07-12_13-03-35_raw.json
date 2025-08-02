@@ -1,0 +1,65 @@
+{
+  "id": "a1f2f2d2-6bb0-4be9-b018-6f68da11dc08",
+  "model": "sonar-pro",
+  "created": 1752339815,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 12,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/SMC-E8",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/SMC-J92",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7908ISP-A"
+  ],
+  "search_results": [
+    {
+      "title": "SMC-E8 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SMC-E8",
+      "date": "2017-10-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SHENZHEN HOLATEK ,. Smart Projector J92 FCC ID SMC-J92",
+      "url": "https://fccid.io/SMC-J92",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "SMC SMC7908ISP-A - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMC7908ISP-A",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

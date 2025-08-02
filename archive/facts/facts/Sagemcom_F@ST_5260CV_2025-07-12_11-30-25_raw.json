@@ -1,0 +1,65 @@
+{
+  "id": "696ba0f5-bad2-4a40-8a13-225b30050e0f",
+  "model": "sonar-pro",
+  "created": 1752334225,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_5260CV",
+    "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_3686_V2.2",
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_5260",
+    "https://fcc.report/FCC-ID/VW3FAST5260",
+    "https://fccid.io/VW3FAST5260CV/User-Manual/user-manual-2067507"
+  ],
+  "search_results": [
+    {
+      "title": "Sagemcom F@ST 5260CV - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_5260CV",
+      "date": "2014-01-22",
+      "last_updated": "2025-03-02"
+    },
+    {
+      "title": "Sagemcom F@ST 3686 V2.2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Sagemcom_F@ST_3686_V2.2",
+      "date": "2022-11-17",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "Sagemcom F@ST 5260 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_5260",
+      "date": "2019-06-24",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "VW3FAST5260 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VW3FAST5260",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "user manual - SAGEMCOM SAS Fast 5260CV Home Router",
+      "url": "https://fccid.io/VW3FAST5260CV/User-Manual/user-manual-2067507",
+      "date": null,
+      "last_updated": "2024-03-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VW3FAST5260CV  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

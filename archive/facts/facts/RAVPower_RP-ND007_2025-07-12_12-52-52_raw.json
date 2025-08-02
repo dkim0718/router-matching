@@ -1,0 +1,65 @@
+{
+  "id": "847d68f2-09d3-4a89-bd38-4ba3b06129f6",
+  "model": "sonar-pro",
+  "created": 1752339172,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/RAVPower_RP-ND007",
+    "https://www.manualslib.com/manual/1300271/Ravpower-Rp-Nd007.html?page=51",
+    "https://www.manualslib.com/products/Ravpower-Rp-Nd007-8774179.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/RAVPower_RP-ND007"
+  ],
+  "search_results": [
+    {
+      "title": "RAVPower RP-ND007 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/RAVPower_RP-ND007",
+      "date": "2010-10-10",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "For Ftp - Ravpower RP-ND007 Online Manual [Page 51] - ManualsLib",
+      "url": "https://www.manualslib.com/manual/1300271/Ravpower-Rp-Nd007.html?page=51",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ravpower RP-ND007 Manuals",
+      "url": "https://www.manualslib.com/products/Ravpower-Rp-Nd007-8774179.html",
+      "date": null,
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "RAVPower RP-ND007",
+      "url": "https://deviwiki.com/wiki/RAVPower_RP-ND007",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AHVHWR7502  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

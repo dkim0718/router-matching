@@ -1,0 +1,65 @@
+{
+  "id": "4061c42f-95f1-41e1-b621-a13e4be601b1",
+  "model": "sonar-pro",
+  "created": 1752339715,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 24,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Monoprice_8742_(MW368R)",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Monoprice",
+    "https://deviwiki.com/wiki/Medialink_MWN-WAPR300N",
+    "http://demo1.wi-cat.ru/Medialink_MWN-WAPR300N",
+    "https://wikidevi.wi-cat.ru/Tenda_W368R"
+  ],
+  "search_results": [
+    {
+      "title": "Monoprice 8742 (MW368R) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Monoprice_8742_(MW368R)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Monoprice",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Monoprice",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Medialink MWN-WAPR300N",
+      "url": "https://deviwiki.com/wiki/Medialink_MWN-WAPR300N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Medialink MWN-WAPR300N",
+      "url": "http://demo1.wi-cat.ru/Medialink_MWN-WAPR300N",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Tenda W368R",
+      "url": "https://wikidevi.wi-cat.ru/Tenda_W368R",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TW368R  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

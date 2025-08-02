@@ -1,0 +1,65 @@
+{
+  "id": "e2a1d826-db1d-405d-affb-09b7d3c2f602",
+  "model": "sonar-pro",
+  "created": 1752338969,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/fccid/RVW2330",
+    "https://fccid.io/RVW2332/User-Manual/User-Manual-1-839796",
+    "https://fccid.io/RVW2330/User-Manual/Users-Manual-586848",
+    "https://fcc.report/FCC-ID/rvw2330",
+    "https://wikidevi.wi-cat.ru/Nortel_NetWave_AirSurfer_Pro"
+  ],
+  "search_results": [
+    {
+      "title": "Dual Band Access Point",
+      "url": "https://device.report/fccid/RVW2330",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2332 802.11 A/B/G Access Point User Manual 1 Nortel ...",
+      "url": "https://fccid.io/RVW2332/User-Manual/User-Manual-1-839796",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2330 Dual Band Access Point User Manual Nortel Networks, .",
+      "url": "https://fccid.io/RVW2330/User-Manual/Users-Manual-586848",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "rvw2330 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/rvw2330",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Nortel NetWave AirSurfer Pro",
+      "url": "https://wikidevi.wi-cat.ru/Nortel_NetWave_AirSurfer_Pro",
+      "date": "2020-12-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RVW2330  \nsources: [1]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

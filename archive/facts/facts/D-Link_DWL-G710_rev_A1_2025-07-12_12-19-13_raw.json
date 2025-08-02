@@ -1,0 +1,65 @@
+{
+  "id": "51d34f87-68c7-4711-8aff-9cf2f0342204",
+  "model": "sonar-pro",
+  "created": 1752337153,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 23,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G710_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-7000AP",
+    "https://www.192-168-1-1-ip.co/router/d-link/DWL-G710%20rev%20A1/1331/"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-G710 rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G710_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Global Sun - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Global_Sun",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DWL-7000AP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-7000AP",
+      "date": "2006-09-03",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "D-Link DWL-G710 rev A1 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/d-link/DWL-G710%20rev%20A1/1331/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWLG710A1  \nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

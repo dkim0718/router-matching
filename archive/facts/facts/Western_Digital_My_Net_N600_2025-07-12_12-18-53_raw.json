@@ -1,0 +1,65 @@
+{
+  "id": "0fcd4b6a-4899-4758-b718-418d537b3115",
+  "model": "sonar-pro",
+  "created": 1752337133,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=776304",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_N750",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+    "https://fccid.io/TE7WDR3600",
+    "https://forum.archive.openwrt.org/viewtopic.php?id=44466"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - Installing dd-wrt onto Western Digital's \"My Net N600&q",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=776304",
+      "date": "2013-06-23",
+      "last_updated": null
+    },
+    {
+      "title": "Western Digital My Net N750 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_N750",
+      "date": "2012-03-29",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "Western Digital - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7WDR3600 N600 Wireless Dual Band Gigabit ...",
+      "url": "https://fccid.io/TE7WDR3600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Topic: WD N600 support - OpenWrt Forum Archive",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=44466",
+      "date": "2013-05-31",
+      "last_updated": "2025-05-31"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-D2F  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "eeb8042c-a1f4-4717-9890-d2123154f125",
+  "model": "sonar-pro",
+  "created": 1752338708,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://www.magnuswedberg.com/index.php?doc=How_to_run_DD-WRT_on_your_SparkLAN_WX-6800_II_without_JTAG",
+    "https://deviwiki.com/wiki/Linksys_WAP54G_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SparkLAN_WX-6800"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "How to run DD-WRT firmware on your SparkLAN WX-6800 II ...",
+      "url": "https://www.magnuswedberg.com/index.php?doc=How_to_run_DD-WRT_on_your_SparkLAN_WX-6800_II_without_JTAG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WAP54G v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_WAP54G_v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SparkLAN WX-6800 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SparkLAN_WX-6800",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-A930209G\n\nsources: [2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

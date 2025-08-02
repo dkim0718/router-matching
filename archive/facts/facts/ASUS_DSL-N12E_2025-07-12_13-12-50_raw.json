@@ -1,0 +1,65 @@
+{
+  "id": "d085159b-1f31-4a90-ba1a-bd87cb61f022",
+  "model": "sonar-pro",
+  "created": 1752340370,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 22,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-N12",
+    "https://wikidevi.wi-cat.ru/ASUS_DSL-N10_rev_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N12E",
+    "https://www.asus.com/us/supportonly/dsl-n12e_c1/helpdesk_manual/",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers"
+  ],
+  "search_results": [
+    {
+      "title": "Asus RT-N12 - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-N12",
+      "date": "2023-06-03",
+      "last_updated": "2024-04-09"
+    },
+    {
+      "title": "ASUS DSL-N10 rev B1",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_DSL-N10_rev_B1",
+      "date": "2022-12-15",
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "ASUS DSL-N12E - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_DSL-N12E",
+      "date": "2013-06-22",
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "DSL-N12E_C1 - Support",
+      "url": "https://www.asus.com/us/supportonly/dsl-n12e_c1/helpdesk_manual/",
+      "date": "2014-04-02",
+      "last_updated": "2025-06-13"
+    },
+    {
+      "title": "List of Asus routers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID specified for ASUS DSL-N12E\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6c90c8ed-2715-479c-92a3-38cad74fc409",
+  "model": "sonar-pro",
+  "created": 1752340286,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 134,
+    "total_tokens": 195,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.wispmax.com/pc-engines-apu-1d-system-board-apu1c-superseded-by-apu1d.html",
+    "https://www.pcengines.ch/pdf/apu1.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/PC_Engines_APU1D",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://freedombox.org/nb_NO/download/apu/"
+  ],
+  "search_results": [
+    {
+      "title": "apu1d - PC ENGINES - wispmax",
+      "url": "https://www.wispmax.com/pc-engines-apu-1d-system-board-apu1c-superseded-by-apu1d.html",
+      "date": "2023-06-29",
+      "last_updated": "2025-05-07"
+    },
+    {
+      "title": "PC Engines apu1 series system board",
+      "url": "https://www.pcengines.ch/pdf/apu1.pdf",
+      "date": "2014-04-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PC-Engines APU1D - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/PC_Engines_APU1D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PC Engines apu1d | FreedomBox - Personlig tjener i hjemmet",
+      "url": "https://freedombox.org/nb_NO/download/apu/",
+      "date": "2023-10-25",
+      "last_updated": "2025-03-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found\n\nsources: [1][2][3][5]\n\nThe available search results, including technical documentation and product listings for the PC Engines APU1D, do not reference an FCC ID or certification. This board is a general-purpose single-board computer and is typically sold as a bare board or as part of system integrator kits, which often do not carry an FCC ID themselves unless they incorporate radio transmission modules requiring certification. If you need an FCC ID for regulatory compliance, it is recommended to check the specific wireless modules added to the system, as those modules\u2014not the baseboard\u2014are usually the components that are FCC-certified."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

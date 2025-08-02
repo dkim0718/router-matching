@@ -1,0 +1,65 @@
+{
+  "id": "49352376-39d1-40ea-9cf6-d7d4269e336d",
+  "model": "sonar-pro",
+  "created": 1752341254,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/Atheros_AR9331",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR11U",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR22U",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR11U_v2"
+  ],
+  "search_results": [
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "Atheros AR9331",
+      "url": "https://wikidevi.wi-cat.ru/Atheros_AR9331",
+      "date": "2021-03-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK TL-MR11U - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR11U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-MR22U - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR22U",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-MR11U v2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR11U_v2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

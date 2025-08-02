@@ -1,0 +1,65 @@
+{
+  "id": "b1e391e9-095a-47e2-8043-38dc4c344fc2",
+  "model": "sonar-pro",
+  "created": 1752339369,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Z3W-00001-AIR4420/1599673.pdf",
+    "https://fcc.report/company/Airties-Wireless-Networks",
+    "https://wikidevi.wi-cat.ru/AirTies",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://techinfodepot.shoutwiki.com/wiki/AirTies_Air_4420"
+  ],
+  "search_results": [
+    {
+      "title": "D:\\miya\\WAPB-196\\990-100-0115R EU V02\\ ...",
+      "url": "https://fcc.report/FCC-ID/Z3W-00001-AIR4420/1599673.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AirTies Wireless Networks - FCC Report",
+      "url": "https://fcc.report/company/Airties-Wireless-Networks",
+      "date": "2024-11-14",
+      "last_updated": "2025-05-29"
+    },
+    {
+      "title": "AirTies",
+      "url": "https://wikidevi.wi-cat.ru/AirTies",
+      "date": "2020-01-24",
+      "last_updated": "2025-07-05"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AirTies Air 4420 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AirTies_Air_4420",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Z3W-00001-AIR4420\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

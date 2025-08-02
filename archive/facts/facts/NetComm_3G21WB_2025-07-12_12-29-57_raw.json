@@ -1,0 +1,65 @@
+{
+  "id": "0b49e0e1-a947-44f0-8a12-3ca6a8fb8069",
+  "model": "sonar-pro",
+  "created": 1752337797,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/NetComm_3G21WB",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/NetComm_3G22WV",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/NetComm_3G22WV"
+  ],
+  "search_results": [
+    {
+      "title": "NetComm 3G21WB - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/NetComm_3G21WB",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NetComm 3G22WV - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NetComm_3G22WV",
+      "date": "2012-10-02",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NetComm 3G22WV - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/NetComm_3G22WV",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XIA-3G22WV  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

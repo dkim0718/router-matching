@@ -1,0 +1,65 @@
+{
+  "id": "c35f6d0b-426d-4c71-a232-502c28816f66",
+  "model": "sonar-pro",
+  "created": 1752334410,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.dlink.com/resource/PRODUCTS/DWL-G810/REVA/DWL-G810_QIG_1.02_EN.PDF",
+    "https://en.techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G810_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-G810_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-800AP+_rev_A1",
+    "https://support.dlink.com/emulators/dwlg810/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DWL-G810 - D-Link Support",
+      "url": "https://support.dlink.com/resource/PRODUCTS/DWL-G810/REVA/DWL-G810_QIG_1.02_EN.PDF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-G810 rev A1 - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G810_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-G810 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-G810_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DWL-800AP+ rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-800AP+_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "DWL-G810 - D-Link Support",
+      "url": "https://support.dlink.com/emulators/dwlg810/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWLG810A1  \nsources: [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

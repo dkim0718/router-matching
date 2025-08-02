@@ -1,0 +1,65 @@
+{
+  "id": "17fb7842-3034-4499-84b7-c9c555d48906",
+  "model": "sonar-pro",
+  "created": 1752340399,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 123,
+    "total_tokens": 189,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/2AC23-WT251/5081814",
+    "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ID label and location - 2AC23-WT251",
+      "url": "https://fcc.report/FCC-ID/2AC23-WT251/5081814",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Help me compile all the Fanatec Wheelbase windows ...",
+      "url": "https://forum.fanatec.com/topic/13487-help-me-compile-all-the-fanatec-wheelbase-windows-device-names-and-pid-vid-codes/",
+      "date": "2024-05-29",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][5]\n\nThere is no information in the provided search results identifying an FCCID for the FANTEC MWiD25 1TB Black. None of the explicit FCC ID lookup examples or methods in the sources yield a specific FCCID for this device. If the device has wireless features and was sold in the U.S., you would typically find the FCCID printed on the device's label or packaging, or in its documentation. Otherwise, a search on the official FCC database using the manufacturer's name and product details may be required."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

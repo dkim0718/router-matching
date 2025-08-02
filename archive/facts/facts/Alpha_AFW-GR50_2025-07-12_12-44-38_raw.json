@@ -1,0 +1,65 @@
+{
+  "id": "b91b8003-f402-4bb2-bae6-ca6e8cc7a287",
+  "model": "sonar-pro",
+  "created": 1752338678,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 65,
+    "total_tokens": 126,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/User:Dave",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Category:Embedded_system/wireless_router",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/Category:Embedded_system/wireless_router"
+  ],
+  "search_results": [
+    {
+      "title": "User:Dave - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/User:Dave",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Category:Embedded system/wireless router - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Category:Embedded_system/wireless_router",
+      "date": "2019-07-07",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Category:Embedded system/wireless router - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Category:Embedded_system/wireless_router",
+      "date": "2024-05-16",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the provided sources. Primary sources [1][3][5] confirm the existence of the Alpha AFW-GR50 as a wireless router but do not include its specific FCCID. No direct FCCID is available from the search results.\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

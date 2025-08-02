@@ -1,0 +1,65 @@
+{
+  "id": "fd9b4c36-f01e-4fb4-80e8-ce9787be85e5",
+  "model": "sonar-pro",
+  "created": 1752343341,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 52,
+    "total_tokens": 115,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/LB-LINK_BL-WR3000",
+    "https://techinfodepot.shoutwiki.com/wiki/LB-LINK_BL-WR3000",
+    "https://forum.archive.openwrt.org/viewtopic.php?id=57224",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/LB-LINK_BL-WDR4600"
+  ],
+  "search_results": [
+    {
+      "title": "LB-LINK BL-WR3000 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/LB-LINK_BL-WR3000",
+      "date": "2024-08-24",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "LB-LINK BL-WR3000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LB-LINK_BL-WR3000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Topic: OpenWRT for LB-LINK BL-WDR4600",
+      "url": "https://forum.archive.openwrt.org/viewtopic.php?id=57224",
+      "date": "2015-05-07",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "LB-LINK BL-WDR4600 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LB-LINK_BL-WDR4600",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [3][5]\n\nNo FCC ID for the LB-LINK BL-WDR4600 could be found in the provided search results, nor is it listed in the FCC's own database based on the available information."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

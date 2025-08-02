@@ -1,0 +1,65 @@
+{
+  "id": "e75a27d6-7d29-4831-8c85-aa3fabfb3951",
+  "model": "sonar-pro",
+  "created": 1752342370,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 15,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/-/media/Consumer_Products/DI/DI%20824VUPPlus/Additional%20Downloads/DI_824VUPPlus_DI804V_Config_Guide_EN_SE.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/xk/sq/products/di-804hv-broadband-vpn-router",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.gditechnology.com/portfolio/d-link-di-804hv/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] DI-804V with DI-804HV IPsec VPN Configuration Guide - D-Link",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DI/DI%20824VUPPlus/Additional%20Downloads/DI_824VUPPlus_DI804V_Config_Guide_EN_SE.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DI-804HV Broadband VPN Router - D-Link",
+      "url": "https://www.dlink.com/xk/sq/products/di-804hv-broadband-vpn-router",
+      "date": "2013-12-25",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "D-Link DI-804HV - GDI Technology, Inc.",
+      "url": "https://www.gditechnology.com/portfolio/d-link-di-804hv/",
+      "date": "2016-07-26",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI804HV\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

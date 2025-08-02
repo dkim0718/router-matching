@@ -1,0 +1,35 @@
+{
+  "timestamp": "2025-07-11T17:13:20.940211",
+  "total_wiki_entries": 5977,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "elasticsearch_index": "fcc_apps_clean",
+  "datasets_generated": [
+    {
+      "name": "ground_truth_validation",
+      "entries_processed": 1782,
+      "total_candidates": 53226,
+      "summary_file": "analysis_data/ground_truth_validation.csv",
+      "detailed_file": "analysis_data/detailed_candidates/ground_truth_detailed.csv"
+    },
+    {
+      "name": "method_disagreements",
+      "entries_found": 200,
+      "avg_disagreement_score": 0.6963690476190476,
+      "file": "analysis_data/method_disagreements.csv"
+    },
+    {
+      "name": "stratified_sample",
+      "entries_processed": 487,
+      "total_candidates": 14496,
+      "brands_covered": 441,
+      "summary_file": "analysis_data/stratified_sample.csv",
+      "detailed_file": "analysis_data/detailed_candidates/stratified_detailed.csv"
+    },
+    {
+      "name": "high_confidence_sample",
+      "entries": 975,
+      "criteria": "ground_truth_rank_1_to_5_all_methods",
+      "file": "analysis_data/high_confidence_sample.csv"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "035d2317-b195-4f50-9cb9-8f275dbe9cb7",
+  "model": "sonar-pro",
+  "created": 1752339461,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/EnGenius_ESR600H",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/EnGenius_ESR600",
+    "https://sysnetcenter.com/documents/EnGenius%20ESR600H%20manual.pdf",
+    "https://device.report/fccid/A8JESR600"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius ESR600H",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_ESR600H",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EnGenius ESR600",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_ESR600",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EnGenius ESR600H manual.pdf",
+      "url": "https://sysnetcenter.com/documents/EnGenius%20ESR600H%20manual.pdf",
+      "date": null,
+      "last_updated": "2024-07-30"
+    },
+    {
+      "title": "Wireless Device",
+      "url": "https://device.report/fccid/A8JESR600",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8JESR600H; A8JESR750H  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

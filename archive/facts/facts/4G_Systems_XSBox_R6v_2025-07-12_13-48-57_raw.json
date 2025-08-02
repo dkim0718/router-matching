@@ -1,0 +1,65 @@
+{
+  "id": "09b1b7ce-d160-4a9f-aeb8-18fcaeba5b8f",
+  "model": "sonar-pro",
+  "created": 1752342537,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 94,
+    "total_tokens": 158,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/4G_Systems_XSBox_Move",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/4G_Systems_XSBox_Move",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://router-network.com/4g-systems/xsbox-r6v-42"
+  ],
+  "search_results": [
+    {
+      "title": "4G Systems XSBox Move - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/4G_Systems_XSBox_Move",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "4G Systems XSBox Move - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/4G_Systems_XSBox_Move",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "4G Systems - XSBox R6v-42 Default Login and Password",
+      "url": "https://router-network.com/4g-systems/xsbox-r6v-42",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nThere is no direct FCCID listed for the 4G Systems XSBox R6v in the provided sources. The sources reference the related XSBox Move model, which has FCCID PBLCDM530AM, but do not confirm that this applies to the XSBox R6v. None of the search results provide an explicit FCCID for the XSBox R6v model."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

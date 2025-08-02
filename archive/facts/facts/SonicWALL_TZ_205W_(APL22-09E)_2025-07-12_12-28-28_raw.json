@@ -1,0 +1,65 @@
+{
+  "id": "bd5435fc-3574-4b92-98d2-a293d548765d",
+  "model": "sonar-pro",
+  "created": 1752337708,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-1-1-ip.co/manuals/615.pdf",
+    "https://en.ipshu.com/router/13063",
+    "https://wikidevi.wi-cat.ru/SonicWALL",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SonicWALL_TZ_205W_(APL22-09E)"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Check Package Contents Connect Devices Run the Setup Wizard ...",
+      "url": "https://www.192-168-1-1-ip.co/manuals/615.pdf",
+      "date": null,
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "SonicWALL TZ-205W-APL22-09E Login Page Username Password",
+      "url": "https://en.ipshu.com/router/13063",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SonicWALL - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SonicWALL",
+      "date": "2021-06-22",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SonicWALL TZ 205W (APL22-09E) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SonicWALL_TZ_205W_(APL22-09E)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QWU-09E  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

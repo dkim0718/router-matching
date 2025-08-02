@@ -1,0 +1,65 @@
+{
+  "id": "15be300b-4490-4110-be74-aeaa630712a4",
+  "model": "sonar-pro",
+  "created": 1752339151,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 12,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Linksys_WAG54G_v1.0",
+    "https://wikidevi.wi-cat.ru/Linksys_WAP54G_v1.0",
+    "https://fcc.report/FCC-ID/Q87-WGA54AG",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAG54G_v1.1"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WAG54G v1.0 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Linksys_WAG54G_v1.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WAP54G v1.0 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WAP54G_v1.0",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Q87-WGA54AG - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WGA54AG",
+      "date": "2004-11-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Linksys WAG54G v1.1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAG54G_v1.1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e3a86fb5-5b73-4b82-9048-64a0b6db3643",
+  "model": "sonar-pro",
+  "created": 1752336786,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 135,
+    "total_tokens": 193,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/FDI000000020",
+    "https://fccid.io/FDI000000028",
+    "https://fcc.report/FCC-ID/2BF3W-7161",
+    "https://www.buffalotech.com/support/serial-lookup",
+    "https://www.buffalotech.com/knowledge-base/setting-up-webaccess-on-a-buffalo-linkstation"
+  ],
+  "search_results": [
+    {
+      "title": "BUFFALO . AirStation 000000020 FCC ID FDI000000020",
+      "url": "https://fccid.io/FDI000000020",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BUFFALO . AirStation 000000028 FCC ID FDI000000028",
+      "url": "https://fccid.io/FDI000000028",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2BF3W-7161 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2BF3W-7161",
+      "date": "2025-04-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Support",
+      "url": "https://www.buffalotech.com/support/serial-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Setting up WebAccess on a Buffalo LinkStation",
+      "url": "https://www.buffalotech.com/knowledge-base/setting-up-webaccess-on-a-buffalo-linkstation",
+      "date": "2016-01-01",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly found in the search results for Buffalo LinkStation. The search results provided FCC IDs for Buffalo AirStation devices (FDI000000020[1], FDI000000028[2]), but not for the LinkStation NAS product line. Buffalo LinkStation is primarily a network-attached storage (NAS) device and may not have a wireless module (and thus an FCC ID) unless it contains integrated radio hardware. If your specific LinkStation model includes Wi-Fi capability, check the device label or documentation for the FCC ID, as it is not listed in the provided sources.\n\nsources: [1], [2], [4], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

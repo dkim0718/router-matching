@@ -1,0 +1,65 @@
+{
+  "id": "0499000c-5b9f-46bc-838e-188d364407ed",
+  "model": "sonar-pro",
+  "created": 1752341841,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 12,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Vodafone_DSL-EasyBox_802",
+    "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv7518pw",
+    "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_vgv7510kw22o2box6431",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+    "https://wikidevi.wi-cat.ru/Arcadyan"
+  ],
+  "search_results": [
+    {
+      "title": "Vodafone DSL-EasyBox 802 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Vodafone_DSL-EasyBox_802",
+      "date": "2011-04-02",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Arcadyan / Astoria ARV7518PW - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_arv7518pw",
+      "date": "2025-05-14",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "Arcadyan / Astoria VGV7510KW22 o2 Box 6431 - OpenWRT",
+      "url": "https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_vgv7510kw22o2box6431",
+      "date": "2025-05-14",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Arcadyan - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arcadyan",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c4d73628-52de-4934-b399-ea9e0941e347",
+  "model": "sonar-pro",
+  "created": 1752332800,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edimax_BR-6216Mg",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Edimax_BR-6216Mg",
+    "https://www.192-168-1-1-ip.co/router/edimax/BR-6216Mg/4425/",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6216Mg"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6216Mg - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_BR-6216Mg",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Edimax BR-6216Mg - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6216Mg",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6216Mg Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/edimax/BR-6216Mg/4425/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax BR-6216Mg - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6216Mg",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562160602  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

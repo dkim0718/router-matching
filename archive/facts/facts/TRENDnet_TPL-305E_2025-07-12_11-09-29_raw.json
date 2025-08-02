@@ -1,0 +1,65 @@
+{
+  "id": "6b590151-edd1-4ae6-b3b3-1eaf16aacdc2",
+  "model": "sonar-pro",
+  "created": 1752332969,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://trendnet.manymanuals.com/powerline-network-adapters/tpl-305e/user-manual-29023",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.bhphotovideo.com/c/product/887959-REG/Trendnet_TPL_305E_3_Port_200Mbps_Powerline.html",
+    "https://fcc.report/company/Trendnet-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet"
+  ],
+  "search_results": [
+    {
+      "title": "Trendnet TPL-305E User Manual download pdf - ManyManuals",
+      "url": "https://trendnet.manymanuals.com/powerline-network-adapters/tpl-305e/user-manual-29023",
+      "date": "2020-01-01",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TRENDnet TPL-305E 3-Port 200Mbps Powerline AV Adapter - B&H",
+      "url": "https://www.bhphotovideo.com/c/product/887959-REG/Trendnet_TPL_305E_3_Port_200Mbps_Powerline.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDNET, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Trendnet-Inc",
+      "date": "2024-01-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TPL305E  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

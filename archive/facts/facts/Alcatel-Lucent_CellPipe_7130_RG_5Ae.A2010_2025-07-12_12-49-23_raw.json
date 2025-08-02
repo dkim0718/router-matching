@@ -1,0 +1,65 @@
+{
+  "id": "a4539888-050f-4655-b55d-6fca9f735e95",
+  "model": "sonar-pro",
+  "created": 1752338963,
+  "usage": {
+    "prompt_tokens": 74,
+    "completion_tokens": 131,
+    "total_tokens": 205,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Alcatel-Lucent_CellPipe_7130_RG_6Ve.A4111",
+    "https://www.192-168-0-1login.org/router/alcatel-lucent/cellpipe-7130-rg-5aea2010/4317/",
+    "https://documentation.nokia.com/cgi-bin/dbaccessfilename.cgi/401389003_V1_CellPipe%207130%20VDSL%20Residential%20Gateway%20500V%20series%20QUICK%20INSTALLATION%20GUIDE.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/MXF-WACC-134AN/RF-Exposure-Info/RF-Exposure-MPE-Evaluation-MXF-WACC-134AN-1559751.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Alcatel-Lucent CellPipe 7130 RG 6Ve.A4111",
+      "url": "https://deviwiki.com/wiki/Alcatel-Lucent_CellPipe_7130_RG_6Ve.A4111",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "Alcatel-Lucent CellPipe 7130 RG 5Ae.A2010 Router Login Information",
+      "url": "https://www.192-168-0-1login.org/router/alcatel-lucent/cellpipe-7130-rg-5aea2010/4317/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "CellPipe 7130 VDSL Residential Gateway 500V series",
+      "url": "https://documentation.nokia.com/cgi-bin/dbaccessfilename.cgi/401389003_V1_CellPipe%207130%20VDSL%20Residential%20Gateway%20500V%20series%20QUICK%20INSTALLATION%20GUIDE.pdf",
+      "date": "2008-05-01",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "RF EXPOSURE REPORT - FCC ID",
+      "url": "https://fccid.io/MXF-WACC-134AN/RF-Exposure-Info/RF-Exposure-MPE-Evaluation-MXF-WACC-134AN-1559751.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine definitively for Alcatel-Lucent CellPipe 7130 RG 5Ae.A2010. The search results do not provide an explicit FCC ID for this exact model.\n\nHowever, closely related models in the CellPipe 7130 RG family use FCC IDs such as **MXF-WADB132GN** and **MXF-WACC-134AN**[1][5]. It is probable that the 5Ae.A2010 variant shares one of these FCC IDs, as manufacturers often use the same core hardware with minor revisions across sub-models.  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

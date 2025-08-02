@@ -1,0 +1,65 @@
+{
+  "id": "3c656b75-69c7-4fe4-ab27-ee99d7f5938e",
+  "model": "sonar-pro",
+  "created": 1752338060,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 25,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.buyyourownmodem.com/zoom-5350-docsis-3-0-extreme-wireless-n-modem-gateway-comcast-xfinity-cox-roadrunner-charter-more/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Zoom_5350",
+    "https://www.cox.com/content/dam/cox/residential/support/internet/print_media/Zoom_5350_User_Manual.pdf",
+    "https://www.manualslib.com/manual/810955/Zoom-5350.html"
+  ],
+  "search_results": [
+    {
+      "title": "Comcast Wifi Modem Zoom 5350 Docsis 3 for Xfinity & TWC",
+      "url": "https://www.buyyourownmodem.com/zoom-5350-docsis-3-0-extreme-wireless-n-modem-gateway-comcast-xfinity-cox-roadrunner-charter-more/",
+      "date": null,
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Zoom 5350 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zoom_5350",
+      "date": "2012-04-22",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Cable Modem/Router with Wireless-N",
+      "url": "https://www.cox.com/content/dam/cox/residential/support/internet/print_media/Zoom_5350_User_Manual.pdf",
+      "date": null,
+      "last_updated": "2025-03-29"
+    },
+    {
+      "title": "ZOOM 5350 USER MANUAL Pdf Download",
+      "url": "https://www.manualslib.com/manual/810955/Zoom-5350.html",
+      "date": "2014-12-01",
+      "last_updated": "2025-02-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SMC SMCD3GNB; HEDMWG3401N  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

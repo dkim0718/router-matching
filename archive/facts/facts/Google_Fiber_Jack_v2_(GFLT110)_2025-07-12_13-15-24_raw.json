@@ -1,0 +1,65 @@
+{
+  "id": "a410f5fe-0579-4bcf-8a26-a8c53193b425",
+  "model": "sonar-pro",
+  "created": 1752340524,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://gfiber.com/support/en/answer/1970/",
+    "https://www.192-168-1-1-ip.co/router/google/fiber-jack-v2-gflt110/278/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.192-168-0-1login.org/router/google/fiber-jack-v2-gflt110/263/",
+    "https://techinfodepot.shoutwiki.com/wiki/Google_Fiber_Jack_v2_(GFLT110)"
+  ],
+  "search_results": [
+    {
+      "title": "Fiber Jack product info (GFLT100, GFLT110, GFLT300, GFLT132 ...",
+      "url": "https://gfiber.com/support/en/answer/1970/",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Google Fiber Jack v2 (GFLT110) Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/google/fiber-jack-v2-gflt110/278/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Google Fiber Jack v2 (GFLT110) Router Login Information",
+      "url": "https://www.192-168-0-1login.org/router/google/fiber-jack-v2-gflt110/263/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Google Fiber Jack v2 (GFLT110) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Google_Fiber_Jack_v2_(GFLT110)",
+      "date": "2009-07-12",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

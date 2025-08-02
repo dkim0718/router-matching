@@ -1,0 +1,65 @@
+{
+  "id": "e2797a78-ef58-489f-b407-6dc160076605",
+  "model": "sonar-pro",
+  "created": 1752343306,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 33,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://trendnet.manymanuals.com/networking-cards/tpl-405e/datasheet-7184",
+    "https://www.youtube.com/watch?v=fOu58UKfx6I",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Trendnet TPL-405E Datasheet download pdf - ManyManuals",
+      "url": "https://trendnet.manymanuals.com/networking-cards/tpl-405e/datasheet-7184",
+      "date": "2012-06-03",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "TRENDnet 4-Port 500Mbps Powerline AV Adapter TPL-405E",
+      "url": "https://www.youtube.com/watch?v=fOu58UKfx6I",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine a definitive FCCID for the TRENDnet TPL-405E from the provided information.\n\nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

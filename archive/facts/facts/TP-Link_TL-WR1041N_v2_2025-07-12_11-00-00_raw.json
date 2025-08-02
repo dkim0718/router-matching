@@ -1,0 +1,65 @@
+{
+  "id": "52cfb612-9636-4b9b-accf-41b0df98a308",
+  "model": "sonar-pro",
+  "created": 1752332400,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 29,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://openwrt.org/toh/tp-link/tl-wr941nd",
+    "https://fccid.io/TE7WR841NXV9",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR1041N_v2"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK",
+      "date": "2017-10-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "[OpenWrt Wiki] TP-Link TL-WR941ND",
+      "url": "https://openwrt.org/toh/tp-link/tl-wr941nd",
+      "date": "2024-02-12",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "FCC ID TE7WR841NXV9 - TP-Link Technologies Co., Ltd.",
+      "url": "https://fccid.io/TE7WR841NXV9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR1041N v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR1041N_v2",
+      "date": "2018-06-09",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified (no FCCID found for TP-Link TL-WR1041N v2)\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

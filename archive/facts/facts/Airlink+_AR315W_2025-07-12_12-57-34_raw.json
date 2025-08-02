@@ -1,0 +1,65 @@
+{
+  "id": "4e1a0a8c-c45f-4889-9dee-ab061210cff5",
+  "model": "sonar-pro",
+  "created": 1752339454,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Airlink101_AR315W",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=544882&sid=8d8a22941120e9b4490e42f1c1738c48",
+    "https://fccid.io/G83AIRLINK",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Hawking_HWR54G_rev_M"
+  ],
+  "search_results": [
+    {
+      "title": "Airlink+ AR315W - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Airlink101_AR315W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - Airlink 101 - AR315W",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=544882&sid=8d8a22941120e9b4490e42f1c1738c48",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cylink AIRLINK FCC ID G83AIRLINK",
+      "url": "https://fccid.io/G83AIRLINK",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Hawking HWR54G rev M - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Hawking_HWR54G_rev_M",
+      "date": "2024-08-22",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4ARM914  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

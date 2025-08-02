@@ -1,0 +1,65 @@
+{
+  "id": "f048d74e-f0bb-496e-a61a-27a0edfd05b3",
+  "model": "sonar-pro",
+  "created": 1752340118,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-N12E_B1",
+    "https://deviwiki.com/wiki/ASUS_RT-N12E",
+    "https://deviwiki.com/wiki/ASUS_RT-N12+_B1",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N12E_B1",
+    "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-N12"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N12E B1",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N12E_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-27"
+    },
+    {
+      "title": "ASUS RT-N12E - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N12E",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "ASUS RT-N12+ B1",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N12+_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "ASUS RT-N12E B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N12E_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "Asus RT-N12 - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-N12",
+      "date": "2023-06-03",
+      "last_updated": "2024-04-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RT1901  \nsources: [1];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

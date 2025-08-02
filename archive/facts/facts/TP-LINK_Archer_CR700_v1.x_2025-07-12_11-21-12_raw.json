@@ -1,0 +1,65 @@
+{
+  "id": "fd85b079-e5a3-4bd4-9900-42c2384cce86",
+  "model": "sonar-pro",
+  "created": 1752333672,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7CR700V1/User-Manual/User-Manual-2432464",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_CR700_v1.x",
+    "https://www.tp-link.com/support/faq/46/?app=tethe",
+    "https://www.tp-link.com/us/support/faq/46/"
+  ],
+  "search_results": [
+    {
+      "title": "CR700V1 AC1750 Wireless Dual Band DOCSIS 3.0 Cable Modem ...",
+      "url": "https://fccid.io/TE7CR700V1/User-Manual/User-Manual-2432464",
+      "date": null,
+      "last_updated": "2024-04-21"
+    },
+    {
+      "title": "TP-LINK PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "TP-LINK Archer CR700 v1.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_Archer_CR700_v1.x",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/support/faq/46/?app=tethe",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7CR700V1  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

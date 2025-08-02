@@ -1,0 +1,65 @@
+{
+  "id": "ef5efc8a-e12e-4f5c-9e6c-e2a1bca1c579",
+  "model": "sonar-pro",
+  "created": 1752336150,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 17,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR740N_v2.x",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr740n_v4.20",
+    "https://fccid.io/TE7WR740N/User-Manual/TL-WR740N-User-Guide-1196138",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fccid.io/TE7WR740N/Label/TL-WR740N-Label-Label-Location-1196131"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR740N v2.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR740N_v2.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-Link TL-WR740N v4.20, v4.21, v4.22, v4.25, v4.26, ...",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr740n_v4.20",
+      "date": "2025-05-17",
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "WR740N 150Mbps Wireless Lite N Router User Manual TL ... - FCC ID",
+      "url": "https://fccid.io/TE7WR740N/User-Manual/TL-WR740N-User-Guide-1196138",
+      "date": null,
+      "last_updated": "2023-11-16"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-Link Technologies 150Mbps Wireless Lite N Router - FCC ID",
+      "url": "https://fccid.io/TE7WR740N/Label/TL-WR740N-Label-Label-Location-1196131",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR741NDV4\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

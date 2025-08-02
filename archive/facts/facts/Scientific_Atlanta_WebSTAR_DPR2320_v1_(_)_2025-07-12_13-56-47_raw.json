@@ -1,0 +1,65 @@
+{
+  "id": "d29b04bb-fab3-470f-b3d4-54f4882dbc32",
+  "model": "sonar-pro",
+  "created": 1752343007,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Scientific_Atlanta_WebSTAR_DPR2320_v1_(%3F)",
+    "https://modem.tools/router/scientific-atlanta/webstar-dpr2320",
+    "https://wikidevi.wi-cat.ru/Scientific_Atlanta_WebSTAR_DPR2320_v2_(%3F)",
+    "https://deviwiki.com/wiki/Askey",
+    "https://techinfodepot.shoutwiki.com/wiki/Askey_CHE106W-D17"
+  ],
+  "search_results": [
+    {
+      "title": "Scientific Atlanta WebSTAR DPR2320 v1 (?) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Scientific_Atlanta_WebSTAR_DPR2320_v1_(%3F)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WebSTAR DPR2320 Scientific Atlanta Default Router Login ...",
+      "url": "https://modem.tools/router/scientific-atlanta/webstar-dpr2320",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Scientific Atlanta WebSTAR DPR2320 v2 (?) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Scientific_Atlanta_WebSTAR_DPR2320_v2_(%3F)",
+      "date": "2020-08-28",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Askey",
+      "url": "https://deviwiki.com/wiki/Askey",
+      "date": "2019-05-08",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "Askey CHE106W-D17 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Askey_CHE106W-D17",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8N-DPR2320G  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

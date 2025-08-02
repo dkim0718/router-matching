@@ -1,0 +1,65 @@
+{
+  "id": "75f71174-639d-4936-83f4-df9587e80586",
+  "model": "sonar-pro",
+  "created": 1752335751,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/fccid/2ahvhwr1201",
+    "https://techinfodepot.shoutwiki.com/wiki/Strong_1200",
+    "https://wikidevi.wi-cat.ru/HooToo_HT-ND001",
+    "https://www.youtube.com/watch?v=wwNehbY1VkM",
+    "https://device.report/shen-zhen-mtc/wr1201"
+  ],
+  "search_results": [
+    {
+      "title": "1200M Wireless Router",
+      "url": "https://device.report/fccid/2ahvhwr1201",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Strong 1200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Strong_1200",
+      "date": null,
+      "last_updated": "2024-07-07"
+    },
+    {
+      "title": "HooToo HT-ND001",
+      "url": "https://wikidevi.wi-cat.ru/HooToo_HT-ND001",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "HooToo Wireless Router AC1200 USB Media Setup - YouTube",
+      "url": "https://www.youtube.com/watch?v=wwNehbY1VkM",
+      "date": "2016-09-04",
+      "last_updated": null
+    },
+    {
+      "title": "Shen Zhen MTC Co., LTD WR1201",
+      "url": "https://device.report/shen-zhen-mtc/wr1201",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AHVHWR1201  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

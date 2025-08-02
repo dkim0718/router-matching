@@ -1,0 +1,65 @@
+{
+  "id": "fa4da5ad-edbe-40b4-b427-233347a38a4b",
+  "model": "sonar-pro",
+  "created": 1752341908,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://flyteccomputers.com/ubiquiti-ls-sr71",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_LiteStation_5",
+    "https://www.silmicro.com/ubiquiti-ls-sr71-pcb-1minipci-2-ethernet-radio-modules/",
+    "https://dl.ui.com/SR71_Compliance.pdf",
+    "https://www.itshopp.com/product/1293/ubiquiti-litestation-sr71-ls-sr71-embedded-platform-works-wiht-sr71-15-sr71-e"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti LiteStation SR71 mini-PCI 300MHz - Flytec Computers",
+      "url": "https://flyteccomputers.com/ubiquiti-ls-sr71",
+      "date": "2025-03-12",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "Ubiquiti Networks LiteStation5 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_LiteStation_5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti LS-SR71 PCB 1MiniPCI 2 Ethernet radio modules - Sil Micro",
+      "url": "https://www.silmicro.com/ubiquiti-ls-sr71-pcb-1minipci-2-ethernet-radio-modules/",
+      "date": "2025-05-13",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "[PDF] SR71 Compliance Sheet - Ubiquiti",
+      "url": "https://dl.ui.com/SR71_Compliance.pdf",
+      "date": null,
+      "last_updated": "2025-03-12"
+    },
+    {
+      "title": "Ubiquiti LiteStation-SR71 LS-SR71 Embedded Platform works wiht ...",
+      "url": "https://www.itshopp.com/product/1293/ubiquiti-litestation-sr71-ls-sr71-embedded-platform-works-wiht-sr71-15-sr71-e",
+      "date": null,
+      "last_updated": "2025-05-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SRX-SR71  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

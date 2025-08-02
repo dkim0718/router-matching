@@ -1,0 +1,65 @@
+{
+  "id": "a32a35d5-50fb-414f-b58f-70a6e6473bf0",
+  "model": "sonar-pro",
+  "created": 1752335179,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 23,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_GT-AC5300",
+    "https://wikidevi.wi-cat.ru/ASUS_GT-AC5300",
+    "https://fcc.report/FCC-ID/msqrtgz00/2624195.pdf",
+    "https://fccid.io/MSQ-RTGZ00/User-Manual/User-Manual-2624165",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/asus-rog-rapture-gt-ac5300-wireless-ac5300-tri-band-gaming-router-reviewed/"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS GT-AC5300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_GT-AC5300",
+      "date": "2017-04-25",
+      "last_updated": "2025-06-06"
+    },
+    {
+      "title": "ASUS GT-AC5300 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_GT-AC5300",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "[PDF] 20150428_RT-AC5300-rating label mylar_TWN CN - FCC Report",
+      "url": "https://fcc.report/FCC-ID/msqrtgz00/2624195.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RTGZ00 Wireless-AC5300 Tri-band Gigabit Router User Manual ...",
+      "url": "https://fccid.io/MSQ-RTGZ00/User-Manual/User-Manual-2624165",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS ROG Rapture GT-AC5300 Wireless-AC5300 Tri-Band ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/asus-rog-rapture-gt-ac5300-wireless-ac5300-tri-band-gaming-router-reviewed/",
+      "date": null,
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTGZ00  \nsources: [1][2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

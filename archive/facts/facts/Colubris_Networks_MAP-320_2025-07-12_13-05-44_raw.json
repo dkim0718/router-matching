@@ -1,0 +1,65 @@
+{
+  "id": "975a3b7b-8e01-4eb0-a015-94ea820f5789",
+  "model": "sonar-pro",
+  "created": 1752339944,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/OJFMA850C/731873.pdf",
+    "https://wikidevi.wi-cat.ru/Colubris_Networks_MAP-320",
+    "https://deviwiki.com/wiki/Colubris_Networks_MAP-320",
+    "https://polycom.videocodec.ru/common/documents/support/user/products/voice/VIEW_COLUBRIS_NETWORKS_MAP320_MAP330.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Colubris_Networks_MAP-320"
+  ],
+  "search_results": [
+    {
+      "title": "InReach\u2122 MultiService Access Points - FCC Report",
+      "url": "https://fcc.report/FCC-ID/OJFMA850C/731873.pdf",
+      "date": null,
+      "last_updated": "2024-12-12"
+    },
+    {
+      "title": "Colubris Networks MAP-320",
+      "url": "https://wikidevi.wi-cat.ru/Colubris_Networks_MAP-320",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "Colubris Networks MAP-320 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Colubris_Networks_MAP-320",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VIEW: Colubris MSC 5200/5500 & MAP 320/330 - Polycom",
+      "url": "https://polycom.videocodec.ru/common/documents/support/user/products/voice/VIEW_COLUBRIS_NETWORKS_MAP320_MAP330.pdf",
+      "date": null,
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "Colubris Networks MAP-320 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Colubris_Networks_MAP-320",
+      "date": "2004-06-15",
+      "last_updated": "2025-03-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NKRCM9  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

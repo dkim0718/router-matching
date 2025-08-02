@@ -1,0 +1,65 @@
+{
+  "id": "9296ae43-35cb-445f-9ab4-30e15fe2990c",
+  "model": "sonar-pro",
+  "created": 1752341501,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_v1",
+    "https://wikidevi.wi-cat.ru/ZyXEL",
+    "https://openwrt.org/toh/hwdata/zyxel/zyxel_keenetic_start_ii",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/hwdata/zyxel/zyxel_keenetic_start"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL Keenetic - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL",
+      "date": "2025-01-16",
+      "last_updated": "2025-06-01"
+    },
+    {
+      "title": "ZyXEL Keenetic Start II - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zyxel/zyxel_keenetic_start_ii",
+      "date": "2025-05-14",
+      "last_updated": "2025-05-18"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Keenetic Start - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zyxel/zyxel_keenetic_start",
+      "date": "2025-06-06",
+      "last_updated": "2023-09-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for ZyXEL Keenetic v1[1]\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

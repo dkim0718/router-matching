@@ -1,0 +1,65 @@
+{
+  "id": "e3d028e5-a171-4a57-a363-0ddf8968020e",
+  "model": "sonar-pro",
+  "created": 1752341147,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 98,
+    "total_tokens": 160,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Gateworks_Ventana_GW5200",
+    "https://techinfodepot.shoutwiki.com/wiki/DeWalt_DCT100",
+    "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5200-single-board-computer/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/DeWalt_DCT100"
+  ],
+  "search_results": [
+    {
+      "title": "Gateworks Ventana GW5200",
+      "url": "https://wikidevi.wi-cat.ru/Gateworks_Ventana_GW5200",
+      "date": "2020-02-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DeWalt DCT100 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/DeWalt_DCT100",
+      "date": "2017-11-27",
+      "last_updated": null
+    },
+    {
+      "title": "Ventana GW5200 Single Board Computer",
+      "url": "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5200-single-board-computer/",
+      "date": null,
+      "last_updated": "2025-05-25"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "DeWalt DCT100",
+      "url": "https://wikidevi.wi-cat.ru/DeWalt_DCT100",
+      "date": "2021-01-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No dedicated FCCID found for the Gateworks Ventana GW5200 main board. However, compatible wireless modules (e.g., Compex WLE200N2-23, Compex WLE200N5-23-ESD) that may be installed in the GW5200 carry their own FCCIDs: TK4WLE200N2-23; XQ8WLE200N5-23ESD[5].\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

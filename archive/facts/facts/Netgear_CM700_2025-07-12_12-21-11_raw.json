@@ -1,0 +1,65 @@
+{
+  "id": "909587b7-01b0-4d8b-8ee5-2a23d73b7d14",
+  "model": "sonar-pro",
+  "created": 1752337271,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/netgear",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://community.netgear.com/discussions/home-cable-modems-routers/cannot-locate-network-name/1827289"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "NETGEAR Device Database",
+      "url": "https://device.report/netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Cannot locate network name",
+      "url": "https://community.netgear.com/discussions/home-cable-modems-routers/cannot-locate-network-name/1827289",
+      "date": "2019-11-21",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY318300316  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

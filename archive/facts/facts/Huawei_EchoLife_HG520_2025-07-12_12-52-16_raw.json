@@ -1,0 +1,65 @@
+{
+  "id": "ba29d134-5a42-48c6-9ae9-2ca8ec945d98",
+  "model": "sonar-pro",
+  "created": 1752339136,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/QISHG520B/Label/Label-966526",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2ATEYWS7100",
+    "https://wikidevi.wi-cat.ru/Huawei"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei Technologies Home Gateway - HG520B - FCC ID",
+      "url": "https://fccid.io/QISHG520B/Label/Label-966526",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID 2ATEYWS7100",
+      "url": "https://fcc.report/FCC-ID/2ATEYWS7100",
+      "date": null,
+      "last_updated": "2023-11-12"
+    },
+    {
+      "title": "Huawei - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei",
+      "date": "2020-08-26",
+      "last_updated": "2024-09-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISHG520B  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

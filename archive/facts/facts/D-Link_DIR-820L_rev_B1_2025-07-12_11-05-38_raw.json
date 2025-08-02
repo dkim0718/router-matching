@@ -1,0 +1,65 @@
+{
+  "id": "178c857a-7ce6-423c-a219-1f6530d30bed",
+  "model": "sonar-pro",
+  "created": 1752332737,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://fccid.io/KA2IR820LA1/Label/Label-pdf-1916265",
+    "https://deviwiki.com/wiki/D-Link_DIR-820L_rev_A1",
+    "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+    "https://fcc.report/FCC-ID/APYHRO00288/4911814.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D Link Wireless AC1000 Dual Band Cloud Router - FCC ID",
+      "url": "https://fccid.io/KA2IR820LA1/Label/Label-pdf-1916265",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-820L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-820L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "[PDF] FCC RF Test Report",
+      "url": "https://fcc.report/FCC-ID/APYHRO00288/4911814.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR820LB1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

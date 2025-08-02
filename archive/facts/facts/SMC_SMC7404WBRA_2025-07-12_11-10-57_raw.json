@@ -1,0 +1,65 @@
+{
+  "id": "94ccd3c1-2aee-49ea-87a0-d73467a97af2",
+  "model": "sonar-pro",
+  "created": 1752333057,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/hed7404wbraacc/321607.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://manuals.plus/m/d2a271ceff317cf3291ee43d6f349ca9313ff9bb9f8dbd0b0d2c8c8062c8ca9e",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] SMC FCC DOC - FCC Report",
+      "url": "https://fcc.report/FCC-ID/hed7404wbraacc/321607.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Label and Location - Manuals.plus",
+      "url": "https://manuals.plus/m/d2a271ceff317cf3291ee43d6f349ca9313ff9bb9f8dbd0b0d2c8c8062c8ca9e",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/SMC - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+      "date": "2020-12-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HED7404WBRAACC  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

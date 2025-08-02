@@ -1,0 +1,65 @@
+{
+  "id": "53201a01-1b2c-4972-921a-a985f637d29d",
+  "model": "sonar-pro",
+  "created": 1752338378,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/BDNWL1100/1770868.pdf",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://fcc.report/FCC-ID/BDNWL1100/1770867.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/Ralink_RT5350"
+  ],
+  "search_results": [
+    {
+      "title": "Name/Title: Paul Prohodski / Director Quality Assurance - FCC Report",
+      "url": "https://fcc.report/FCC-ID/BDNWL1100/1770868.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "Confidentiality Request FCC ID : BDNWL1100 Product : Wireless-N ...",
+      "url": "https://fcc.report/FCC-ID/BDNWL1100/1770867.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Ralink RT5350 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Ralink_RT5350",
+      "date": "2018-02-07",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: BDNWL1100  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

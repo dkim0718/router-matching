@@ -1,0 +1,65 @@
+{
+  "id": "8592e304-bf35-40dd-80e9-763f8b5907eb",
+  "model": "sonar-pro",
+  "created": 1752338900,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 89,
+    "total_tokens": 153,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/manual/711145",
+    "https://fccid.io/TE7E4",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fccid.io/TE7WR841NXV9",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TP-LINK"
+  ],
+  "search_results": [
+    {
+      "title": "tp-link TL-WA1201 Wireless Gigabit Access Point Installation Guide",
+      "url": "https://device.report/manual/711145",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7E4 AC1200 Whole Home Mesh Wi-Fi System by TP-Link ...",
+      "url": "https://fccid.io/TE7E4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "FCC ID TE7WR841NXV9 - TP-Link Technologies Co., Ltd.",
+      "url": "https://fccid.io/TE7WR841NXV9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TP-LINK",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TP-LINK",
+      "date": "2018-12-04",
+      "last_updated": "2025-05-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine\n\nsources: [5]\n\nNo FCCID specifically for the **TP-LINK TL-WA3164EA** is present in the provided search results. The available sources contain FCCIDs for related TP-Link products but do not mention this exact model. If you have access to the device, you may find the FCCID on its label or in its management interface as per TP-Link documentation[3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

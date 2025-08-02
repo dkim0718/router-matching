@@ -1,0 +1,65 @@
+{
+  "id": "14b18559-ca17-4a87-8cfb-bbd167735f17",
+  "model": "sonar-pro",
+  "created": 1752339515,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 19,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-651BR_V1.0R",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-813DRU_V1.0R",
+    "https://www.trendnet.com/support/support-detail.asp?prod=190_TEW-651BR",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-651BR_V2.xR"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-651BR V1.0R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-651BR_V1.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TRENDnet TEW-813DRU V1.0R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-813DRU_V1.0R",
+      "date": null,
+      "last_updated": "2024-08-09"
+    },
+    {
+      "title": "N150 Wireless Home Router - TRENDnet TEW-651BR",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=190_TEW-651BR",
+      "date": "2017-07-28",
+      "last_updated": "2025-05-11"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-651BR V2.xR - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-651BR_V2.xR",
+      "date": null,
+      "last_updated": "2024-07-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW651BR  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

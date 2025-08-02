@@ -1,0 +1,65 @@
+{
+  "id": "922cc7b8-fb41-4561-9917-3a497abe57e9",
+  "model": "sonar-pro",
+  "created": 1752332394,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 22,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rb2011uias-2hnd",
+    "https://www.spy-shop.ro/fileuploader/download/download/?d=0&file=custom%2Fupload%2FManual_de_utilizare_Router_wireless_MikroTik_RB2011UIAS-2HND-IN.pdf",
+    "https://www.emtel.com.co/sites/default/files/MIKROTIK%202011%201705_RB2011UiAS-2HnD-IN.pdf",
+    "https://www.youtube.com/watch?v=rCidb1iMrJE",
+    "https://wdi.rfwel.com/wireless-devices-info/routerboard-rb2011uias-2hnd-in-mikrotik-router/"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: MikroTik RB2011UiAS-2HnD",
+      "url": "https://openwrt.org/toh/hwdata/mikrotik/mikrotik_rb2011uias-2hnd",
+      "date": "2025-05-17",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "[PDF] RB2011UiAS-2HnD-IN - Spy-Shop.ro",
+      "url": "https://www.spy-shop.ro/fileuploader/download/download/?d=0&file=custom%2Fupload%2FManual_de_utilizare_Router_wireless_MikroTik_RB2011UIAS-2HND-IN.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RB2011UiAS-2HnD-IN",
+      "url": "https://www.emtel.com.co/sites/default/files/MIKROTIK%202011%201705_RB2011UiAS-2HnD-IN.pdf",
+      "date": null,
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "MikroTik Router RB2011UiAS-IN | configure to access internet",
+      "url": "https://www.youtube.com/watch?v=rCidb1iMrJE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RouterBOARD RB2011UiAS-2HnD-IN MikroTik Router",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/routerboard-rb2011uias-2hnd-in-mikrotik-router/",
+      "date": "2011-01-01",
+      "last_updated": "2025-06-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB2011-2HND  \nsources: [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

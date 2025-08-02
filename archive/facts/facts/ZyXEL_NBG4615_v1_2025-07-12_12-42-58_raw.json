@@ -1,0 +1,65 @@
+{
+  "id": "422fb125-5478-4615-ba70-8f6e37e8989f",
+  "model": "sonar-pro",
+  "created": 1752338578,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_NBG4615_v2",
+    "http://prodotti.zyxel.it/USERSGUIDE/ZYXNBG-4615.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG4615_v1",
+    "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+    "https://fcc.report/FCC-ID/I88NBG4615/"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL NBG4615 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_NBG4615_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NBG4615 - Zyxel",
+      "url": "http://prodotti.zyxel.it/USERSGUIDE/ZYXNBG-4615.pdf",
+      "date": null,
+      "last_updated": "2024-12-20"
+    },
+    {
+      "title": "ZyXEL NBG4615 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG4615_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of ZyXEL Devices - Wireless Routers",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ZyXEL_Devices_-_Wireless_Routers",
+      "date": "2019-02-10",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "I88NBG4615 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88NBG4615/",
+      "date": "2011-01-19",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NBG4615  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c32ee201-955e-4572-b9f4-07201c90793c",
+  "model": "sonar-pro",
+  "created": 1752333851,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.downloads.netgear.com/files/GDC/RP614v3/RP614v3_ds_08Dec04.pdf",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/PY3WGR614V2",
+    "https://fccid.io/PY321300545",
+    "https://fcc.report/company/Netgear-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RP614 - Web Safe Router with 4-port 10/100 Mbps Switch - Netgear",
+      "url": "https://www.downloads.netgear.com/files/GDC/RP614v3/RP614v3_ds_08Dec04.pdf",
+      "date": null,
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "PY3WGR614V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY3WGR614V2",
+      "date": "2003-07-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID PY321300545 NIGHTHAWK AXE7800 Tri-Band WiFi 6E ...",
+      "url": "https://fccid.io/PY321300545",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-05-02",
+      "last_updated": "2025-05-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

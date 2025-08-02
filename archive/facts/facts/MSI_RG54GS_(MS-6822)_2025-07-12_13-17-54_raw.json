@@ -1,0 +1,65 @@
+{
+  "id": "c8159c4a-d307-41a0-a8a3-19876aab7c15",
+  "model": "sonar-pro",
+  "created": 1752340674,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54GS_(MS-6822)",
+    "https://deviwiki.com/wiki/MSI_MP54GS_(MS-6818)",
+    "https://deviwiki.com/wiki/MSI_RG54GS_(MS-6822)",
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54G2_(MS-6848)",
+    "https://techinfodepot.shoutwiki.com/wiki/MSI_MP54GS_(MS-6818)"
+  ],
+  "search_results": [
+    {
+      "title": "MSI RG54GS (MS-6822) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54GS_(MS-6822)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSI MP54GS (MS-6818) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MSI_MP54GS_(MS-6818)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSI RG54GS (MS-6822)",
+      "url": "https://deviwiki.com/wiki/MSI_RG54GS_(MS-6822)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSI RG54G2 (MS-6848) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_RG54G2_(MS-6848)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MSI MP54GS (MS-6818) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MSI_MP54GS_(MS-6818)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I4L-MS6818  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9d28b4b0-6f86-44f6-996b-69a614570037",
+  "model": "sonar-pro",
+  "created": 1752333438,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7CR1900/Label/Label-info-Label-Location-3503187",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://fccid.io/TE7CR1900/User-Manual/CR1900-User-Manual-3503188",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_CR1900_v1.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Technologies AC1900 Wireless Daul Band DOSIS 3.0 ...",
+      "url": "https://fccid.io/TE7CR1900/Label/Label-info-Label-Location-3503187",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "CR1900 AC1900 Wireless Daul Band DOSIS 3.0 Cable ...",
+      "url": "https://fccid.io/TE7CR1900/User-Manual/CR1900-User-Manual-3503188",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TP-LINK CR1900 v1.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_CR1900_v1.x",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7CR1900  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7dbb38c2-6905-4c24-ac35-e3d4d1cd81c9",
+  "model": "sonar-pro",
+  "created": 1752341072,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PQRDS540-APDLAP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PQRDS540-APDL/User-Manual/Manual-462021",
+    "https://www.contec.com/products-services/computer-networking/flexlan-fx/fx-accesspoint/fx-ds540-apdl2-u/support/",
+    "https://fcc.report/FCC-ID/PQRDS540-APDLAP/814849.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID PQRDS540-APDLAP",
+      "url": "https://fcc.report/FCC-ID/PQRDS540-APDLAP",
+      "date": "2007-07-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DS540-APDL Wireless LAN Access Point User Manual A-46 ...",
+      "url": "https://fccid.io/PQRDS540-APDL/User-Manual/Manual-462021",
+      "date": "2004-08-20",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "Support / Downloads | FX-DS540-APDL2-U | PoE Micro access ...",
+      "url": "https://www.contec.com/products-services/computer-networking/flexlan-fx/fx-accesspoint/fx-ds540-apdl2-u/support/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] \u0441\u043b - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PQRDS540-APDLAP/814849.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PQRDS540-APDLAP  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

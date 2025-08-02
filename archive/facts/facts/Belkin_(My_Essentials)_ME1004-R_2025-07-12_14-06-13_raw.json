@@ -1,0 +1,65 @@
+{
+  "id": "73dbf820-8c10-44b0-8a35-ba23c6a1b345",
+  "model": "sonar-pro",
+  "created": 1752343573,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 24,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_(My_Essentials)_ME1004-R",
+    "https://wikidevi.wi-cat.ru/SerComm",
+    "https://deviwiki.com/wiki/Belkin_(My_Essentials)_ME1004-R",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v6"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin (My Essentials) ME1004-R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_(My_Essentials)_ME1004-R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SerComm - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SerComm",
+      "date": "2020-08-27",
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "Belkin (My Essentials) ME1004-R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_(My_Essentials)_ME1004-R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7230-4 v6 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v6",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7230C  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

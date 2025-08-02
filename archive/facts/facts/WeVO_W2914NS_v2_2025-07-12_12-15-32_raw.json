@@ -1,0 +1,65 @@
+{
+  "id": "bbf8e1d0-4ee7-4730-89b9-2622d7c72329",
+  "model": "sonar-pro",
+  "created": 1752336932,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/fe26364065a1477fa5807d147b24a481b2d4abc2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/MediaTek_MT7621",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/e82c8d6e20ab34f61621ec9ab7d16959d268124d?page=2"
+  ],
+  "search_results": [
+    {
+      "title": "hurricos/openwrt-mirror",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/fe26364065a1477fa5807d147b24a481b2d4abc2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MediaTek MT7621 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MediaTek_MT7621",
+      "date": "2021-09-24",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "hurricos/openwrt-mirror",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/e82c8d6e20ab34f61621ec9ab7d16959d268124d?page=2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR902AC\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

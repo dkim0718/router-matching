@@ -1,0 +1,65 @@
+{
+  "id": "4ebee29c-09e5-4b54-9758-d768bd44e973",
+  "model": "sonar-pro",
+  "created": 1752338635,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Actiontec_GT704WG_Rev._B",
+    "https://fcc.report/FCC-ID/LNQGT704",
+    "https://techinfodepot.shoutwiki.com/wiki/Actiontec_GT704WG",
+    "https://fccid.io/LNQGT704/Schematics/schematics-405543",
+    "https://forum.dd-wrt.com/forum/search.php?search_author=darkbalmunk&sid=12609065ad897d5065b686d84fa86beb"
+  ],
+  "search_results": [
+    {
+      "title": "Actiontec GT704WG Rev. B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Actiontec_GT704WG_Rev._B",
+      "date": "2008-07-11",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "lnqgt704 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/LNQGT704",
+      "date": "2004-03-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Actiontec GT704WG - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Actiontec_GT704WG",
+      "date": "2017-04-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "GT704 802.11b/g Wireless Gateway and Wireless Router ... - FCC ID",
+      "url": "https://fccid.io/LNQGT704/Schematics/schematics-405543",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Search",
+      "url": "https://forum.dd-wrt.com/forum/search.php?search_author=darkbalmunk&sid=12609065ad897d5065b686d84fa86beb",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQGT704WGB\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

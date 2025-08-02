@@ -1,0 +1,65 @@
+{
+  "id": "dfbb9ac6-d8f9-44c7-852f-e516fd3d1dc2",
+  "model": "sonar-pro",
+  "created": 1752335830,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/I88NBG420N",
+    "https://fccid.io/I88X550NHV2",
+    "https://device.report/m/e47c480651804eea6629c2274df0d475aefb21fd8a58b1c7f30e99fb3741b193.pdf",
+    "https://www.fcc.report/company/Zyxel-Communications-Corp",
+    "https://fccid.io/I88NBG416N"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID I88NBG420N Wireless N Router by ZyXEL ...",
+      "url": "https://fccid.io/I88NBG420N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID I88X550NHV2 High-gain Wireless N Gigabit Router by ...",
+      "url": "https://fccid.io/I88X550NHV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Test Report",
+      "url": "https://device.report/m/e47c480651804eea6629c2274df0d475aefb21fd8a58b1c7f30e99fb3741b193.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Communications Corporation - FCC Report",
+      "url": "https://www.fcc.report/company/Zyxel-Communications-Corp",
+      "date": "2024-07-19",
+      "last_updated": "2024-12-31"
+    },
+    {
+      "title": "FCC ID I88NBG416N Wireless N-lite Home Router by ZyXEL ...",
+      "url": "https://fccid.io/I88NBG416N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88X550NHV2\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

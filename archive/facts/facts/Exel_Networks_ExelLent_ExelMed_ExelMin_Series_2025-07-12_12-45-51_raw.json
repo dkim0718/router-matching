@@ -1,0 +1,65 @@
+{
+  "id": "f10951ef-89a6-4a62-b242-59b38e5bc764",
+  "model": "sonar-pro",
+  "created": 1752338751,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 21,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tn.gov/content/dam/tn/ecd/documents/grants-management/Broadband%20Infrastructure%20Location%20Data%20Job-Aid.pdf",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/svnnvr11hsw/5798228.pdf",
+    "https://www.fcc.gov/engineering-technology/laboratory-division/general/equipment-authorization"
+  ],
+  "search_results": [
+    {
+      "title": "Broadband Infrastructure Location Data",
+      "url": "https://www.tn.gov/content/dam/tn/ecd/documents/grants-management/Broadband%20Infrastructure%20Location%20Data%20Job-Aid.pdf",
+      "date": null,
+      "last_updated": "2025-02-17"
+    },
+    {
+      "title": "Supported Devices - DD-WRT | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Procedure Related Operations",
+      "url": "https://fcc.report/FCC-ID/svnnvr11hsw/5798228.pdf",
+      "date": null,
+      "last_updated": "2024-08-17"
+    },
+    {
+      "title": "Equipment Authorization",
+      "url": "https://www.fcc.gov/engineering-technology/laboratory-division/general/equipment-authorization",
+      "date": null,
+      "last_updated": "2024-09-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WAP2102; MQ4WAP2102  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

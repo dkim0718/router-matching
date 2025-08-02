@@ -1,0 +1,65 @@
+{
+  "id": "42270558-2b16-4fa2-ad7b-70991efbcb3e",
+  "model": "sonar-pro",
+  "created": 1752342649,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.dd-wrt.com/wiki/index.php/Talk:Supported_Devices/sortable",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://device.report/m/d53f7bc73b43667b030102f037a6f2f45bd64aed5b0f67e70337d2632f18e3d6_pdf",
+    "https://fcc.report/FCC-ID/SNR8300000000/506552.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Talk:Supported Devices/sortable - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Talk:Supported_Devices/sortable",
+      "date": "2009-11-26",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "2004142 ADI Engineering Pronghorn FCC Test Report R0.03.doc",
+      "url": "https://device.report/m/d53f7bc73b43667b030102f037a6f2f45bd64aed5b0f67e70337d2632f18e3d6_pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] 2004142 ADI Engineering Pronghorn FCC Test Report R0.03",
+      "url": "https://fcc.report/FCC-ID/SNR8300000000/506552.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SNR-830-00000-00  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

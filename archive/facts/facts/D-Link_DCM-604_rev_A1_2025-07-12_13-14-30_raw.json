@@ -1,0 +1,65 @@
+{
+  "id": "648b6c57-906a-4696-8ff3-b3424bfeae7b",
+  "model": "sonar-pro",
+  "created": 1752340470,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://global.dlink.com.sg/site_pdtpdfs/DCM-604/DCM-604_ds.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DCM-604_rev_A1",
+    "https://wikidevi.wi-cat.ru/List_of_DOCSIS_Cable_Modems",
+    "https://fcc.report/company/D-Link-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] VoIP EMBEDDED CABLE MODEM ROUTER - D-Link - Singapore",
+      "url": "https://global.dlink.com.sg/site_pdtpdfs/DCM-604/DCM-604_ds.pdf",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DCM-604 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCM-604_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of DOCSIS Cable Modems - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_DOCSIS_Cable_Modems",
+      "date": "2020-10-27",
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CM604A1  \nsources: [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

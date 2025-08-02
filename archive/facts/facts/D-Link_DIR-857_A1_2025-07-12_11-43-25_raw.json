@@ -1,0 +1,65 @@
+{
+  "id": "c8d8b27e-cc15-47d0-b65e-a44a11119d60",
+  "model": "sonar-pro",
+  "created": 1752335005,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.de/dir/dir-857/documentation/DIR-857_reva_man_en_Manual.pdf",
+    "https://fcc.report/FCC-ID/KA2WR932CF1",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-857-hd-media-router-3000-reviewed/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-857"
+  ],
+  "search_results": [
+    {
+      "title": "User Manual - DLink FTP",
+      "url": "https://ftp.dlink.de/dir/dir-857/documentation/DIR-857_reva_man_en_Manual.pdf",
+      "date": "2011-10-25",
+      "last_updated": "2024-12-28"
+    },
+    {
+      "title": "KA2WR932CF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2WR932CF1",
+      "date": "2021-06-23",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "D-Link DIR-857 HD Media Router 3000 Reviewed",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dir-857-hd-media-router-3000-reviewed/",
+      "date": "2022-10-21",
+      "last_updated": "2024-09-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DIR-857",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-857",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR857MO1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

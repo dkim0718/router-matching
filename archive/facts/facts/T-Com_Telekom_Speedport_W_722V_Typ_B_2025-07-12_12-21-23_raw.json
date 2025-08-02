@@ -1,0 +1,65 @@
+{
+  "id": "6f97d616-beb6-42dd-a885-b14a6eef7c7d",
+  "model": "sonar-pro",
+  "created": 1752337283,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 14,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W723V_Typ_B",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W722V_Typ_B",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W723V_Typ_A",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "T-Com Speedport W723V Typ B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W723V_Typ_B",
+      "date": "2009-01-01",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "T-Com Speedport W722V Typ B - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W722V_Typ_B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T-Com Speedport W723V Typ A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W723V_Typ_A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

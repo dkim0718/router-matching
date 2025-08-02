@@ -1,0 +1,65 @@
+{
+  "id": "ef3c79e4-bde6-48a0-8805-601b7fe92cd0",
+  "model": "sonar-pro",
+  "created": 1752340877,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manualslib.com/manual/1599735/4ipnet-Hsg100.html",
+    "https://techinfodepot.shoutwiki.com/wiki/4ipnet_HSG200",
+    "https://www.4gon.co.uk/4ipnet-hsg200-p-4965.html",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.intelek.cz/db/repository.nsf/v/532D16120DD9FFD6C12578FC0044E9EB/$file/HSG200_v1.10_Manual_EN.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "4IPNET HSG100 Quick Installation Manual - Gateway - ManualsLib",
+      "url": "https://www.manualslib.com/manual/1599735/4ipnet-Hsg100.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "4ipnet HSG200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/4ipnet_HSG200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "4ipnet HSG200 Wireless Hotspot Gateway - 4Gon",
+      "url": "https://www.4gon.co.uk/4ipnet-hsg200-p-4965.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] HSG200 V1.10 - Intelek",
+      "url": "https://www.intelek.cz/db/repository.nsf/v/532D16120DD9FFD6C12578FC0044E9EB/$file/HSG200_v1.10_Manual_EN.pdf",
+      "date": null,
+      "last_updated": "2023-10-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VZ9080001  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

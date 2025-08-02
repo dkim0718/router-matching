@@ -1,0 +1,65 @@
+{
+  "id": "c928b0fa-8e08-4fbd-ba69-a7e7b0a8806a",
+  "model": "sonar-pro",
+  "created": 1752343073,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PY318300430",
+    "https://deviwiki.com/wiki/Netgear_CG3000v2",
+    "https://deviwiki.com/wiki/Netgear_CG3000D",
+    "https://fccid.io",
+    "https://fcc.report/FCC-ID/PY321300543"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID PY318300430 NIGHTHAWK AX4 AX3000 4-Stream ...",
+      "url": "https://fccid.io/PY318300430",
+      "date": "2019-01-30",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Netgear CG3000v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_CG3000v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear CG3000D",
+      "url": "https://deviwiki.com/wiki/Netgear_CG3000D",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY321300543 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY321300543",
+      "date": "2022-02-09",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY309300119  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

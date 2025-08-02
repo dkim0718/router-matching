@@ -1,0 +1,65 @@
+{
+  "id": "f93b26dd-1a03-4424-bbfd-d1532324d349",
+  "model": "sonar-pro",
+  "created": 1752341757,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 72,
+    "total_tokens": 134,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gateworks/Wired",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wiki.dd-wrt.com/wiki/index.php/Gateworks_Avila_Network_Processor_GW2348",
+    "https://techinfodepot.shoutwiki.com/wiki/Intel/Intel_XScale_Processors",
+    "https://wikidevi.wi-cat.ru/Intel/Intel_XScale_Processors"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Gateworks/Wired",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gateworks/Wired",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Gateworks Avila/Cambria Installation - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Gateworks_Avila_Network_Processor_GW2348",
+      "date": "2010-04-30",
+      "last_updated": "2024-11-08"
+    },
+    {
+      "title": "Intel XScale Processors - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intel/Intel_XScale_Processors",
+      "date": "2009-10-02",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "Intel/Intel XScale Processors - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intel/Intel_XScale_Processors",
+      "date": "2018-05-06",
+      "last_updated": "2025-01-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [1]; [4]; [5]\n\nThe available sources do not list any FCC ID for the Gateworks Avila GW2342. All referenced technical databases and processor indexes describe the product as a single-board computer but explicitly state \"none\" or do not provide an FCC ID[1][4][5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

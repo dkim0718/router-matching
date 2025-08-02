@@ -1,0 +1,65 @@
+{
+  "id": "c1af9da4-cd3a-4d25-8273-d50a91696a2b",
+  "model": "sonar-pro",
+  "created": 1752341335,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/I88NWD310N",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://openwrt.org/toh/hwdata/zyxel/zyxel_nsa310b",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/ZyXEL"
+  ],
+  "search_results": [
+    {
+      "title": "I88NWD310N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88NWD310N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL NSA310b - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/zyxel/zyxel_nsa310b",
+      "date": "2025-04-09",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL",
+      "date": "2025-01-16",
+      "last_updated": "2025-06-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "008e2ed4-7caf-4a9e-bde4-171858b23b53",
+  "model": "sonar-pro",
+  "created": 1752343229,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX7000",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PY314200280/User-Manual/User-Manual-rev-pdf-2466750"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear EX7000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX7000",
+      "date": "2014-12-08",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "14200280 AC1900 WiFi Range Extender User Manual rev ...",
+      "url": "https://fccid.io/PY314200280/User-Manual/User-Manual-rev-pdf-2466750",
+      "date": "2014-12-08",
+      "last_updated": "2024-09-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY314200280  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

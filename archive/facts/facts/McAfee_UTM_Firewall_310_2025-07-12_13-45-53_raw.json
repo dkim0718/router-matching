@@ -1,0 +1,65 @@
+{
+  "id": "4b2268d8-334d-4b4b-ac5b-785339b1ef10",
+  "model": "sonar-pro",
+  "created": 1752342353,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 70,
+    "total_tokens": 132,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.industry-plaza.com/mcafee-unified-threat-management-utm-f-p86899.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://picclick.co.uk/Computers-Tablets-Networking/Enterprise-Networking-Servers/Firewall-VPN-Devices/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/RI7ME310M1WX"
+  ],
+  "search_results": [
+    {
+      "title": "McAfee Unified Threat Management (UTM) Firewall",
+      "url": "https://www.industry-plaza.com/mcafee-unified-threat-management-utm-f-p86899.html",
+      "date": null,
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Firewall & VPN Devices, Enterprise Networking, Servers ...",
+      "url": "https://picclick.co.uk/Computers-Tablets-Networking/Enterprise-Networking-Servers/Firewall-VPN-Devices/",
+      "date": "2012-02-16",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "RI7ME310M1WX - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RI7ME310M1WX",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in search results.\n\nsources: [1][2][3][4][5]\n\nNo verified FCC ID could be located for the McAfee UTM Firewall 310 in the provided search results. To find an FCC ID, physically inspect the device for a label or consult official McAfee hardware documentation or FCC databases directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7393a348-ad81-459e-bcf5-539719b34f81",
+  "model": "sonar-pro",
+  "created": 1752343179,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.manua.ls/edimax/br-6104k/manual",
+    "https://setuprouter.com/router/edimax/br-6104k/manuals.htm",
+    "https://fcc.report/FCC-ID/NDD9573361403",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6104K",
+    "https://www.edimax.com/edimax/mw/cufiles/files/download/datasheet/transfer/Wire/BR-6104K/BR-6104K.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "User manual Edimax BR-6104K (English - 48 pages)",
+      "url": "https://www.manua.ls/edimax/br-6104k/manual",
+      "date": "2024-07-08",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "Edimax BR-6104K User Manual - SetupRouter.com",
+      "url": "https://setuprouter.com/router/edimax/br-6104k/manuals.htm",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID NDD9573361403",
+      "url": "https://fcc.report/FCC-ID/NDD9573361403",
+      "date": "2016-05-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax BR-6104K - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6104K",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Broadband Router",
+      "url": "https://www.edimax.com/edimax/mw/cufiles/files/download/datasheet/transfer/Wire/BR-6104K/BR-6104K.pdf",
+      "date": null,
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9573361403  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

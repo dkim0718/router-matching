@@ -1,0 +1,65 @@
+{
+  "id": "1d152c86-7797-4fe3-be71-c4ee58ee76a3",
+  "model": "sonar-pro",
+  "created": 1752337033,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://9to5google.com/2014/06/18/new-google-fiber-tv-box-passes-through-the-fcc/",
+    "https://wikidevi.wi-cat.ru/List_of_STB_devices",
+    "https://zatznotfunny.com/2014-06/2nd-gen-google-fiber-set-top-box-nears-release/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Google_Fiber_TV_Box_(GFHD100)"
+  ],
+  "search_results": [
+    {
+      "title": "New Google Fiber TV box passes through the FCC - 9to5Google",
+      "url": "https://9to5google.com/2014/06/18/new-google-fiber-tv-box-passes-through-the-fcc/",
+      "date": "2014-06-18",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "List of STB devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_STB_devices",
+      "date": "2018-11-10",
+      "last_updated": "2024-11-08"
+    },
+    {
+      "title": "2nd Gen Google Fiber Set-Top Box Nears Release",
+      "url": "https://zatznotfunny.com/2014-06/2nd-gen-google-fiber-set-top-box-nears-release/",
+      "date": "2014-06-17",
+      "last_updated": "2025-03-30"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Google Fiber TV Box (GFHD100) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Google_Fiber_TV_Box_(GFHD100)",
+      "date": "2012-07-01",
+      "last_updated": "2025-03-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O6ZGFHD100  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

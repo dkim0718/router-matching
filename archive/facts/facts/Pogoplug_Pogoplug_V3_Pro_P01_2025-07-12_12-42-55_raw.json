@@ -1,0 +1,65 @@
+{
+  "id": "8b0536b7-e831-4a8c-85e3-3a34a7d3a2da",
+  "model": "sonar-pro",
+  "created": 1752338575,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 38,
+    "total_tokens": 106,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/PLX_Technology"
+  ],
+  "search_results": [
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01)",
+      "url": "https://wikidevi.wi-cat.ru/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2020-11-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Cloud Engines Pogoplug V3 (POGO-P21) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2023-05-05",
+      "last_updated": "2025-04-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PLX Technology",
+      "url": "https://wikidevi.wi-cat.ru/PLX_Technology",
+      "date": "2021-07-07",
+      "last_updated": "2024-10-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUIPOGOPLUG; VQF-RT3090-1T1R  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b09b5ad6-6044-4e7d-9543-99c00503c382",
+  "model": "sonar-pro",
+  "created": 1752334060,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.voipon.co.uk/documents/Vigor120-Series-UG.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek/Wired",
+    "https://www.best4systems.co.uk/draytek-vigor-120-adsl-ethernet-modem.html",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek",
+    "https://techinfodepot.shoutwiki.com/wiki/DrayTek_Vigor_120"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Vigor120 Series ADSL2/2+ Modem User's Guide - VoIPon",
+      "url": "https://www.voipon.co.uk/documents/Vigor120-Series-UG.pdf",
+      "date": null,
+      "last_updated": "2024-04-15"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/DrayTek/Wired - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek/Wired",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Draytek Vigor 120 ADSL Ethernet Modem | V120 - Best4Systems",
+      "url": "https://www.best4systems.co.uk/draytek-vigor-120-adsl-ethernet-modem.html",
+      "date": "2025-01-26",
+      "last_updated": "2025-01-26"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/DrayTek",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/DrayTek",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DrayTek Vigor 120 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/DrayTek_Vigor_120",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: DRADL01BV120  \nsources: [2];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

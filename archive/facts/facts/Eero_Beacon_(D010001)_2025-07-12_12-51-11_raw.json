@@ -1,0 +1,65 @@
+{
+  "id": "a4fe4146-2bd8-4019-be0d-e6b67dcdf74f",
+  "model": "sonar-pro",
+  "created": 1752339071,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.eero.com/hc/en-us/articles/115005333406-What-are-the-model-numbers-for-eero-and-eero-Beacon",
+    "https://fccid.io/2AEM4-D010001/Test-Report/DFS-Report-3626434",
+    "https://fccid.io/2AEM4-D010001",
+    "https://deviwiki.com/wiki/Eero_Home_(A010001)",
+    "https://techinfodepot.shoutwiki.com/wiki/Eero_Beacon_(D010001)"
+  ],
+  "search_results": [
+    {
+      "title": "What are the model numbers for eero and eero Beacon?",
+      "url": "https://support.eero.com/hc/en-us/articles/115005333406-What-are-the-model-numbers-for-eero-and-eero-Beacon",
+      "date": null,
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "D010001 WiFi Router / Access Point Test Report Emissions ...",
+      "url": "https://fccid.io/2AEM4-D010001/Test-Report/DFS-Report-3626434",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "eero . WiFi Router / Access Point D010001 FCC ID 2AEM4-D010001",
+      "url": "https://fccid.io/2AEM4-D010001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "eero Home (A010001) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Eero_Home_(A010001)",
+      "date": "2019-07-05",
+      "last_updated": "2025-04-22"
+    },
+    {
+      "title": "eero Beacon (D010001) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Eero_Beacon_(D010001)",
+      "date": "2017-11-20",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AEM4-D010001  \nsources: [2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

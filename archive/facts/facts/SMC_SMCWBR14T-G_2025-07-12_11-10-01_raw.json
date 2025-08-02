@@ -1,0 +1,65 @@
+{
+  "id": "64f1179a-9f11-41a3-8450-b3e34ed41dd8",
+  "model": "sonar-pro",
+  "created": 1752333001,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 48,
+    "total_tokens": 112,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SMC_SMCWBR14T-G",
+    "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+    "https://www.fimer.com/sites/default/files/CDD%20Product%20manual.pdf",
+    "https://www.newegg.com/smc-lg-ericsson-smcwbr14t-g-ieee-802-3-3u-ieee-802-11b-g/p/N82E16833129132"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14T-G - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14T-G",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Known incompatible devices - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Known_incompatible_devices",
+      "date": "2025-04-24",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "SMC SMCWBR14S-N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "Product manual CDD (concentrator data device)",
+      "url": "https://www.fimer.com/sites/default/files/CDD%20Product%20manual.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMCWBR14T-G Barricade G Wireless Broadband Router 2.4GHz ...",
+      "url": "https://www.newegg.com/smc-lg-ericsson-smcwbr14t-g-ieee-802-3-3u-ieee-802-11b-g/p/N82E16833129132",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWG4005E1  \nSources: DeviWiki SMC SMCWBR14T-G[1], DeviWiki SMC SMCWBR14S-N (model cross-reference)[3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

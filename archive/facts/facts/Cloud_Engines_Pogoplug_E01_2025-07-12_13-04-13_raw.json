@@ -1,0 +1,65 @@
+{
+  "id": "8421b357-7748-49a7-9781-26fbe7bca289",
+  "model": "sonar-pro",
+  "created": 1752339852,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+    "https://www.hardreset.info/devices/cloud-engines/cloud-engines-pogoplug-v4-a1-mobile/faq/manual/manual/",
+    "https://forum.doozan.com/read.php?3%2C28541",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_E01"
+  ],
+  "search_results": [
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2020-11-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Download Cloud Engines Pogoplug v4 A1 (Mobile) Manual",
+      "url": "https://www.hardreset.info/devices/cloud-engines/cloud-engines-pogoplug-v4-a1-mobile/faq/manual/manual/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Pogoplug E01 u-boot question",
+      "url": "https://forum.doozan.com/read.php?3%2C28541",
+      "date": "2016-06-13",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cloud Engines Pogoplug E01 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_E01",
+      "date": null,
+      "last_updated": "2024-05-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUIPOGOPLUG  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7cdaaaab-c949-4984-a564-a0ca01d89fa2",
+  "model": "sonar-pro",
+  "created": 1752334958,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2DWL700AP-A2/375522.pdf",
+    "https://fccid.io/KA2DWL700AP-A2/Schematics/Schematics-375525",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-700AP_rev_A2",
+    "https://fccid.io/KA2DWL700AP-A1",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link Corporation",
+      "url": "https://fcc.report/FCC-ID/KA2DWL700AP-A2/375522.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DWL700AP-A2 D-Link Air 2.4GHz Wireless Access Point ... - FCC ID",
+      "url": "https://fccid.io/KA2DWL700AP-A2/Schematics/Schematics-375525",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-700AP rev A2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-700AP_rev_A2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID KA2DWL700AP-A1 D-Link Air 2.4 GHz Wireless Access ...",
+      "url": "https://fccid.io/KA2DWL700AP-A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/D-Link - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/D-Link",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWL700AP-A2  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

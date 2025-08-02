@@ -1,0 +1,65 @@
+{
+  "id": "bc660f50-b4d8-4bdd-8ce1-ae3af1ccf4b9",
+  "model": "sonar-pro",
+  "created": 1752343618,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 38,
+    "total_tokens": 104,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate",
+    "https://wikidevi.wi-cat.ru/HooToo_TripMate_Elite",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.hardreset.info/devices/hootoo/hootoo-tripmate-elite/faq/default-ip/default-ip/",
+    "https://www.youtube.com/watch?v=HxhnGzARMek"
+  ],
+  "search_results": [
+    {
+      "title": "HooToo TripMate - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HooToo_TripMate",
+      "date": null,
+      "last_updated": "2025-02-20"
+    },
+    {
+      "title": "HooToo TripMate Elite - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/HooToo_TripMate_Elite",
+      "date": "2020-03-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "HooToo TripMate Elite Default IP, How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/hootoo/hootoo-tripmate-elite/faq/default-ip/default-ip/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HooToo TripMate Elite HT-TM04 Portable Router Review - YouTube",
+      "url": "https://www.youtube.com/watch?v=HxhnGzARMek",
+      "date": "2014-07-04",
+      "last_updated": "2024-11-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (no FCCID specified for HooToo HT-TM04 / TripMate Elite in available sources)\nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

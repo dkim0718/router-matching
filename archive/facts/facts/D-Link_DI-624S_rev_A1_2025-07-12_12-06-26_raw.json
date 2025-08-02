@@ -1,0 +1,65 @@
+{
+  "id": "df278151-8146-491b-972e-12d8a5af0419",
+  "model": "sonar-pro",
+  "created": 1752336386,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DI-624S_rev_B1",
+    "https://deviwiki.com/wiki/Global_Sun_WLMP2454-1A5",
+    "https://deviwiki.com/wiki/D-Link_DI-724U_rev_A1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://deviwiki.com/wiki/D-Link_DI-624S_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-624S rev B1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-624S_rev_B1",
+      "date": "2021-12-21",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "Global Sun WLMP2454-1A5 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Global_Sun_WLMP2454-1A5",
+      "date": "2013-11-02",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-724U rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-724U_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DI-624S rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-624S_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DI624SA1  \nsources: [2];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

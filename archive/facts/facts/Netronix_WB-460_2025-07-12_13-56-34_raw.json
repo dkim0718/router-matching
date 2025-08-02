@@ -1,0 +1,65 @@
+{
+  "id": "30b1527f-a7c2-41b3-a057-4911d2ed60d1",
+  "model": "sonar-pro",
+  "created": 1752342994,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 29,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/NOI-406-112503/RF-Exposure-Info/RF-Exposure-Calculation-384658.pdf",
+    "https://fcc.report/FCC-ID/NOI-406-112503/384656.pdf",
+    "https://wikidevi.wi-cat.ru/Netronix_WB-460",
+    "https://fcc.report/FCC-ID/NOIKBN604",
+    "https://fcc.report/company/Netronix-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "RF EXPOSURE REPORT - FCC ID",
+      "url": "https://fccid.io/NOI-406-112503/RF-Exposure-Info/RF-Exposure-Calculation-384658.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] pdf - FCC Report",
+      "url": "https://fcc.report/FCC-ID/NOI-406-112503/384656.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netronix WB-460",
+      "url": "https://wikidevi.wi-cat.ru/Netronix_WB-460",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "noikbn604 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NOIKBN604",
+      "date": "2021-08-08",
+      "last_updated": "2025-04-02"
+    },
+    {
+      "title": "Netronix Inc FCC Filings",
+      "url": "https://fcc.report/company/Netronix-Inc",
+      "date": "2024-11-15",
+      "last_updated": "2025-03-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NOI-460-112503; NOI-406-112503\nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

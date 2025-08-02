@@ -1,0 +1,65 @@
+{
+  "id": "20666f85-c4b2-46c5-9676-7c328d596062",
+  "model": "sonar-pro",
+  "created": 1752338093,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Xiaomi_MiWiFi_(R2D)",
+    "https://fccid.io/2AIMRRD23",
+    "https://fcc.report/FCC-ID/2AIMRMIWIFIR3D/3672719",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Xiaomi",
+    "https://device.report/beijing-xiaomi-electronics"
+  ],
+  "search_results": [
+    {
+      "title": "Xiaomi MiWiFi (R2D) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Xiaomi_MiWiFi_(R2D)",
+      "date": "2015-08-01",
+      "last_updated": "2024-12-31"
+    },
+    {
+      "title": "FCC ID 2AIMRRD23 Xiaomi Router AX3000T by Beijing Xiaomi ...",
+      "url": "https://fccid.io/2AIMRRD23",
+      "date": "2024-04-03",
+      "last_updated": "2024-10-14"
+    },
+    {
+      "title": "1742142R-RF-FCC-FCC Part15.407-Xiaomi Router-R3D- ...",
+      "url": "https://fcc.report/FCC-ID/2AIMRMIWIFIR3D/3672719",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Xiaomi",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Xiaomi",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Beijing Xiaomi Electronics Co., Ltd Device Database",
+      "url": "https://device.report/beijing-xiaomi-electronics",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

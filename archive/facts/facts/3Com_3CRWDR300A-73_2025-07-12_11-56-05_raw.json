@@ -1,0 +1,65 @@
+{
+  "id": "619f04fe-0da8-480e-b12a-a116eaa481cc",
+  "model": "sonar-pro",
+  "created": 1752335765,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWDR300A-73",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://community.hpe.com/t5/m-and-msm-series/3crwdr300a-73/td-p/2368851",
+    "https://device.report/advance-security/603",
+    "https://router-network.com/3com/3crwdr300a-73"
+  ],
+  "search_results": [
+    {
+      "title": "3Com 3CRWDR300A-73 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWDR300A-73",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "3CRWDR300A-73",
+      "url": "https://community.hpe.com/t5/m-and-msm-series/3crwdr300a-73/td-p/2368851",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "603 - Advance Security Inc",
+      "url": "https://device.report/advance-security/603",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3Com - 3CRWDR300A-73 Default Login and Password",
+      "url": "https://router-network.com/3com/3crwdr300a-73",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O9C-WL603  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

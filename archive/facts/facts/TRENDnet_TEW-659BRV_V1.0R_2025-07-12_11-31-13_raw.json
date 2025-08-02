@@ -1,0 +1,65 @@
+{
+  "id": "5633ba5e-4f6d-4439-b087-f4ee7d5463e6",
+  "model": "sonar-pro",
+  "created": 1752334273,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 24,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-659BRV_V1.0R",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/List_of_TRENDnet_Devices_-_Wireless_Router",
+    "https://wikidevi.wi-cat.ru/AMIT",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-659BRV V1.0R",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-659BRV_V1.0R",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of TRENDnet Devices - Wireless Router",
+      "url": "https://wikidevi.wi-cat.ru/List_of_TRENDnet_Devices_-_Wireless_Router",
+      "date": "2015-05-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AMIT - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AMIT",
+      "date": "2017-09-21",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW659BRV  \nsources: [3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

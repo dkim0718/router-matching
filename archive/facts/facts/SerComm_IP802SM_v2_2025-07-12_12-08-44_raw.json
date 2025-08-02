@@ -1,0 +1,65 @@
+{
+  "id": "d30702a3-d053-4ff6-ba8b-1a6cc2627376",
+  "model": "sonar-pro",
+  "created": 1752336524,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WGR101",
+    "https://fccid.io/P27IP806SM",
+    "https://deviwiki.com/wiki/SerComm_IP802SM_v1",
+    "https://deviwiki.com/wiki/Netgear_PCB_ID",
+    "https://fcc.report/FCC-ID/P27IP802SMV2"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WGR101 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WGR101",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sercomm Wireless Broadband Router IP806SM FCC ID P27IP806SM",
+      "url": "https://fccid.io/P27IP806SM",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SerComm IP802SM v1",
+      "url": "https://deviwiki.com/wiki/SerComm_IP802SM_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear PCB ID - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-04-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "P27IP802SMV2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/P27IP802SMV2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27IP802SMV2  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

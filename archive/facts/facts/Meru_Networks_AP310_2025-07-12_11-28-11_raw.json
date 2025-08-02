@@ -1,0 +1,65 @@
+{
+  "id": "784e5e5f-796e-4079-b047-96d1bcc4a5b7",
+  "model": "sonar-pro",
+  "created": 1752334091,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Meru_Networks_AP320",
+    "https://fcc.report/company/Meru-Networks-Inc",
+    "https://fcc.report/FCC-ID/RE7-PSM3X/1358366.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Meru_Networks_AP310",
+    "https://www.hardreset.info/devices/meru-networks/meru-networks-ap310/faq/default-ip/default-ip/"
+  ],
+  "search_results": [
+    {
+      "title": "Meru Networks AP320",
+      "url": "https://wikidevi.wi-cat.ru/Meru_Networks_AP320",
+      "date": "2022-09-19",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "Meru Networks Inc. FCC Filings",
+      "url": "https://fcc.report/company/Meru-Networks-Inc",
+      "date": "2015-02-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Chapter 2 Installing AP300",
+      "url": "https://fcc.report/FCC-ID/RE7-PSM3X/1358366.pdf",
+      "date": null,
+      "last_updated": "2025-03-06"
+    },
+    {
+      "title": "Meru Networks AP310 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Meru_Networks_AP310",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Meru Networks AP310 Default IP, How To",
+      "url": "https://www.hardreset.info/devices/meru-networks/meru-networks-ap310/faq/default-ip/default-ip/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RE7-AP300  \nsources: [1];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

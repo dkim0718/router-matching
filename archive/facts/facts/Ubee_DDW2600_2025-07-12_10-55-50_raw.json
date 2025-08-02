@@ -1,0 +1,65 @@
+{
+  "id": "5e857f07-b78b-4a15-a3f2-ec4f388b7e18",
+  "model": "sonar-pro",
+  "created": 1752332150,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 28,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/XCNDDW262",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubee_DDW2602",
+    "https://fccid.io/XCNDDW3600/Label/label-1205480",
+    "https://fccid.io/Q87-08177",
+    "https://wikidevi.wi-cat.ru/Ubee"
+  ],
+  "search_results": [
+    {
+      "title": "xcnddw262 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/XCNDDW262",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubee DDW2602 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubee_DDW2602",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DDW3600 TI 4830 Wireless Cable Modem Label Diagram ...",
+      "url": "https://fccid.io/XCNDDW3600/Label/label-1205480",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q87-08177 LINKSYS MAX-STREAM AC2600 MU-MIMO ...",
+      "url": "https://fccid.io/Q87-08177",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubee - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubee",
+      "date": "2019-05-10",
+      "last_updated": "2024-09-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to locate the exact FCCID for Ubee DDW2600 in the provided sources.\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

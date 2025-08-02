@@ -1,0 +1,65 @@
+{
+  "id": "ae26af12-bb29-4ff3-94f4-a0a175f5424c",
+  "model": "sonar-pro",
+  "created": 1752333447,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 15,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TD854W",
+    "https://deviwiki.com/wiki/TP-LINK_TD854W",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fccid.io/2AXJ4AX55",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TD_series"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TD854W - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TD854W",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TD854W - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TD854W",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-Link AX3000 Gigabit Wi-Fi 6 Router AX55 FCC ID 2AXJ4AX55",
+      "url": "https://fccid.io/2AXJ4AX55",
+      "date": "2021-09-01",
+      "last_updated": "2024-12-03"
+    },
+    {
+      "title": "TP-LINK TD series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TD_series",
+      "date": "2016-02-26",
+      "last_updated": "2025-04-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TD851W  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

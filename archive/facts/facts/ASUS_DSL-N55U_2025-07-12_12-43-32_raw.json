@@ -1,0 +1,65 @@
+{
+  "id": "ccd9bb74-7d4a-4359-a25c-0b8545ff21fe",
+  "model": "sonar-pro",
+  "created": 1752338612,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 22,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ASUS",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+    "https://router-network.com/asus/dsl-n55u-c1",
+    "https://www.asus.com/supportonly/dsln55u_c1/helpdesk_knowledge/",
+    "https://wikidevi.wi-cat.ru/List_of_ASUS_Devices_-_Wireless_Routers"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ASUS",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ASUS",
+      "date": "2016-07-01",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "ASUS PCB ID - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+      "date": "2021-02-17",
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "ASUS - DSL-N55U C1 Default Login and Password - Router Network",
+      "url": "https://router-network.com/asus/dsl-n55u-c1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DSL-N55U_C1 - Support - ASUS",
+      "url": "https://www.asus.com/supportonly/dsln55u_c1/helpdesk_knowledge/",
+      "date": "2025-03-21",
+      "last_updated": "2025-03-23"
+    },
+    {
+      "title": "List of ASUS Devices - Wireless Routers - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ASUS_Devices_-_Wireless_Routers",
+      "date": "2024-06-03",
+      "last_updated": "2025-03-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQDSL-G31, QMPM505\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

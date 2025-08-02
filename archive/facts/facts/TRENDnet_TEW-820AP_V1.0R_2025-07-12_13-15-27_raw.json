@@ -1,0 +1,65 @@
+{
+  "id": "a27d7dec-8241-40ec-91b1-872d1c4fb03a",
+  "model": "sonar-pro",
+  "created": 1752340527,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 20,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.trendnet.com/products/wifi/AC-access-points/AC433/TEW-820AP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/xu8tew820821/2370726.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-828DRU_V1.0R"
+  ],
+  "search_results": [
+    {
+      "title": "Wireless AC Easy-Upgrader - TRENDnet TEW-820AP",
+      "url": "https://www.trendnet.com/products/wifi/AC-access-points/AC433/TEW-820AP",
+      "date": null,
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC RF Exposure Report",
+      "url": "https://fcc.report/FCC-ID/xu8tew820821/2370726.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-828DRU V1.0R",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-828DRU_V1.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW820-821  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

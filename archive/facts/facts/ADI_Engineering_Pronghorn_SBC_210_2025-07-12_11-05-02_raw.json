@@ -1,0 +1,65 @@
+{
+  "id": "8a0af971-03eb-43ba-91af-a28300007148",
+  "model": "sonar-pro",
+  "created": 1752332702,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/SNR-830-00000-00/506561.pdf",
+    "https://fcc.report/FCC-ID/SNR-830-00000-00/506558.pdf",
+    "https://wiki.dd-wrt.com/wiki/index.php/Talk:Supported_Devices/sortable",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://infodepot.fandom.com/wiki/ADI_Engineering_Pronghorn_SBC_210"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] 2004142 ADI Engineering Pronghorn FCC Test Report R0.03",
+      "url": "https://fcc.report/FCC-ID/SNR-830-00000-00/506561.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2004142 ADI Engineering Pronghorn ...",
+      "url": "https://fcc.report/FCC-ID/SNR-830-00000-00/506558.pdf",
+      "date": "2006-03-24",
+      "last_updated": null
+    },
+    {
+      "title": "Talk:Supported Devices/sortable - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Talk:Supported_Devices/sortable",
+      "date": "2009-11-26",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ADI Engineering Pronghorn SBC 210 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/ADI_Engineering_Pronghorn_SBC_210",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SNR-830-00000-00  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

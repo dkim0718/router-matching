@@ -1,0 +1,65 @@
+{
+  "id": "adf5b987-8874-4738-8cce-fcd856b8ee1f",
+  "model": "sonar-pro",
+  "created": 1752337821,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/MikroTik",
+    "https://www.cyberbajt.com/product/7324/hex-rb750gr2.html",
+    "https://fccid.io/TV7",
+    "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_hEX_(RB750Gr2)",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik",
+      "date": "2024-07-27",
+      "last_updated": "2025-05-27"
+    },
+    {
+      "title": "hEX (RB750Gr2) - Cyberbajt Wireless, Fiber, MikroTik Ubiquiti, WiFi ...",
+      "url": "https://www.cyberbajt.com/product/7324/hex-rb750gr2.html",
+      "date": null,
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "Mikrotikls SIA FCC ID Applications (TV7)",
+      "url": "https://fccid.io/TV7",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik RouterBOARD hEX (RB750Gr2) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/MikroTik_RouterBOARD_hEX_(RB750Gr2)",
+      "date": "2015-11-07",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "MikroTik/FCC ID",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed for RB750Gr2 (hEX)\nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

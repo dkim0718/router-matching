@@ -1,0 +1,65 @@
+{
+  "id": "efdea7ba-aa38-4868-8426-1236f0dd0e11",
+  "model": "sonar-pro",
+  "created": 1752341269,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/XPYUBX18ZO01/5970304",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2A7H7-GY0301",
+    "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/a74fd570a23f2226afcf63f92f22bcb9df37beee/target?page=3",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ubee"
+  ],
+  "search_results": [
+    {
+      "title": "ID Label/Location Info - XPYUBX18ZO01",
+      "url": "https://fcc.report/FCC-ID/XPYUBX18ZO01/5970304",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "2A7H7-GY0301 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2A7H7-GY0301",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "hurricos/openwrt-mirror",
+      "url": "https://git.laboratoryb.org/hurricos/openwrt-mirror/commits/commit/a74fd570a23f2226afcf63f92f22bcb9df37beee/target?page=3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Ubee",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ubee",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2A7H7-GY0301\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

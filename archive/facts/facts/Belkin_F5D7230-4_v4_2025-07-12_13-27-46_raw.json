@@ -1,0 +1,65 @@
+{
+  "id": "0705762c-f15a-4643-8f9b-0f3b7f805697",
+  "model": "sonar-pro",
+  "created": 1752341266,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D7234A/467852.pdf",
+    "https://deviwiki.com/wiki/Belkin_F5D7230-4_v2",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v8",
+    "https://deviwiki.com/wiki/Belkin_F5D7230-4_v1",
+    "https://deviwiki.com/wiki/Belkin_F5D7230-4_vA"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] PDF - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7234A/467852.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7230-4 v2",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D7230-4_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D7230-4 v8 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7230-4_v8",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D7230-4 v1",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D7230-4_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D7230-4 vA - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D7230-4_vA",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D7234A  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

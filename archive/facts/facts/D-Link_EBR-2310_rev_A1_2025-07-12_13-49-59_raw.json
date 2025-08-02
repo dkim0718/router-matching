@@ -1,0 +1,65 @@
+{
+  "id": "be52e02b-026d-4cd6-a575-cb9a6304e444",
+  "model": "sonar-pro",
+  "created": 1752342598,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 23,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.newegg.com/d-link-ebr-2310-10-100mbps/p/N82E16833127091",
+    "https://support.dlink.com/resource/products/EBR-2310/",
+    "http://legacyfiles.us.dlink.com/EBR-2310/REVB/EBR-2310_REVB_DATASHEET_1.00_EN.PDF",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_WBR-2310_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link EBR-2310 10/100Mbps Ethernet Broadband Router - Newegg",
+      "url": "https://www.newegg.com/d-link-ebr-2310-10-100mbps/p/N82E16833127091",
+      "date": "2007-01-31",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "support.dlink.com - /resource/products/EBR-2310/",
+      "url": "https://support.dlink.com/resource/products/EBR-2310/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] D-Link Ethernet Broadband Router (EBR-2310)",
+      "url": "http://legacyfiles.us.dlink.com/EBR-2310/REVB/EBR-2310_REVB_DATASHEET_1.00_EN.PDF",
+      "date": null,
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link WBR-2310 rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_WBR-2310_rev_B1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available in provided sources\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

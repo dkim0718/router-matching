@@ -1,0 +1,65 @@
+{
+  "id": "d78129e9-a6b4-436c-9192-4dc4bfd38520",
+  "model": "sonar-pro",
+  "created": 1752341204,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/AirTight_Networks_C-75-E",
+    "https://wikidevi.wi-cat.ru/Lite-On",
+    "https://deviwiki.com/wiki/AirTight_Networks_C-75",
+    "https://fccid.io/TOR-C75/User-Manual/User-Manual-2220273",
+    "https://techinfodepot.shoutwiki.com/wiki/AirTight_Networks_C-75-E"
+  ],
+  "search_results": [
+    {
+      "title": "AirTight Networks C-75-E - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/AirTight_Networks_C-75-E",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Lite-On",
+      "url": "https://wikidevi.wi-cat.ru/Lite-On",
+      "date": "2022-11-15",
+      "last_updated": "2025-01-09"
+    },
+    {
+      "title": "AirTight Networks C-75 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/AirTight_Networks_C-75",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "C75 AirTight Access Point User Manual C-75 Installation ...",
+      "url": "https://fccid.io/TOR-C75/User-Manual/User-Manual-2220273",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AirTight Networks C-75-E - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AirTight_Networks_C-75-E",
+      "date": null,
+      "last_updated": "2024-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TOR-C75  \nsources: [1];[2];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

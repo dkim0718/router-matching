@@ -1,0 +1,65 @@
+{
+  "id": "b1a6eb93-694b-475c-8995-a129d5015e50",
+  "model": "sonar-pro",
+  "created": 1752334853,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://static.tp-link.com/res/down/doc/TL-MR3420_V2_UG.pdf",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-MR3420_v2",
+    "https://deviwiki.com/wiki/TP-LINK_TL-MR3420_v2",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR3420_v2"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] TL-MR3420 3G/4G Wireless N Router - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-MR3420_V2_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "TP-LINK TL-MR3420 v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-MR3420_v2",
+      "date": "2020-03-31",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "TP-LINK TL-MR3420 v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-MR3420_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK TL-MR3420 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-MR3420_v2",
+      "date": "2012-10-30",
+      "last_updated": "2025-03-31"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7MR3420V2  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

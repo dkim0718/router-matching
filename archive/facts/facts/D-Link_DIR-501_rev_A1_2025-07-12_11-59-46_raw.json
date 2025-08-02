@@ -1,0 +1,65 @@
+{
+  "id": "7b7048c4-4721-4de0-980c-0b8ff9239f2d",
+  "model": "sonar-pro",
+  "created": 1752335986,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-501_rev_A1",
+    "https://support.elmark.com.pl/moxa/products/Moduly_ioLogik/ioLogik-E2212/certyfikaty/ioLogic-E2212-2007.06.14_CE%20Test%20Report-Industrial.pdf",
+    "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-501 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-501_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Certificate of Compliance",
+      "url": "https://support.elmark.com.pl/moxa/products/Moduly_ioLogik/ioLogik-E2212/certyfikaty/ioLogic-E2212-2007.06.14_CE%20Test%20Report-Industrial.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-605L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR501A1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

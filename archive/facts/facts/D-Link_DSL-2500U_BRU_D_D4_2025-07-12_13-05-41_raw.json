@@ -1,0 +1,65 @@
+{
+  "id": "04ac886b-47b3-4937-8c70-ff4bbf30e6f8",
+  "model": "sonar-pro",
+  "created": 1752339941,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 18,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://ftp.dlink.ru/pub/ADSL/DSL-2500U_BRU_C/Description/DSL-2500U_C1_Manual_1.00.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U/BRU/DB",
+    "https://mybroadband.co.za/forum/threads/d-link-dsl-2500u-modem.235851/",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Table of Contents D-Link DSL-2500U User Manual 1",
+      "url": "https://ftp.dlink.ru/pub/ADSL/DSL-2500U_BRU_C/Description/DSL-2500U_C1_Manual_1.00.pdf",
+      "date": null,
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DSL-2500U/BRU/DB - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U/BRU/DB",
+      "date": "2012-03-18",
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "D-Link DSL-2500U Modem | MyBroadband Forum",
+      "url": "https://mybroadband.co.za/forum/threads/d-link-dsl-2500u-modem.235851/",
+      "date": "2010-05-27",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DSL-2640 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSL-2500U - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2500U",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

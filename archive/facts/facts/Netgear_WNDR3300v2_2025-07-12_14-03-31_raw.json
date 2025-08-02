@@ -1,0 +1,65 @@
+{
+  "id": "99339200-8d1d-423a-be8c-1e1c5ea564b0",
+  "model": "sonar-pro",
+  "created": 1752343411,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/ppqv523/4433450.pdf",
+    "https://wikidevi.wi-cat.ru/Netgear_WNDR3700v1",
+    "https://www.netgear.com/support/product/wndr3300v2/",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=446521&sid=ee528379cb1b31506f0bd4bb7a316e55"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/ppqv523/4433450.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNDR3700v1",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WNDR3700v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "WNDR3300v2 \u2014 N600 Wireless Dual Band Router - Netgear",
+      "url": "https://www.netgear.com/support/product/wndr3300v2/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "View topic - Netgear WNDR3300 v2 and WNDR3400 - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=446521&sid=ee528379cb1b31506f0bd4bb7a316e55",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY309300116  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

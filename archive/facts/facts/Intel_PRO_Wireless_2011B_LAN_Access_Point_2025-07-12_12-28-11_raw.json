@@ -1,0 +1,65 @@
+{
+  "id": "62d8a983-2731-4780-bfca-4e9cb730cb2b",
+  "model": "sonar-pro",
+  "created": 1752337691,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 25,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Intel_PRO/Wireless_2011B_LAN_PCI_Adapter",
+    "https://techinfodepot.shoutwiki.com/wiki/Intel_PRO/Wireless_2011B_LAN_USB_Device",
+    "https://deviwiki.com/wiki/Intel_PRO/Wireless_2011B_LAN_USB_Device",
+    "https://wikidevi.wi-cat.ru/Intel/List_of_Intel_Wireless_Devices",
+    "https://fcc.report/FCC-ID/PD9WCF2011BE/240144.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Intel PRO/Wireless 2011B LAN PCI Adapter - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Intel_PRO/Wireless_2011B_LAN_PCI_Adapter",
+      "date": "2021-11-09",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "Intel PRO/Wireless 2011B LAN USB Device - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intel_PRO/Wireless_2011B_LAN_USB_Device",
+      "date": "2001-09-20",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "Intel PRO/Wireless 2011B LAN USB Device - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Intel_PRO/Wireless_2011B_LAN_USB_Device",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "Intel/List of Intel Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/Intel/List_of_Intel_Wireless_Devices",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] WCF2011BE Regulatory label - FCC Report",
+      "url": "https://fcc.report/FCC-ID/PD9WCF2011BE/240144.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PD9AP2011BWLAN; H9PLA4131M\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

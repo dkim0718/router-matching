@@ -1,0 +1,65 @@
+{
+  "id": "2cdcf848-f46f-4864-8c3c-ebde566212ac",
+  "model": "sonar-pro",
+  "created": 1752343899,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 16,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_CM-32",
+    "https://dlcdnets.asus.com/pub/ASUS/nb/T100CHI/T100CHI_FCC.pdf?model=t1chi",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.asus.com/supportonly/cm-32/helpdesk_manual/"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS CM-32 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_CM-32",
+      "date": "2020-10-06",
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "[PDF] FCC DoC Test Report - ASUS",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/nb/T100CHI/T100CHI_FCC.pdf?model=t1chi",
+      "date": "2015-07-09",
+      "last_updated": "2024-10-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "CM-32 AC2600 - Support - ASUS",
+      "url": "https://www.asus.com/supportonly/cm-32/helpdesk_manual/",
+      "date": "2019-09-05",
+      "last_updated": "2025-03-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-CMBT00  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

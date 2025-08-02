@@ -1,0 +1,65 @@
+{
+  "id": "54fb73bb-82c3-4276-be89-6f4ccb185b5d",
+  "model": "sonar-pro",
+  "created": 1752332099,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://downloads.telmex.com/pdf/guia_modem_Technicolor_TG582n.pdf",
+    "https://fcc.report/FCC-ID/RSE-TG582N/1492450.pdf",
+    "https://openwrt.org/toh/hwdata/technicolor/technicolor_tg582n",
+    "https://fccid.io/RSE-TG582N/Label/Label-Location-1492451",
+    "https://techinfodepot.shoutwiki.com/wiki/Technicolor_TG582n_DANT-T"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Gu\u00eda modem Technicolor TG582n",
+      "url": "https://downloads.telmex.com/pdf/guia_modem_Technicolor_TG582n.pdf",
+      "date": null,
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "us: tmbdl01btg582n - fcc id: rse-tg582n ic",
+      "url": "https://fcc.report/FCC-ID/RSE-TG582N/1492450.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Technicolor TG582n DANT-1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/technicolor/technicolor_tg582n",
+      "date": "2025-05-27",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "Technicolor Delivery Technologies Belgium ADSL MODEM",
+      "url": "https://fccid.io/RSE-TG582N/Label/Label-Location-1492451",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Technicolor TG582n DANT-T - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Technicolor_TG582n_DANT-T",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RSE-TG582N\nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

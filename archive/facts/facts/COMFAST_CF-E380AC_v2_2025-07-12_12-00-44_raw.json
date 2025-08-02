@@ -1,0 +1,65 @@
+{
+  "id": "ca98c202-3a59-4ebe-b168-4d76a31f1f25",
+  "model": "sonar-pro",
+  "created": 1752336044,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/comfast/comfast_cf-e355ac_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/COMFAST_CF-E380AC_V2",
+    "https://techinfodepot.shoutwiki.com/wiki/COMFAST",
+    "https://aparcar.org/openwrt-devices/devices/comfast_cf-e380ac_v2/"
+  ],
+  "search_results": [
+    {
+      "title": "COMFAST CF-E355AC v2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/comfast/comfast_cf-e355ac_v2",
+      "date": "2025-05-14",
+      "last_updated": "2024-08-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "COMFAST CF-E380AC V2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/COMFAST_CF-E380AC_V2",
+      "date": null,
+      "last_updated": "2024-08-22"
+    },
+    {
+      "title": "COMFAST - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/COMFAST",
+      "date": null,
+      "last_updated": "2024-09-01"
+    },
+    {
+      "title": "Info about comfast_cf-e380ac_v2 | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/comfast_cf-e380ac_v2/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: OYR-CFE380AC\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

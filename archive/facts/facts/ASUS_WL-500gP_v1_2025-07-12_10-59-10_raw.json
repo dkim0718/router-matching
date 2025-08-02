@@ -1,0 +1,65 @@
+{
+  "id": "4e50f999-a2df-4828-a747-0e435430abd7",
+  "model": "sonar-pro",
+  "created": 1752332350,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_WL-500gP_v1",
+    "https://wikidevi.wi-cat.ru/List_of_ASUS_Wireless_Adapters",
+    "https://openwrt.org/toh/hwdata/asus/asus_wl-500gdeluxe",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS WL-500gP v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_WL-500gP_v1",
+      "date": "2022-09-17",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "List of ASUS Wireless Adapters - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ASUS_Wireless_Adapters",
+      "date": "2023-02-05",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "title": "ASUS WL-500g Deluxe - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/asus/asus_wl-500gdeluxe",
+      "date": "2025-05-13",
+      "last_updated": "2024-10-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Asus routers - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQWL500GP\nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

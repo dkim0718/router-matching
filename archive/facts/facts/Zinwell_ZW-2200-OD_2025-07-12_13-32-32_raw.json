@@ -1,0 +1,65 @@
+{
+  "id": "a250e84c-b265-49d0-bbeb-79eb69ed657f",
+  "model": "sonar-pro",
+  "created": 1752341552,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RIW-ZW-2200/741266.pdf",
+    "https://fcc.report/FCC-ID/RIW-ZW-2000-22",
+    "https://fccid.io/RIW-ZW-2000-22",
+    "https://fcc.report/company/Zinwell-Corp",
+    "https://fccid.io/RIW-ZW-2200"
+  ],
+  "search_results": [
+    {
+      "title": "ZINWELL CORPORATION Declaration of Conformity - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RIW-ZW-2200/741266.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RIW-ZW-2000-22 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RIW-ZW-2000-22",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID RIW-ZW-2000-22 - Zinwell Corporation",
+      "url": "https://fccid.io/RIW-ZW-2000-22",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zinwell Corporation FCC Filings",
+      "url": "https://fcc.report/company/Zinwell-Corp",
+      "date": "2024-10-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Zinwell 802.11 a/g WLAN Outdoor AP ZW-2200 FCC ID RIW-ZW-2200",
+      "url": "https://fccid.io/RIW-ZW-2200",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RIW-ZW-2200\n\nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

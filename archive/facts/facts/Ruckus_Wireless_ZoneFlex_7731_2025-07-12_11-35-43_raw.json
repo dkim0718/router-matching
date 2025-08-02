@@ -1,0 +1,65 @@
+{
+  "id": "a70d36c7-664a-45a3-90d1-f2e5894fab70",
+  "model": "sonar-pro",
+  "created": 1752334543,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/U2M-ZF7731/1182681.pdf",
+    "https://fccid.io/S9GR310/Label/Label-and-Label-Location-2807123",
+    "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+    "https://www.barcodesinc.com/ruckus/part-901-7731-us01.htm",
+    "https://wikidevi.wi-cat.ru/Ruckus_Wireless"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/U2M-ZF7731/1182681.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "R310 ZoneFlex R310 Access Point Label Diagram label Ruckus ...",
+      "url": "https://fccid.io/S9GR310/Label/Label-and-Label-Location-2807123",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Ruckus Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+      "date": "2020-05-04",
+      "last_updated": "2024-11-24"
+    },
+    {
+      "title": "Ruckus 901-7731-US01 Access Point - Barcodesinc.com",
+      "url": "https://www.barcodesinc.com/ruckus/part-901-7731-us01.htm",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ruckus_Wireless",
+      "date": "2024-11-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-ZF7731  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

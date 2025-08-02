@@ -1,0 +1,65 @@
+{
+  "id": "7f5168be-50b0-4d17-885e-2bc04519b8c1",
+  "model": "sonar-pro",
+  "created": 1752336625,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Proxim_ORiNOCO_AP-2000",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Proxim_Wireless",
+    "https://cybarcode.com/proxim/wireless/access_point/802_11a_b/ap-2000",
+    "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Lucent_ORiNOCO_AS-2D2000-23_QUERYdcb75df8159f7d50e63a76f9a7ee2fb2",
+    "https://device.report/fccid/imrwlpce508a"
+  ],
+  "search_results": [
+    {
+      "title": "Proxim ORiNOCO AP-2000 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Proxim_ORiNOCO_AP-2000",
+      "date": "2020-11-22",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Proxim ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Proxim_Wireless",
+      "date": "2020-12-24",
+      "last_updated": null
+    },
+    {
+      "title": "Proxim AP-2000 | David E. Spence, Inc., DBA Cybarcode",
+      "url": "https://cybarcode.com/proxim/wireless/access_point/802_11a_b/ap-2000",
+      "date": "2000-01-01",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "Lucent ORiNOCO AS-2000 - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Lucent_ORiNOCO_AS-2D2000-23_QUERYdcb75df8159f7d50e63a76f9a7ee2fb2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AP-2000 5GHz ORiNOCO CardBus NIC - device.report",
+      "url": "https://device.report/fccid/imrwlpce508a",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMRWLPCE508A  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

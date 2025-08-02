@@ -1,0 +1,65 @@
+{
+  "id": "c26a3ef6-c50c-4004-94cc-d374d238ae30",
+  "model": "sonar-pro",
+  "created": 1752342234,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 44,
+    "total_tokens": 104,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_CG3000",
+    "https://deviwiki.com/wiki/Netgear_CG3000v2",
+    "https://wikidevi.wi-cat.ru/Netgear_CG3000v2",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear CG3000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_CG3000",
+      "date": null,
+      "last_updated": "2025-02-09"
+    },
+    {
+      "title": "Netgear CG3000v2",
+      "url": "https://deviwiki.com/wiki/Netgear_CG3000v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-22"
+    },
+    {
+      "title": "Netgear CG3000v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_CG3000v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY309300119 (for Netgear CG3000); PY313300238 (for Netgear CG3000v2)\n\nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

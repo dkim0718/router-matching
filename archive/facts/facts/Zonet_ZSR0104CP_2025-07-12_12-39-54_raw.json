@@ -1,0 +1,65 @@
+{
+  "id": "bfa949fa-1a22-474f-b89f-ce6863d1e449",
+  "model": "sonar-pro",
+  "created": 1752338394,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 64,
+    "total_tokens": 126,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Zonet",
+    "https://www.manualslib.com/manual/719293/Zonet-Zsr0104cp.html",
+    "https://modem.tools/router/zonet/zsr0104cp",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Zonet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Zonet",
+      "date": null,
+      "last_updated": "2024-06-18"
+    },
+    {
+      "title": "Zonet ZSR0104CP User Manual",
+      "url": "https://www.manualslib.com/manual/719293/Zonet-Zsr0104cp.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZSR0104CP Zonet Default Router Login and Password",
+      "url": "https://modem.tools/router/zonet/zsr0104cp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly found in the provided search results. The available information for the Zonet ZSR0104CP in the TechInfoDepot database suggests there may be FCC certification and mentions internal/external images and a date, but does not list a specific FCCID[1].\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2d3bef72-5c05-4ce2-a027-4b0df7ce8650",
+  "model": "sonar-pro",
+  "created": 1752342789,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 129,
+    "total_tokens": 188,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://modemly.com/xiaomi-miwifi-nano-router-setup",
+    "https://fcc.report/company/Xiaomi-Communications-Co-L-T-D",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://fcc.report/FCC-ID/2AFZZR4A",
+    "https://wikidevi.wi-cat.ru/List_of_Xiaomi_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Xiaomi MiWiFi Nano Router Login and Password",
+      "url": "https://modemly.com/xiaomi-miwifi-nano-router-setup",
+      "date": null,
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Xiaomi Communications Co., Ltd. FCC Filings",
+      "url": "https://fcc.report/company/Xiaomi-Communications-Co-L-T-D",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID 2AFZZR4A",
+      "url": "https://fcc.report/FCC-ID/2AFZZR4A",
+      "date": "2021-04-14",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "List of Xiaomi Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Xiaomi_Wireless_Devices",
+      "date": "2025-01-24",
+      "last_updated": "2025-02-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no specific FCCID directly listed for the Xiaomi MiWiFi Nano (R1CL) in the provided sources. However, based on the closest matching information available, the device is referenced as \"Xiaomi MiWiFi Nano (R1CL)\" and described as a wireless router using the b/g/n standard, but the FCCID is not explicitly stated in the source[5]. Other Xiaomi routers, such as the R4A, have FCCID 2AFZZR4A[4], but this does not apply directly to the Nano/Nano R1CL model.\n\nsources: [4], [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

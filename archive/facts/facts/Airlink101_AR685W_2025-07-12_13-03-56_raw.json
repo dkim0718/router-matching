@@ -1,0 +1,65 @@
+{
+  "id": "09eca75f-65c4-4606-ad98-5f663dca4e08",
+  "model": "sonar-pro",
+  "created": 1752339836,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Airlink101_AR685W",
+    "https://www.manua.ls/airlink101/ar685w/manual",
+    "https://deviwiki.com/wiki/Intellinet_524490_Wireless_300N_4-Port_Router",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/Edimax_BR-6428n_v2_(%3F%3F)"
+  ],
+  "search_results": [
+    {
+      "title": "Airlink101 AR685W - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Airlink101_AR685W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "User manual AirLink101 AR685W (English - 81 pages)",
+      "url": "https://www.manua.ls/airlink101/ar685w/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Intellinet 524490 Wireless 300N 4-Port Router - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Intellinet_524490_Wireless_300N_4-Port_Router",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax BR-6428n v2 (??) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax_BR-6428n_v2_(%3F%3F)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9564281014  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

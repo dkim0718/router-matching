@@ -1,0 +1,65 @@
+{
+  "id": "0c6d85d7-7df5-42fb-bfc7-72bd5e7b5792",
+  "model": "sonar-pro",
+  "created": 1752331302,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.bhphotovideo.com/c/product/674471-REG/D_Link_DIR_601_DIR_601_Wireless_N_150Gbps_Home.html",
+    "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-600",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+    "https://deviwiki.com/wiki/D-Link_DIR-601_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-601 Wireless-N 150Mbps Home Router - B&H Photo",
+      "url": "https://www.bhphotovideo.com/c/product/674471-REG/D_Link_DIR_601_DIR_601_Wireless_N_150Gbps_Home.html",
+      "date": "2025-03-05",
+      "last_updated": "2025-03-05"
+    },
+    {
+      "title": "D-Link DIR-605L rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-605L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "D-Link DIR-600 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-600",
+      "date": "2020-04-09",
+      "last_updated": "2024-10-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-601 rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-601_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR601LA1  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

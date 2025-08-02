@@ -1,0 +1,65 @@
+{
+  "id": "a9a6e88f-0630-4de2-ad34-e647a34d1888",
+  "model": "sonar-pro",
+  "created": 1752336234,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 30,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.barcodesinc.com/media/pdf/Ruckus/zoneflex-7762-s.pdf",
+    "https://fccid.io/document.php?id=1604226",
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7762-S",
+    "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+    "https://fcc.report/FCC-ID/S9G-ZF7762X"
+  ],
+  "search_results": [
+    {
+      "title": "ZoneFlex\u2122 7762-S",
+      "url": "https://www.barcodesinc.com/media/pdf/Ruckus/zoneflex-7762-s.pdf",
+      "date": null,
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "Ruckus Wireless, . Zone Flex 7762 Access Point",
+      "url": "https://fccid.io/document.php?id=1604226",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ruckus Wireless ZoneFlex 7762-S - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_7762-S",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Ruckus Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Ruckus_Wireless_Devices",
+      "date": "2020-05-04",
+      "last_updated": "2024-11-24"
+    },
+    {
+      "title": "S9G-ZF7762X - FCC ID",
+      "url": "https://fcc.report/FCC-ID/S9G-ZF7762X",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9G-ZF7762X; U2M-ZF7762  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

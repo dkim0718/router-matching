@@ -1,0 +1,65 @@
+{
+  "id": "cef1c59e-b5b0-4465-abd3-4c8825c4fce5",
+  "model": "sonar-pro",
+  "created": 1752336718,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 32,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Askey_CHE106W-D17",
+    "https://techinfodepot.shoutwiki.com/wiki/Scientific_Atlanta_WebSTAR_DPR2320_v2_(%3F)",
+    "https://wikidevi.wi-cat.ru/Askey_CHE106W-D17",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://fcc.report/company/Askey-Computer-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "Askey CHE106W-D17",
+      "url": "https://deviwiki.com/wiki/Askey_CHE106W-D17",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Scientific Atlanta WebSTAR DPR2320 v2 (?) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Scientific_Atlanta_WebSTAR_DPR2320_v2_(%3F)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Askey CHE106W-D17",
+      "url": "https://wikidevi.wi-cat.ru/Askey_CHE106W-D17",
+      "date": "2020-03-19",
+      "last_updated": null
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Askey Computer Corp FCC Filings",
+      "url": "https://fcc.report/company/Askey-Computer-Corp",
+      "date": "2025-01-26",
+      "last_updated": "2025-03-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8N-DPR2320; H8N-DPR2320G  \nsources: [1]; [2]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7cf9766e-96d1-46c7-a1d5-c6fcab7ec786",
+  "model": "sonar-pro",
+  "created": 1752337771,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+    "https://fccid.io/KA2IR636LA1",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_N750",
+    "https://setuprouter.com/router/western-digital/mynet-n750/1068.pdf",
+    "https://www.youtube.com/watch?v=weFPuB6vevg"
+  ],
+  "search_results": [
+    {
+      "title": "Western Digital - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID KA2IR636LA1 Wireless N750 Dual Band Gigabit ...",
+      "url": "https://fccid.io/KA2IR636LA1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Western Digital My Net N750 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_N750",
+      "date": "2012-03-29",
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "My Net - N600, N750, and N900 Routers - SetupRouter.com",
+      "url": "https://setuprouter.com/router/western-digital/mynet-n750/1068.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WD MyNet N750 Wireless Router with FasTrack QoS ... - YouTube",
+      "url": "https://www.youtube.com/watch?v=weFPuB6vevg",
+      "date": "2012-10-31",
+      "last_updated": "2025-03-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-E2F  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

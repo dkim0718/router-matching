@@ -1,0 +1,65 @@
+{
+  "id": "8e0f8e93-1e1e-4c28-9da3-d51fed60ed56",
+  "model": "sonar-pro",
+  "created": 1752333130,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 23,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR841ND_v7.x",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR841N_v7.x",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR841ND",
+    "https://fccid.io/TE7WR841ND",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR841ND_v7.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR841ND v7.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR841ND_v7.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "TP-LINK TL-WR841N v7.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR841N_v7.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-28"
+    },
+    {
+      "title": "TP-LINK TL-WR841ND - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR841ND",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7WR841ND Wireless N Router by TP-Link Technologies ...",
+      "url": "https://fccid.io/TE7WR841ND",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR841ND v7.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR841ND_v7.x",
+      "date": "2018-06-09",
+      "last_updated": "2025-03-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR841NXV7  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9caed652-8356-4d9a-977f-b1e62c77ecdf",
+  "model": "sonar-pro",
+  "created": 1752343679,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 30,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/LDKESPRC2920",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://modemly.com/Cisco-RV042-v3-router-setup"
+  ],
+  "search_results": [
+    {
+      "title": "Toll for check FCC ID - Cisco Community",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ldkesprc2920 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/LDKESPRC2920",
+      "date": "2024-05-16",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cisco RV042 v3 Router Login and Password - Modemly",
+      "url": "https://modemly.com/Cisco-RV042-v3-router-setup",
+      "date": "2000-01-01",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The Cisco RV042 does not have an FCC ID because it does not contain any wireless capability[1]. sources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "66e76385-7c97-4938-9b19-494ca4abafb6",
+  "model": "sonar-pro",
+  "created": 1752343065,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Beeline_SmartBox_Turbo",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Beeline_SmartBox_One",
+    "https://techinfodepot.shoutwiki.com/wiki/Beeline_SmartBox_One"
+  ],
+  "search_results": [
+    {
+      "title": "Beeline SmartBox Turbo",
+      "url": "https://wikidevi.wi-cat.ru/Beeline_SmartBox_Turbo",
+      "date": "2022-02-02",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Beeline SmartBox One",
+      "url": "https://deviwiki.com/wiki/Beeline_SmartBox_One",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "Beeline SmartBox One - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Beeline_SmartBox_One",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

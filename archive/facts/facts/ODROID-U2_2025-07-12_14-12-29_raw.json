@@ -1,0 +1,65 @@
+{
+  "id": "5ab5a272-792c-4d1d-93f4-c1dbb835d75f",
+  "model": "sonar-pro",
+  "created": 1752343949,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 21,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ODROID",
+    "http://app2.osuosl.org:8090/projects/replicant/wiki/Exynos4412Devices.html",
+    "https://forum.odroid.com/viewtopic.php?t=38628",
+    "https://redmine.replicant.us/projects/replicant/wiki/Exynos4412Devices/89/diff",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "ODROID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ODROID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Exynos4412 Devices - Replicant",
+      "url": "http://app2.osuosl.org:8090/projects/replicant/wiki/Exynos4412Devices.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What's the best image to boot an old U2? - ODROID Forum",
+      "url": "https://forum.odroid.com/viewtopic.php?t=38628",
+      "date": "2020-04-28",
+      "last_updated": "2024-02-08"
+    },
+    {
+      "title": "Revision 89 - History - Exynos4412Devices - Replicant",
+      "url": "https://redmine.replicant.us/projects/replicant/wiki/Exynos4412Devices/89/diff",
+      "date": "2020-01-27",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AC7Z-ESPWROOMS2\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

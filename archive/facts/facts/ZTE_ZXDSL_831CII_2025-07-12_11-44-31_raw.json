@@ -1,0 +1,65 @@
+{
+  "id": "13722f2d-0ea3-4a1c-845e-b4adea8d782b",
+  "model": "sonar-pro",
+  "created": 1752335071,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZTE_ZXDSL_831II",
+    "https://fccid.io/Q78-ZXDSL831II",
+    "https://fcc.report/FCC-ID/Q78-ZXDSL831/1192231.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+    "https://wikidevi.wi-cat.ru/ZTE_ZXDSL_831CII"
+  ],
+  "search_results": [
+    {
+      "title": "ZTE ZXDSL 831II - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZTE_ZXDSL_831II",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "ZTE ADSL CPE ZXDSL831II FCC ID Q78-ZXDSL831II",
+      "url": "https://fccid.io/Q78-ZXDSL831II",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "\u4e2d\u5174\u901a\u8baf\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+      "url": "https://fcc.report/FCC-ID/Q78-ZXDSL831/1192231.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZTE",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZTE ZXDSL 831CII - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZTE_ZXDSL_831CII",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-06"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q78-ZXDSL831II  \nsources: [5][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

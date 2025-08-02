@@ -1,0 +1,65 @@
+{
+  "id": "59fcf328-d394-4087-8863-cee66919012b",
+  "model": "sonar-pro",
+  "created": 1752333911,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 14,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.plchardware.com/Products/CS-AIR-LAP1510AG-A-K9.aspx",
+    "https://fcc.report/FCC-ID/LDK102089P/2167703.pdf",
+    "https://www.scribd.com/document/365930834/FCCID-NET-595653",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://www.parallelminer.com/product/cisco-aironet-1510-light-weight-outdoor-mesh-access-point-air-lap1510ag-a-k9/"
+  ],
+  "search_results": [
+    {
+      "title": "AIR-LAP1510AG-A-K9 - Cisco - PLC Hardware",
+      "url": "https://www.plchardware.com/Products/CS-AIR-LAP1510AG-A-K9.aspx",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Cisco Aironet 1530 Series Outdoor Mesh Access Points - FCC Report",
+      "url": "https://fcc.report/FCC-ID/LDK102089P/2167703.pdf",
+      "date": null,
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "AIR-LAP1510AG-A-K9: EMC Test Report No: EDCS - 467665 FCC ...",
+      "url": "https://www.scribd.com/document/365930834/FCCID-NET-595653",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "Cisco Aironet 1510 Outdoor Mesh Access Point AIR-LAP1510AG-A-K9",
+      "url": "https://www.parallelminer.com/product/cisco-aironet-1510-light-weight-outdoor-mesh-access-point-air-lap1510ag-a-k9/",
+      "date": "2022-06-24",
+      "last_updated": "2024-10-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102058  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b9bcf7bb-d1e8-497d-abf5-e0bae975a2a7",
+  "model": "sonar-pro",
+  "created": 1752334816,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 21,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-6300V",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://deviwiki.com/wiki/D-Link_DSL-6300V",
+    "https://modemly.com/D-Link-DSL-6300V-router-setup",
+    "https://fccid.io/KA2SL6300VA1/User-Manual/User-Manual-1452587"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-6300V - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-6300V",
+      "date": "2019-07-05",
+      "last_updated": "2024-09-21"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSL-6300V - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-6300V",
+      "date": "2019-07-05",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "D-Link DSL-6300V Router Login and Password - Modemly",
+      "url": "https://modemly.com/D-Link-DSL-6300V-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SL6300VA1 VDSL2+ Bridge User Manual DSL-6300_book.book D ...",
+      "url": "https://fccid.io/KA2SL6300VA1/User-Manual/User-Manual-1452587",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL6300VA1  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

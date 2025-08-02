@@ -1,0 +1,65 @@
+{
+  "id": "f61dd25c-c7be-433d-a763-d893f658c3f3",
+  "model": "sonar-pro",
+  "created": 1752342701,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/en/-/media/consumer_products/dap/dap-2230/datasheet/dap_2230_datasheet_deu.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-2230_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://paykobo.com/d-link-dap-2230-wireless-poe-outdoor-access-point.html"
+  ],
+  "search_results": [
+    {
+      "title": "Wireless N PoE Access Point",
+      "url": "https://www.dlink.com/en/-/media/consumer_products/dap/dap-2230/datasheet/dap_2230_datasheet_deu.pdf",
+      "date": null,
+      "last_updated": "2025-03-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DAP-2230 rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-2230_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP 2230 Wireless PoE Outdoor Access point",
+      "url": "https://paykobo.com/d-link-dap-2230-wireless-poe-outdoor-access-point.html",
+      "date": "2024-01-01",
+      "last_updated": "2024-10-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP2230A1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

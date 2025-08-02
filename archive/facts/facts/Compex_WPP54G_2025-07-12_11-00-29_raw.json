@@ -1,0 +1,65 @@
+{
+  "id": "14f463d5-ddc1-4570-a9c7-a3cd88c81747",
+  "model": "sonar-pro",
+  "created": 1752332429,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.solwise.co.uk/downloads/files/was-r6-manual.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/MK8CPX-04-WPE54G",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/company/Compex-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Advanced Hotspot Gateway Products - Solwise",
+      "url": "https://www.solwise.co.uk/downloads/files/was-r6-manual.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "MK8CPX-04-WPE54G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MK8CPX-04-WPE54G",
+      "date": "2004-04-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Compex Inc FCC Filings",
+      "url": "https://fcc.report/company/Compex-Inc",
+      "date": "2005-11-01",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MK8CPX-04-WPE54G  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

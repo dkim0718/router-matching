@@ -1,0 +1,65 @@
+{
+  "id": "8e87b6d1-3614-4259-9f89-149860ebd8f7",
+  "model": "sonar-pro",
+  "created": 1752333760,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 24,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/RE7-AP100/User-Manual/professional-installation-363145",
+    "https://fccid.io/RE7-AP100/User-Manual/users-manual-2-363146",
+    "https://fcc.report/FCC-ID/RE7-AP100",
+    "https://fcc.report/company/Meru-Networks-Inc",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "AP100 802.11b Access Point User Manual CLIref.BK Meru Networks .",
+      "url": "https://fccid.io/RE7-AP100/User-Manual/professional-installation-363145",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AP100 802.11b Access Point User Manual PhysInstallguide.fm Meru ...",
+      "url": "https://fccid.io/RE7-AP100/User-Manual/users-manual-2-363146",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RE7-AP100 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RE7-AP100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Meru Networks Inc. - FCC Report",
+      "url": "https://fcc.report/company/Meru-Networks-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RE7-AP100  \nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

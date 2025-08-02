@@ -1,0 +1,65 @@
+{
+  "id": "6c1478f9-47fd-4c08-9dbe-7597c4b343e4",
+  "model": "sonar-pro",
+  "created": 1752340745,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 22,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-306",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/DF6-SRWL306",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom",
+    "https://wikidevi.wi-cat.ru/List_of_Sitecom_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Sitecom WL-306 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-306",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "3Com Wireless LAN Access Point, WL-306 SRWL-306 FCC ID DF6 ...",
+      "url": "https://fccid.io/DF6-SRWL306",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Sitecom - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom",
+      "date": "2013-06-01",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "List of Sitecom Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Sitecom_Wireless_Devices",
+      "date": "2016-06-15",
+      "last_updated": "2025-03-31"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: U2M-SR97908002\nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

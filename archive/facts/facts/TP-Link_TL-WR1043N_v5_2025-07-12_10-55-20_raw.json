@@ -1,0 +1,65 @@
+{
+  "id": "75cc9bc4-69e1-442d-ab39-85c55d6c6102",
+  "model": "sonar-pro",
+  "created": 1752332120,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR1043N_v5.x",
+    "https://fccid.io/TE7WR1043NV5/Label/Label-Location-3184206",
+    "https://fccid.io/TE7WR1043NX",
+    "https://fejlesztek.hu/restoring-factory-firmware-on-tp-link-tl-wr1043nd/",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR1043N_v5.x"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR1043N v5.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR1043N_v5.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "WR1043NV5 450Mbps Wireless N Gigabit Router Label Diagram TL ...",
+      "url": "https://fccid.io/TE7WR1043NV5/Label/Label-Location-3184206",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7WR1043NX Ultimate Wireless N Gigabit Router by TP ...",
+      "url": "https://fccid.io/TE7WR1043NX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Restoring factory firmware on TP-Link TL-WR1043ND",
+      "url": "https://fejlesztek.hu/restoring-factory-firmware-on-tp-link-tl-wr1043nd/",
+      "date": "2024-11-12",
+      "last_updated": "2025-01-19"
+    },
+    {
+      "title": "TP-LINK TL-WR1043N v5.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR1043N_v5.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR1043NV5  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

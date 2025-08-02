@@ -1,0 +1,65 @@
+{
+  "id": "d3f3e6a6-0d48-4e4f-bf18-3cd6d87f801f",
+  "model": "sonar-pro",
+  "created": 1752336915,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 30,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Billion_BiPAC_643",
+    "https://techinfodepot.shoutwiki.com/wiki/Z-Com_XI-325",
+    "https://deviwiki.com/wiki/Billion_BiPAC_643",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion"
+  ],
+  "search_results": [
+    {
+      "title": "Billion BiPAC 643 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Billion_BiPAC_643",
+      "date": "2022-10-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Z-Com XI-325 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Z-Com_XI-325",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Billion BiPAC 643",
+      "url": "https://deviwiki.com/wiki/Billion_BiPAC_643",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Billion - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3-643-200; M4Y-000325  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

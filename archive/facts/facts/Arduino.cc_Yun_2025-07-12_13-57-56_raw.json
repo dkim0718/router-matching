@@ -1,0 +1,65 @@
+{
+  "id": "dc55292b-9e4c-468a-9964-2f6fd984a9a0",
+  "model": "sonar-pro",
+  "created": 1752343076,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 15,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.arduino.cc/en/Main/ArduinoBoardYun",
+    "https://www.arduino.cc/en/Guide/ArduinoYun",
+    "https://osoyoo.com/2018/03/27/how-to-use-the-yun-shield-with-arduino/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.arduino.cc/t/how-to-get-a-unique-id-for-arduino-board/427574"
+  ],
+  "search_results": [
+    {
+      "title": "Arduino Y\u00fan | Arduino Documentation",
+      "url": "https://www.arduino.cc/en/Main/ArduinoBoardYun",
+      "date": null,
+      "last_updated": "2024-05-29"
+    },
+    {
+      "title": "Getting Started with the Arduino Y\u00fan",
+      "url": "https://www.arduino.cc/en/Guide/ArduinoYun",
+      "date": "2022-12-08",
+      "last_updated": "2024-05-29"
+    },
+    {
+      "title": "How to use the Yun Shield with Arduino? - osoyoo.com",
+      "url": "https://osoyoo.com/2018/03/27/how-to-use-the-yun-shield-with-arduino/",
+      "date": "2018-03-27",
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to get a unique ID for arduino board? - General Guidance",
+      "url": "https://forum.arduino.cc/t/how-to-get-a-unique-id-for-arduino-board/427574",
+      "date": "2016-12-29",
+      "last_updated": "2025-03-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YOPGS1100\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

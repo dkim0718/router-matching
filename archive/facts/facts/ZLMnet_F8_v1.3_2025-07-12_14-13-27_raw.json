@@ -1,0 +1,65 @@
+{
+  "id": "b1da65d9-3944-4c7c-ad16-9dba6cd1fff3",
+  "model": "sonar-pro",
+  "created": 1752344007,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 106,
+    "total_tokens": 170,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/zlmnet/zlmnet_f8_v1.3",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] ZLMnet F8",
+      "url": "https://openwrt.org/toh/zlmnet/zlmnet_f8_v1.3",
+      "date": "2024-02-12",
+      "last_updated": "2024-03-30"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2]\n\nNo publicly available sources explicitly list the FCCID for the ZLMnet F8 v1.3. The OpenWrt wiki provides technical details about the device but does not mention an FCCID[1]. The FCC's own search tools and instructions explain how to look up FCC IDs but do not yield any results for this specific model or brand[2]. If you have the physical device, the FCCID is typically printed on the product label or packaging."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

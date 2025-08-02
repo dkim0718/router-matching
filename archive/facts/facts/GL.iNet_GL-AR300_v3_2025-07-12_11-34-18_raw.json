@@ -1,0 +1,65 @@
+{
+  "id": "8067383a-ccd0-4fb2-bf19-4611f0ca8b11",
+  "model": "sonar-pro",
+  "created": 1752334458,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/GL.iNet_GL-AR300M",
+    "https://forum.gl-inet.com/t/ar300m16-connection-issues-under-version-4-3-7/36164",
+    "https://wikidevi.wi-cat.ru/GL.iNet_GL-B1300_(Convexa-B)",
+    "https://docs.gl-inet.com/router/en/3/tutorials/how_to_find_model/",
+    "https://techinfodepot.shoutwiki.com/wiki/GL.iNet"
+  ],
+  "search_results": [
+    {
+      "title": "GL.iNet GL-AR300M - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/GL.iNet_GL-AR300M",
+      "date": "2020-03-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AR300M16 connection issues under version 4.3.7",
+      "url": "https://forum.gl-inet.com/t/ar300m16-connection-issues-under-version-4-3-7/36164",
+      "date": "2023-12-14",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "GL.iNet GL-B1300 (Convexa-B) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/GL.iNet_GL-B1300_(Convexa-B)",
+      "date": "2024-04-24",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Find model number - GL.iNet Router Docs 3",
+      "url": "https://docs.gl-inet.com/router/en/3/tutorials/how_to_find_model/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GL.iNet - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/GL.iNet",
+      "date": "2023-12-06",
+      "last_updated": "2025-02-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AFIW-AR300M  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

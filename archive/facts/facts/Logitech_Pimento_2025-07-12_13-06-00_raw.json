@@ -1,0 +1,65 @@
+{
+  "id": "cc47b15e-4da0-4751-954d-8f0f388247fb",
+  "model": "sonar-pro",
+  "created": 1752339960,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 28,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/company/Logitech-Inc",
+    "https://fccid.io/DZLA-00007",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Logitech Inc FCC Filings",
+      "url": "https://fcc.report/company/Logitech-Inc",
+      "date": "2018-08-03",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "FCC ID DZLA-00007 - Logitech Inc",
+      "url": "https://fccid.io/DZLA-00007",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Logitech Pimento in the provided search results.\n\nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

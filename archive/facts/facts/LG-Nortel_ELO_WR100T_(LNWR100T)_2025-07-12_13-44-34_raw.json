@@ -1,0 +1,65 @@
+{
+  "id": "8006ce15-cde7-4fd6-85eb-fb0f6ade06ba",
+  "model": "sonar-pro",
+  "created": 1752342274,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 17,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.192-168-0-1login.org/router/lg-nortel/elo-wr100t-lnwr100t/4146/",
+    "https://wikidevi.wi-cat.ru/Arcadyan_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/LG-Nortel_ELO_WR100T_(LNWR100T)/Serial_info",
+    "https://router-network.com/default-ip-addresses"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "LG-Nortel ELO WR100T (LNWR100T) Router Login Information",
+      "url": "https://www.192-168-0-1login.org/router/lg-nortel/elo-wr100t-lnwr100t/4146/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arcadyan PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Arcadyan_PCB_ID",
+      "date": "2019-05-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "LG-Nortel ELO WR100T (LNWR100T)/Serial info",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LG-Nortel_ELO_WR100T_(LNWR100T)/Serial_info",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Default IP Addresses",
+      "url": "https://router-network.com/default-ip-addresses",
+      "date": "2010-10-10",
+      "last_updated": "2025-06-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWG4005E1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

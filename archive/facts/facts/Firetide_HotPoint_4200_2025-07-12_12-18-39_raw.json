@@ -1,0 +1,65 @@
+{
+  "id": "0b844444-bca7-4152-bb57-44fdddc841cf",
+  "model": "sonar-pro",
+  "created": 1752337119,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Firetide_HotPoint_4200",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://metlabs.com/wp-content/uploads/2016/01/FCC-TCB-Scope-B-2015.xls",
+    "https://fccid.io/REP",
+    "https://metlabs.com/wp-content/uploads/2016/01/FCC-TCB-Scope-A-2015.xls"
+  ],
+  "search_results": [
+    {
+      "title": "Firetide HotPoint 4200 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Firetide_HotPoint_4200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[XLS] FCC TCB Scope B - MET Labs",
+      "url": "https://metlabs.com/wp-content/uploads/2016/01/FCC-TCB-Scope-B-2015.xls",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Firetide Inc. FCC ID Applications (REP)",
+      "url": "https://fccid.io/REP",
+      "date": "2003-08-13",
+      "last_updated": null
+    },
+    {
+      "title": "[XLS] FCC TCB Scope A - MET Labs",
+      "url": "https://metlabs.com/wp-content/uploads/2016/01/FCC-TCB-Scope-A-2015.xls",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: REP-4200-1  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

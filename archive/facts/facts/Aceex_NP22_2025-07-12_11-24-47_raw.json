@@ -1,0 +1,65 @@
+{
+  "id": "2ce7ba08-bbae-48f7-b504-c11a3bf83407",
+  "model": "sonar-pro",
+  "created": 1752333887,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 30,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/IFA-NU22",
+    "https://fcc.report/company/Aceex-Corp",
+    "https://fccid.io/IFA-NPXX",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/IFA"
+  ],
+  "search_results": [
+    {
+      "title": "IFA-NU22 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/IFA-NU22",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aceex Corporation FCC Filings",
+      "url": "https://fcc.report/company/Aceex-Corp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aceex Wireless 11n Mini Router NPXX FCC ID IFA-NPXX",
+      "url": "https://fccid.io/IFA-NPXX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Aceex Corporation FCC ID Applications (IFA)",
+      "url": "https://fccid.io/IFA",
+      "date": "2009-02-16",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Aceex NP22 in the provided sources.  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

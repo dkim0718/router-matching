@@ -1,0 +1,65 @@
+{
+  "id": "e1aeca6f-f5f1-462d-b01d-f80207986197",
+  "model": "sonar-pro",
+  "created": 1752340778,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 32,
+    "total_tokens": 98,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/MXFWX1500",
+    "https://fccid.io/MXF-WX1500/E-Mail-generated-Sep-18-2000-195874",
+    "https://fcc.report/FCC-ID/mxfwx1501/116211.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Gemtek",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gemtek"
+  ],
+  "search_results": [
+    {
+      "title": "Gemtek Technology Access Point WX1500 FCC ID MXF ...",
+      "url": "https://fccid.io/MXFWX1500",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WX1500 Access Point E-Mail [Sep 18 2000] Gemtek Technology",
+      "url": "https://fccid.io/MXF-WX1500/E-Mail-generated-Sep-18-2000-195874",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PHOTO ANNEX TO TESTREPORT",
+      "url": "https://fcc.report/FCC-ID/mxfwx1501/116211.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gemtek",
+      "date": "2008-09-02",
+      "last_updated": "2025-06-20"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Gemtek - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gemtek",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-WX1500; MXF-WX1501; MXF-WX1520  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

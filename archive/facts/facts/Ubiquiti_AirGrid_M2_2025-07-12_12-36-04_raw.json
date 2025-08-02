@@ -1,0 +1,65 @@
+{
+  "id": "04ca5bae-913e-47a4-9afb-061af31db9b5",
+  "model": "sonar-pro",
+  "created": 1752338164,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_airGrid_M2",
+    "https://community.ui.com/questions/FCC-ID-for-AG-HP-xxx-products/c54794e6-bc23-4cdd-a7d9-b37d9d9d3ca3?page=0",
+    "https://fccid.io/SWX-RM2W",
+    "https://fccid.io/SWX-M5GHP/User-Manual/User-manual-2224360",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks airGrid M2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_airGrid_M2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC-ID for AG-HP-xxx products",
+      "url": "https://community.ui.com/questions/FCC-ID-for-AG-HP-xxx-products/c54794e6-bc23-4cdd-a7d9-b37d9d9d3ca3?page=0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti . rocket M2 RM2W FCC ID SWX-RM2W",
+      "url": "https://fccid.io/SWX-RM2W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "M5GHP Access Point User Manual airGrid AGM5-HP-1724 ...",
+      "url": "https://fccid.io/SWX-M5GHP/User-Manual/User-manual-2224360",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-M2G  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

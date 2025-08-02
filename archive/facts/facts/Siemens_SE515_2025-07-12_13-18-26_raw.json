@@ -1,0 +1,65 @@
+{
+  "id": "a8c41f50-50a4-46f9-8172-6e20096bc69e",
+  "model": "sonar-pro",
+  "created": 1752340706,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 35,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AK5E-11061366",
+    "https://fccid.io/LDS",
+    "https://fcc.report/company/Siemens-Industry-Software-Netherlands-B-V",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM"
+  ],
+  "search_results": [
+    {
+      "title": "2AK5E-11061366 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AK5E-11061366",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siemens AG FCC ID Applications (LDS)",
+      "url": "https://fccid.io/LDS",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siemens Industry Software Netherlands B.V. FCC Filings",
+      "url": "https://fcc.report/company/Siemens-Industry-Software-Netherlands-B-V",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Siemens SE515 in the available search results.\n\nsources: [1]; [2]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

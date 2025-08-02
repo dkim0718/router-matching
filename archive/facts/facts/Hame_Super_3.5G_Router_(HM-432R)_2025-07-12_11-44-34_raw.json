@@ -1,0 +1,65 @@
+{
+  "id": "cd0121df-00c3-49ef-95cc-0fbeb6e3e360",
+  "model": "sonar-pro",
+  "created": 1752335074,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 21,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+    "https://dismadel.com/wp-content/uploads/2022/07/Catalogo-lote-7.pdf",
+    "https://assets.sia.toyota.com/publications/en/om-s/OM30C11U/pdf/OM30C11U.pdf",
+    "https://router-network.com/id/default-router-passwords-list",
+    "https://assets.sia.toyota.com/publications/en/om-s/OM60G30U/pdf/OM60G30U.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": "2006-08-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "[PDF] WINSLOW ADAPTICs - - DISMADEL SL",
+      "url": "https://dismadel.com/wp-content/uploads/2022/07/Catalogo-lote-7.pdf",
+      "date": null,
+      "last_updated": "2024-09-10"
+    },
+    {
+      "title": "[PDF] GS_G_U (OM30C11U) - Toyota",
+      "url": "https://assets.sia.toyota.com/publications/en/om-s/OM30C11U/pdf/OM30C11U.pdf",
+      "date": "2010-05-21",
+      "last_updated": "2023-10-11"
+    },
+    {
+      "title": "Daftar Nama Pengguna dan Sandi Router Standar",
+      "url": "https://router-network.com/id/default-router-passwords-list",
+      "date": "2020-01-01",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "[PDF] TABLE OF CONTENTS LX570_U 1 Before driving 2 When driving 3 ...",
+      "url": "https://assets.sia.toyota.com/publications/en/om-s/OM60G30U/pdf/OM60G30U.pdf",
+      "date": null,
+      "last_updated": "2025-02-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID found in the provided search results.\n\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6e2c761b-6500-4e6d-b7b8-4b18c69af48d",
+  "model": "sonar-pro",
+  "created": 1752343068,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+    "https://ads.usr.com/support/product-code.asp",
+    "https://support.usr.com/support/5450/54xx-ug/ten.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/2AMDR00068"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/USRobotics ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/USRobotics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USRobotics Product Code Finder",
+      "url": "https://ads.usr.com/support/product-code.asp",
+      "date": "2003-01-01",
+      "last_updated": "2025-02-13"
+    },
+    {
+      "title": "802.11g Wireless Turbo PC Card, PCI Adapter, and Multi-function ...",
+      "url": "https://support.usr.com/support/5450/54xx-ug/ten.html",
+      "date": "1999-01-01",
+      "last_updated": "2025-04-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Carnegie Robotics Platform Module 00068 FCC ID 2AMDR00068",
+      "url": "https://fccid.io/2AMDR00068",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7J-GL2454MP-0T  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

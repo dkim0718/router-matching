@@ -1,0 +1,65 @@
+{
+  "id": "64dbb3e5-8630-4f34-b3ef-b9982f1bc3af",
+  "model": "sonar-pro",
+  "created": 1752333108,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 24,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/XU8TEW721BRM/2398731.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://www.trendnet.com/products/product-detail?prod=265_RB-TEW-721BRM",
+    "https://www.trendnet.com/products/wifi/modem-routers/N150/TEW-721BRM",
+    "https://fccid.io/XU8TEW721BRM"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] TEW-721BRM Devcie Labe.cdr - FCC Report",
+      "url": "https://fcc.report/FCC-ID/XU8TEW721BRM/2398731.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "N150 Wireless ADSL 2+ Modem Router (Certified Refurbished)",
+      "url": "https://www.trendnet.com/products/product-detail?prod=265_RB-TEW-721BRM",
+      "date": null,
+      "last_updated": "2024-10-15"
+    },
+    {
+      "title": "N150 Wireless ADSL 2+ Modem Router - TRENDnet TEW-721BRM",
+      "url": "https://www.trendnet.com/products/wifi/modem-routers/N150/TEW-721BRM",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID XU8TEW721BRM N150 Wireless ADSL 2+ Modem Router ...",
+      "url": "https://fccid.io/XU8TEW721BRM",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW721BRM  \nsources: [1];[2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e057421c-1138-4999-8291-ce421fa593e6",
+  "model": "sonar-pro",
+  "created": 1752335158,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 93,
+    "total_tokens": 157,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://pos.blesslifeltd.com/shopdetail/24649034",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Encore_ENRXWI-G",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8186"
+  ],
+  "search_results": [
+    {
+      "title": "Wireless WISP Router Vikosmo VK-100RTg 4-Port Switch 10/100Mbps",
+      "url": "https://pos.blesslifeltd.com/shopdetail/24649034",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Encore ENRXWI-G - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Encore_ENRXWI-G",
+      "date": "2021-10-11",
+      "last_updated": "2025-02-07"
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit Board ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Realtek RTL8186 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2024-10-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nNo FCC ID could be identified for the ViKosmo VK-100RTg based on the search results. Although technical information and chipset details for the VK-100RTg are available, none of the provided sources explicitly lists an FCC ID for this model. If an FCC ID is required, it is recommended to physically inspect the device or its documentation or contact the manufacturer directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

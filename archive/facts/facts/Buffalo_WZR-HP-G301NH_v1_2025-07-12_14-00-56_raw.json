@@ -1,0 +1,65 @@
+{
+  "id": "8ec0a09c-2619-419d-8cce-14f9c20d7789",
+  "model": "sonar-pro",
+  "created": 1752343256,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 15,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Buffalo_WZR-HP-G300NH_(r1,_RTL8366SR)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g300nh_v1",
+    "https://infodepot.fandom.com/wiki/Buffalo_WZR-HP-G300NH_v1.0",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-HP-G301NH"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WZR-HP-G300NH (r1, RTL8366SR) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo_WZR-HP-G300NH_(r1,_RTL8366SR)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Buffalo WZR-HP-G300NH v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g300nh_v1",
+      "date": "2025-07-04",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "Buffalo WZR-HP-G300NH v1.0 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Buffalo_WZR-HP-G300NH_v1.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WZR-HP-G301NH - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WZR-HP-G301NH",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified in available sources\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

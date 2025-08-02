@@ -1,0 +1,65 @@
+{
+  "id": "32bf876f-e9db-468c-b834-ff00cc66c7dd",
+  "model": "sonar-pro",
+  "created": 1752340960,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/bt/homehub_v3b",
+    "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_A",
+    "https://device.report/bt",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_B"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] BT Home Hub 3.0 Type B",
+      "url": "https://openwrt.org/toh/bt/homehub_v3b",
+      "date": "2021-03-02",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "BT Smart Hub Type A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_A",
+      "date": "2016-08-01",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "BT Inc. Device Database",
+      "url": "https://device.report/bt",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "BT Smart Hub Type B - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_B",
+      "date": "2000-01-01",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified (no FCC ID found for BT Home Hub 3 Type B)\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

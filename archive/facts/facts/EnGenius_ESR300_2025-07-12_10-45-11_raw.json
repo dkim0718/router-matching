@@ -1,0 +1,65 @@
+{
+  "id": "9d22c7fe-f268-4770-97a4-245d28869c73",
+  "model": "sonar-pro",
+  "created": 1752331511,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 26,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/a8jesr300/2238573.pdf",
+    "https://aparcar.org/openwrt-devices/devices/engenius_esr300/",
+    "https://fccid.io/A8J-ESR300",
+    "https://fcc.report/FCC-ID/A8J-ESR300",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Wi-Fi N300 EnGneius Cloud Router - FCC Report",
+      "url": "https://fcc.report/FCC-ID/a8jesr300/2238573.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Info about engenius_esr300 | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/engenius_esr300/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Technologies Wireless N300 Router ESR300 FCC ID A8J ...",
+      "url": "https://fccid.io/A8J-ESR300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A8J-ESR300 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-ESR300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/EnGenius ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/EnGenius",
+      "date": "2022-03-19",
+      "last_updated": "2024-10-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ESR300  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

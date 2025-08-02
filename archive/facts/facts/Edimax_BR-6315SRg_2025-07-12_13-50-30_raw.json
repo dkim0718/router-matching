@@ -1,0 +1,65 @@
+{
+  "id": "5c6c8186-670f-402d-a818-859ef2543db5",
+  "model": "sonar-pro",
+  "created": 1752342630,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6215SRg",
+    "https://fccid.io/ANATEL/02265-08-02692/Manual-parte-1/FDE3B508-D72C-4F36-B6B6-2E5EA189494D",
+    "https://fcc.report/FCC-ID/NDD9573361403",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=74393"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax BR-6215SRg - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_BR-6215SRg",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Manual parte 1 Manual BR\u20136315SRg, Edimax Technology Co ...",
+      "url": "https://fccid.io/ANATEL/02265-08-02692/Manual-parte-1/FDE3B508-D72C-4F36-B6B6-2E5EA189494D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID NDD9573361403",
+      "url": "https://fcc.report/FCC-ID/NDD9573361403",
+      "date": "2016-05-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "View topic - Any DD WRT firmware for Edimax BR-6315 SRG",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=74393",
+      "date": "2010-06-22",
+      "last_updated": "2024-08-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562150612; NDD9573580520  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

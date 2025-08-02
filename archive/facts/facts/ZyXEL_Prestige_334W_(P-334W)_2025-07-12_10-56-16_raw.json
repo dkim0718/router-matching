@@ -1,0 +1,65 @@
+{
+  "id": "068a7e78-ad1b-4280-b5d1-859bb1cb214b",
+  "model": "sonar-pro",
+  "created": 1752332176,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ZyXEL_Prestige_334W_(P-334W)",
+    "https://deviwiki.com/wiki/Z-Com_XG-601",
+    "https://wikidevi.wi-cat.ru/ZyXEL_P-334WT",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-334WT"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL Prestige 334W (P-334W)",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_Prestige_334W_(P-334W)",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "Z-Com XG-601 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Z-Com_XG-601",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL P-334WT",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL_P-334WT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "ZyXEL P-334WT - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_P-334WT",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-XG-600  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

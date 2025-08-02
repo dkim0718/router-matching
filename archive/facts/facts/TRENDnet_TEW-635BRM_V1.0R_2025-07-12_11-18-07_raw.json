@@ -1,0 +1,65 @@
+{
+  "id": "204c81c5-d35e-4119-beb2-3cf8b41bb75b",
+  "model": "sonar-pro",
+  "created": 1752333486,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 20,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.trendnet.com/products/proddetail?prod=170_TEW-635BRM",
+    "https://download.trendnet.com/TEW-654TR/manual/FR_Web_QIG_TEW-654TR(1.01)062909.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-635BRM_V1.0R",
+    "https://router-network.com/trendnet/tew-635brm-v1-0r",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet"
+  ],
+  "search_results": [
+    {
+      "title": "300Mbps Wireless N ADSL2/2+ Modem Router - TRENDnet",
+      "url": "https://www.trendnet.com/products/proddetail?prod=170_TEW-635BRM",
+      "date": null,
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "[PDF] Quick Installation Guide TEW-654TR - TRENDnet",
+      "url": "https://download.trendnet.com/TEW-654TR/manual/FR_Web_QIG_TEW-654TR(1.01)062909.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-635BRM V1.0R - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-635BRM_V1.0R",
+      "date": "2008-11-24",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "title": "TRENDnet - TEW-635BRM V1.0R Default Login and Password",
+      "url": "https://router-network.com/trendnet/tew-635brm-v1-0r",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTEW635BRM  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

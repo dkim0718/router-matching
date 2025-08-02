@@ -1,0 +1,65 @@
+{
+  "id": "ba5e8c02-83f6-43db-b5a0-acfd2ba05327",
+  "model": "sonar-pro",
+  "created": 1752339507,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 30,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Novatel_Wireless_MiFi_2200_(Verizon)",
+    "https://www.scribd.com/doc/187096886/Virgin-Mobile-MiFi-2200-Manual",
+    "https://techinfodepot.shoutwiki.com/wiki/Novatel_Wireless_MiFi_2200_(Sprint)",
+    "https://fccid.io/PKRNVWMIFI2200",
+    "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Novatel_Wireless_MiFi_2200_-28Verizon-29-23_QUERYc9dd469e08ca94476ce7d27293d09151"
+  ],
+  "search_results": [
+    {
+      "title": "Novatel Wireless MiFi 2200 (Verizon)",
+      "url": "https://wikidevi.wi-cat.ru/Novatel_Wireless_MiFi_2200_(Verizon)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Virgin Mobile MiFi 2200 Manual | PDF | Home & Garden - Scribd",
+      "url": "https://www.scribd.com/doc/187096886/Virgin-Mobile-MiFi-2200-Manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Novatel Wireless MiFi 2200 (Sprint) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Novatel_Wireless_MiFi_2200_(Sprint)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PKRNVWMIFI2200 Cellular - Novatel Wireless",
+      "url": "https://fccid.io/PKRNVWMIFI2200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Novatel Wireless MiFi 2200 (Verizon) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Novatel_Wireless_MiFi_2200_-28Verizon-29-23_QUERYc9dd469e08ca94476ce7d27293d09151",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PKRNVWMIFI2200; PKRNVWMC550\nsources: [1][3][5][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

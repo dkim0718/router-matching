@@ -1,0 +1,65 @@
+{
+  "id": "cf78d902-27c2-46e2-8357-e027692564ab",
+  "model": "sonar-pro",
+  "created": 1752332599,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://www.actiontec.com/wp-content/uploads/2017/02/ActiontecR1000HncsDatasheet.pdf",
+    "https://patchwork.ozlabs.org/patch/726957/",
+    "https://fccid.io/LNQR3000",
+    "https://opensource.actiontec.com/r1000x.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Actiontec_R1000H"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Actiontec R1000H Wireless N Gigabit Ethernet Router Product ...",
+      "url": "http://www.actiontec.com/wp-content/uploads/2017/02/ActiontecR1000HncsDatasheet.pdf",
+      "date": null,
+      "last_updated": "2025-06-22"
+    },
+    {
+      "title": "[LEDE-DEV] This patch adds support for the Actiontec R1000H ...",
+      "url": "https://patchwork.ozlabs.org/patch/726957/",
+      "date": "2021-01-02",
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "Actiontec Electronics Wireless Router R3000 FCC ID LNQR3000",
+      "url": "https://fccid.io/LNQR3000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "R1000H - Actiontec GPL Code",
+      "url": "https://opensource.actiontec.com/r1000x.html",
+      "date": null,
+      "last_updated": "2024-07-04"
+    },
+    {
+      "title": "Actiontec R1000H - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Actiontec_R1000H",
+      "date": "2017-02-01",
+      "last_updated": "2025-03-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

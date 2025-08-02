@@ -1,0 +1,65 @@
+{
+  "id": "9835d07d-46f4-4312-bfa9-11ae7475a944",
+  "model": "sonar-pro",
+  "created": 1752338066,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 20,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ZTE_MF28D",
+    "https://deviwiki.com/wiki/ZTE_MF28B",
+    "https://fccid.io/NCC/CCAK164G0270T8",
+    "https://fcc.report/FCC-ID/SRQ-MF286C",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE"
+  ],
+  "search_results": [
+    {
+      "title": "ZTE MF28D - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZTE_MF28D",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ZTE MF28B - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZTE_MF28B",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "ZTE MF286 NCC CCAK164G0270T8 - FCC ID",
+      "url": "https://fccid.io/NCC/CCAK164G0270T8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SRQ-MF286C - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SRQ-MF286C",
+      "date": "2019-09-10",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZTE",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q78-MF28B  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

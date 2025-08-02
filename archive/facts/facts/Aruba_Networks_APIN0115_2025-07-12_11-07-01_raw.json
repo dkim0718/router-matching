@@ -1,0 +1,65 @@
+{
+  "id": "0f1168d1-1f44-423f-b96b-ae8e632d0875",
+  "model": "sonar-pro",
+  "created": 1752332821,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q9DAPIN0114115/User-Manual/Manual-2036425",
+    "https://fcc.report/FCC-ID/Q9DAPIN0304305",
+    "https://fccid.io/Q9DAPIN0114115/Label/115-Label-2036424",
+    "https://fcc.report/FCC-ID/Q9DAPIN0114115/2111676.pdf",
+    "https://fcc.report/FCC-ID/Q9DAPIN0114115"
+  ],
+  "search_results": [
+    {
+      "title": "APIN0114115 Wireless Access Point User Manual Aruba Networks, .",
+      "url": "https://fccid.io/Q9DAPIN0114115/User-Manual/Manual-2036425",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q9DAPIN0304305",
+      "url": "https://fcc.report/FCC-ID/Q9DAPIN0304305",
+      "date": "2018-01-02",
+      "last_updated": "2025-01-07"
+    },
+    {
+      "title": "Aruba Networks, . Wireless Access Point - APIN0114115 - FCC ID",
+      "url": "https://fccid.io/Q9DAPIN0114115/Label/115-Label-2036424",
+      "date": "2013-08-07",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] 4011565-01 LBL, BASE AGENCY, IAPAP-115 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/Q9DAPIN0114115/2111676.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "q9dapin0114115 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q9DAPIN0114115",
+      "date": "2014-02-06",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DAPIN0114115\nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "0aa45714-5194-42e0-abf1-2a5306672217",
+  "model": "sonar-pro",
+  "created": 1752342643,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 81,
+    "total_tokens": 146,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/q78zxv10h100",
+    "https://fcc.report/FCC-ID/Q78-ZXV10P802L",
+    "https://wikidevi.wi-cat.ru/ZTE_ZXV10_H108L_v1",
+    "https://fccid.io/ANATEL/02874-13-01914/Manual-do-Usuario_ZXHN-H108L/A0213C6B-159F-4784-80B0-30C18D0A34F6",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID q78zxv10h100",
+      "url": "https://fcc.report/FCC-ID/q78zxv10h100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Q78-ZXV10P802L - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q78-ZXV10P802L",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZTE ZXV10 H108L v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZTE_ZXV10_H108L_v1",
+      "date": "2021-07-08",
+      "last_updated": "2025-02-24"
+    },
+    {
+      "title": "ZXHN H108L, ZTE Corporation - FCC ID",
+      "url": "https://fccid.io/ANATEL/02874-13-01914/Manual-do-Usuario_ZXHN-H108L/A0213C6B-159F-4784-80B0-30C18D0A34F6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZTE",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3][4][5]\n\nNo FCCID is explicitly listed for the ZTE ZXV10 H108L in the provided search results. The search results reference technical specifications and regulatory information for similar ZTE devices, but none confirm an official FCCID for this exact model. If required for compliance purposes, verify with the device label or ZTE documentation."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

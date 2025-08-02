@@ -1,0 +1,65 @@
+{
+  "id": "306c50f9-e16e-4073-ab22-d1c23b93a3db",
+  "model": "sonar-pro",
+  "created": 1752338197,
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 67,
+    "total_tokens": 138,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://github.com/qemu/qemu/blob/master/hw/i386/pc.c",
+    "https://qemu-project.gitlab.io/qemu/system/images.html",
+    "https://www.qemu.org/docs/master/system/qemu-manpage.html",
+    "https://github.com/unicorn-engine/unicorn/blob/master/qemu/target/i386/translate.c",
+    "https://gitlab.com/qemu-project/qemu/-/issues/1759"
+  ],
+  "search_results": [
+    {
+      "title": "qemu/hw/i386/pc.c at master",
+      "url": "https://github.com/qemu/qemu/blob/master/hw/i386/pc.c",
+      "date": "2012-08-11",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Disk Images \u2014 QEMU documentation",
+      "url": "https://qemu-project.gitlab.io/qemu/system/images.html",
+      "date": "2008-11-01",
+      "last_updated": "2025-06-15"
+    },
+    {
+      "title": "QEMU User Documentation",
+      "url": "https://www.qemu.org/docs/master/system/qemu-manpage.html",
+      "date": "2006-06-17",
+      "last_updated": "2025-06-18"
+    },
+    {
+      "title": "unicorn/qemu/target/i386/translate.c at master",
+      "url": "https://github.com/unicorn-engine/unicorn/blob/master/qemu/target/i386/translate.c",
+      "date": "2015-08-20",
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "qemu-system-i386 error during install windows 95/98",
+      "url": "https://gitlab.com/qemu-project/qemu/-/issues/1759",
+      "date": "2023-07-12",
+      "last_updated": "2025-04-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QEMU (i386) qemu-system-i386 0.12.5 is **software-only virtualization/emulation software** and does not have an FCCID, as it is not a radio device or wireless hardware component[3][5][1].\nsources: [3]; [5]; [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

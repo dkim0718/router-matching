@@ -1,0 +1,65 @@
+{
+  "id": "55e741ce-c7a6-449a-88b8-104e95788fd0",
+  "model": "sonar-pro",
+  "created": 1752331745,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Abicom_Freedom_CPE_rev_05",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.abicom.co.uk/wp-content/uploads/2014/01/FreedomCPE_Rev5.pdf",
+    "https://deviwiki.com/wiki/List_of_OpenWrt_firmware_supported_devices",
+    "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv"
+  ],
+  "search_results": [
+    {
+      "title": "Abicom Freedom CPE rev 05 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Abicom_Freedom_CPE_rev_05",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Freedom CPE | Abicom International",
+      "url": "https://www.abicom.co.uk/wp-content/uploads/2014/01/FreedomCPE_Rev5.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of OpenWrt firmware supported devices - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_OpenWrt_firmware_supported_devices",
+      "date": "2016-06-17",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "openwrt-table-of-hardware.csv - Freifunk",
+      "url": "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCC ID\n\nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

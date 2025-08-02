@@ -1,0 +1,65 @@
+{
+  "id": "ccf470b2-df57-473a-8ddd-edcd8ce4e029",
+  "model": "sonar-pro",
+  "created": 1752334447,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.commoncriteriaportal.org/files/epfiles/st_vid10667-st.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/WYK-ES2440X/1815766.pdf",
+    "https://fcc.report/company/Fortress-Technologies-Inc",
+    "https://commoncriteriaportal.org/files/epfiles/st_vid10573-st.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] FORTRESS Mesh Point ES210, ES520, ES820, ES2440 Security ...",
+      "url": "https://www.commoncriteriaportal.org/files/epfiles/st_vid10667-st.pdf",
+      "date": "2016-02-18",
+      "last_updated": "2025-06-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] High-capacity wireless mesh point for rapid outdoor deployment",
+      "url": "https://fcc.report/FCC-ID/WYK-ES2440X/1815766.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Fortress Technologies, Inc. - FCC Report",
+      "url": "https://fcc.report/company/Fortress-Technologies-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FORTRESS TECHNOLOGIES\u00ae Inc. Mesh Point ES2440, Security ...",
+      "url": "https://commoncriteriaportal.org/files/epfiles/st_vid10573-st.pdf",
+      "date": "2014-12-05",
+      "last_updated": "2024-06-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WYK-ES2440  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

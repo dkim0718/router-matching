@@ -1,0 +1,65 @@
+{
+  "id": "613da747-29bc-4c5b-b80d-6a69de8a483c",
+  "model": "sonar-pro",
+  "created": 1752335428,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 31,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/RAXWA8001BAC2/User-Manual/Users-Manual-2913032",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Echostar_Wireless_Joey_Access_Point_2",
+    "https://www.mercari.com/us/brand/12964/7/",
+    "https://fccid.io/RAXWA8001AAC/Test-Report/Test-Report-2992498"
+  ],
+  "search_results": [
+    {
+      "title": "WA8001BAC2 Wireless Joey Access Point 2 User Manual Arcadyan ...",
+      "url": "https://fccid.io/RAXWA8001BAC2/User-Manual/Users-Manual-2913032",
+      "date": null,
+      "last_updated": "2025-01-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Echostar Wireless Joey Access Point 2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Echostar_Wireless_Joey_Access_Point_2",
+      "date": "2016-05-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Dish Network Electronics",
+      "url": "https://www.mercari.com/us/brand/12964/7/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WA8001AAC Wireless Joey Access Point Test Report Arcadyan ...",
+      "url": "https://fccid.io/RAXWA8001AAC/Test-Report/Test-Report-2992498",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWA8001BAC2; RAXWA8001AAC\n\nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

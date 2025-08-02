@@ -1,0 +1,65 @@
+{
+  "id": "e0a6ef84-7e7f-437a-a185-7a115559ea23",
+  "model": "sonar-pro",
+  "created": 1752340953,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 14,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_A",
+    "https://fccid.io/2AFR4BLUETOOTHHUB/User-Manual/User-Manual-pt-1-2747445",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.homenetworkenabled.com/content.php?131-Using-the-FCC-ID-of-your-device-to-find-out-useful-information-about-it",
+    "https://deviwiki.com/wiki/BT_Home_Hub_3.0A"
+  ],
+  "search_results": [
+    {
+      "title": "BT Smart Hub Type A - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BT_Smart_Hub_Type_A",
+      "date": "2016-08-01",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "BLUETOOTHHUB Bluetooth Hub User Manual pt 1 DEFA AS - FCC ID",
+      "url": "https://fccid.io/2AFR4BLUETOOTHHUB/User-Manual/User-Manual-pt-1-2747445",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Using the FCC ID of your device to find out useful information about it",
+      "url": "https://www.homenetworkenabled.com/content.php?131-Using-the-FCC-ID-of-your-device-to-find-out-useful-information-about-it",
+      "date": "2011-08-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "BT Home Hub 3.0A - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/BT_Home_Hub_3.0A",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

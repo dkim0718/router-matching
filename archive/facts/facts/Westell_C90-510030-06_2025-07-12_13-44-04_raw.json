@@ -1,0 +1,65 @@
+{
+  "id": "5362b9ce-98b6-4e32-80df-a21f50396e84",
+  "model": "sonar-pro",
+  "created": 1752342244,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 21,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Westell_VersaLink_327W_(D90-327W30-06)",
+    "https://techinfodepot.shoutwiki.com/wiki/Westell_A90-9150V60-10",
+    "https://deviwiki.com/wiki/Westell_A90-9150V60-10",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Westell-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "Westell VersaLink 327W (D90-327W30-06) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Westell_VersaLink_327W_(D90-327W30-06)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Westell A90-9150V60-10 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Westell_A90-9150V60-10",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Westell A90-9150V60-10 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Westell_A90-9150V60-10",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Westell, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Westell-Inc",
+      "date": "2024-04-04",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: CH8D90327W30-XX  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

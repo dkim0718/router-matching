@@ -1,0 +1,65 @@
+{
+  "id": "20236407-4f63-44dd-819a-eb8e192dbb59",
+  "model": "sonar-pro",
+  "created": 1752337102,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 34,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wpa8630",
+    "https://fcc.report/FCC-ID/TE7WPA8630V2",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WPA8630",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/TE7WPA8630/User-Manual/User-Manual-3188810"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link TL-WPA8630 v1",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wpa8630",
+      "date": "2025-04-12",
+      "last_updated": "2025-02-21"
+    },
+    {
+      "title": "TE7WPA8630V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WPA8630V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WPA8630",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WPA8630",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Technologies AC1200 Wi-Fi Range Extender,AV1200 ...",
+      "url": "https://fccid.io/TE7WPA8630/User-Manual/User-Manual-3188810",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WPA8630; TE7WPA8630V2  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

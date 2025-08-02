@@ -1,0 +1,65 @@
+{
+  "id": "fceb953f-fa88-414f-9b9d-70ec0bef7926",
+  "model": "sonar-pro",
+  "created": 1752335684,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 25,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/OvisLink_AirLive_WMU-9000VPN",
+    "https://www.192-168-0-1login.org/router/ovislink/airlive-wmu-9000vpn/323/",
+    "https://router-network.com/ovislink/airlive-wmu-9000vpn",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/1b75"
+  ],
+  "search_results": [
+    {
+      "title": "OvisLink AirLive WMU-9000VPN - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/OvisLink_AirLive_WMU-9000VPN",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OvisLink AirLive WMU-9000VPN Router Login Information",
+      "url": "https://www.192-168-0-1login.org/router/ovislink/airlive-wmu-9000vpn/323/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OvisLink - AirLive WMU-9000VPN Default Login and Password",
+      "url": "https://router-network.com/ovislink/airlive-wmu-9000vpn",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "OvisLink - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/1b75",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q5SWM68; Q5SWM68-1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

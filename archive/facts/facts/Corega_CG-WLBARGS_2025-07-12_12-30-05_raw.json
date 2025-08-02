@@ -1,0 +1,65 @@
+{
+  "id": "a1252a9c-f69d-4d44-b39a-751b19ee90b9",
+  "model": "sonar-pro",
+  "created": 1752337805,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLBARGS",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLBARGMH",
+    "https://wikidevi.wi-cat.ru/Alpha_Networks",
+    "https://device.report/allied-telesis"
+  ],
+  "search_results": [
+    {
+      "title": "Corega CG-WLBARGS - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLBARGS",
+      "date": "2006-04-14",
+      "last_updated": "2025-01-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Corega CG-WLBARGMH - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Corega_CG-WLBARGMH",
+      "date": "2005-01-01",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Alpha Networks",
+      "url": "https://wikidevi.wi-cat.ru/Alpha_Networks",
+      "date": "2017-09-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Allied Telesis Holdings KK - device.report",
+      "url": "https://device.report/allied-telesis",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-WRGG15CA1\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

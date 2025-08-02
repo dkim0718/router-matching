@@ -1,0 +1,65 @@
+{
+  "id": "c6d9d2a3-4ec9-4f71-b50a-5118cf6e388a",
+  "model": "sonar-pro",
+  "created": 1752339708,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 124,
+    "total_tokens": 189,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Anker",
+    "https://www.cleancss.com/router-default/Anker/Uspeed_Dual_Band_Router_300Mbps",
+    "https://deviwiki.com/wiki/Tenda_N6",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Anker - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Anker",
+      "date": "2024-09-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Uspeed Dual Band Router 300Mbps - Anker",
+      "url": "https://www.cleancss.com/router-default/Anker/Uspeed_Dual_Band_Router_300Mbps",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Tenda N6",
+      "url": "https://deviwiki.com/wiki/Tenda_N6",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "latest fcc id registrations",
+      "url": "https://device.report/fccid",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][5]\n\nNone of the provided search results list an FCCID specifically for the **Anker Uspeed Dual Band Router 300Mbps**. References to a similar model, the 600Mbps version, show FCCID: V7TN6[1][3], but there is no explicit mention or documentation of the FCCID for the 300Mbps model in the available sources. If you need the FCCID for regulatory or compliance purposes, it is recommended to check directly with the manufacturer or search using the FCC's official database[4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

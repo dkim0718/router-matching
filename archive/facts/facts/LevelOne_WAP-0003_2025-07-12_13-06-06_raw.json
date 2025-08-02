@@ -1,0 +1,65 @@
+{
+  "id": "acee31db-bdc1-45a9-9b26-5a03c3b4e320",
+  "model": "sonar-pro",
+  "created": 1752339966,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://it-event.com/pdf/WAP-0003V2(EN).pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/NHPWLG2015/RF-Exposure-Info/RF-Exposure-Info-885016.pdf",
+    "https://fccid.io",
+    "https://www.idilbiotech.com/?shopdetail%2F21674963%2F"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] WAP-0003 - LevelOne - IT-Event",
+      "url": "http://it-event.com/pdf/WAP-0003V2(EN).pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "RF Exp_960917L01_ - FCC ID",
+      "url": "https://fccid.io/NHPWLG2015/RF-Exposure-Info/RF-Exposure-Info-885016.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "LevelOne WAP-0003 Wireless LAN - idil biotech",
+      "url": "https://www.idilbiotech.com/?shopdetail%2F21674963%2F",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NHPWLG2015\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

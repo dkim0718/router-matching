@@ -1,0 +1,65 @@
+{
+  "id": "2531e3b6-6283-40df-bd14-ed8d5b36a51b",
+  "model": "sonar-pro",
+  "created": 1752339826,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSP-W110_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.secureswitches.com/DSP-W110.asp",
+    "https://fccid.io",
+    "https://images.thdstatic.com/catalog/pdfImages/93/9346779d-c54a-40c9-8496-d2391ca92b61.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSP-W110 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSP-W110_rev_A1",
+      "date": "2020-12-09",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSP-W110 Wi-Fi Smart Plug - SecureSwitches.com",
+      "url": "https://www.secureswitches.com/DSP-W110.asp",
+      "date": null,
+      "last_updated": "2025-04-22"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Manual",
+      "url": "https://images.thdstatic.com/catalog/pdfImages/93/9346779d-c54a-40c9-8496-d2391ca92b61.pdf",
+      "date": "2014-10-15",
+      "last_updated": "2025-04-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SPW110A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

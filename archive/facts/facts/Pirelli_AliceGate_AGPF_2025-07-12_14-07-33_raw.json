@@ -1,0 +1,51 @@
+{
+  "id": "39cb0bc5-2a5e-43e8-bc73-127b7ef4409a",
+  "model": "sonar-pro",
+  "created": 1752343653,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 31,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2ANX7CPSN1",
+    "https://fccid.io/2ANX7CPSN1"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID 2ANX7CPSN1",
+      "url": "https://fcc.report/FCC-ID/2ANX7CPSN1",
+      "date": "2020-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID 2ANX7CPSN1 TPMS (Tire Pressure Monitoring System) by ...",
+      "url": "https://fccid.io/2ANX7CPSN1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Pirelli AliceGate AGPF in the provided sources.  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d2f6fdb2-39b6-4140-ab16-3012c8503f12",
+  "model": "sonar-pro",
+  "created": 1752335473,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/VUI-OUYA1",
+    "https://fccid.io/VUI-OUYA1/User-Manual/User-Manual-pdf-1945734",
+    "https://techinfodepot.shoutwiki.com/wiki/OUYA_Game_Console_(OUYA1)",
+    "https://fccid.io/VUI-OUYA1P/User-Manual/User-Manual-pdf-2157276",
+    "https://ouya.world/t/ouya-collectors-guide/61/3"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID VUI-OUYA1 Game Console by PEGATRON CORPORATION",
+      "url": "https://fccid.io/VUI-OUYA1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OUYA1 Game Console User Manual PEGATRON CORPORATION",
+      "url": "https://fccid.io/VUI-OUYA1/User-Manual/User-Manual-pdf-1945734",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OUYA Game Console (OUYA1) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OUYA_Game_Console_(OUYA1)",
+      "date": "2013-06-04",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "OUYA1P Game Console User Manual PEGATRON CORPORATION",
+      "url": "https://fccid.io/VUI-OUYA1P/User-Manual/User-Manual-pdf-2157276",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ouya Collectors Guide - #3 by ProHiScore - General - OUYA World",
+      "url": "https://ouya.world/t/ouya-collectors-guide/61/3",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUI-OUYA1  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

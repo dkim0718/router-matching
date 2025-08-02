@@ -1,0 +1,65 @@
+{
+  "id": "36582aa1-058f-44c8-a6a3-f717ca7f58d4",
+  "model": "sonar-pro",
+  "created": 1752336779,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DAP-1665_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DAP-1650_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://www.dlink.com/uk/en/products/dap-1665-wireless-ac1200-dual-band-access-point"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1665 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1665_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-21"
+    },
+    {
+      "title": "D-Link DAP-1650 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1650_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "DAP-1665 Wireless AC1200 Wave 2 Dual-Band Access Point - D-Link",
+      "url": "https://www.dlink.com/uk/en/products/dap-1665-wireless-ac1200-dual-band-access-point",
+      "date": "2022-10-15",
+      "last_updated": "2025-01-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1665A1  \nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

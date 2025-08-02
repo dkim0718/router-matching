@@ -1,0 +1,65 @@
+{
+  "id": "b33c6c40-29fc-4fcf-9fb3-591a610bd6ae",
+  "model": "sonar-pro",
+  "created": 1752333577,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 20,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AIMRMIWIFIR3P",
+    "https://fcc.report/company/Xiaomi-Communications-Co-L-T-D",
+    "https://fccid.io",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://device.report/manual/2254025"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2AIMRMIWIFIR3P Xiaomi Router 3 Pro by Beijing Xiaomi ...",
+      "url": "https://fccid.io/2AIMRMIWIFIR3P",
+      "date": null,
+      "last_updated": "2024-06-23"
+    },
+    {
+      "title": "Xiaomi Communications Co., Ltd. FCC Filings",
+      "url": "https://fcc.report/company/Xiaomi-Communications-Co-L-T-D",
+      "date": null,
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Xiaomi R4CM Mi Router 4C 300mbps WiFi Router User Manual",
+      "url": "https://device.report/manual/2254025",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AIMRMIWIFIR3P  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

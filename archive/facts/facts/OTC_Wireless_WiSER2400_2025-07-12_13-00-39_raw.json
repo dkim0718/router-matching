@@ -1,0 +1,65 @@
+{
+  "id": "fc231840-fd7f-41d9-934a-60329aca63d7",
+  "model": "sonar-pro",
+  "created": 1752339639,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/otc-wireless",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/MKZ",
+    "https://fccid.io",
+    "https://archive.org/download/manualsbase-id-230959/230959.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "OTC Wireless Inc",
+      "url": "https://device.report/otc-wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "OTC Wireless Inc FCC ID Applications (MKZ)",
+      "url": "https://fccid.io/MKZ",
+      "date": "2002-02-15",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "802.11b Wireless Serial Port Adapter WiSER2400.IP User Guide",
+      "url": "https://archive.org/download/manualsbase-id-230959/230959.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MKZ0208WODU0E  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

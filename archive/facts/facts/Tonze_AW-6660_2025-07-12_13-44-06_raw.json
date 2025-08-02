@@ -1,0 +1,65 @@
+{
+  "id": "43ca109e-1a34-4ebd-bcac-4955b646604e",
+  "model": "sonar-pro",
+  "created": 1752342246,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=149568&sid=d0a762ff141cd9c2405860b8f1fde33b",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://poszukaj.elektroda.pl/szukaj,countrycode.html"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - DD-WRT on Sparklan WX-7800A - DD-WRT",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=149568&sid=d0a762ff141cd9c2405860b8f1fde33b",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key]",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "Countrycode - tematy na elektroda.pl",
+      "url": "https://poszukaj.elektroda.pl/szukaj,countrycode.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RYK-7800A  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

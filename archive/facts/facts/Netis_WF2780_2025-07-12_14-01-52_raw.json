@@ -1,0 +1,65 @@
+{
+  "id": "5a34b69c-6b12-424f-a55c-a6702542c74a",
+  "model": "sonar-pro",
+  "created": 1752343312,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 25,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netis_WF2780",
+    "https://deviwiki.com/wiki/Netis_WF2780",
+    "https://fccid.io/T58WF2780R/Label/FCC-ID-Label-and-Location-2241428",
+    "https://fcc.report/FCC-ID/T58WF2780R",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/ac1200-router-roundup-part-2/"
+  ],
+  "search_results": [
+    {
+      "title": "Netis WF2780 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netis_WF2780",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-06"
+    },
+    {
+      "title": "Netis WF2780 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netis_WF2780",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-04"
+    },
+    {
+      "title": "NETIS SYSTEMS . AC1200 Wireless Dual Band Gigabit Router",
+      "url": "https://fccid.io/T58WF2780R/Label/FCC-ID-Label-and-Location-2241428",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T58WF2780R - FCC ID",
+      "url": "https://fcc.report/FCC-ID/T58WF2780R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AC1200 Router Roundup - Part 2 - SmallNetBuilder",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/ac1200-router-roundup-part-2/",
+      "date": null,
+      "last_updated": "2025-07-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T58WF2780R  \nsources: [1];[2];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

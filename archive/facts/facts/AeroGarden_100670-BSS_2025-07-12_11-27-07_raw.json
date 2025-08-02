@@ -1,0 +1,65 @@
+{
+  "id": "2fe0cd9c-01fc-4efd-91b5-6b0f789b9f58",
+  "model": "sonar-pro",
+  "created": 1752334027,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 34,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AJNO1006/User-Manual/15-100670-BSS-UserMan-r1-3545534",
+    "https://fccid.io/2AJNO1006MTK/User-Manual/15-100670-BSS-UserMan-3567580",
+    "https://fccid.io/2AJNO1006MTK/Label/06-07-100670-BSS-LabelSmpl-Loc-r1-3567526",
+    "https://www.manualslib.com/manual/1466317/Aerogarden-100670-Blk.html",
+    "https://fcc.report/FCC-ID/2AJNO1006"
+  ],
+  "search_results": [
+    {
+      "title": "1006 AeroGarden User Manual 15_100670-BSS UserMan r1 ...",
+      "url": "https://fccid.io/2AJNO1006/User-Manual/15-100670-BSS-UserMan-r1-3545534",
+      "date": "2017-09-06",
+      "last_updated": null
+    },
+    {
+      "title": "1006MTK AeroGarden User Manual QSG_AG Harvest-Family ...",
+      "url": "https://fccid.io/2AJNO1006MTK/User-Manual/15-100670-BSS-UserMan-3567580",
+      "date": "2017-09-18",
+      "last_updated": null
+    },
+    {
+      "title": "1006MTK AeroGarden Label Diagram 06-07_100670-BSS ... - FCC ID",
+      "url": "https://fccid.io/2AJNO1006MTK/Label/06-07-100670-BSS-LabelSmpl-Loc-r1-3567526",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AeroGarden 100670-BLK Quick Setup Manual",
+      "url": "https://www.manualslib.com/manual/1466317/Aerogarden-100670-Blk.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2AJNO1006 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AJNO1006",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AJNO1006; 2AJNO1006MTK  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

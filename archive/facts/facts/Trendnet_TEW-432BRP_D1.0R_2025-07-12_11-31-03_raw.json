@@ -1,0 +1,65 @@
+{
+  "id": "57e880c1-b2b9-4bff-a6f8-b5ee95e43f8f",
+  "model": "sonar-pro",
+  "created": 1752334263,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 35,
+    "total_tokens": 103,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_B1.0R",
+    "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-432BRP_D2.0R_/_D2.1R",
+    "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_D1.0R_/_D1.1R",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-432BRP_D1.0R_/_D1.1R"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-432BRP B1.0R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_B1.0R",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP D2.0R / D2.1R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TRENDnet_TEW-432BRP_D2.0R_/_D2.1R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-432BRP D1.0R / D1.1R - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TRENDnet_TEW-432BRP_D1.0R_/_D1.1R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "TRENDnet TEW-432BRP D1.0R / D1.1R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-432BRP_D1.0R_/_D1.1R",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTEW432BRPD; NHPWLG2212V  \nsources: [2]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

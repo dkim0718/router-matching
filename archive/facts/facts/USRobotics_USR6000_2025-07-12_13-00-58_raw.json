@@ -1,0 +1,65 @@
+{
+  "id": "b1803bd6-fd5f-4a2a-bcea-e3e2e058996c",
+  "model": "sonar-pro",
+  "created": 1752339658,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.usr.com/support/6000/6000-ug/seven.html",
+    "https://fcc.report/FCC-ID/2AGSF-R006",
+    "https://support.usr.com/support/6000/6000-ug/index.htm",
+    "https://fccid.io",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Regulatory Approvals - USRobotics USR6000 Cable Modem Guide",
+      "url": "https://support.usr.com/support/6000/6000-ug/seven.html",
+      "date": "2002-01-01",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "2AGSF-R006 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AGSF-R006",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USRobotics USR6000 Cable Modem Guide",
+      "url": "https://support.usr.com/support/6000/6000-ug/index.htm",
+      "date": "2000-01-01",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

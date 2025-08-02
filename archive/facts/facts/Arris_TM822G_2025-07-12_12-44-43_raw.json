@@ -1,0 +1,65 @@
+{
+  "id": "8c19e561-94bc-4345-a27b-616b95b65fff",
+  "model": "sonar-pro",
+  "created": 1752338683,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 13,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/TM822G-CT-TM822R-Locating-the-Serial-Number/?l=en_US&fs=RelatedArticle",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Arris",
+    "https://armstrongonewire.com/Content/Documents/TM822_manual.pdf",
+    "https://fcc.report/company/Arris-Group-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "TM822G/CT & TM822R: Locating the Serial Number - Salesforce",
+      "url": "https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/TM822G-CT-TM822R-Locating-the-Serial-Number/?l=en_US&fs=RelatedArticle",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arris - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Arris",
+      "date": "2019-01-23",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "[PDF] [PDF] Arris TM822 Modem User Manual - Armstrong",
+      "url": "https://armstrongonewire.com/Content/Documents/TM822_manual.pdf",
+      "date": null,
+      "last_updated": "2025-05-17"
+    },
+    {
+      "title": "ARRIS Group, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Arris-Group-Inc",
+      "date": "2018-01-25",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDTM822\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e39621ea-3802-4346-80a0-b9343b50230a",
+  "model": "sonar-pro",
+  "created": 1752340019,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+    "https://fcc.report/FCC-ID/QISHG531V1/2114070.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/2AXJ4BE800"
+  ],
+  "search_results": [
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_PCB_ID",
+      "date": "2024-11-12",
+      "last_updated": "2025-04-28"
+    },
+    {
+      "title": "QISHG531V1 300Mbps Wireless ADSL2+Router Model",
+      "url": "https://fcc.report/FCC-ID/QISHG531V1/2114070.pdf",
+      "date": null,
+      "last_updated": "2025-06-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link BE19000 Tri-Band Wi-Fi 7 Router BE800 ... - FCC ID",
+      "url": "https://fccid.io/2AXJ4BE800",
+      "date": "2023-04-21",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7MR11UV1  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

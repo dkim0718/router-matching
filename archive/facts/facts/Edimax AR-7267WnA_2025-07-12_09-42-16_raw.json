@@ -1,0 +1,65 @@
+{
+  "id": "a16ccda1-e4b7-410a-87af-9cb3ff538fd7",
+  "model": "sonar-pro",
+  "created": 1752327736,
+  "usage": {
+    "prompt_tokens": 46,
+    "completion_tokens": 20,
+    "total_tokens": 66,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NDD9573361403",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/TrendChip",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID NDD9573361403",
+      "url": "https://fcc.report/FCC-ID/NDD9573361403",
+      "date": "2016-05-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-17",
+      "last_updated": "2024-06-17"
+    },
+    {
+      "title": "List of Edimax Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    },
+    {
+      "title": "TrendChip - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TrendChip",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Edimax",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Edimax",
+      "date": "2011-10-28",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9572671115  \nsources: [3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

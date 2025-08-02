@@ -1,0 +1,65 @@
+{
+  "id": "465fe319-bada-432a-a4f1-7e35ae721f46",
+  "model": "sonar-pro",
+  "created": 1752333100,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Belkin_F5D8636-4_v2",
+    "https://fcc.report/FCC-ID/K7SF5D8633-4A",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8636-4_v2",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/K7SF5D8631-4C"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D8636-4 v2",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D8636-4_v2",
+      "date": "2020-10-07",
+      "last_updated": null
+    },
+    {
+      "title": "K7SF5D8633-4A - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8633-4A",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D8636-4 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D8636-4_v2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "K7SF5D8631-4C - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8631-4C",
+      "date": "2008-01-18",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D8636V2  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

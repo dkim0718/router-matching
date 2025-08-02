@@ -1,0 +1,65 @@
+{
+  "id": "da8b56d1-6bfd-441d-890c-365c4eca1b91",
+  "model": "sonar-pro",
+  "created": 1752332033,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 14,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.mhzshop.com/pdf/en/OSBRiDGE-5GXi.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/OSBRiDGE_5GXi(-HP)",
+    "https://device.report/m/708a64f3f57fedbc1c1820912aa28a7a6e25e0cf9c57cac97dcf66c4abf1a427",
+    "https://techinfodepot.shoutwiki.com/wiki/OSBRiDGE_5GXt(-HP)"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] OSBRiDGE 5GXi - MHz Shop",
+      "url": "https://www.mhzshop.com/pdf/en/OSBRiDGE-5GXi.pdf",
+      "date": null,
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "OSBRiDGE 5GXi(-HP) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OSBRiDGE_5GXi(-HP)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BIOS - device.report",
+      "url": "https://device.report/m/708a64f3f57fedbc1c1820912aa28a7a6e25e0cf9c57cac97dcf66c4abf1a427",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OSBRiDGE 5GXt(-HP) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OSBRiDGE_5GXt(-HP)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

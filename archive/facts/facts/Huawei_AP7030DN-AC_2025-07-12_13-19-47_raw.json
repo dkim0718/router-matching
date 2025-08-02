@@ -1,0 +1,65 @@
+{
+  "id": "23b09716-30d2-4da0-9fa5-eb4d9739a90a",
+  "model": "sonar-pro",
+  "created": 1752340787,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 31,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.router-switch.com/media/upload/product-pdf/huawei-ap5030dn-c-access-point-datasheet.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Huawei",
+    "https://e.huawei.com/en/material/MaterialDownload?materialid=4173e99f66dd460195fa5e4aef0f9796&language=it",
+    "https://fcc.report/company/Huawei-Technologies-Co-L-T-D",
+    "https://fcc.report/FCC-ID/QISAP7052DN"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Huawei AP5030DN-C Access Point Datasheet - Router-Switch.com",
+      "url": "https://www.router-switch.com/media/upload/product-pdf/huawei-ap5030dn-c-access-point-datasheet.pdf",
+      "date": null,
+      "last_updated": "2023-10-23"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Huawei - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Huawei",
+      "date": "2020-01-23",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Huawei AP8050DN&AP8150DN Access Points Datasheet",
+      "url": "https://e.huawei.com/en/material/MaterialDownload?materialid=4173e99f66dd460195fa5e4aef0f9796&language=it",
+      "date": null,
+      "last_updated": "2024-10-28"
+    },
+    {
+      "title": "Huawei Technologies Co.,Ltd FCC Filings",
+      "url": "https://fcc.report/company/Huawei-Technologies-Co-L-T-D",
+      "date": "2022-01-26",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "FCC ID QISAP7052DN",
+      "url": "https://fcc.report/FCC-ID/QISAP7052DN",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the provided search results for Huawei AP7030DN-AC.\n\nsources: [2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

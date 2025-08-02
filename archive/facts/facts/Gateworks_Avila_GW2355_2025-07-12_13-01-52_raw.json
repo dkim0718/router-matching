@@ -1,0 +1,65 @@
+{
+  "id": "b85c221a-9281-4da0-a13f-eb2bc4b5eeb4",
+  "model": "sonar-pro",
+  "created": 1752339712,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Intel/Intel_XScale_Processors",
+    "https://infodepot.fandom.com/wiki/Gateworks_Avila_GW2355",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://techinfodepot.shoutwiki.com/wiki/Gateworks",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT"
+  ],
+  "search_results": [
+    {
+      "title": "Intel XScale Processors - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intel/Intel_XScale_Processors",
+      "date": "2009-10-02",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "Gateworks Avila GW2355 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Gateworks_Avila_GW2355",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Gateworks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gateworks",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "Supported Devices - DD-WRT Wiki",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7a8cc4f7-a1f0-40f0-b5fb-a33cc84e83ee",
+  "model": "sonar-pro",
+  "created": 1752335288,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 33,
+    "total_tokens": 101,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DWL-2000AP+_rev_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-2000AP+_rev_A1",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-624+",
+    "https://deviwiki.com/wiki/D-Link_DI-624+"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-2000AP+ rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-2000AP+_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-07"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DWL-2000AP+ rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-2000AP+_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-624+ - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-624+",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-624+",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-624+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2T1130; O7J-GL2454MP-0T  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

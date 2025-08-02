@@ -1,0 +1,65 @@
+{
+  "id": "04ffea07-8315-4be2-a264-996451ede82f",
+  "model": "sonar-pro",
+  "created": 1752331430,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 20,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Tenda_D301",
+    "https://fccid.io/V7TD301",
+    "https://fcc.report/FCC-ID/V7TD301V2",
+    "https://fccid.io/V7TD301/Label/FCC-ID-Label-2092346",
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_D301"
+  ],
+  "search_results": [
+    {
+      "title": "Tenda D301 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Tenda_D301",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID V7TD301 ADSL Router by SHENZHEN TENDA ...",
+      "url": "https://fccid.io/V7TD301",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "V7TD301V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TD301V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SHENZHEN TENDA TECHNOLOGY . ADSL Router - D301 - FCC ID",
+      "url": "https://fccid.io/V7TD301/Label/FCC-ID-Label-2092346",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Tenda D301 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_D301",
+      "date": "2015-12-05",
+      "last_updated": "2025-03-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TD301\nsources: [1][2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

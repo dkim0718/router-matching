@@ -1,0 +1,65 @@
+{
+  "id": "f393a176-eb7c-4da3-816e-8b8d902d5cdd",
+  "model": "sonar-pro",
+  "created": 1752338076,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_CG3000v2",
+    "https://wikidevi.wi-cat.ru/Netgear_CG3000v2",
+    "https://deviwiki.com/wiki/Netgear_CG3000D",
+    "https://deviwiki.com/wiki/Netgear_CG3000Dv2",
+    "https://fcc.report/FCC-ID/PY308300092"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear CG3000v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_CG3000v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-22"
+    },
+    {
+      "title": "Netgear CG3000v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_CG3000v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear CG3000D - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_CG3000D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear CG3000Dv2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_CG3000Dv2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "PY308300092 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY308300092",
+      "date": "2011-05-09",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY313300238; PY3UPWL6031H2  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

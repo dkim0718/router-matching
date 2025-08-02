@@ -1,0 +1,65 @@
+{
+  "id": "c5b220cd-8a00-46d2-b091-09f59f11d695",
+  "model": "sonar-pro",
+  "created": 1752331246,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 29,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Wistron_NeWeb_RT-200G",
+    "https://wikidevi.wi-cat.ru/Linksys_WPS54GU2",
+    "https://fccid.io/NKRRT200G/Test-Setup-Photos/Radiated-1-354774",
+    "https://fcc.report/company/Wistron-Corp",
+    "https://fcc.report/FCC-ID/NKRRT200G"
+  ],
+  "search_results": [
+    {
+      "title": "Wistron NeWeb RT-200G - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Wistron_NeWeb_RT-200G",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WPS54GU2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WPS54GU2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "RT200G 802.11g WLAN Router Test Setup Photos ... - FCC ID",
+      "url": "https://fccid.io/NKRRT200G/Test-Setup-Photos/Radiated-1-354774",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wistron NeWeb Corporation FCC Filings",
+      "url": "https://fcc.report/company/Wistron-Corp",
+      "date": null,
+      "last_updated": "2024-03-20"
+    },
+    {
+      "title": "FCC ID NKRRT200G - FCC Report",
+      "url": "https://fcc.report/FCC-ID/NKRRT200G",
+      "date": "2003-09-09",
+      "last_updated": "2025-06-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NKRRT200G; M4Y-XG-600  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

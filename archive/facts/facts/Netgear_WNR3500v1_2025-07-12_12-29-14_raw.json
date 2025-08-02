@@ -1,0 +1,65 @@
+{
+  "id": "24d21067-3ce7-43c3-a09a-13fc4f904adc",
+  "model": "sonar-pro",
+  "created": 1752337754,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_WNR3500Lv1",
+    "https://wikidevi.wi-cat.ru/List_of_Netgear_Wireless_Devices",
+    "https://deviwiki.com/wiki/Netgear_WNR3500v2",
+    "https://fcc.report/FCC-ID/PY316200351",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR3500Lv1"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNR3500Lv1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WNR3500Lv1",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-19"
+    },
+    {
+      "title": "List of Netgear Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Netgear_Wireless_Devices",
+      "date": "2025-01-28",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNR3500v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WNR3500v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "PY316200351 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY316200351",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNR3500Lv1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_WNR3500Lv1",
+      "date": "2009-09-23",
+      "last_updated": "2025-03-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY307300074  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

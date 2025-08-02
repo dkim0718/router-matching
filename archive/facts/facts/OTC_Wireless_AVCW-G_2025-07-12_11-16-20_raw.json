@@ -1,0 +1,65 @@
+{
+  "id": "8348cefa-f139-4c6d-a939-1578029d2d13",
+  "model": "sonar-pro",
+  "created": 1752333380,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 27,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/OTC_Wireless_AVCW-G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/OTC_Wireless_AVCW-G",
+    "https://fccid.io",
+    "https://fccid.io/MKZWIJET11G/amp"
+  ],
+  "search_results": [
+    {
+      "title": "OTC Wireless AVCW-G - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/OTC_Wireless_AVCW-G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "OTC Wireless AVCW-G - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/OTC_Wireless_AVCW-G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "FCC ID MKZWIJET11G 802.11g Wireless Projector/ Monitor Adapter ...",
+      "url": "https://fccid.io/MKZWIJET11G/amp",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MKZAVCW11G682; M4Y-XG-600  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

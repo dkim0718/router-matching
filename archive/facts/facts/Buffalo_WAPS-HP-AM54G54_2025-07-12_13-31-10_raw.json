@@ -1,0 +1,65 @@
+{
+  "id": "9e56b1cf-0b35-4d34-80ad-eb0e2eae07ae",
+  "model": "sonar-pro",
+  "created": 1752341470,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 38,
+    "total_tokens": 103,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://device.report/buffalo"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Default SSID (2.4GHz) - FC MODEL: WHR-HP-G54 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Buffalo AirStation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buffalo_AirStation",
+      "date": "2007-12-27",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "BUFFALO Device Database",
+      "url": "https://device.report/buffalo",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found; the available sources do not provide a definitive FCCID for Buffalo WAPS-HP-AM54G54.\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

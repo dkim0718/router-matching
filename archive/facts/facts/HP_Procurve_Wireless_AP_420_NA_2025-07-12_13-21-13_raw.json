@@ -1,0 +1,65 @@
+{
+  "id": "28a86a73-c7a7-4e85-b495-72679bc597d9",
+  "model": "sonar-pro",
+  "created": 1752340873,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 29,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/HP_ProCurve_Wireless_Access_Point_420_NA_(J8130A)",
+    "https://fccid.io/HEDWA4101ACCAA/Test-Report/Test-report-part-15C-part-1-363686",
+    "http://ftp.hp.com/pub/networking/software/59906005-e3.pdf",
+    "https://support.hpe.com/hpesc/public/docDisplay?docId=c02540728&page=GUID-1212E8E1-EB43-4E28-AAD6-D94C206EC463.html&docLocale=en_US",
+    "http://ftp.hp.com/pub/networking/software/59906005-e1.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "HP ProCurve Wireless Access Point 420 NA (J8130A)",
+      "url": "https://wikidevi.wi-cat.ru/HP_ProCurve_Wireless_Access_Point_420_NA_(J8130A)",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Accton Technology hp procurve wireless AP 420 na - FCC ID",
+      "url": "https://fccid.io/HEDWA4101ACCAA/Test-Report/Test-report-part-15C-part-1-363686",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP ProCurve Wireless Access Point 420",
+      "url": "http://ftp.hp.com/pub/networking/software/59906005-e3.pdf",
+      "date": null,
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "Standard Models | HPE ProCurve 420 Wireless Access Point",
+      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=c02540728&page=GUID-1212E8E1-EB43-4E28-AAD6-D94C206EC463.html&docLocale=en_US",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP ProCurve Wireless Access Point 420",
+      "url": "http://ftp.hp.com/pub/networking/software/59906005-e1.pdf",
+      "date": null,
+      "last_updated": "2024-07-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWA4101ACCAA; HEDWL463ACC  \nsources: [1]; [5]; [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

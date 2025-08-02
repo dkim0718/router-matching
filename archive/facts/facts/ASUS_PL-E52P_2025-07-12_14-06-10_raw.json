@@ -1,0 +1,65 @@
+{
+  "id": "1d497664-8403-42fc-aac1-19b11a5eafdc",
+  "model": "sonar-pro",
+  "created": 1752343570,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 51,
+    "total_tokens": 111,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS",
+    "https://www.asus.com/supportonly/ple52p_duo/helpdesk_knowledge/"
+  ],
+  "search_results": [
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ASUS PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ASUS - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS",
+      "date": "2020-06-17",
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "PL-E52P/PL-E52P DUO - Support - ASUS",
+      "url": "https://www.asus.com/supportonly/ple52p_duo/helpdesk_knowledge/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found (the ASUS PL-E52P, a powerline adapter, does not have an FCC ID listed in available sources and appears not to be a wireless device subject to FCC ID certification).\nsources: [2]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

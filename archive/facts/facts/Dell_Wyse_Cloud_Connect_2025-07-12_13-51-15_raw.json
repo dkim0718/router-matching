@@ -1,0 +1,65 @@
+{
+  "id": "2d512d92-04e1-40d0-b2f2-c0eb5dfce14c",
+  "model": "sonar-pro",
+  "created": 1752342676,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Dell_Wyse_Cloud_Connect",
+    "https://fcc.report/company/Wyse-Technology",
+    "https://www.dell.com/support/home/en-us/product-support/product/wyse-cloud-connect/overview",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Dell Wyse Cloud Connect - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Dell_Wyse_Cloud_Connect",
+      "date": "2023-11-26",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "Wyse Technology FCC Filings",
+      "url": "https://fcc.report/company/Wyse-Technology",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Support for Wyse Cloud Connect | Overview | Dell US",
+      "url": "https://www.dell.com/support/home/en-us/product-support/product/wyse-cloud-connect/overview",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: E2KCS1A13  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9efb3f24-f023-4038-a34f-0a6050371938",
+  "model": "sonar-pro",
+  "created": 1752335721,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/A8J-EAP900",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://fcc.report/FCC-ID/A8J-EAP900H",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/document.php?id=2082143"
+  ],
+  "search_results": [
+    {
+      "title": "A8J-EAP900 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-EAP900",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "A8J-EAP900H - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-EAP900H",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EAP900 Dual Band 450Mbps+450Mbps Indoor Access ... - FCC ID",
+      "url": "https://fccid.io/document.php?id=2082143",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-EAP900  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

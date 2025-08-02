@@ -1,0 +1,65 @@
+{
+  "id": "aa428d8b-3692-4a4b-8488-8d2e3e24eb4c",
+  "model": "sonar-pro",
+  "created": 1752341834,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Ignition-Design-Labs-Us-L-L-C",
+    "https://portforward.com/ignition-design-labs/passwords/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://techinfodepot.shoutwiki.com/wiki/IGNITION_Design_Labs_Portal"
+  ],
+  "search_results": [
+    {
+      "title": "Ignition Design Labs (US) LLC - FCC Report",
+      "url": "https://fcc.report/company/Ignition-Design-Labs-Us-L-L-C",
+      "date": "2016-07-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Ignition Design Labs Passwords",
+      "url": "https://portforward.com/ignition-design-labs/passwords/",
+      "date": "2024-11-05",
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "IGNITION Design Labs Portal - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/IGNITION_Design_Labs_Portal",
+      "date": null,
+      "last_updated": "2024-07-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AFZUSAP102  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

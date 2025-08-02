@@ -1,0 +1,65 @@
+{
+  "id": "04102106-6058-4766-a315-4eadd2325c62",
+  "model": "sonar-pro",
+  "created": 1752341489,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 17,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PKW-WAP11V26/User-Manual/Revised-Users-Manual-287531",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP11_v2.2",
+    "https://fcc.report/FCC-ID/Q87-WAP11V28",
+    "https://downloads.linksys.com/downloads/userguide/WAP11-v2.8_ug,0.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "WAP11V26 Wireless Access Point User Manual WAP11 ver. 2.6 ...",
+      "url": "https://fccid.io/PKW-WAP11V26/User-Manual/Revised-Users-Manual-287531",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Linksys Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Linksys_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WAP11 v2.2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WAP11_v2.2",
+      "date": "2011-12-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Q87-WAP11V28 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WAP11V28",
+      "date": "2003-08-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Wireless-B Access Point - Linksys",
+      "url": "https://downloads.linksys.com/downloads/userguide/WAP11-v2.8_ug,0.pdf",
+      "date": null,
+      "last_updated": "2024-07-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7JGL2411AP  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

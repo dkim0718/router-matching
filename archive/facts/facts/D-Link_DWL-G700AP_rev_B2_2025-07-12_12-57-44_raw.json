@@ -1,0 +1,65 @@
+{
+  "id": "2e125470-1653-437e-a763-4c0a228b9cc5",
+  "model": "sonar-pro",
+  "created": 1752339464,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G700AP_rev_B2",
+    "https://www.youtube.com/watch?v=3s6WWf8S4kw",
+    "https://fccid.io/KA2DWLG700APB2/Label/Label-628856",
+    "https://www.192-168-0-1login.org/router/d-link/dwl-g700ap-rev-b2/2699/",
+    "https://www.dlink.com/uk/en/products/dwl-g700ap-high-speed-2-4ghz-802-11g-wireless-access-point"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-G700AP rev B2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G700AP_rev_B2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-G700AP Access Point - YouTube",
+      "url": "https://www.youtube.com/watch?v=3s6WWf8S4kw",
+      "date": "2018-07-07",
+      "last_updated": null
+    },
+    {
+      "title": "D Link AirPlus G 2.4GHz Wireless Access Point - FCC ID",
+      "url": "https://fccid.io/KA2DWLG700APB2/Label/Label-628856",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-G700AP rev B2 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/d-link/dwl-g700ap-rev-b2/2699/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "High Speed 2.4GHz (802.11g) Wireless Access Point",
+      "url": "https://www.dlink.com/uk/en/products/dwl-g700ap-high-speed-2-4ghz-802-11g-wireless-access-point",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWLG700APB2  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

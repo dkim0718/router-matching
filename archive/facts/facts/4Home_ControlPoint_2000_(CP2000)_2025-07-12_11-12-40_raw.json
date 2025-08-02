@@ -1,0 +1,65 @@
+{
+  "id": "021a04b3-cb92-4a4c-aa6f-2a94519231c5",
+  "model": "sonar-pro",
+  "created": 1752333160,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 26,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/4Home_ControlPoint_2000_(CP2000)",
+    "https://wikidevi.wi-cat.ru/Mi_Casa_Verde_Vera2",
+    "https://wikidevi.wi-cat.ru/4Home_ControlPoint_2000_(CP2000)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/4Home_ControlPoint_2000_(CP2000)"
+  ],
+  "search_results": [
+    {
+      "title": "4Home ControlPoint 2000 (CP2000) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/4Home_ControlPoint_2000_(CP2000)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Mi Casa Verde Vera2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Mi_Casa_Verde_Vera2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "4Home ControlPoint 2000 (CP2000) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/4Home_ControlPoint_2000_(CP2000)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "4Home ControlPoint 2000 (CP2000) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/4Home_ControlPoint_2000_(CP2000)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WX5CP2000; P27YN400  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

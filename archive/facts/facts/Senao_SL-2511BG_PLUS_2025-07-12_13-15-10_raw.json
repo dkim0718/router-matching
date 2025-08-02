@@ -1,0 +1,65 @@
+{
+  "id": "3014ea2b-74a3-4bd5-8ad0-9807733d18b1",
+  "model": "sonar-pro",
+  "created": 1752340510,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 32,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Senao_SL-2511BG_PLUS",
+    "https://wikidevi.wi-cat.ru/Senao_SL-2511CD_PLUS_EXT2",
+    "https://wikidevi.wi-cat.ru/Senao_SL-2511BG2_PLUS",
+    "https://fcc.report/FCC-ID/NI3-2511BGPLUS",
+    "https://fccid.io/NI3-2511UB"
+  ],
+  "search_results": [
+    {
+      "title": "Senao SL-2511BG PLUS - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao_SL-2511BG_PLUS",
+      "date": "2021-12-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Senao SL-2511CD PLUS EXT2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao_SL-2511CD_PLUS_EXT2",
+      "date": "2021-12-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Senao SL-2511BG2 PLUS - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Senao_SL-2511BG2_PLUS",
+      "date": "2021-12-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ni3-2511bgplus - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NI3-2511BGPLUS",
+      "date": "2002-09-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Senao Wireless LAN USB Adapter 2511UB FCC ID NI3-2511UB",
+      "url": "https://fccid.io/NI3-2511UB",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-2511BGPLUS; NI3-2511CD-PLUS3  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

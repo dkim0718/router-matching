@@ -1,0 +1,65 @@
+{
+  "id": "ffb284ff-2129-4b02-be4a-5d42caaa5535",
+  "model": "sonar-pro",
+  "created": 1752341604,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DI-624+_rev_A1",
+    "https://fccid.io/KA2DI524C1/User-Manual/User-manual-part-1-of-3-447142",
+    "https://deviwiki.com/wiki/D-Link_DI-624_rev_E1",
+    "https://wikidevi.wi-cat.ru/D-Link_DI-624+",
+    "https://deviwiki.com/wiki/D-Link_DI-624+"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-624+ rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-624+_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DI524C1 802.11 b/g WLAN Router User Manual DI-624_071003 D ...",
+      "url": "https://fccid.io/KA2DI524C1/User-Manual/User-manual-part-1-of-3-447142",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DI-624 rev E1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-624_rev_E1",
+      "date": null,
+      "last_updated": "2024-08-28"
+    },
+    {
+      "title": "D-Link DI-624+ - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DI-624+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DI-624+ - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-624+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2T1130\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "856fb3da-2afe-443d-9208-7a754bbf2499",
+  "model": "sonar-pro",
+  "created": 1752337570,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 17,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://tinker-board.asus.com/download/E17573_Tinker_Board_UM_V5_WEB.pdf",
+    "https://tinker-board.asus.com/download/E22692_Tinker_Board_3_UM_WEB.pdf",
+    "https://tinker-board.asus.com/download/E23365_Tinker_Board_3N_UM_V2_WEB.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://tinker-board.asus.com/download/User-Manual.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Asus Tinker Board",
+      "url": "https://tinker-board.asus.com/download/E17573_Tinker_Board_UM_V5_WEB.pdf",
+      "date": "2020-11-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Tinker Board 3 Series",
+      "url": "https://tinker-board.asus.com/download/E22692_Tinker_Board_3_UM_WEB.pdf",
+      "date": null,
+      "last_updated": "2025-05-11"
+    },
+    {
+      "title": "[PDF] Tinker Board 3N Series",
+      "url": "https://tinker-board.asus.com/download/E23365_Tinker_Board_3N_UM_V2_WEB.pdf",
+      "date": null,
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] User Manual | Tinker Board Series",
+      "url": "https://tinker-board.asus.com/download/User-Manual.pdf",
+      "date": null,
+      "last_updated": "2025-07-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TX2-RTL8723BS  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

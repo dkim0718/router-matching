@@ -1,0 +1,65 @@
+{
+  "id": "d36e28eb-a994-4e7d-8e38-c0273f44285b",
+  "model": "sonar-pro",
+  "created": 1752332474,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.mtmnet.com/PDF_FILES/LinkSys_BEFSR41_UserGuide.pdf",
+    "https://infodepot.fandom.com/wiki/Linksys_BEFSR41_v4.1",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFSR41_v3.1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] EtherFast\u00ae Cable/DSL Routers - MTMnet",
+      "url": "https://www.mtmnet.com/PDF_FILES/LinkSys_BEFSR41_UserGuide.pdf",
+      "date": null,
+      "last_updated": "2025-01-09"
+    },
+    {
+      "title": "Linksys BEFSR41 v4.1 - InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Linksys_BEFSR41_v4.1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys/Linksys Page 3",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Linksys BEFSR41 v3.1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_BEFSR41_v3.1",
+      "date": "2004-01-01",
+      "last_updated": "2025-04-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-BEFSR41  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

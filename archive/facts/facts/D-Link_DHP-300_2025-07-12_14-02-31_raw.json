@@ -1,0 +1,65 @@
+{
+  "id": "2d020cb9-f1ce-4f98-a4d3-0aaa0f77a74d",
+  "model": "sonar-pro",
+  "created": 1752343351,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/-/media/ServiceProvider_Products/DHP%20300/Manual/DHP%20300_Manual_11_EN_US.pdf",
+    "https://www.dlink.com/-/media/Consumer_Products/DHP/DHP%20301/QIG/DHP_301_QIG_EN_UK.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Table of Contents",
+      "url": "https://www.dlink.com/-/media/ServiceProvider_Products/DHP%20300/Manual/DHP%20300_Manual_11_EN_US.pdf",
+      "date": "2007-04-27",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] D-Link DHP-300 Quick Install Guide",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DHP/DHP%20301/QIG/DHP_301_QIG_EN_UK.pdf",
+      "date": "2006-09-14",
+      "last_updated": "2024-09-06"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DHP300A1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

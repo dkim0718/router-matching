@@ -1,0 +1,65 @@
+{
+  "id": "780afc88-6950-4f6c-acb9-30d726cbbfbc",
+  "model": "sonar-pro",
+  "created": 1752337309,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR845N_v3.x",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR845N_v3.x",
+    "https://static.tp-link.com/res/down/doc/TL-WR845N_V1_UG.pdf",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR845N_v1.x",
+    "https://fccid.io/TE7WR845NV3/Label/TL-WR845N-Label-3276248"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR845N v3.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR845N_v3.x",
+      "date": "2025-03-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK TL-WR845N v3.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR845N_v3.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] TL-WR845N 300Mbps Wireless N Router - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-WR845N_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-30"
+    },
+    {
+      "title": "TP-LINK TL-WR845N v1.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR845N_v1.x",
+      "date": "2025-03-05",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "WR845NV3 300Mbps Wireless N Router Label Diagram TL ...",
+      "url": "https://fccid.io/TE7WR845NV3/Label/TL-WR845N-Label-3276248",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR845NV3  \nsources: [1];[2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

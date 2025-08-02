@@ -1,0 +1,65 @@
+{
+  "id": "76dd3f30-c016-4af2-aa68-4b8edf7cdfa1",
+  "model": "sonar-pro",
+  "created": 1752335789,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 72,
+    "total_tokens": 134,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_ON100",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://openwrt.org/toh/cisco/on-100_k9_v01",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/LDKTG2050/1779287.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco ON100 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_ON100",
+      "date": "2015-02-19",
+      "last_updated": "2025-06-25"
+    },
+    {
+      "title": "Toll for check FCC ID",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "[OpenWrt Wiki] Cisco ON-100 k9_v01/_v02",
+      "url": "https://openwrt.org/toh/cisco/on-100_k9_v01",
+      "date": null,
+      "last_updated": "2024-09-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Cisco Router Guide (PDF) - FCC Report",
+      "url": "https://fcc.report/FCC-ID/LDKTG2050/1779287.pdf",
+      "date": null,
+      "last_updated": "2025-04-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3]\n\nNo FCCID is available in the provided sources for the Cisco ON100-K9 V01. This device is a network monitor and does not appear to have wireless/radio capability, which means it likely does not require an FCCID as per standard FCC equipment authorization rules[2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

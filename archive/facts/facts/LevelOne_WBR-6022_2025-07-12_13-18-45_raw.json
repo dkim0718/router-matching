@@ -1,0 +1,65 @@
+{
+  "id": "539be2b1-73ae-4172-a204-fc1e6e505d74",
+  "model": "sonar-pro",
+  "created": 1752340725,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.asmag.com/suppliers/productcontent.aspx?co=level1&id=12455",
+    "https://www.routerdefaults.org/levelone/wbr-6022",
+    "https://www.cablingplus.com/products/levelone-wbr-6002-150mbps-wireless-router",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "WBR-6022 300Mbps Wireless HomeGuard22 Router - Digital Data",
+      "url": "https://www.asmag.com/suppliers/productcontent.aspx?co=level1&id=12455",
+      "date": "2011-07-20",
+      "last_updated": "2025-03-05"
+    },
+    {
+      "title": "Default settings of the LevelOne WBR-6022",
+      "url": "https://www.routerdefaults.org/levelone/wbr-6022",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "LevelOne 150Mbps Wireless Router - WBR-6002 - Cabling Plus",
+      "url": "https://www.cablingplus.com/products/levelone-wbr-6002-150mbps-wireless-router",
+      "date": "2025-01-01",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+      "date": "2020-08-27",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5][1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

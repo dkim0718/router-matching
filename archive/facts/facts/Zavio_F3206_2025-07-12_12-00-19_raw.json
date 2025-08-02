@@ -1,0 +1,65 @@
+{
+  "id": "3ad84d0e-f165-413b-849e-6cc566f4c2e8",
+  "model": "sonar-pro",
+  "created": 1752336019,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Zavio_F3206",
+    "https://techinfodepot.shoutwiki.com/wiki/Grain_Media",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.report/eas/zavio-inc/"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Zavio F3206 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zavio_F3206",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Grain Media - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Grain_Media",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "ZAVIO Inc. - FCC ID Lookup",
+      "url": "https://fccid.report/eas/zavio-inc/",
+      "date": "2008-09-04",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WOR-6023F\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

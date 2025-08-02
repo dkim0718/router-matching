@@ -1,0 +1,65 @@
+{
+  "id": "c3d07d59-b119-4ea9-995d-1b39e18f64cc",
+  "model": "sonar-pro",
+  "created": 1752331714,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 27,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://downloads.trendnet.com/TEW-631BRP(V2)/manual/UG_TEW-631BRP(v2.0R).pdf",
+    "https://wikidevi.wi-cat.ru/Ubicom",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-631BRP_V2.0R",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] UG_TEW-631BRP(v2.0R).pdf - TRENDnet",
+      "url": "http://downloads.trendnet.com/TEW-631BRP(V2)/manual/UG_TEW-631BRP(v2.0R).pdf",
+      "date": null,
+      "last_updated": "2025-01-02"
+    },
+    {
+      "title": "Ubicom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubicom",
+      "date": "2019-03-01",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "TRENDnet TEW-631BRP V2.0R - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-631BRP_V2.0R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTEW631BRP\nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

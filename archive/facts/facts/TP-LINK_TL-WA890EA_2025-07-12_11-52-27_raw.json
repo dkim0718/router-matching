@@ -1,0 +1,65 @@
+{
+  "id": "2fb0ed99-941d-4931-a36d-f778f9bced8e",
+  "model": "sonar-pro",
+  "created": 1752335547,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://static.tp-link.com/resources/document/TL-WA890EA_V1_User_Guide.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/TE7WA890EA/2040610.pdf",
+    "https://fcc.report/FCC-ID/TE7TDW8901NV3",
+    "https://fccid.io/TE7WA890EA/User-Manual/User-Manual-2040614"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] TL-WA890EA - TP-Link",
+      "url": "https://static.tp-link.com/resources/document/TL-WA890EA_V1_User_Guide.pdf",
+      "date": null,
+      "last_updated": "2025-04-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC C RF Tes t Re port - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TE7WA890EA/2040610.pdf",
+      "date": null,
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID TE7TDW8901NV3",
+      "url": "https://fcc.report/FCC-ID/TE7TDW8901NV3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WA890EA N600 Universal Dual Band WiFi Entertainment Adapter ...",
+      "url": "https://fccid.io/TE7WA890EA/User-Manual/User-Manual-2040614",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA890EA  \nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

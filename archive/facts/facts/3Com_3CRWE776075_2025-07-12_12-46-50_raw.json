@@ -1,0 +1,65 @@
+{
+  "id": "058bc506-aa01-4d5a-9019-cb1779414a83",
+  "model": "sonar-pro",
+  "created": 1752338810,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ANATEL/01699-06-02880/Manual/64E2FB74-4878-4BE4-A32F-709ED927691C/PDF",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.scribd.com/document/88643723/3CRWE776075-V1-6-44-Release-Notes",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.manualslib.com/manual/768557/3com-3crwe776075.html"
+  ],
+  "search_results": [
+    {
+      "title": "3Com Unified Gigabit Wireless PoE Switch 24 Quick Start Guide",
+      "url": "https://fccid.io/ANATEL/01699-06-02880/Manual/64E2FB74-4878-4BE4-A32F-709ED927691C/PDF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "3CRWE776075 V1!6!44 Release Notes | PDF",
+      "url": "https://www.scribd.com/document/88643723/3CRWE776075-V1-6-44-Release-Notes",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "3COM 3CRWE776075 OWNER'S MANUAL Pdf Download",
+      "url": "https://www.manualslib.com/manual/768557/3com-3crwe776075.html",
+      "date": "2014-09-13",
+      "last_updated": "2024-09-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TNB-3CRWE776075\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

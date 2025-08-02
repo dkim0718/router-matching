@@ -1,0 +1,65 @@
+{
+  "id": "dc0ef141-8c89-47a3-8c2e-7e88900b1bdb",
+  "model": "sonar-pro",
+  "created": 1752334987,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.comtrend.com/es/dbase/upload/CT-6373.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Comtrend_CT-536+",
+    "https://router-network.com/comtrend/ct-6373",
+    "https://deviwiki.com/wiki/Comtrend_CT-536+"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] CT-6373/CT-6373E - COMTREND.com",
+      "url": "https://www.comtrend.com/es/dbase/upload/CT-6373.pdf",
+      "date": null,
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend CT-536+ - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Comtrend_CT-536+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Comtrend - CT-6373 Default Login and Password - Router Network",
+      "url": "https://router-network.com/comtrend/ct-6373",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comtrend CT-536+ - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Comtrend_CT-536+",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: D6XWL5011S  \nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a6742385-acac-415b-bfbc-710aadc1374b",
+  "model": "sonar-pro",
+  "created": 1752332732,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://embeddedworks.net/product/wlan493/",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/AzureWave",
+    "https://fccid.io/TLZ-CU282",
+    "https://wikidevi.wi-cat.ru/AzureWave",
+    "https://fcc.report/FCC-ID/TLZ-CU282/1955904.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "AzureWave AW-CU282A - Marvell 88MC200 - Embedded Works",
+      "url": "https://embeddedworks.net/product/wlan493/",
+      "date": "2024-10-14",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/AzureWave",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/AzureWave",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TLZ-CU282 IEEE 802.11 b/g/n Smart Energy Module by ...",
+      "url": "https://fccid.io/TLZ-CU282",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AzureWave - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AzureWave",
+      "date": "2024-11-05",
+      "last_updated": "2024-11-12"
+    },
+    {
+      "title": "[PDF] RF EXPOSURE REPORT - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TLZ-CU282/1955904.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TLZ-CU282  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

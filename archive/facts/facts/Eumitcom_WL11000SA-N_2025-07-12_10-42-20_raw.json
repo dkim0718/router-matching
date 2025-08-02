@@ -1,0 +1,65 @@
+{
+  "id": "1e5b5d78-91db-4412-80b8-397acce34b7b",
+  "model": "sonar-pro",
+  "created": 1752331340,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 27,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Eumitcom_WL11000SA-N",
+    "https://wikidevi.wi-cat.ru/SMC_SMC2652W",
+    "https://techinfodepot.shoutwiki.com/wiki/Eumitcom_WL11000SA-N",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://deviwiki.com/wiki/Addtron_AWS-100"
+  ],
+  "search_results": [
+    {
+      "title": "Eumitcom WL11000SA-N - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Eumitcom_WL11000SA-N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMC2652W - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMC2652W",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Eumitcom WL11000SA-N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Eumitcom_WL11000SA-N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Addtron AWS-100 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Addtron_AWS-100",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LLM007WL11000-2  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

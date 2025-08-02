@@ -1,0 +1,65 @@
+{
+  "id": "7d1b32aa-5f6a-4d62-b5dd-839b61bc8089",
+  "model": "sonar-pro",
+  "created": 1752337908,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG8245",
+    "https://wikidevi.wi-cat.ru/Huawei_EG8245H",
+    "https://fccid.io/QISHG8245H",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Huawei",
+    "https://fcc.report/FCC-ID/QISHG8245Q2"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei HG8245 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG8245",
+      "date": "2022-04-23",
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "Huawei EG8245H - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei_EG8245H",
+      "date": "2024-04-21",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "Huawei Technologies , GPON ONT HG8245H FCC ID QISHG8245H",
+      "url": "https://fccid.io/QISHG8245H",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Huawei - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Huawei",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "qishg8245q2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/QISHG8245Q2",
+      "date": "2017-10-11",
+      "last_updated": "2025-05-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISEG8245H\nsources: [1];[2];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

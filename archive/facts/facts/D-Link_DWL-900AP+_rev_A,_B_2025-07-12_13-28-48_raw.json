@@ -1,0 +1,65 @@
+{
+  "id": "dde1c189-45d4-472f-a61d-87136953aff4",
+  "model": "sonar-pro",
+  "created": 1752341328,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 20,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DWL-900AP+_rev_C",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/KA2DWL900AP-PLUS/Label/Sample-263970.pdf",
+    "https://fcc.report/FCC-ID/RRK-AWLH3026T/704412.pdf",
+    "https://deviwiki.com/wiki/D-Link_DWL-900AP+_rev_A,_B"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-900AP+ rev C - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-900AP+_rev_C",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] print job - FCC ID",
+      "url": "https://fccid.io/KA2DWL900AP-PLUS/Label/Sample-263970.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] D-Link AirPlus Xtreme G DWL-G510 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RRK-AWLH3026T/704412.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-900AP+ rev A, B - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-900AP+_rev_A,_B",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWL900AP-PLUS  \nsources: [5][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

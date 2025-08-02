@@ -1,0 +1,65 @@
+{
+  "id": "33086930-0e28-4b01-839c-f0d91c726052",
+  "model": "sonar-pro",
+  "created": 1752334037,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 12,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2ABDZSMC90/3373727.pdf",
+    "https://fccid.io/SMC-J92",
+    "https://fccid.io/JI5SMC2585WG",
+    "https://device.report/smc",
+    "https://www.manualpdf.in/smc/eliteconnect-wireless-bridge/manual"
+  ],
+  "search_results": [
+    {
+      "title": "SMC-90M 802.11 b/g/n Wifi Module",
+      "url": "https://fcc.report/FCC-ID/2ABDZSMC90/3373727.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SHENZHEN HOLATEK ,. Smart Projector J92 FCC ID SMC-J92",
+      "url": "https://fccid.io/SMC-J92",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID JI5-SMC2585W-G EliteConnect 2.4GHz Dual-Radio ...",
+      "url": "https://fccid.io/JI5SMC2585WG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC Networks Device Database",
+      "url": "https://device.report/smc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC EliteConnect Wireless Bridge",
+      "url": "https://www.manualpdf.in/smc/eliteconnect-wireless-bridge/manual",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

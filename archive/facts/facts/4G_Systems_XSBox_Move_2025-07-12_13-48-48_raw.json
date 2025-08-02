@@ -1,0 +1,65 @@
+{
+  "id": "c1bed412-fea1-4e21-8d56-a3f89c0a4b05",
+  "model": "sonar-pro",
+  "created": 1752342528,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 55,
+    "total_tokens": 117,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/4G_Systems_XSBox_Move",
+    "https://inseego.com/download/UserGuide-USB8.pdf",
+    "https://deviwiki.com/wiki/4G_Systems_XSBox_Move",
+    "https://fcc.report/FCC-ID/LHJ-FE3NA0031/5979010.pdf",
+    "https://fccid.io/2A923241120RF4G1"
+  ],
+  "search_results": [
+    {
+      "title": "4G Systems XSBox Move - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/4G_Systems_XSBox_Move",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USB8 USER GUIDE",
+      "url": "https://inseego.com/download/UserGuide-USB8.pdf",
+      "date": null,
+      "last_updated": "2024-10-02"
+    },
+    {
+      "title": "4G Systems XSBox Move - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/4G_Systems_XSBox_Move",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FE3NA0031 LTE 4G CAT4 NAD Module",
+      "url": "https://fcc.report/FCC-ID/LHJ-FE3NA0031/5979010.pdf",
+      "date": null,
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "FCC ID 2A923241120RF4G1 RAD-4G by Intrepid Control Systems Inc.",
+      "url": "https://fccid.io/2A923241120RF4G1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3]\n\nThe available sources confirm the existence and specifications of the 4G Systems XSBox Move but do not provide an explicit FCCID for this device. No direct FCCID was located in the provided search results."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

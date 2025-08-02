@@ -1,0 +1,65 @@
+{
+  "id": "1cc8349e-f681-4f57-bf5c-a0a5801744a6",
+  "model": "sonar-pro",
+  "created": 1752333692,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-ACRH13",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/MSQ-RTBE6M00",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-ACRH13",
+    "https://www.asus.com/us/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-acrh13/"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-ACRH13 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-ACRH13",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "MSQ-RTBE6M00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTBE6M00",
+      "date": "2024-07-22",
+      "last_updated": "2025-04-21"
+    },
+    {
+      "title": "ASUS RT-ACRH13 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-ACRH13",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RT-ACRH13\uff5cWiFi Routers\uff5cASUS USA",
+      "url": "https://www.asus.com/us/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-acrh13/",
+      "date": "2024-01-01",
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTACRH00  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

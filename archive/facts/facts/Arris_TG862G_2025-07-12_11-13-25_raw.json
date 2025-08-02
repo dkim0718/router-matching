@@ -1,0 +1,65 @@
+{
+  "id": "7d7bc6fe-30fe-4c18-b4e3-0d86255cf53a",
+  "model": "sonar-pro",
+  "created": 1752333205,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.scribd.com/document/377843562/Fcc-Tests-Report-Arris-Tg862g-Tg-862ct-r",
+    "https://fccid.io/UIDTG862/User-Manual/Manual-1503192",
+    "https://wikidevi.wi-cat.ru/Comcast",
+    "https://fccid.io/UIDTG862",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "FCC Tests Report Arris Tg862g TG 862ct-r | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/document/377843562/Fcc-Tests-Report-Arris-Tg862g-Tg-862ct-r",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TG862 Touchstone Wireless Telephony Gateway User Manual FCC ...",
+      "url": "https://fccid.io/UIDTG862/User-Manual/Manual-1503192",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Comcast - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Comcast",
+      "date": "2018-10-23",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "FCC ID UIDTG862 Touchstone Wireless Telephony Gateway by ...",
+      "url": "https://fccid.io/UIDTG862",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UIDTG862  \nsources: [2];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "de8d762c-8030-4a7f-a796-d8fbc74fb3eb",
+  "model": "sonar-pro",
+  "created": 1752340473,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Belkin_F5D7234-4_v4",
+    "https://fccid.io/K7S-F5D7234V4/Label/Label-Info-1084973",
+    "https://fccid.io/K7S-F5D7234V4",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7234-4_v3",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7234-4_v4"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D7234-4 v4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Belkin_F5D7234-4_v4",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "F5D7234V4 G Wireless Router Label Diagram Label Info Belkin .",
+      "url": "https://fccid.io/K7S-F5D7234V4/Label/Label-Info-1084973",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin , . G Wireless Router F5D7234V4 FCC ID K7S-F5D7234V4",
+      "url": "https://fccid.io/K7S-F5D7234V4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Belkin F5D7234-4 v3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7234-4_v3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D7234-4 v4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7234-4_v4",
+      "date": null,
+      "last_updated": "2024-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7S-F5D7234V4  \nsources: [1][5][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

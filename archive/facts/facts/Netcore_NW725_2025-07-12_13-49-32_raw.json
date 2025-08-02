@@ -1,0 +1,65 @@
+{
+  "id": "07914d57-5b10-45ab-bf3b-200301741dcb",
+  "model": "sonar-pro",
+  "created": 1752342572,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 140,
+    "total_tokens": 199,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fccid.io/TE7WN725N",
+    "https://fcc.report/FCC-ID/TE7WN725N",
+    "https://router-network.com/default-ip-addresses",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID TE7WN725N 150Mbps Wireless N Nano USB Adapter ...",
+      "url": "https://fccid.io/TE7WN725N",
+      "date": "2013-02-04",
+      "last_updated": "2024-12-16"
+    },
+    {
+      "title": "TE7WN725N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WN725N",
+      "date": "2013-04-02",
+      "last_updated": "2024-12-16"
+    },
+    {
+      "title": "Default IP Addresses",
+      "url": "https://router-network.com/default-ip-addresses",
+      "date": "2010-10-10",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found for Netcore NW725.\n\nsources: None of the provided search results referenced the Netcore NW725 or its FCCID. The closest related devices found in the search were for the TP-Link WN725N, which has FCCID: TE7WN725N[2][3], but no evidence confirms that Netcore NW725 is the same device, a rebrand, or shares the same FCC ID. If you have the device in hand, the FCC ID is usually printed on the label. Without further information or documentation directly linking Netcore NW725 to a specific FCC ID, the FCC ID for this device cannot be determined from the provided sources."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

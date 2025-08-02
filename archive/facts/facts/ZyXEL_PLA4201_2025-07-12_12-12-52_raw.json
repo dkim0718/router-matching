@@ -1,0 +1,65 @@
+{
+  "id": "22de947e-1c09-4c8b-a06c-68f27af6058b",
+  "model": "sonar-pro",
+  "created": 1752336772,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 67,
+    "total_tokens": 128,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/I88PLA4231",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/ZyXEL",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://fccid.report/eas/zyxel-networks-corporation/"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID I88PLA4231 500Mbps Powerline Wireless N Extender by ...",
+      "url": "https://fccid.io/I88PLA4231",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/ZyXEL - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/ZyXEL",
+      "date": "2023-07-16",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZyXEL/ZyXEL Page 2",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "Zyxel Networks Corporation - FCC ID Lookup",
+      "url": "https://fccid.report/eas/zyxel-networks-corporation/",
+      "date": "2019-11-20",
+      "last_updated": "2025-01-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found specifically for ZyXEL PLA4201; the available search results list FCC IDs for other ZyXEL devices but do not explicitly provide one for the PLA4201 model. Related hardware (such as PLA4201 v2) is mentioned without a corresponding FCC ID[3].\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

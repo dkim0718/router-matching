@@ -1,0 +1,65 @@
+{
+  "id": "d61aa529-5bb2-4b99-b75a-6487b3d182d6",
+  "model": "sonar-pro",
+  "created": 1752339396,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gigabyte",
+    "https://services.gigabyte.com/warranty/en-us/",
+    "https://download1.gigabyte.com/Files/Manual/comm_manual_gn-a16b_e.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Gigabyte_GN-A16B"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Gigabyte - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gigabyte",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Identify your product - Consumer - GIGABYTE Service",
+      "url": "https://services.gigabyte.com/warranty/en-us/",
+      "date": null,
+      "last_updated": "2024-09-26"
+    },
+    {
+      "title": "[PDF] Wireless Access Point - Gigabyte",
+      "url": "https://download1.gigabyte.com/Files/Manual/comm_manual_gn-a16b_e.pdf",
+      "date": null,
+      "last_updated": "2025-01-17"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Gigabyte GN-A16B - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Gigabyte_GN-A16B",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JCK-GN-B46B  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

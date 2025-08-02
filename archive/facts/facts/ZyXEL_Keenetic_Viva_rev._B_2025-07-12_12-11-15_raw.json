@@ -1,0 +1,65 @@
+{
+  "id": "44f43335-bd92-4132-890c-733ed5c2fada",
+  "model": "sonar-pro",
+  "created": 1752336675,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 14,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://icecat.biz/en/p/zyxel/keenetic+viva/wireless+routers-keenetic+viva-21973426.html",
+    "https://fcc.report/FCC-ID/I88NWA1121-NI",
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_Viva_rev_B",
+    "https://help.getac.com/kb/article/636-finding-fcc-id/",
+    "https://wikidevi.wi-cat.ru/ZyXEL/Keenetic_series"
+  ],
+  "search_results": [
+    {
+      "title": "Zyxel Keenetic Viva wireless router Gigabit Ethernet Black",
+      "url": "https://icecat.biz/en/p/zyxel/keenetic+viva/wireless+routers-keenetic+viva-21973426.html",
+      "date": "2022-09-27",
+      "last_updated": "2024-12-01"
+    },
+    {
+      "title": "I88NWA1121-NI - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88NWA1121-NI",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL Keenetic Viva rev B - TechInfoDepot",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/ZyXEL_Keenetic_Viva_rev_B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Finding FCC ID - GVS Support Help Desk",
+      "url": "https://help.getac.com/kb/article/636-finding-fcc-id/",
+      "date": "2025-03-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ZyXEL/Keenetic series",
+      "url": "https://wikidevi.wi-cat.ru/ZyXEL/Keenetic_series",
+      "date": "2025-05-07",
+      "last_updated": "2025-05-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

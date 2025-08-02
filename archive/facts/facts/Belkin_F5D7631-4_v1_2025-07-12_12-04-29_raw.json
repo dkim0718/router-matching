@@ -1,0 +1,65 @@
+{
+  "id": "2abdfa76-5832-48b0-a75d-c237bee56db2",
+  "model": "sonar-pro",
+  "created": 1752336269,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7631-4_v1",
+    "https://wikidevi.wi-cat.ru/Gemtek_WMIA-194GN",
+    "https://wikidevi.wi-cat.ru/Belkin_F5D7631-4_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/K7SF5D76314"
+  ],
+  "search_results": [
+    {
+      "title": "Belkin F5D7631-4 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F5D7631-4_v1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Gemtek WMIA-194GN - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Gemtek_WMIA-194GN",
+      "date": "2020-08-28",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Belkin F5D7631-4 v2",
+      "url": "https://wikidevi.wi-cat.ru/Belkin_F5D7631-4_v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "K7SF5D76314 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D76314",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF5D76314\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

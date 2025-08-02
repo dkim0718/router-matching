@@ -1,0 +1,65 @@
+{
+  "id": "b3ba1d95-ff2d-45bd-b91f-7b8ed59be190",
+  "model": "sonar-pro",
+  "created": 1752331162,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 30,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Bitdefender_Box_V1",
+    "https://fcc.report/company/Bitdefender-S-R-L",
+    "https://deviwiki.com/wiki/Bitdefender_Box_V1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2AMAP-BT11021000EN/3620166.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Bitdefender Box V1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Bitdefender_Box_V1",
+      "date": "2022-05-20",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "Bitdefender S.R.L. FCC Filings",
+      "url": "https://fcc.report/company/Bitdefender-S-R-L",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Bitdefender Box V1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Bitdefender_Box_V1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Bitdefender BOXv2 User's Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2AMAP-BT11021000EN/3620166.pdf",
+      "date": null,
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ADJ5-AT11021000EN; Z9W-CM2  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

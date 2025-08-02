@@ -1,0 +1,65 @@
+{
+  "id": "7e076295-0a31-440f-95f3-3b9fe4aa3cf1",
+  "model": "sonar-pro",
+  "created": 1752334276,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 23,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.trendnet.com/support/support-detail.asp?prod=230-TEW-680MB",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/trendnet-tew-680mb-450mbps-dual-band-wireless-n-hd-media-bridge-reviewed/",
+    "https://wikidevi.wi-cat.ru/U-MEDIA",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet"
+  ],
+  "search_results": [
+    {
+      "title": "N900 Dual Band Wireless Media Bridge",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=230-TEW-680MB",
+      "date": "2017-07-28",
+      "last_updated": "2025-05-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDnet TEW-680MB 450Mbps Dual Band Wireless N ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/trendnet-tew-680mb-450mbps-dual-band-wireless-n-hd-media-bridge-reviewed/",
+      "date": null,
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "U-MEDIA",
+      "url": "https://wikidevi.wi-cat.ru/U-MEDIA",
+      "date": "2019-03-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XU8TEW680MB  \nsources: [3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

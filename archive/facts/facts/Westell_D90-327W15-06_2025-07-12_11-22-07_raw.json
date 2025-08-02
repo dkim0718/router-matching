@@ -1,0 +1,65 @@
+{
+  "id": "68179960-eca9-4ede-8e55-a6bfb61f25ec",
+  "model": "sonar-pro",
+  "created": 1752333727,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 23,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Westell_VersaLink_327W_(D90-327W15-06)",
+    "https://portforward.com/westell/d90-327w15-06/",
+    "https://techinfodepot.shoutwiki.com/wiki/Westell_VersaLink_327W_(D90-327W30-06)",
+    "https://www.192-168-1-1-ip.co/router/westell/d90-327w15-06/2401/",
+    "https://fcc.report/company/Westell-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "Westell VersaLink 327W (D90-327W15-06) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Westell_VersaLink_327W_(D90-327W15-06)",
+      "date": "2022-09-30",
+      "last_updated": null
+    },
+    {
+      "title": "Simple Westell D90-327W15-06 Router Port Forwarding Instructions",
+      "url": "https://portforward.com/westell/d90-327w15-06/",
+      "date": "2024-05-24",
+      "last_updated": null
+    },
+    {
+      "title": "Westell VersaLink 327W (D90-327W30-06) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Westell_VersaLink_327W_(D90-327W30-06)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Westell D90-327W15-06 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/westell/d90-327w15-06/2401/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Westell, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Westell-Inc",
+      "date": "2024-04-04",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: CH8D90327WXXX-06  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

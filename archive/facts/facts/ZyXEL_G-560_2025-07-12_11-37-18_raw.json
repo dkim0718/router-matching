@@ -1,0 +1,65 @@
+{
+  "id": "a53231f0-55d1-409e-958c-e44994c3a250",
+  "model": "sonar-pro",
+  "created": 1752334638,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 58,
+    "total_tokens": 119,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/ZyXEL",
+    "https://fcc.report/FCC-ID/I8811AXAP22AO",
+    "https://fccid.io/I88B320/Test-Report/Test-Report-379572.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_G-560"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/ZyXEL - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/ZyXEL",
+      "date": "2023-07-16",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "I8811AXAP22AO - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8811AXAP22AO",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] TEST REPORT - FCC ID",
+      "url": "https://fccid.io/I88B320/Test-Report/Test-Report-379572.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ZyXEL G-560 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_G-560",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][5]\n\nNo FCCID is listed for the ZyXEL G-560 in the provided search results. WikiDevi and TechInfoDepot confirm details about the device but do not provide an FCCID for this specific model."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2ae6cf14-40ca-4ddc-88ac-e5240c73c4d8",
+  "model": "sonar-pro",
+  "created": 1752337245,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 107,
+    "total_tokens": 173,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC-5611",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Engenius-Technologies"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius EOC-5611 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EOC-5611",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "EnGenius Technologies FCC Filings",
+      "url": "https://fcc.report/company/Engenius-Technologies",
+      "date": "2024-05-21",
+      "last_updated": "2025-03-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly specified in the provided sources for the Senao / EnGenius EOC-5611. Source [3] confirms \"FCC ID: none specified\" for this model. Related models like the EOC-5610 and other EnGenius devices (e.g., EOC-5510, EOC-3220) have FCC IDs, but there is no direct reference for the EOC-5611 in the supplied information[3][2].  \nsources: [3][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

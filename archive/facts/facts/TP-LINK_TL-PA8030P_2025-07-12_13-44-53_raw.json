@@ -1,0 +1,65 @@
+{
+  "id": "a2b8171b-140c-4b9f-b31f-0005eb44a693",
+  "model": "sonar-pro",
+  "created": 1752342293,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 131,
+    "total_tokens": 195,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.senetic.co.il/product/TL-PA8030P_KIT",
+    "https://www.manual.nz/tp-link/tl-pa4010-kit/manual",
+    "https://static.tp-link.com/TL-PA8030P%20KIT(US&CA)_V2_Datasheet.pdf",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TP-LINK",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Powerline_series"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-PA8030P KIT AV1300 Gigabit Passthrough Powerline ...",
+      "url": "https://www.senetic.co.il/product/TL-PA8030P_KIT",
+      "date": "2025-07-01",
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "TP-Link TL-PA4010 KIT manual (English - 108 pages)",
+      "url": "https://www.manual.nz/tp-link/tl-pa4010-kit/manual",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] AV1300 3-port Gigabit Passthrough Powerline Starter Kit - TP-Link",
+      "url": "https://static.tp-link.com/TL-PA8030P%20KIT(US&CA)_V2_Datasheet.pdf",
+      "date": null,
+      "last_updated": "2024-01-26"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/TP-LINK - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/TP-LINK",
+      "date": "2024-10-10",
+      "last_updated": "2025-05-01"
+    },
+    {
+      "title": "TP-LINK Powerline series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Powerline_series",
+      "date": "2019-11-30",
+      "last_updated": "2025-05-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in provided search results or public documentation.\n\nsources: [1][2][3][4][5]\n\nThe provided sources confirm that the TP-LINK TL-PA8030P is FCC certified, but do not explicitly list the FCC ID. The Wikidevi and documentation pages mention FCC IDs for other TP-LINK models but do not specify one for the TL-PA8030P. The device is confirmed to be FCC compliant, but the actual FCC ID is not explicitly documented in these results. For the most accurate and official FCC ID, check the label on your product or consult the official FCC database."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

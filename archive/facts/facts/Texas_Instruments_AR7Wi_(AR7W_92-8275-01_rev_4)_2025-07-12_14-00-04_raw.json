@@ -1,0 +1,65 @@
+{
+  "id": "d095e982-b72d-4d9f-af90-756607e4058f",
+  "model": "sonar-pro",
+  "created": 1752343204,
+  "usage": {
+    "prompt_tokens": 74,
+    "completion_tokens": 17,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Texas_Instruments_TNETD7200",
+    "https://techinfodepot.shoutwiki.com/wiki/AMD",
+    "https://fcc.report/FCC-ID/ZAT-CC2652RSIP",
+    "https://fcc.report/FCC-ID/ZAT26M1",
+    "https://fccid.io/Z64-2564N"
+  ],
+  "search_results": [
+    {
+      "title": "Texas Instruments TNETD7200 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Texas_Instruments_TNETD7200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AMD - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/AMD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZAT-CC2652RSIP - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ZAT-CC2652RSIP",
+      "date": "2022-03-29",
+      "last_updated": "2024-11-16"
+    },
+    {
+      "title": "ZAT26M1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ZAT26M1",
+      "date": null,
+      "last_updated": "2024-07-13"
+    },
+    {
+      "title": "FCC ID Z64-2564N - CC2564 Bluetooth HCI Module",
+      "url": "https://fccid.io/Z64-2564N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LNQGT724WG  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

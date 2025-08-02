@@ -1,0 +1,65 @@
+{
+  "id": "8ff9188e-682a-4886-9854-b1487683b402",
+  "model": "sonar-pro",
+  "created": 1752336100,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 23,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Agere_ORiNOCO_AP-200_(Daytona)",
+    "https://wikidevi.wi-cat.ru/Dell_TrueMobile_1150_PC_Card_(Ruby)",
+    "https://deviwiki.com/wiki/2Wire_Ruby_ORiNOCO_PC_Card_(1000-100016-002)",
+    "https://deviwiki.com/wiki/Dell_TrueMobile_1150_PC_Card_(Ruby)",
+    "https://wikidevi.wi-cat.ru/Agere_ORiNOCO_AP-200_(Daytona)"
+  ],
+  "search_results": [
+    {
+      "title": "Agere ORiNOCO AP-200 (Daytona)",
+      "url": "https://deviwiki.com/wiki/Agere_ORiNOCO_AP-200_(Daytona)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Dell TrueMobile 1150 PC Card (Ruby) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Dell_TrueMobile_1150_PC_Card_(Ruby)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2Wire Ruby ORiNOCO PC Card (1000-100016-002)",
+      "url": "https://deviwiki.com/wiki/2Wire_Ruby_ORiNOCO_PC_Card_(1000-100016-002)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Dell TrueMobile 1150 PC Card (Ruby) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Dell_TrueMobile_1150_PC_Card_(Ruby)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Agere ORiNOCO AP-200 (Daytona)",
+      "url": "https://wikidevi.wi-cat.ru/Agere_ORiNOCO_AP-200_(Daytona)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMRWLPCE2411R  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

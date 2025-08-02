@@ -1,0 +1,65 @@
+{
+  "id": "bddfda71-3a8b-41e5-b8ae-79040308d00a",
+  "model": "sonar-pro",
+  "created": 1752337441,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 106,
+    "total_tokens": 166,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/YZZGWN7001",
+    "https://device.report/manual/2686892",
+    "https://www.packetstorm.news/files/id/41118/"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "yzzgwn7001 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/YZZGWN7001",
+      "date": "2023-03-07",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "HME 7001 NEXEO HDX Wireless System Installation Guide",
+      "url": "https://device.report/manual/2686892",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Packet Storm",
+      "url": "https://www.packetstorm.news/files/id/41118/",
+      "date": "2005-11-02",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no definitive FCCID found in the search results specifically for the \"Gateway 7001 g\" device. The closest related results reference other devices such as the Grandstream Networks, Inc. GWN7001 (FCC ID: YZZGWN7001)[3] and an HME 7001 Base Station (FCC ID: BYM7001)[4], but neither matches a Gateway-branded wireless access point or device.\n\nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

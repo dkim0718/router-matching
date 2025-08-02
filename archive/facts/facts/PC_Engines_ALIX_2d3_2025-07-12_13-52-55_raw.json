@@ -1,0 +1,65 @@
+{
+  "id": "1f2a1768-4a4b-4af7-8cec-a9bf751fb9b4",
+  "model": "sonar-pro",
+  "created": 1752342775,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 60,
+    "total_tokens": 123,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.pcengines.ch/pdf/alix2.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://resources.mini-box.com/online/MBD-P-ALIX.3D2/MBD-P-ALIX.3D2-manual.pdf",
+    "https://forum.netgate.com/topic/19858/checking-bios-rev-of-alix-2d3-from-within-pfsense",
+    "https://openwrt.org/toh/hwdata/pcengines/pcengines_alix2d3"
+  ],
+  "search_results": [
+    {
+      "title": "PC Engines ALIX.2 / ALIX.3 / ALIX.6 series system boards",
+      "url": "https://www.pcengines.ch/pdf/alix2.pdf",
+      "date": "2010-05-05",
+      "last_updated": "2025-02-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PC Engines ALIX.2 / ALIX.3 series system boards",
+      "url": "https://resources.mini-box.com/online/MBD-P-ALIX.3D2/MBD-P-ALIX.3D2-manual.pdf",
+      "date": "2007-12-06",
+      "last_updated": "2024-06-18"
+    },
+    {
+      "title": "Checking BIOS Rev. of Alix.2D3 from within pfSense. - Netgate Forum",
+      "url": "https://forum.netgate.com/topic/19858/checking-bios-rev-of-alix-2d3-from-within-pfsense",
+      "date": "2009-12-11",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: PC Engines ALIX 2d3",
+      "url": "https://openwrt.org/toh/hwdata/pcengines/pcengines_alix2d3",
+      "date": "2025-06-11",
+      "last_updated": "2025-04-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable (the PC Engines ALIX 2d3 is a single board computer and does not appear to have an FCC ID of its own; wireless functionality is provided via add-in cards, which may have their own FCC IDs)\nsources: [5][1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

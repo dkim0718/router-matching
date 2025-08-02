@@ -1,0 +1,65 @@
+{
+  "id": "82aa99d9-e431-4653-8bbb-f49a083ae01f",
+  "model": "sonar-pro",
+  "created": 1752343111,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 86,
+    "total_tokens": 148,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=319310&sid=6f108ad7d544293cc361706bb1844a35",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.dlink.com/ba/hr/products/dsl-3782-wireless-ac1200-dual-band-vdsl-adsl-modem-router",
+    "https://fcc.report/FCC-ID/KA2DIR300B1",
+    "https://fcc.report/company/D-Link-Corp"
+  ],
+  "search_results": [
+    {
+      "title": "View topic - can i flash any of these - DD-WRT Forum",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=319310&sid=6f108ad7d544293cc361706bb1844a35",
+      "date": "2019-04-04",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DSL-3782 Wireless AC1200 Dual Band VDSL ADSL Modem Router",
+      "url": "https://www.dlink.com/ba/hr/products/dsl-3782-wireless-ac1200-dual-band-vdsl-adsl-modem-router",
+      "date": "2021-05-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "KA2DIR300B1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/KA2DIR300B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\nsources: [1][3][5]\n\nNo search result provided a specific FCCID associated with the D-Link DSL-3782. There is mention of D-Link FCCIDs for other models, but none are explicitly linked to the DSL-3782. For a definitive FCCID, please check the product label on the device itself or consult the official FCC ID database."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

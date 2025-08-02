@@ -1,0 +1,65 @@
+{
+  "id": "69ac11d4-1809-4a76-8a78-e5bc0f088e57",
+  "model": "sonar-pro",
+  "created": 1752341397,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://device.report/asustek-computer/rtac52u",
+    "https://deviwiki.com/wiki/ASUS_RT-AC52U_B1",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC52U",
+    "https://fcc.report/FCC-ID/MSQ-RTBE7M00",
+    "https://fccid.io/MSQ-RTAC52U"
+  ],
+  "search_results": [
+    {
+      "title": "ASUSTeK Computer Inc RTAC52U - device.report",
+      "url": "https://device.report/asustek-computer/rtac52u",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC52U B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC52U_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "ASUS RT-AC52U - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC52U",
+      "date": "2013-04-10",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "MSQ-RTBE7M00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTBE7M00",
+      "date": "2024-09-04",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID MSQ-RTAC52U 802.11ac Dual Band Router by ASUSTeK ...",
+      "url": "https://fccid.io/MSQ-RTAC52U",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTAC52U  \nsources: [1];[2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

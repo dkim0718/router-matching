@@ -1,0 +1,65 @@
+{
+  "id": "750b6055-3c66-4d84-babc-9a06616acc64",
+  "model": "sonar-pro",
+  "created": 1752339114,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/uk/en/-/media/consumer_products/dhp/dhp-p500av/manual/dhpp500avp501avmanreva1v120eueu20121018.pdf",
+    "https://ftp.dlink.de/dhp/dhp-500av/documentation/DHP-500AV_man_reva_Manual_en.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "user manual - dhp-p500av/dhp-p501av",
+      "url": "https://www.dlink.com/uk/en/-/media/consumer_products/dhp/dhp-p500av/manual/dhpp500avp501avmanreva1v120eueu20121018.pdf",
+      "date": null,
+      "last_updated": "2024-07-06"
+    },
+    {
+      "title": "User Manual - DLink FTP",
+      "url": "https://ftp.dlink.de/dhp/dhp-500av/documentation/DHP-500AV_man_reva_Manual_en.pdf",
+      "date": "2012-09-20",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DHP500AV  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

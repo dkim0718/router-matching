@@ -1,0 +1,65 @@
+{
+  "id": "fac5192c-6815-425e-8ff8-6a3fd91069b5",
+  "model": "sonar-pro",
+  "created": 1752336163,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 32,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_Livebox_1.1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Sagem/802dot11g",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Sagem",
+    "https://www.hardreset.info/devices/sagemcom/sagemcom-livebox-11/faq/factory-password/router-factory-password/"
+  ],
+  "search_results": [
+    {
+      "title": "Sagemcom Livebox 1.1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_Livebox_1.1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DeviWiki:Network/Hardware Specific/Sagem/802dot11g",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Sagem/802dot11g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Sagem - ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Sagem",
+      "date": "2020-12-24",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "SAGEMCOM Livebox 1.1 Factory Password, How To",
+      "url": "https://www.hardreset.info/devices/sagemcom/sagemcom-livebox-11/faq/factory-password/router-factory-password/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available (Sagem Livebox 1.1 does not have an FCCID listed)\nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

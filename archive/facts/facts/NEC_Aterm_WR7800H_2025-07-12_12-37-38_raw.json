@@ -1,0 +1,65 @@
+{
+  "id": "ba40892b-8511-4c79-bff0-14168d19731e",
+  "model": "sonar-pro",
+  "created": 1752338258,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 102,
+    "total_tokens": 164,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/NEC_Aterm_WR9500N",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/Askey",
+    "https://deviwiki.com/wiki/Askey"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NEC Aterm WR9500N - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/NEC_Aterm_WR9500N",
+      "date": "2011-06-10",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Askey",
+      "url": "https://wikidevi.wi-cat.ru/Askey",
+      "date": "2019-05-08",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Askey",
+      "url": "https://deviwiki.com/wiki/Askey",
+      "date": "2019-05-08",
+      "last_updated": "2025-03-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: There is no FCCID found in the provided sources for NEC Aterm WR7800H. However, one search result mentions \"NEC Aterm WR7800H\" in association with Askey but does not provide an explicit FCCID[4]. Based on typical industry practice and the context, Askey devices often use the FCC Grantee Code H8N, but there is no direct evidence in the results confirming the full FCCID for this specific model.\n\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

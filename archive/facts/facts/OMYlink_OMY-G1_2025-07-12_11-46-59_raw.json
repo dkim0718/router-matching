@@ -1,0 +1,65 @@
+{
+  "id": "fcf61afb-8ecb-438f-8aa2-590d34155cac",
+  "model": "sonar-pro",
+  "created": 1752335219,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://ntrs.nasa.gov/api/citations/20230014975/downloads/NASA-TP-20230014975%202021-2022%20BR%20Dirk%2010-19-23.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/2BOAB-G1"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "International VLBI Service for Geodesy and Astrometry ...",
+      "url": "https://ntrs.nasa.gov/api/citations/20230014975/downloads/NASA-TP-20230014975%202021-2022%20BR%20Dirk%2010-19-23.pdf",
+      "date": null,
+      "last_updated": "2024-05-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "2BOAB-G1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2BOAB-G1",
+      "date": "2025-04-10",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2BOAB-G1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "e17fdd03-0440-4b06-aa43-8609b35e70bb",
+  "model": "sonar-pro",
+  "created": 1752336926,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 19,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WA860RE_v1.x",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK_RE_series",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-Link_TL-WA855RE_v1"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WA860RE v1.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WA860RE_v1.x",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-19"
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK RE series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_RE_series",
+      "date": "2023-09-25",
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WA855RE v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-Link_TL-WA855RE_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WA855RE  \nsources: [2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

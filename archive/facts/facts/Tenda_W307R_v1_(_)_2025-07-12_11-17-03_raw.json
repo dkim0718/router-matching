@@ -1,0 +1,65 @@
+{
+  "id": "5e571ece-b32b-468b-8e01-cfbaaa751fe0",
+  "model": "sonar-pro",
+  "created": 1752333423,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 15,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V7TW303R/1587352.pdf",
+    "https://www.tendacn.com/faq/3545.html",
+    "https://fcc.report/FCC-ID/V7TW311R",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Tenda_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/Tenda_W307R_v1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Tenda - Wireless-N Broadband Router - FCC Report",
+      "url": "https://fcc.report/FCC-ID/V7TW303R/1587352.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[ALL-1.7] How to find the hardware version on a Tenda device",
+      "url": "https://www.tendacn.com/faq/3545.html",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "V7TW311R - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7TW311R",
+      "date": "2009-08-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of Tenda Wireless Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Tenda_Wireless_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Tenda W307R v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Tenda_W307R_v1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7TW307R  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

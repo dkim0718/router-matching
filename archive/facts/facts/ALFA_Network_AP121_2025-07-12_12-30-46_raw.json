@@ -1,0 +1,65 @@
+{
+  "id": "9e4255ce-c665-458c-8791-2ca08b8e2fcc",
+  "model": "sonar-pro",
+  "created": 1752337846,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AP121FE",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://openwrt.org/toh/alfa_network/ap121",
+    "https://fcc.report/FCC-ID/UQ2036NH"
+  ],
+  "search_results": [
+    {
+      "title": "ALFA Network AP121FE - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AP121FE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] ALFA Network AP121",
+      "url": "https://openwrt.org/toh/alfa_network/ap121",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "UQ2036NH - FCC ID",
+      "url": "https://fcc.report/FCC-ID/UQ2036NH",
+      "date": "2010-07-19",
+      "last_updated": "2025-01-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f8efa6bb-371c-4741-9027-9e44421a8ff4",
+  "model": "sonar-pro",
+  "created": 1752338229,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_4320US",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Sagemcom_F@ST_4320HP-23_QUERY8855f9a7c268570e5a3f71d536e41282",
+    "https://fccid.io/VW3FAST4320US",
+    "https://device.report/fccid/vw3fast4320hp"
+  ],
+  "search_results": [
+    {
+      "title": "Sagemcom F@ST 4320US - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sagemcom_F@ST_4320US",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Sagemcom F@ST 4320HP - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Sagemcom_F@ST_4320HP-23_QUERY8855f9a7c268570e5a3f71d536e41282",
+      "date": "2025-02-03",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID VW3FAST4320US WIRELESS xDSL BONDING ...",
+      "url": "https://fccid.io/VW3FAST4320US",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wireless xDSL Bonding Router - device.report",
+      "url": "https://device.report/fccid/vw3fast4320hp",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VW3FAST4320US  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

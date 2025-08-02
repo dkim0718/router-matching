@@ -1,0 +1,65 @@
+{
+  "id": "08efcd39-b4ed-45d7-951d-c298a2706654",
+  "model": "sonar-pro",
+  "created": 1752334317,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://docs.rs-online.com/b067/0900766b80da4f47.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1160_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DAP-1160_rev_A1",
+    "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+    "https://www.dlinkmea.com/index.php/product/details?det=bUNXZWlzaDhiMjRTeGFoWnBjVkFGdz09"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-1160 User Manual Table of Contents",
+      "url": "https://docs.rs-online.com/b067/0900766b80da4f47.pdf",
+      "date": null,
+      "last_updated": "2025-02-22"
+    },
+    {
+      "title": "D-Link DAP-1160 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP-1160_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-1160 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1160_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Realtek RTL8186 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Realtek_RTL8186",
+      "date": "2015-10-07",
+      "last_updated": "2024-10-17"
+    },
+    {
+      "title": "Wireless G Access Point DAP-1160 - D-Link",
+      "url": "https://www.dlinkmea.com/index.php/product/details?det=bUNXZWlzaDhiMjRTeGFoWnBjVkFGdz09",
+      "date": null,
+      "last_updated": "2025-07-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1160A1  \nsources: [2];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

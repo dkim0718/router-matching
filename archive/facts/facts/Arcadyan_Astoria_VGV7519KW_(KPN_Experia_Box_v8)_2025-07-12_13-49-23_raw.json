@@ -1,0 +1,44 @@
+{
+  "id": "debc66c4-472d-45f5-a838-677782c28b1b",
+  "model": "sonar-pro",
+  "created": 1752342563,
+  "usage": {
+    "prompt_tokens": 74,
+    "completion_tokens": 12,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan/Astoria_VGV7519KW_(KPN_Experia_Box_v8)_R02",
+    "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan/Astoria VGV7519KW (KPN Experia Box v8) R02",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan/Astoria_VGV7519KW_(KPN_Experia_Box_v8)_R02",
+      "date": "2009-01-01",
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "openwrt-table-of-hardware.csv - Freifunk",
+      "url": "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

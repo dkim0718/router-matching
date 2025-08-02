@@ -1,0 +1,65 @@
+{
+  "id": "0126b8ea-61f3-4083-8d43-6cb7d1c14911",
+  "model": "sonar-pro",
+  "created": 1752332432,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 25,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Seagate_Wireless_Plus",
+    "https://www.seagate.com/files/www-content/support-content/external-products/satellite/_shared/docs/Seagate%20Wireless%20Plus%20User%20Guide_EN.pdf",
+    "https://fccid.io",
+    "https://fcc.report/company/Seagate-Technology"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Seagate Wireless Plus - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Seagate_Wireless_Plus",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Seagate Wireless Plus User Guide",
+      "url": "https://www.seagate.com/files/www-content/support-content/external-products/satellite/_shared/docs/Seagate%20Wireless%20Plus%20User%20Guide_EN.pdf",
+      "date": null,
+      "last_updated": "2025-02-02"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "Seagate Technology FCC Filings",
+      "url": "https://fcc.report/company/Seagate-Technology",
+      "date": "2015-01-06",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZC9001AYBA2; ZC9001AYBA1  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7bc007d1-db5b-4ebf-871e-56eb43c7b086",
+  "model": "sonar-pro",
+  "created": 1752342331,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_WNR854T",
+    "https://fccid.io/PY320100490",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://www.downloads.netgear.com/files/WNR854T_RM_20Apr06.pdf",
+    "https://fcc.report/FCC-ID/PY316200351"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear WNR854T - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_WNR854T",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY320100490 Nighthawk AX4 AX3000 4-Stream WiFi ...",
+      "url": "https://fccid.io/PY320100490",
+      "date": "2020-07-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "[PDF] RangeMax NEXT Wireless Router Model WNR854T Reference ...",
+      "url": "https://www.downloads.netgear.com/files/WNR854T_RM_20Apr06.pdf",
+      "date": null,
+      "last_updated": "2024-09-30"
+    },
+    {
+      "title": "PY316200351 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY316200351",
+      "date": "2019-06-25",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY306200049  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "55dd24d5-f543-4048-891c-f341b80461d5",
+  "model": "sonar-pro",
+  "created": 1752343921,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 15,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Humax_Quantum_X3-23_QUERY77898c1377de4908201f1f1958b3d6dc",
+    "https://www.192-168-1-1-ip.co/manuals/4086.pdf",
+    "https://wikidevi.wi-cat.ru/Humax_Quantum_X3",
+    "https://fcc.report/FCC-ID/2AXXQBGW320",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "Humax Quantum X3 - TechInfoDepot",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/Special:URIResolver/Humax_Quantum_X3-23_QUERY77898c1377de4908201f1f1958b3d6dc",
+      "date": "2018-01-17",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Quick Start Guide - 192.168.1.1 \u2013 Wireless Router Configuration",
+      "url": "https://www.192-168-1-1-ip.co/manuals/4086.pdf",
+      "date": null,
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "Humax Quantum X3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Humax_Quantum_X3",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID 2AXXQBGW320",
+      "url": "https://fcc.report/FCC-ID/2AXXQBGW320",
+      "date": "2020-11-18",
+      "last_updated": "2025-02-20"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O6ZT3\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

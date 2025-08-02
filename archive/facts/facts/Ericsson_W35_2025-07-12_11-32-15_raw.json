@@ -1,0 +1,65 @@
+{
+  "id": "2c0a202b-9c47-4530-b051-ae85721ef5c0",
+  "model": "sonar-pro",
+  "created": 1752334335,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 26,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ericsson_W35",
+    "https://docs.fcc.gov/public/attachments/DOC-326849A1.txt",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/ericsson",
+    "https://fcc.report/company/Ericsson-Ab"
+  ],
+  "search_results": [
+    {
+      "title": "Ericsson W35 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ericsson_W35",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DOC-326849A1.txt",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-326849A1.txt",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ericsson AB Device Database",
+      "url": "https://device.report/ericsson",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ericsson AB FCC Filings",
+      "url": "https://fcc.report/company/Ericsson-Ab",
+      "date": "2025-05-27",
+      "last_updated": "2025-06-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PJWMBRW35; N7NMC8790  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

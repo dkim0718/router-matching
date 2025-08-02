@@ -1,0 +1,65 @@
+{
+  "id": "71c11a1f-5762-4e20-abd0-781770aed344",
+  "model": "sonar-pro",
+  "created": 1752337880,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 119,
+    "total_tokens": 182,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/COMFAST_CF-E316N",
+    "https://git.private.coffee/KumiSystems/openwrtv4/commits/commit/542ee6ed19a8eba74f3b85df821d0e96018944f9",
+    "https://git.private.coffee/KumiSystems/openwrtv4/commits/commit/c35420c6a5bec8699a9ae399342a554011019618?page=2",
+    "https://git-01.infra.openwrt.org/?p=openwrt%2Fstaging%2Fchunkeey.git%3Ba%3Dlog%3Bh%3Daccc5e369343b9389081dc7ede7197e55d52d74f",
+    "https://wikidevi.wi-cat.ru/COMFAST"
+  ],
+  "search_results": [
+    {
+      "title": "COMFAST CF-E316N",
+      "url": "https://wikidevi.wi-cat.ru/COMFAST_CF-E316N",
+      "date": "2024-04-13",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "KumiSystems/openwrtv4",
+      "url": "https://git.private.coffee/KumiSystems/openwrtv4/commits/commit/542ee6ed19a8eba74f3b85df821d0e96018944f9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "KumiSystems/openwrtv4",
+      "url": "https://git.private.coffee/KumiSystems/openwrtv4/commits/commit/c35420c6a5bec8699a9ae399342a554011019618?page=2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "openwrt/staging/chunkeey.git/log - git.openwrt.org Git",
+      "url": "https://git-01.infra.openwrt.org/?p=openwrt%2Fstaging%2Fchunkeey.git%3Ba%3Dlog%3Bh%3Daccc5e369343b9389081dc7ede7197e55d52d74f",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "COMFAST - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/COMFAST",
+      "date": "2024-12-07",
+      "last_updated": "2024-12-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1]; [5]\n\nNone of the provided search results list a specific FCCID for the COMFAST CF-E316N v2. While some related COMFAST devices (e.g., CF-EW72) have an FCCID (such as OYR-CF-EW72), there is no direct evidence that this FCCID applies to the CF-E316N v2 model. If you need the FCCID for regulatory or certification purposes, it is recommended to check the label on the device itself or consult the manufacturer's official documentation."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

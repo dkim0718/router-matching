@@ -1,0 +1,65 @@
+{
+  "id": "0cc9cd77-7f68-4140-8fe0-ea3025579654",
+  "model": "sonar-pro",
+  "created": 1752343031,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 62,
+    "total_tokens": 129,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Unex",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://router-network.com/inexq/wiadslr04",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/INexQ_(Unex)_ISW054t"
+  ],
+  "search_results": [
+    {
+      "title": "Unex - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Unex",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "iNexQ - WIADSLR04 Default Login and Password",
+      "url": "https://router-network.com/inexq/wiadslr04",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "iNexQ (Unex) ISW054t - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/INexQ_(Unex)_ISW054t",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3]\n\nNo FCCID is explicitly listed for the iNexQ (Unex) WIADSLR04 in the available sources. The device is mentioned, but no FCCID is associated with it in the referenced materials[1][3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

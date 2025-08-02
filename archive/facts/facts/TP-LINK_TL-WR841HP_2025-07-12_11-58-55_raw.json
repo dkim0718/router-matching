@@ -1,0 +1,65 @@
+{
+  "id": "f7090121-9774-4c8a-8903-ebbb000f97c4",
+  "model": "sonar-pro",
+  "created": 1752335935,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 37,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR841HP_v1.x",
+    "https://fccid.io/TE7WR841HP/Label/TL-WR841HP-Lable-Location-2232520",
+    "https://fccid.io/TE7WR841HPV5/Letter/TE7WR841HPV5-TL-WR841HP-POA-3339146.pdf",
+    "https://fccid.io/TE7WR841HPV1",
+    "https://fccid.io/TE7WR841HPV1/User-Manual/TL-WR841HP-User-Manual-1926835"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR841HP v1.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_TL-WR841HP_v1.x",
+      "date": "2014-04-14",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "TP-Link Technologies 300Mbps High Power Wireless N Router",
+      "url": "https://fccid.io/TE7WR841HP/Label/TL-WR841HP-Lable-Location-2232520",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Technologies Co., Ltd. - FCC ID",
+      "url": "https://fccid.io/TE7WR841HPV5/Letter/TE7WR841HPV5-TL-WR841HP-POA-3339146.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7WR841HPV1 - TP-Link Technologies Co., Ltd.",
+      "url": "https://fccid.io/TE7WR841HPV1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WR841HPV1 300Mbps High Power Wireless N Router User Manual ...",
+      "url": "https://fccid.io/TE7WR841HPV1/User-Manual/TL-WR841HP-User-Manual-1926835",
+      "date": null,
+      "last_updated": "2023-11-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR841HP; TE7WR841HPV1; TE7WR841HPV5  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

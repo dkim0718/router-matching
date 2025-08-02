@@ -1,0 +1,65 @@
+{
+  "id": "2a95b5a1-2348-4398-b81a-c11c1b6903ef",
+  "model": "sonar-pro",
+  "created": 1752331881,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_DOCSIS_Cable_Modems",
+    "https://www.cox.com/content/dam/cox/residential/support/internet/print_media/equipment_DLink_DCM301_User_Manual.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "List of DOCSIS Cable Modems",
+      "url": "https://wikidevi.wi-cat.ru/List_of_DOCSIS_Cable_Modems",
+      "date": "2020-10-27",
+      "last_updated": "2025-01-19"
+    },
+    {
+      "title": "User Manual",
+      "url": "https://www.cox.com/content/dam/cox/residential/support/internet/print_media/equipment_DLink_DCM301_User_Manual.pdf",
+      "date": "2014-05-06",
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQDCM301\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

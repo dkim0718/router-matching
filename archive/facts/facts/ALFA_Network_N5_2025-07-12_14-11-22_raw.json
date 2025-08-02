@@ -1,0 +1,65 @@
+{
+  "id": "550f313b-ad2a-4c45-b58c-d2b9fc332be9",
+  "model": "sonar-pro",
+  "created": 1752343882,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N5_rev_A1",
+    "https://wikidevi.wi-cat.ru/ALFA_Network_AIP-W411",
+    "https://wikidevi.wi-cat.ru/List_of_ALFA_Network_Wireless_Devices",
+    "https://fccid.io/UQ29280/User-Manual/Users-Manual-1685785"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14S-N5 rev A1",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N5_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ALFA Network AIP-W411",
+      "url": "https://wikidevi.wi-cat.ru/ALFA_Network_AIP-W411",
+      "date": "2024-11-26",
+      "last_updated": "2025-05-05"
+    },
+    {
+      "title": "List of ALFA Network Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_ALFA_Network_Wireless_Devices",
+      "date": "2020-12-16",
+      "last_updated": "2025-03-06"
+    },
+    {
+      "title": "9280 802.11a/n Long Range AP/CPE User Manual N5_0418x ...",
+      "url": "https://fccid.io/UQ29280/User-Manual/Users-Manual-1685785",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UQ29280  \nsources: [4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

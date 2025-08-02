@@ -1,0 +1,65 @@
+{
+  "id": "2a940015-a021-4bed-87b2-275690de2019",
+  "model": "sonar-pro",
+  "created": 1752340299,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 14,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Comtrend_VR-3031u",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/L9VVR3071",
+    "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+    "https://www.youtube.com/watch?v=NSuCCCWpjBk"
+  ],
+  "search_results": [
+    {
+      "title": "Comtrend VR-3031u - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Comtrend_VR-3031u",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "L9VVR3071 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/L9VVR3071",
+      "date": "2020-03-09",
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "openwrt-table-of-hardware.csv - Freifunk",
+      "url": "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[ OpenWrt & Jazztel Comtrend VR-3025un ] Chaos Calmer 15.05 ...",
+      "url": "https://www.youtube.com/watch?v=NSuCCCWpjBk",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

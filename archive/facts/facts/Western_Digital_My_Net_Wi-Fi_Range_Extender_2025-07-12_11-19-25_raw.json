@@ -1,0 +1,65 @@
+{
+  "id": "57a1ae3c-d11a-421e-b6bd-75cd837bad7b",
+  "model": "sonar-pro",
+  "created": 1752333565,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+    "https://deviwiki.com/wiki/Western_Digital_My_Net_N900_Central_(1TB)",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_Wi-Fi_Range_Extender",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Western_Digital"
+  ],
+  "search_results": [
+    {
+      "title": "Western Digital - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Western Digital My Net N900 Central (1TB) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Western_Digital_My_Net_N900_Central_(1TB)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "Western Digital My Net Wi-Fi Range Extender - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_Wi-Fi_Range_Extender",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Western Digital - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Western_Digital",
+      "date": "2025-02-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N89-WE206A1  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

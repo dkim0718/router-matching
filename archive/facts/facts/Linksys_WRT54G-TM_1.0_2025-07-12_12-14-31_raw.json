@@ -1,0 +1,65 @@
+{
+  "id": "e47c191a-7103-4956-b379-8dc43e85cbec",
+  "model": "sonar-pro",
+  "created": 1752336871,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 17,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Linksys_WRT54GS_v5.0",
+    "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GS_1.0,_1.1,_2.0",
+    "https://wiki.dd-wrt.com/wiki/index.php/Linksys_WRT54GL",
+    "https://en.wikipedia.org/wiki/Linksys_routers",
+    "https://en.wikipedia.org/wiki/Linksys_WRT54G_series"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRT54GS v5.0",
+      "url": "https://wikidevi.wi-cat.ru/Linksys_WRT54GS_v5.0",
+      "date": "2021-10-05",
+      "last_updated": "2025-06-26"
+    },
+    {
+      "title": "Linksys WRT54GS series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Linksys_WRT54GS_1.0,_1.1,_2.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Linksys WRT54GL - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Linksys_WRT54GL",
+      "date": "2024-08-18",
+      "last_updated": "2024-09-06"
+    },
+    {
+      "title": "Linksys routers - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Linksys_routers",
+      "date": "2009-10-20",
+      "last_updated": "2025-05-31"
+    },
+    {
+      "title": "Linksys WRT54G series",
+      "url": "https://en.wikipedia.org/wiki/Linksys_WRT54G_series",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WT54GV40  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

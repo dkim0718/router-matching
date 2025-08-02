@@ -1,0 +1,65 @@
+{
+  "id": "db7e4188-f4be-4dca-aa21-6c013ff3d539",
+  "model": "sonar-pro",
+  "created": 1752341855,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 19,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://networking.belkin.com/update/files/F9J1102/v2/WW/version.html",
+    "https://fccid.io/K7SF9K1102V2",
+    "https://www.belkin.com/my/p/n600-db-wireless-dual-band-n-router/P-F9K1102.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Belkin_F9K1102_v1",
+    "https://fccid.io/K7SF9K1102V3/User-Manual/User-Manual-1716050"
+  ],
+  "search_results": [
+    {
+      "title": "Check Firmware Successfully - Belkin",
+      "url": "http://networking.belkin.com/update/files/F9J1102/v2/WW/version.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID K7SF9K1102V2 N600 DB Wireless N+ Router by Belkin ...",
+      "url": "https://fccid.io/K7SF9K1102V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "N600 DB Wireless Dual-Band N+ Router | Belkin MY",
+      "url": "https://www.belkin.com/my/p/n600-db-wireless-dual-band-n-router/P-F9K1102.html",
+      "date": null,
+      "last_updated": "2025-02-25"
+    },
+    {
+      "title": "Belkin F9K1102 v1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Belkin_F9K1102_v1",
+      "date": "2022-06-02",
+      "last_updated": "2025-02-27"
+    },
+    {
+      "title": "F9K1102V3 N600 DB Wireless N+ Router User Manual Belkin .",
+      "url": "https://fccid.io/K7SF9K1102V3/User-Manual/User-Manual-1716050",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7SF9K1102V1\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ebd1b739-98e4-44c1-88ec-643797b33ae2",
+  "model": "sonar-pro",
+  "created": 1752333562,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_N900_Central_(2TB)",
+    "https://deviwiki.com/wiki/Western_Digital_My_Net_N900_Central_(1TB)",
+    "https://openwrt.org/toh/western_digital/n900",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://wikidevi.wi-cat.ru/Western_Digital"
+  ],
+  "search_results": [
+    {
+      "title": "Western Digital My Net N900 Central (2TB) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital_My_Net_N900_Central_(2TB)",
+      "date": "2012-04-27",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Western Digital My Net N900 Central (1TB)",
+      "url": "https://deviwiki.com/wiki/Western_Digital_My_Net_N900_Central_(1TB)",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "[OpenWrt Wiki] Western Digital My Net N900 and N900 Central",
+      "url": "https://openwrt.org/toh/western_digital/n900",
+      "date": "2021-04-19",
+      "last_updated": "2024-11-26"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Western Digital - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Western_Digital",
+      "date": "2025-02-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK-G2F  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

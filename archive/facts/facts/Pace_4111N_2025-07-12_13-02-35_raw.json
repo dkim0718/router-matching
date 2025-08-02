@@ -1,0 +1,65 @@
+{
+  "id": "ae4dca3a-83d7-4aa0-aead-6ef7d4a91613",
+  "model": "sonar-pro",
+  "created": 1752339755,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://forums.sonic.net/viewtopic.php?t=2789",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Askey",
+    "https://techinfodepot.shoutwiki.com/wiki/Arris",
+    "https://help.sonic.com/hc/en-us/articles/236032507-Pace-4111N"
+  ],
+  "search_results": [
+    {
+      "title": "Pace 5168N - Sonic.net",
+      "url": "https://forums.sonic.net/viewtopic.php?t=2789",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Askey - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Askey",
+      "date": "2019-05-08",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Arris - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arris",
+      "date": "2017-11-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Pace 4111N - Sonic Internet",
+      "url": "https://help.sonic.com/hc/en-us/articles/236032507-Pace-4111N",
+      "date": "2023-11-10",
+      "last_updated": "2025-02-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PGR2W4100N  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

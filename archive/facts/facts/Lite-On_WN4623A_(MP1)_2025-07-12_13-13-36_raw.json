@@ -1,0 +1,65 @@
+{
+  "id": "f8737002-0399-4dd4-9f82-3a0b02e620b1",
+  "model": "sonar-pro",
+  "created": 1752340416,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PPQ-MP1/Label/ID-Label-Location-Information-2999005",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/Lite-On_WN4623A_(MP1)",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://wikidevi.wi-cat.ru/Lite-On"
+  ],
+  "search_results": [
+    {
+      "title": "MP1 Low Energy Wi-Fi Single Band 802.11b/g/n Module ...",
+      "url": "https://fccid.io/PPQ-MP1/Label/ID-Label-Location-Information-2999005",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Lite-On WN4623A (MP1)",
+      "url": "https://wikidevi.wi-cat.ru/Lite-On_WN4623A_(MP1)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Lite-On",
+      "url": "https://wikidevi.wi-cat.ru/Lite-On",
+      "date": "2022-11-15",
+      "last_updated": "2025-01-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PPQ-MP1  \nsources: [1];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "537c1b32-0352-493c-a4aa-4d77cd429258",
+  "model": "sonar-pro",
+  "created": 1752339472,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://support.dlink.com/productinfo.aspx?m=DAP-2690",
+    "https://device.report/d-link/dap-1350",
+    "https://media.dlink.eu/support/products/dap/dap-2690/documentation/dap-2690_b1_manual_v3-11_eu.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/uk/en/products/dap-2690-wireless-n-simutaneous-dual-band-poe-access-point"
+  ],
+  "search_results": [
+    {
+      "title": "DAP-2690 - D-Link Technical Support",
+      "url": "https://support.dlink.com/productinfo.aspx?m=DAP-2690",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "d-link DAP 1350 - device.report",
+      "url": "https://device.report/d-link/dap-1350",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] D-Link DAP-2690 User Manual",
+      "url": "https://media.dlink.eu/support/products/dap/dap-2690/documentation/dap-2690_b1_manual_v3-11_eu.pdf",
+      "date": null,
+      "last_updated": "2024-09-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DAP-2690 Wireless N Simutaneous Dual-Band PoE Access Point",
+      "url": "https://www.dlink.com/uk/en/products/dap-2690-wireless-n-simutaneous-dual-band-poe-access-point",
+      "date": "2024-01-25",
+      "last_updated": "2025-05-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP2690A1  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

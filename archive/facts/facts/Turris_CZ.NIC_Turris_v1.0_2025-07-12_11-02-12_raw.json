@@ -1,0 +1,65 @@
+{
+  "id": "52ac278a-946d-4fbc-a74d-d622bca0af4e",
+  "model": "sonar-pro",
+  "created": 1752332532,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 108,
+    "total_tokens": 174,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://project.turris.cz/en/hardware.html",
+    "https://www.hardreset.info/devices/cz-nic/cznic-turris-v1/faq/default-ip/default-ip/",
+    "https://openwrt.org/toh/hwdata/turris/turris_turris_omnia",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/turris/turris_omnia"
+  ],
+  "search_results": [
+    {
+      "title": "Hardware - Project:Turris",
+      "url": "https://project.turris.cz/en/hardware.html",
+      "date": null,
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "CZ.NIC Turris v1 Default IP, How To",
+      "url": "https://www.hardreset.info/devices/cz-nic/cznic-turris-v1/faq/default-ip/default-ip/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Turris CZ.NIC Omnia - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/turris/turris_turris_omnia",
+      "date": "2025-06-27",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] Turris CZ.NIC Omnia",
+      "url": "https://openwrt.org/toh/turris/turris_omnia",
+      "date": "2025-01-01",
+      "last_updated": "2025-01-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]\n\nThere is no FCCID publicly listed for the CZ.NIC Turris v1.0 router in the available sources. The official hardware documentation and community databases do not mention an FCCID for this model, and the FCC search instructions do not yield a specific code for Turris v1.0. If the device was never officially marketed in the United States or contains only third-party wireless modules, it may not have a unique FCCID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

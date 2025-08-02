@@ -1,0 +1,51 @@
+{
+  "id": "5e93a4b2-c873-4e22-8648-abba86ef7dfe",
+  "model": "sonar-pro",
+  "created": 1752336082,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 36,
+    "total_tokens": 101,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://gzhls.at/blob/ldb/d/0/b/f/4dd30df591f4d02b135c4d94557d5ff5c26f.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/Q87-WRT1200AC"
+  ],
+  "search_results": [
+    {
+      "title": "ALLNET ALL-WR1200AC-Wrt - PCB ONLY / Wireless AC Dual ...",
+      "url": "https://gzhls.at/blob/ldb/d/0/b/f/4dd30df591f4d02b135c4d94557d5ff5c26f.pdf",
+      "date": null,
+      "last_updated": "2025-02-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Q87-WRT1200AC - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q87-WRT1200AC",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found (no FCCID specific to Allnet ALL-WR1200AC-WRT identified in search results)\n\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

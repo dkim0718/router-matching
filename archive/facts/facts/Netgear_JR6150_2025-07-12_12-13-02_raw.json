@@ -1,0 +1,65 @@
+{
+  "id": "89ca24ec-4baf-4b4a-a965-e17f8cf0af36",
+  "model": "sonar-pro",
+  "created": 1752336782,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 14,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_JR6150",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/PY322100564",
+    "https://device.report/manual/661560"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear JR6150 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_JR6150",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID PY322100564 Netgear 5G MHS Travel Router by Netgear ...",
+      "url": "https://fccid.io/PY322100564",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NETGEAR MR5100 Nighthawk 5G Mobile Hotspot Pro User Guide",
+      "url": "https://device.report/manual/661560",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY314100253  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

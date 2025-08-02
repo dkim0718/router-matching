@@ -1,0 +1,65 @@
+{
+  "id": "082f9168-299c-4214-a674-548ea1f7af02",
+  "model": "sonar-pro",
+  "created": 1752341272,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 26,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Technicolor_TC8305C",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.speedguide.net/routers/technicolor-thomson-tc7200-wireless-voice-cable-3073",
+    "https://modemly.com/Technicolor-TC7200-router-setup",
+    "https://www.scribd.com/document/207107407/Technicolor-TC-7200-UserManual-en"
+  ],
+  "search_results": [
+    {
+      "title": "technicolor TC8305C - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Technicolor_TC8305C",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-29"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Technicolor / Thomson TC7200 Cable Gateway - SpeedGuide.net",
+      "url": "https://www.speedguide.net/routers/technicolor-thomson-tc7200-wireless-voice-cable-3073",
+      "date": "2013-06-29",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "Technicolor TC7200 Router Login and Password",
+      "url": "https://modemly.com/Technicolor-TC7200-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Technicolor TC 7200 UserManual en | PDF - Scribd",
+      "url": "https://www.scribd.com/document/207107407/Technicolor-TC-7200-UserManual-en",
+      "date": "2025-05-22",
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8N-PKE1331BP; H8N-TC7300  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

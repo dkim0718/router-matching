@@ -1,0 +1,65 @@
+{
+  "id": "c8d2c9cd-c2d8-4200-b350-9054edf0d6d1",
+  "model": "sonar-pro",
+  "created": 1752333890,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wisp.net.au/n450r-750mbps-wireless-n-beam-forming-gigabit-router-3x3-mimo.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://router-network.com/ovislink/airlive-n450r",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/1b75"
+  ],
+  "search_results": [
+    {
+      "title": "AirLive N450R Dual Band Wireless Router",
+      "url": "https://wisp.net.au/n450r-750mbps-wireless-n-beam-forming-gigabit-router-3x3-mimo.html",
+      "date": "2023-08-18",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "OvisLink - AirLive N450R Default Login and Password",
+      "url": "https://router-network.com/ovislink/airlive-n450r",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "OvisLink - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/1b75",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ODMN450R; PBLCDW68AAMU01  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

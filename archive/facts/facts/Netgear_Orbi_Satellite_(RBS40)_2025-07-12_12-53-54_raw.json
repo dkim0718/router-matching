@@ -1,0 +1,65 @@
+{
+  "id": "a3486825-4321-44b9-9187-5ed75cd85cf6",
+  "model": "sonar-pro",
+  "created": 1752339234,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_Orbi_Satellite_(RBS40)",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Router_(RBR40)",
+    "https://wikidevi.wi-cat.ru/Netgear_Orbi_Devices",
+    "https://deviwiki.com/wiki/Netgear_Orbi_Satellite_(RBS40)",
+    "https://community.netgear.com/discussions/Orbi/fcc-id-for-orbi-rbk23/1927378"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear Orbi Satellite (RBS40)",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_Orbi_Satellite_(RBS40)",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-06"
+    },
+    {
+      "title": "Netgear Orbi Router (RBR40) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_Orbi_Router_(RBR40)",
+      "date": "2018-02-27",
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "Netgear Orbi Devices",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_Orbi_Devices",
+      "date": "2024-02-09",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "Netgear Orbi Satellite (RBS40) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_Orbi_Satellite_(RBS40)",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID for Orbi RBK23",
+      "url": "https://community.netgear.com/discussions/Orbi/fcc-id-for-orbi-rbk23/1927378",
+      "date": "2020-06-08",
+      "last_updated": "2025-05-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316400362; PY317400404  \nsources: [1][2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

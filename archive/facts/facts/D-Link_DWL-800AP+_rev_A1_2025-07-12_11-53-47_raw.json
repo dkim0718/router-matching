@@ -1,0 +1,65 @@
+{
+  "id": "8f26ced1-9f81-41b3-bd2c-38e8b4789d28",
+  "model": "sonar-pro",
+  "created": 1752335627,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 20,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2DWL-800APPLUS/296684.pdf",
+    "https://fccid.io/KA2DWL-800APPLUS",
+    "https://www.techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/D-Link_Repeaters",
+    "https://device.report/fccid/ka2dwl800applus",
+    "https://deviwiki.com/wiki/D-Link_DWL-800AP+_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] D-Link AirPlus DWL-800AP+ - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2DWL-800APPLUS/296684.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID KA2DWL-800APPLUS Enhanced Ethernet Wireless Bridge ...",
+      "url": "https://fccid.io/KA2DWL-800APPLUS",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices/D-Link Repeaters/Range Extenders",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/List_of_D-Link_Wireless_Devices/D-Link_Repeaters",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Enhanced Ethernet Wireless Bridge/Range Extender - device.report",
+      "url": "https://device.report/fccid/ka2dwl800applus",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-800AP+ rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-800AP+_rev_A1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWL-800APPLUS  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4fbd5144-9af7-484a-a4b3-be93aa882b27",
+  "model": "sonar-pro",
+  "created": 1752335150,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PY326200346/User-Manual/PLW1000v2-Manual-3178271",
+    "https://fccid.io/PY326200346",
+    "https://deviwiki.com/wiki/Netgear_PLW1000",
+    "https://wikidevi.wi-cat.ru/Netgear",
+    "https://fcc.report/FCC-ID/PY326200346"
+  ],
+  "search_results": [
+    {
+      "title": "PLW1000v2 Manual - 26200346 - FCC ID",
+      "url": "https://fccid.io/PY326200346/User-Manual/PLW1000v2-Manual-3178271",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY326200346 - Netgear Incorporated",
+      "url": "https://fccid.io/PY326200346",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear PLW1000 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_PLW1000",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear",
+      "date": "2020-01-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PY326200346 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY326200346",
+      "date": "2016-11-01",
+      "last_updated": "2025-05-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY326200346  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

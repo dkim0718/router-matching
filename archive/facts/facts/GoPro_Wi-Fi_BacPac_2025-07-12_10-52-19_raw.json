@@ -1,0 +1,65 @@
+{
+  "id": "c5b5583d-fcba-4be0-8879-36e39a8dbc4f",
+  "model": "sonar-pro",
+  "created": 1752331939,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 27,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/CNF-WIFIBP-001/User-Manual/User-Manual-1680597",
+    "https://fcc.report/FCC-ID/CNFHWMR1",
+    "https://fccid.io/CNF-WIFIBP-001/Test-Report/test-report-1681779",
+    "https://fccid.io/CNF",
+    "https://www.fccidlookup.com/fcc-id/CNF/-WIFIBP-001/WiFi-BacPac"
+  ],
+  "search_results": [
+    {
+      "title": "WIFIBP-001 WiFi BacPac User Manual GoPro, . - FCC ID",
+      "url": "https://fccid.io/CNF-WIFIBP-001/User-Manual/User-Manual-1680597",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID CNFHWMR1",
+      "url": "https://fcc.report/FCC-ID/CNFHWMR1",
+      "date": "2016-08-19",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "WIFIBP-001 WiFi BacPac Test Report GoPro, . - FCC ID",
+      "url": "https://fccid.io/CNF-WIFIBP-001/Test-Report/test-report-1681779",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "GoPro, Inc. FCC ID Applications (CNF)",
+      "url": "https://fccid.io/CNF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID CNF-WIFIBP-001: WiFi BacPac | FCC ID Lookup",
+      "url": "https://www.fccidlookup.com/fcc-id/CNF/-WIFIBP-001/WiFi-BacPac",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: CNF-WIFIBP-001  \nsources: [1];[3];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

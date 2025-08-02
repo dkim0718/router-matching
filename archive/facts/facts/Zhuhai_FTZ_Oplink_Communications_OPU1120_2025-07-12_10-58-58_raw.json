@@ -1,0 +1,65 @@
+{
+  "id": "34c71919-65b0-4fe0-9a10-85f623ce6b89",
+  "model": "sonar-pro",
+  "created": 1752332338,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 19,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Zhuhai_FTZ_Oplink_Communications_OPU1120",
+    "https://fcc.report/FCC-ID/OS3OPU01",
+    "https://www.manualslib.com/manual/2458159/Oplink-Opu01120.html",
+    "https://fcc.report/company/Zhuhai-Ftz-Oplink-Communications-Inc",
+    "https://fccid.io/OS3OPU01/Schematics/Schematics-1790888"
+  ],
+  "search_results": [
+    {
+      "title": "Zhuhai FTZ Oplink Communications OPU1120 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Zhuhai_FTZ_Oplink_Communications_OPU1120",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "OS3OPU01 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/OS3OPU01",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OPLINK OPU01120 USER MANUAL Pdf Download - ManualsLib",
+      "url": "https://www.manualslib.com/manual/2458159/Oplink-Opu01120.html",
+      "date": "2022-05-09",
+      "last_updated": "2025-02-15"
+    },
+    {
+      "title": "Zhuhai FTZ Oplink Communications, Inc.",
+      "url": "https://fcc.report/company/Zhuhai-Ftz-Oplink-Communications-Inc",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OPU01 OPU Wireless AP/Router Schematics Zhuhai FTZ ... - FCC ID",
+      "url": "https://fccid.io/OS3OPU01/Schematics/Schematics-1790888",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: OS3OPU01  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

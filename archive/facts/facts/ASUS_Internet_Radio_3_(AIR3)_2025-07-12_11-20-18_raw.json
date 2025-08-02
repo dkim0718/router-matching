@@ -1,0 +1,65 @@
+{
+  "id": "c3440357-1274-4692-845a-88726723d009",
+  "model": "sonar-pro",
+  "created": 1752333618,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 28,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/MSQAIR/User-Manual/Manual-843312",
+    "https://fccid.io",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_Internet_Radio_3_(AIR3)",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://wikidevi.wi-cat.ru/ASUS_Internet_Radio_(AIR)"
+  ],
+  "search_results": [
+    {
+      "title": "Manual - ASUSTeK Computer Asus Internet Radio - FCC ID",
+      "url": "https://fccid.io/MSQAIR/User-Manual/Manual-843312",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "ASUS Internet Radio 3 (AIR3) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_Internet_Radio_3_(AIR3)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS Internet Radio (AIR)",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_Internet_Radio_(AIR)",
+      "date": "2022-05-13",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQAIR3; NI3-UB37005001; NUB-3701  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

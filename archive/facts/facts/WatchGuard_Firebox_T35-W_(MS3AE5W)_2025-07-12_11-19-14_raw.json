@@ -1,0 +1,65 @@
+{
+  "id": "8dada4b7-0061-4643-8b4f-904d4d445ca7",
+  "model": "sonar-pro",
+  "created": 1752333554,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 25,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/WatchGuard",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/WatchGuard",
+    "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_Firebox_T35-W_(MS3AE5W)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.watchguard.com/help/docs/quick_start_guides/Firebox_T35_quickstartguide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/WatchGuard ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/WatchGuard",
+      "date": "2020-11-14",
+      "last_updated": "2024-09-28"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/WatchGuard",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/WatchGuard",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WatchGuard Firebox T35-W (MS3AE5W) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_Firebox_T35-W_(MS3AE5W)",
+      "date": null,
+      "last_updated": "2024-12-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Firebox T35/T35-W Quick Start Guide - WatchGuard",
+      "url": "https://www.watchguard.com/help/docs/quick_start_guides/Firebox_T35_quickstartguide.pdf",
+      "date": null,
+      "last_updated": "2025-03-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q6G-MS3AE5W\n\nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

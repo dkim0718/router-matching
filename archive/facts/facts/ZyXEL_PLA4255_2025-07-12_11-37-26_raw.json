@@ -1,0 +1,65 @@
+{
+  "id": "4990cf7b-0a78-4142-a444-b1748142dc02",
+  "model": "sonar-pro",
+  "created": 1752334646,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 86,
+    "total_tokens": 147,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+    "https://fcc.report/FCC-ID/I8803891",
+    "https://fcc.report/company/Zyxel-Communications-Corp",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "http://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/ZyXEL/Wired"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network\u200e | Hardware Specific\u200e | ZyXEL - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZyXEL/ZyXEL_Page_2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I8803891 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I8803891",
+      "date": "2023-01-05",
+      "last_updated": "2025-05-15"
+    },
+    {
+      "title": "ZyXEL Communications Corporation FCC Filings",
+      "url": "https://fcc.report/company/Zyxel-Communications-Corp",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/ZyXEL/Wired - ...",
+      "url": "http://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/ZyXEL/Wired",
+      "date": "2016-06-14",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][5]\n\nThe search results do not provide an FCCID for the ZyXEL PLA4255. Multiple listings, including detailed hardware breakdowns, mention the PLA4255 but explicitly note \"(no FCC)\" or lack any FCCID information[1][5]. If you require FCC certification details, consider checking with ZyXEL directly or searching the FCC database for updates."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

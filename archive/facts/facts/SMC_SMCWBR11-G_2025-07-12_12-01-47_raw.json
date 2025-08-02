@@ -1,0 +1,65 @@
+{
+  "id": "d3fd0589-2dcc-4ccc-98d9-f03f15664331",
+  "model": "sonar-pro",
+  "created": 1752336107,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 87,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+    "https://techinfodepot.shoutwiki.com/wiki/STMicroelectronics",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/hwdata/smc/smc_smcwbr11s-3gn",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14-GM - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+      "date": "2019-12-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "STMicroelectronics - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/STMicroelectronics",
+      "date": "2022-03-01",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMCWBR11S-3GN - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/smc/smc_smcwbr11s-3gn",
+      "date": "2025-05-15",
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/SMC - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+      "date": "2020-12-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][5]\n\nNo FCCID was located for the SMC SMCWBR11-G in the provided search results. Both WikiDevi Wi-Cat and TechInfoDepot list technical details for the device but do not provide an FCCID. If you need an official FCCID, you may need to search the FCC's advanced database directly or consult the device's label."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

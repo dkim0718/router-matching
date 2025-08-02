@@ -1,0 +1,65 @@
+{
+  "id": "0e9f4b15-b75c-4cf4-a33b-4676f446ffd5",
+  "model": "sonar-pro",
+  "created": 1752336668,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 21,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2AC4RVOCOREV1/User-Manual/User-Manual-2384208",
+    "https://vocore.io/v2u.html",
+    "https://forum.vocore.io/viewtopic.php?f=16&t=3959",
+    "https://vocore.io/v1d.html",
+    "https://wikidevi.wi-cat.ru/List_of_Single-board_computers"
+  ],
+  "search_results": [
+    {
+      "title": "VOCOREV1 VoCore v1.0 User Manual Vonger Electronic Technology.",
+      "url": "https://fccid.io/2AC4RVOCOREV1/User-Manual/User-Manual-2384208",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VoCore2 Ultimate",
+      "url": "https://vocore.io/v2u.html",
+      "date": "2024-02-01",
+      "last_updated": "2025-03-26"
+    },
+    {
+      "title": "VoCore Forum \u2022 View topic - WiFi FCC certification",
+      "url": "https://forum.vocore.io/viewtopic.php?f=16&t=3959",
+      "date": "2019-02-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "VoCore + Dock - VoCore2 | Coin-sized Linux Computer",
+      "url": "https://vocore.io/v1d.html",
+      "date": "2015-10-01",
+      "last_updated": "2024-09-28"
+    },
+    {
+      "title": "List of Single-board computers - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Single-board_computers",
+      "date": "2024-09-15",
+      "last_updated": "2025-03-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AC4RVOCOREV1\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

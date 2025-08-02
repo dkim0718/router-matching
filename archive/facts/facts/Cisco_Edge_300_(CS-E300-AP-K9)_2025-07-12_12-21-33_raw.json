@@ -1,0 +1,65 @@
+{
+  "id": "ae31593f-da58-4a9d-b46d-a3f397db5c07",
+  "model": "sonar-pro",
+  "created": 1752337293,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 22,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Foxconn",
+    "https://industrycanada.co/number.php?ic=2878D-CSE300APK9&id=151720",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_Edge_300_(CS-E300-AP-K9)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/MCLCSE300APK9/Letter/conf-req-1543602"
+  ],
+  "search_results": [
+    {
+      "title": "Foxconn - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Foxconn",
+      "date": "2012-02-03",
+      "last_updated": "2025-05-18"
+    },
+    {
+      "title": "IC: 2878D-CSE300APK9 by HON HAI PRECISION IND. CO. LTD. for ...",
+      "url": "https://industrycanada.co/number.php?ic=2878D-CSE300APK9&id=151720",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco Edge 300 (CS-E300-AP-K9) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_Edge_300_(CS-E300-AP-K9)",
+      "date": "2011-09-20",
+      "last_updated": "2025-04-22"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "HON HAI Precision Ind. Cisco Edge 300 - FCC ID",
+      "url": "https://fccid.io/MCLCSE300APK9/Letter/conf-req-1543602",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MCLCSE300APK9  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

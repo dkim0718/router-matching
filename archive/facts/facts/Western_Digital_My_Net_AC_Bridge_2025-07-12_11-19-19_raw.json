@@ -1,0 +1,65 @@
+{
+  "id": "eef6c5e4-a36d-4e51-8660-28183b369ccf",
+  "model": "sonar-pro",
+  "created": 1752333559,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/2AGQ3-WD01",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://grassrootscomputers.com/products/western-digital-wd-my-net-ac-bridge-4-port-gigabit-wifi-bridge-wdbmrd0000nbl",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital"
+  ],
+  "search_results": [
+    {
+      "title": "2AGQ3-WD01 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AGQ3-WD01",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Western Digital WD My Net AC Bridge, 4-Port Gigabit WiFi Bridge ...",
+      "url": "https://grassrootscomputers.com/products/western-digital-wd-my-net-ac-bridge-4-port-gigabit-wifi-bridge-wdbmrd0000nbl",
+      "date": "2021-12-24",
+      "last_updated": "2025-01-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Western Digital - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N89-WE301A1  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

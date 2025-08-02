@@ -1,0 +1,65 @@
+{
+  "id": "b21e4f24-b65c-422e-8d46-7b0976baafc6",
+  "model": "sonar-pro",
+  "created": 1752340461,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://wikidevi.wi-cat.ru/Edimax_EW-7207APb",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/NDD9573170407",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+    "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7206GAb"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax EW-7207APb - WikiDevi.Wi-Cat.RU",
+      "url": "http://wikidevi.wi-cat.ru/Edimax_EW-7207APb",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID NDD9573170407",
+      "url": "https://fcc.report/FCC-ID/NDD9573170407",
+      "date": "2004-06-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Edimax - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edimax EW-7206GAb - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edimax_EW-7206GAb",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9572060304  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

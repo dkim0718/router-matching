@@ -1,0 +1,65 @@
+{
+  "id": "eba78f06-8e11-4594-92f1-8ad48f34a435",
+  "model": "sonar-pro",
+  "created": 1752340902,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 109,
+    "total_tokens": 170,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://pakitong.blogspot.com/2013/06/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=eqLounOhtA8"
+  ],
+  "search_results": [
+    {
+      "title": "June 2013",
+      "url": "https://pakitong.blogspot.com/2013/06/",
+      "date": "2013-06-28",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3]\n\nThe provided search results do not contain a specific FCCID for the Catch Tec CW5354U device. No official documentation or database entry listing the FCCID for this wireless router is present in the results. If you have physical access to the product, you can typically find the FCCID on a label on the device itself or on its packaging. If more authoritative or detailed sources become available, a search on the FCC's official database may be required to confirm the FCCID."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

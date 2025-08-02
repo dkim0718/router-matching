@@ -1,0 +1,65 @@
+{
+  "id": "7cab7c38-af3f-4342-bd43-f11c2af486ba",
+  "model": "sonar-pro",
+  "created": 1752338714,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.productinfo.schneider-electric.com/em3570series/din-ethernet-em3570-series-user-manual/DIN%20Ethernet%20EM3570%20series%20User%20Manual/Portuguese/7PT02-0443-01.pdf",
+    "https://fcc.report/FCC-ID/NI3-OA35705001",
+    "https://fcc.report/company/Senao-Networks-Inc",
+    "https://fccid.io/NI3",
+    "https://fccid.io/NI3-2511UB"
+  ],
+  "search_results": [
+    {
+      "title": "DIN Ethernet S\u00e9rie EM3570 Manual do usu\u00e1rio",
+      "url": "https://www.productinfo.schneider-electric.com/em3570series/din-ethernet-em3570-series-user-manual/DIN%20Ethernet%20EM3570%20series%20User%20Manual/Portuguese/7PT02-0443-01.pdf",
+      "date": null,
+      "last_updated": "2024-10-23"
+    },
+    {
+      "title": "NI3-OA35705001 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NI3-OA35705001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao Networks, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Senao-Networks-Inc",
+      "date": "2024-12-02",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "Senao International Co Ltd FCC ID Applications (NI3)",
+      "url": "https://fccid.io/NI3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Senao Wireless LAN USB Adapter 2511UB FCC ID NI3-2511UB",
+      "url": "https://fccid.io/NI3-2511UB",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-OA35705001\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

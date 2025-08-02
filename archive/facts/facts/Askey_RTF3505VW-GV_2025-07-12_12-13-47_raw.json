@@ -1,0 +1,65 @@
+{
+  "id": "c71a2856-de38-4e30-86f8-f2c19139b3cf",
+  "model": "sonar-pro",
+  "created": 1752336827,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 34,
+    "total_tokens": 99,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Askey_RTF3505VW-GV",
+    "https://www.tripleoxygen.net/wiki/modem/rtf3505vw-gv",
+    "https://deviwiki.com/wiki/Askey_RTF3505VW-GV",
+    "https://fccid.io/ANATEL/03400-15-01110",
+    "https://fcc.report/FCC-ID/H8NRT5010W-D350"
+  ],
+  "search_results": [
+    {
+      "title": "Askey RTF3505VW-GV",
+      "url": "https://wikidevi.wi-cat.ru/Askey_RTF3505VW-GV",
+      "date": "2021-01-09",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "Askey RTF3505VW-GV - O3 Labs",
+      "url": "https://www.tripleoxygen.net/wiki/modem/rtf3505vw-gv",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Askey RTF3505VW-GV",
+      "url": "https://deviwiki.com/wiki/Askey_RTF3505VW-GV",
+      "date": "2019-09-03",
+      "last_updated": "2025-01-13"
+    },
+    {
+      "title": "ANATEL 03400-15-01110 Homologado / Certificado - FCC ID",
+      "url": "https://fccid.io/ANATEL/03400-15-01110",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "H8NRT5010W-D350 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/H8NRT5010W-D350",
+      "date": "2021-05-06",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found; device appears certified with ANATEL ID: 03400-15-01110  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

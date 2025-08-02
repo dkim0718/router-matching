@@ -1,0 +1,65 @@
+{
+  "id": "c9224ff2-d286-48a3-b7e3-e0744d1edfe9",
+  "model": "sonar-pro",
+  "created": 1752337791,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/JCG_JHR-2DN825R-23_QUERY73bf8072427987771857be8ed83f12d9",
+    "https://www.youtube.com/watch?v=eqLounOhtA8",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/JCG",
+    "https://www.192-168-1-1-ip.co/router/jcg/jhr-n825r/5019/",
+    "https://router-network.com/jcg/jhr-n825r"
+  ],
+  "search_results": [
+    {
+      "title": "JCG JHR-N825R - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Special:URIResolver/JCG_JHR-2DN825R-23_QUERY73bf8072427987771857be8ed83f12d9",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Looking up the FCC ID number of certified equipment - YouTube",
+      "url": "https://www.youtube.com/watch?v=eqLounOhtA8",
+      "date": "2017-02-18",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/JCG - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/JCG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "JCG JHR-N825R Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/jcg/jhr-n825r/5019/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "JCG - JHR-N825R Default Login and Password",
+      "url": "https://router-network.com/jcg/jhr-n825r",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HHOYC001  \nsources: [3][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

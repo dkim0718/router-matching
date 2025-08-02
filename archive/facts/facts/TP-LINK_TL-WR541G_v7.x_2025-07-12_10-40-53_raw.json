@@ -1,0 +1,65 @@
+{
+  "id": "ae56b81f-59ea-411c-8e38-14bbf087984a",
+  "model": "sonar-pro",
+  "created": 1752331253,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TE7WR54XG",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR541G_v7.x",
+    "https://fccid.io/TE7WR54XG/User-Manual/Users-Manual-1-589725",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR541G_v7.x"
+  ],
+  "search_results": [
+    {
+      "title": "TE7WR54XG - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7WR54XG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK TL-WR541G v7.x - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR541G_v7.x",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WR54XG Wireless Router User Manual 1 TP-Link Technologies",
+      "url": "https://fccid.io/TE7WR54XG/User-Manual/Users-Manual-1-589725",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR541G v7.x - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR541G_v7.x",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR54XGV2  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

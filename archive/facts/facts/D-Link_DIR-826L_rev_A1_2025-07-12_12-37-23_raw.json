@@ -1,0 +1,65 @@
+{
+  "id": "cdac94ba-3233-48d3-9a67-57e1d778bf95",
+  "model": "sonar-pro",
+  "created": 1752338243,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 26,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-826L_rev_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://deviwiki.com/wiki/D-Link_DIR-636L_rev_A1",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=337056&sid=f5e6b1d894dc8cd8f7496d71955df685",
+    "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20826L/Manual/DIR_826L_RevA_Manual_EN.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-826L rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-826L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-636L rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-636L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "View topic - D-LINK DIR-826L REV:A1 Support - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?t=337056&sid=f5e6b1d894dc8cd8f7496d71955df685",
+      "date": "2024-08-02",
+      "last_updated": null
+    },
+    {
+      "title": "User Manual",
+      "url": "https://www.dlink.com/-/media/Consumer_Products/DIR/DIR%20826L/Manual/DIR_826L_RevA_Manual_EN.pdf",
+      "date": "2012-02-27",
+      "last_updated": "2024-04-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR636LA1; KA2IR826LMO1  \nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

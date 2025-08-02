@@ -1,0 +1,65 @@
+{
+  "id": "4d35eabd-6e62-49d7-a836-c16d4f94f4d5",
+  "model": "sonar-pro",
+  "created": 1752331208,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ZTT",
+    "https://fcc.report/FCC-ID/ZTT-SR10000",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Amped_Wireless",
+    "https://fccid.io/ZTT-SR300"
+  ],
+  "search_results": [
+    {
+      "title": "Amped Wireless FCC ID Applications (ZTT)",
+      "url": "https://fccid.io/ZTT",
+      "date": "2011-07-27",
+      "last_updated": null
+    },
+    {
+      "title": "ZTT-SR10000 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ZTT-SR10000",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Amped Wireless ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Amped_Wireless",
+      "date": "2021-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID ZTT-SR300 - Amped Wireless",
+      "url": "https://fccid.io/ZTT-SR300",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZTT-SR300  \nsources: [1][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

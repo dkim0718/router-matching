@@ -1,0 +1,65 @@
+{
+  "id": "669aed1f-d380-4d70-9021-53d7eb431a1a",
+  "model": "sonar-pro",
+  "created": 1752333038,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DSL-2640R_rev_B1",
+    "https://fcc.report/FCC-ID/KA2SL2640RA1/994155.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640R_rev_A1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/uk/en/products/dsl-2640r-wireless-g-adsl2plus-modem-router"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2640R rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2640R_rev_B1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] RF Exposure Evaluation declaration - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2SL2640RA1/994155.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2640R rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2640R_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DSL-2640R Wireless G ADSL2+ Modem Router | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dsl-2640r-wireless-g-adsl2plus-modem-router",
+      "date": "2015-10-02",
+      "last_updated": "2025-05-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2640RA1  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

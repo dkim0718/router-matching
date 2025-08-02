@@ -1,0 +1,65 @@
+{
+  "id": "d6353254-bfb8-4f48-8c50-d8f75708b6be",
+  "model": "sonar-pro",
+  "created": 1752332030,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.scribd.com/document/320387198/ISMSC-2-4",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://www.omnipod.com/sites/default/files/Omnipod-5_User-guide-1-0.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.omnipod.com/sites/default/files/Omnipod-5_User-guide.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Ismsc 2 4 | PDF | Short Message Service | Email",
+      "url": "https://www.scribd.com/document/320387198/ISMSC-2-4",
+      "date": "2011-05-04",
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "User Guide",
+      "url": "https://www.omnipod.com/sites/default/files/Omnipod-5_User-guide-1-0.pdf",
+      "date": null,
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Technical User Guide",
+      "url": "https://www.omnipod.com/sites/default/files/Omnipod-5_User-guide.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

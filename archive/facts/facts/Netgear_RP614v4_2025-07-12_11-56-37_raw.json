@@ -1,0 +1,65 @@
+{
+  "id": "3ddd453f-8227-4e81-9cf1-5a6a6964b78f",
+  "model": "sonar-pro",
+  "created": 1752335797,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 105,
+    "total_tokens": 166,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://netgear.manymanuals.com/routers/ma701/user-manual-6558/23",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_RP614v4",
+    "https://www.downloads.netgear.com/files/RP614_qcard.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear MA701 User Manual download pdf (Page 23)",
+      "url": "https://netgear.manymanuals.com/routers/ma701/user-manual-6558/23",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear RP614v4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_RP614v4",
+      "date": "2007-10-25",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "NETGEAR RP614",
+      "url": "https://www.downloads.netgear.com/files/RP614_qcard.pdf",
+      "date": null,
+      "last_updated": "2024-09-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][4][5]\n\nNo FCC ID specific to the Netgear RP614v4 is listed in the available search results. The referenced technical manuals and product information do not include the FCC ID, and standard lookup tables and public filings do not list this model with a clear FCC ID. This is likely because the RP614v4 is a wired router (without wireless radio components) and may not require FCC certification under the same provisions as wireless devices."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

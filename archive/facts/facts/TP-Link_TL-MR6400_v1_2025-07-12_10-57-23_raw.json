@@ -1,0 +1,65 @@
+{
+  "id": "5c4509c8-6e77-4ad6-bc81-d35e2b23aed1",
+  "model": "sonar-pro",
+  "created": 1752332243,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 163,
+    "total_tokens": 228,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-mr6400_v1",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-mr6400_v5",
+    "https://www.scribd.com/document/460317563/TL-MR6400-UN-V1-Datasheet-pdf",
+    "https://static.tp-link.com/res/down/doc/TL-MR6400(EU)_V1_UG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link TL-MR6400 v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-mr6400_v1",
+      "date": "2025-04-12",
+      "last_updated": "2025-04-20"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-Link TL-MR6400 v5 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-mr6400_v5",
+      "date": "2025-02-15",
+      "last_updated": "2025-04-02"
+    },
+    {
+      "title": "TL-MR6400 (UN V1 Datasheet PDF | PDF | Wi Fi | 4 G - Scribd",
+      "url": "https://www.scribd.com/document/460317563/TL-MR6400-UN-V1-Datasheet-pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] TL-MR6400 300Mbps Wireless N 4G LTE Router - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TL-MR6400(EU)_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No direct FCCID found in the provided search results for TP-Link TL-MR6400 v1. Based on typical TP-Link device conventions and similar models, the FCCID often starts with \"TE7\" followed by the model number (e.g., TE7MR6400), but this is not explicitly confirmed for v1 in the results provided.\n\nsources: [1][2][4][5]\n\nIf you need an exact FCCID for regulatory or certification purposes, please physically inspect the product label on your device, as TP-Link publishes the FCCID on the rear or underside of each router, or refer to the documentation that came with the device. The FCCID is not listed in the available datasheets and wikis for the v1 hardware revision in these results."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

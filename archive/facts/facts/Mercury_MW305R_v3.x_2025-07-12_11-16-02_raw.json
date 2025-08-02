@@ -1,0 +1,65 @@
+{
+  "id": "2020f582-0b5d-49af-9677-fd1633b497aa",
+  "model": "sonar-pro",
+  "created": 1752333362,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 12,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Mercury_MW305R_v3.x",
+    "https://www.192-168-0-1login.org/router/mercury/mw305r-v3x/1765/",
+    "https://www.linkqage.com/product/mercusys-300mbps-wireless-n-router/",
+    "https://router-network.com/mercury/mw305r-v3-x",
+    "https://www.mercusys.com/en/product/details/mw305r/"
+  ],
+  "search_results": [
+    {
+      "title": "Mercury MW305R v3.x - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Mercury_MW305R_v3.x",
+      "date": "2013-01-01",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "Mercury MW305R v3.x Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/mercury/mw305r-v3x/1765/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MERCUSYS 300MBPS WIRELESS N ROUTER (MW305R) - Linkqage",
+      "url": "https://www.linkqage.com/product/mercusys-300mbps-wireless-n-router/",
+      "date": "2025-02-20",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "Mercury - MW305R v3.x Default Login and Password - Router Network",
+      "url": "https://router-network.com/mercury/mw305r-v3-x",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MW305R | 300Mbps Wireless N Router - Welcome to MERCUSYS",
+      "url": "https://www.mercusys.com/en/product/details/mw305r/",
+      "date": "2025-06-18",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

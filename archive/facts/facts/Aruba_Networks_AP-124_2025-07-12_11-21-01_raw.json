@@ -1,0 +1,65 @@
+{
+  "id": "dfbfb43d-4d79-4bef-a29c-46ec5b9e859b",
+  "model": "sonar-pro",
+  "created": 1752333661,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 27,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Aruba_Networks_AP-124",
+    "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks_AP-125",
+    "https://fcc.report/FCC-ID/Q9DAP124125/",
+    "https://fcc.report/FCC-ID/Q9DAPIN0214215",
+    "https://wikidevi.wi-cat.ru/Aruba_Networks"
+  ],
+  "search_results": [
+    {
+      "title": "Aruba Networks AP-124 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks_AP-124",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks AP-125 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Aruba_Networks_AP-125",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Q9DAP124125 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q9DAP124125/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "q9dapin0214215 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q9DAPIN0214215",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Aruba_Networks",
+      "date": "2024-10-17",
+      "last_updated": "2024-10-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DAP124125SDR  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

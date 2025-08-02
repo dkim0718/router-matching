@@ -1,0 +1,65 @@
+{
+  "id": "ac114740-e174-4af3-a775-6be638ea963c",
+  "model": "sonar-pro",
+  "created": 1752334623,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.netwifiworks.com/NanoBridge-M3.asp",
+    "https://community.ui.com/questions/Help-with-FCC-ID-and-frequency/bbc0ce15-8c18-41b9-84e2-db57bb2cd042",
+    "https://www.ui.com/compliance/",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+    "https://wikidevi.wi-cat.ru/Ubiquiti_Networks"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti NanoBridge M3 High-Performance airMAX Bridge",
+      "url": "https://www.netwifiworks.com/NanoBridge-M3.asp",
+      "date": null,
+      "last_updated": "2025-05-08"
+    },
+    {
+      "title": "Help with FCC ID and frequency - Ubiquiti Community",
+      "url": "https://community.ui.com/questions/Help-with-FCC-ID-and-frequency/bbc0ce15-8c18-41b9-84e2-db57bb2cd042",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Compliance - Ubiquiti",
+      "url": "https://www.ui.com/compliance/",
+      "date": "2025-01-01",
+      "last_updated": "2025-07-01"
+    },
+    {
+      "title": "Ubiquiti Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+      "date": "2019-05-01",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "Ubiquiti Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubiquiti_Networks",
+      "date": "2024-04-08",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-M3\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "1be662f5-ae3e-43d5-bd25-429110173e42",
+  "model": "sonar-pro",
+  "created": 1752337345,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 95,
+    "total_tokens": 156,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://infodepot.fandom.com/wiki/Mikrotik_Routerboard_RB-532_vA",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/2AN72-A532",
+    "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+    "https://mikrotik.com/product/cap_ac"
+  ],
+  "search_results": [
+    {
+      "title": "Mikrotik Routerboard RB-532 vA | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Mikrotik_Routerboard_RB-532_vA",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "2AN72-A532 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AN72-A532",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MikroTik/FCC ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MikroTik/FCC_ID",
+      "date": "2020-09-25",
+      "last_updated": "2025-04-08"
+    },
+    {
+      "title": "cAP ac - MikroTik Routers and Wireless - Products",
+      "url": "https://mikrotik.com/product/cap_ac",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][4]\n\nNone of the provided search results directly list an FCCID for the MikroTik RB532. The InfoDepot Wiki explicitly leaves the FCC ID field blank for the RB-532[1], and the detailed WikiDevi FCC ID listing does not include the RB532 among MikroTik devices with documented FCC IDs[4]. No other search result gives a definitive FCCID for this model."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

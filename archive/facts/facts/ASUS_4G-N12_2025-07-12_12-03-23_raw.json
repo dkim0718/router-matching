@@ -1,0 +1,65 @@
+{
+  "id": "70054154-cd7b-42cd-a237-fdd70045cf9a",
+  "model": "sonar-pro",
+  "created": 1752336203,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/asus/asus_rt-n12_d1",
+    "https://deviwiki.com/wiki/ASUS_4G-N12",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N12_rev_D1",
+    "https://www.asus.com/supportonly/4gn12/helpdesk_knowledge/",
+    "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-N12"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N12 D1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/asus/asus_rt-n12_d1",
+      "date": "2025-04-27",
+      "last_updated": "2024-08-21"
+    },
+    {
+      "title": "ASUS 4G-N12",
+      "url": "https://deviwiki.com/wiki/ASUS_4G-N12",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-17"
+    },
+    {
+      "title": "ASUS RT-N12 rev D1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N12_rev_D1",
+      "date": "2022-09-16",
+      "last_updated": null
+    },
+    {
+      "title": "4G-N12 - Support",
+      "url": "https://www.asus.com/supportonly/4gn12/helpdesk_knowledge/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Asus RT-N12 - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-N12",
+      "date": "2023-06-03",
+      "last_updated": "2024-04-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-4GN12  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

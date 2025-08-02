@@ -1,0 +1,65 @@
+{
+  "id": "fcdc7dd9-bb1c-4a67-9e03-b25822a79d9f",
+  "model": "sonar-pro",
+  "created": 1752343723,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 134,
+    "total_tokens": 199,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.proficomms.cz/files/datasheets/Inteno/Datasheet_XG6749.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manualslib.com/products/Inteno-Xg6749-11275111.html",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.proficomms.eu/inteno-xg6749-gigabit-ethernet-8-port-l2-gateway/d-74600/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Gigabit Ethernet Triple Play Switch with Remote Management",
+      "url": "https://www.proficomms.cz/files/datasheets/Inteno/Datasheet_XG6749.pdf",
+      "date": null,
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Inteno XG6749 Manuals - ManualsLib",
+      "url": "https://www.manualslib.com/products/Inteno-Xg6749-11275111.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Inteno XG6749: Inteno 9-port Gigabit L2 Managed Switch, 8x 10/100 ...",
+      "url": "https://www.proficomms.eu/inteno-xg6749-gigabit-ethernet-8-port-l2-gateway/d-74600/",
+      "date": null,
+      "last_updated": "2025-04-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nThere is **no evidence in the provided search results that the Inteno XG6749 v1.0 has an FCC ID**. The available sources include datasheets and product listings but do not reference any FCC certification or FCC ID for this device. Typically, devices requiring FCC certification (wireless transmitters, etc.) would have this information listed in documentation, but here it is absent. If you require FCC certification details for regulatory purposes, you may need to consult the manufacturer directly or search the FCC database using possible brand names, as suggested by official FCC guidance[2][4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

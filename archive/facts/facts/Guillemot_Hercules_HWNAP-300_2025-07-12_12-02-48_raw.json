@@ -1,0 +1,65 @@
+{
+  "id": "e4783c2e-7079-446d-bf62-9ce507932166",
+  "model": "sonar-pro",
+  "created": 1752336168,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/Guillemot_Hercules_HWNU-300",
+    "https://wikidevi.wi-cat.ru/Guillemot_Hercules_HWGUSB2-54V2-AP",
+    "https://fcc.report/FCC-ID/NAM5061502",
+    "https://android.googlesource.com/kernel/msm/+/3ef84a5ab70bbd65799dbf72b3375b0bc764140d%5E%5E1%5E2..3ef84a5ab70bbd65799dbf72b3375b0bc764140d%5E%5E1/",
+    "https://fccid.io/NAM5061502"
+  ],
+  "search_results": [
+    {
+      "title": "Guillemot Hercules HWNU-300 - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Guillemot_Hercules_HWNU-300",
+      "date": "2024-11-27",
+      "last_updated": null
+    },
+    {
+      "title": "Guillemot Hercules HWGUSB2-54V2-AP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Guillemot_Hercules_HWGUSB2-54V2-AP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NAM5061502 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NAM5061502",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Diff - kernel/msm - Git at Google - Android GoogleSource",
+      "url": "https://android.googlesource.com/kernel/msm/+/3ef84a5ab70bbd65799dbf72b3375b0bc764140d%5E%5E1%5E2..3ef84a5ab70bbd65799dbf72b3375b0bc764140d%5E%5E1/",
+      "date": null,
+      "last_updated": "2024-02-14"
+    },
+    {
+      "title": "FCC ID NAM5061502 Hercules Wireless N150 USB Pico by ...",
+      "url": "https://fccid.io/NAM5061502",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

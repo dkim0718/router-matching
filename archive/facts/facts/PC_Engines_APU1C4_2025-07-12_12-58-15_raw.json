@@ -1,0 +1,65 @@
+{
+  "id": "af766294-1e4f-496f-82ba-3ca7e3fda6e2",
+  "model": "sonar-pro",
+  "created": 1752339495,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 61,
+    "total_tokens": 123,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/PC-Engines_APU1C4",
+    "https://forum.opnsense.org/index.php?topic=22661.0",
+    "https://forum.mikrotik.com/t/pc-engines-apu/76756",
+    "https://www.pcengines.ch/pdf/apu4.pdf",
+    "https://www.pcengines.ch/apu1c4.htm"
+  ],
+  "search_results": [
+    {
+      "title": "PC-Engines APU1C4 - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/PC-Engines_APU1C4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[SOLVED] How to compute the PC Engines APU serial number from ...",
+      "url": "https://forum.opnsense.org/index.php?topic=22661.0",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PC Engines APU - General - MikroTik community forum",
+      "url": "https://forum.mikrotik.com/t/pc-engines-apu/76756",
+      "date": "2014-05-01",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] PC Engines apu4 series system board",
+      "url": "https://www.pcengines.ch/pdf/apu4.pdf",
+      "date": "2018-08-31",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "PC Engines apu1c4 product file",
+      "url": "https://www.pcengines.ch/apu1c4.htm",
+      "date": "2021-01-01",
+      "last_updated": "2025-02-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not applicable (the PC Engines APU1C4 does not have an FCCID; it is a single-board computer and not a wireless device itself\u2014wireless capability depends on user-installed miniPCIe cards, which have separate FCCIDs)\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "cd89ae7d-d82d-4fa3-9800-008e65337a9a",
+  "model": "sonar-pro",
+  "created": 1752336695,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 12,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.abicom.co.uk/products/oem-wireless-bridges/",
+    "https://innovelec.co.uk/products/sc300m/",
+    "https://www.abicom.co.uk/wp-content/uploads/2015/04/SC300M-Data-Sheet-REV01.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Abicom_Scorpion_SC300M",
+    "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv"
+  ],
+  "search_results": [
+    {
+      "title": "Embedded Solutions - Abicom International",
+      "url": "https://www.abicom.co.uk/products/oem-wireless-bridges/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SC300M - Innovelec",
+      "url": "https://innovelec.co.uk/products/sc300m/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Scorpion SC300M - Abicom International",
+      "url": "https://www.abicom.co.uk/wp-content/uploads/2015/04/SC300M-Data-Sheet-REV01.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Abicom Scorpion SC300M - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Abicom_Scorpion_SC300M",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "openwrt-table-of-hardware.csv - Freifunk",
+      "url": "https://firmware.berlin.freifunk.net/openwrt-table-of-hardware.csv",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

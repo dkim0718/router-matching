@@ -1,0 +1,65 @@
+{
+  "id": "abbcf01b-aabe-4060-976a-74bf9ea9baa3",
+  "model": "sonar-pro",
+  "created": 1752342856,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 17,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.westerndigital.com/en-se/support/product-security/wdc-21008-recommended-security-measures-wd-mybooklive-wd-mybookliveduo",
+    "https://www.bhphotovideo.com/lit_files/622724.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+    "https://manuals.plus/m/2b69e4108dc70daff3700d905b5aa2aa88a3feba58c74469799dfdb64a97216e.pdf",
+    "https://www.youtube.com/watch?v=O6_67GOm2bU"
+  ],
+  "search_results": [
+    {
+      "title": "Recommended Security Measures for WD My Book Live ...",
+      "url": "https://www.westerndigital.com/en-se/support/product-security/wdc-21008-recommended-security-measures-wd-mybooklive-wd-mybookliveduo",
+      "date": "2021-06-24",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "[PDF] My Book Duo Desktop RAID Storage User Manual",
+      "url": "https://www.bhphotovideo.com/lit_files/622724.pdf",
+      "date": null,
+      "last_updated": "2024-01-31"
+    },
+    {
+      "title": "Western Digital - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Western_Digital",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] My Book\u00ae Live\u2122 Duo - Manuals.plus",
+      "url": "https://manuals.plus/m/2b69e4108dc70daff3700d905b5aa2aa88a3feba58c74469799dfdb64a97216e.pdf",
+      "date": null,
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "Western Digital My Book Live Duo NAS Unboxing",
+      "url": "https://www.youtube.com/watch?v=O6_67GOm2bU",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N89-WE301A1  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

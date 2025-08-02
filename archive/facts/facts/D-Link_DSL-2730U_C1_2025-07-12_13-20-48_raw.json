@@ -1,0 +1,65 @@
+{
+  "id": "a3c001a3-c300-40eb-a568-71716fbfcd96",
+  "model": "sonar-pro",
+  "created": 1752340848,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 33,
+    "total_tokens": 98,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2750U",
+    "https://deviwiki.com/wiki/D-Link_DSL-2750U_rev_C1",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640U_rev_C4",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2750U_rev_C1",
+    "http://forums.dlink.com/index.php?topic=62453.0"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2750U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2750U",
+      "date": "2020-08-24",
+      "last_updated": "2025-01-12"
+    },
+    {
+      "title": "D-Link DSL-2750U rev C1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2750U_rev_C1",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-12"
+    },
+    {
+      "title": "D-Link DSL-2640U rev C4 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640U_rev_C4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSL-2750U rev C1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2750U_rev_C1",
+      "date": "2022-03-07",
+      "last_updated": "2025-05-21"
+    },
+    {
+      "title": "DSL-2730U, Firmware - Forum",
+      "url": "http://forums.dlink.com/index.php?topic=62453.0",
+      "date": "2015-04-10",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in search results for D-Link DSL-2730U C1.  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

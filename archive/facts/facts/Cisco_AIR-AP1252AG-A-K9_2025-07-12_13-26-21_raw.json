@@ -1,0 +1,65 @@
+{
+  "id": "08d13e51-320c-4231-a50f-9e1fae7b206e",
+  "model": "sonar-pro",
+  "created": 1752341181,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_AIR-LAP1252AG-A-K9",
+    "https://fccid.io/LDK102099",
+    "https://www.artisantg.com/TestMeasurement/71950-1/Cisco-Systems-AIR-AP-1252AG-A-K9-Access-Point",
+    "https://www.novianetworks.com/air-ap1252ag-a-k9/",
+    "https://wikidevi.wi-cat.ru/Cisco_AIR-AP1252AG-A-K9"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco AIR-LAP1252AG-A-K9 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_AIR-LAP1252AG-A-K9",
+      "date": "2019-12-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID LDK102099 Cisco Aironet 802.11ac Dual Band Access ...",
+      "url": "https://fccid.io/LDK102099",
+      "date": null,
+      "last_updated": "2024-06-03"
+    },
+    {
+      "title": "Cisco Systems AIR-AP-1252AG-A-K9 Access Point - ArtisanTG",
+      "url": "https://www.artisantg.com/TestMeasurement/71950-1/Cisco-Systems-AIR-AP-1252AG-A-K9-Access-Point",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AIR-AP1252AG-A-K9 Cisco Aironet Access Point - Novia Networks",
+      "url": "https://www.novianetworks.com/air-ap1252ag-a-k9/",
+      "date": "2024-10-22",
+      "last_updated": "2024-10-22"
+    },
+    {
+      "title": "Cisco AIR-AP1252AG-A-K9 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_AIR-AP1252AG-A-K9",
+      "date": "2013-11-02",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102061; LDK102063  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

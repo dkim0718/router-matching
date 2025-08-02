@@ -1,0 +1,65 @@
+{
+  "id": "c7b8788d-3f1a-42fb-8185-de75ebcd9f3f",
+  "model": "sonar-pro",
+  "created": 1752337873,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/cloud_engines/pogoplug_pogoplug_e02",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+    "https://forum.doozan.com/read.php?2%2C139255%2C139266%2Cquote=1",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)"
+  ],
+  "search_results": [
+    {
+      "title": "Cloud Engines Pogoplug V2 POGO-E02 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/cloud_engines/pogoplug_pogoplug_e02",
+      "date": "2025-05-03",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2020-11-08",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Trying to rescue Pogoplug E02",
+      "url": "https://forum.doozan.com/read.php?2%2C139255%2C139266%2Cquote=1",
+      "date": "2025-03-01",
+      "last_updated": null
+    },
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2023-05-05",
+      "last_updated": "2025-04-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR505A1\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2f6acb3d-209d-409f-a986-f7d121794974",
+  "model": "sonar-pro",
+  "created": 1752342040,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 24,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/BDN1093WL/User-Manual/User-Manual-1555953",
+    "https://www.192-168-1-1-ip.co/router/zoom/x7n-adsl-modem-series-1091/1365/",
+    "https://www.hardreset.info/devices/zoom/zoom-x7n-adsl-modem-series-10912/faq/reboot/reboot-router/",
+    "https://modemly.com/Zoom-X7N-ADSL-Modem-Series-1091-router-setup",
+    "https://www.bhphotovideo.com/c/product/830987-REG/Zoom_Telephonics_5790_00_00AG_X7N_ADSL_Wireless_N_Modem_Router.html"
+  ],
+  "search_results": [
+    {
+      "title": "User Manual - 1093WL Zoom ADSL MODEM / Router w - FCC ID",
+      "url": "https://fccid.io/BDN1093WL/User-Manual/User-Manual-1555953",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom X7N ADSL Modem, Series 1091 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/zoom/x7n-adsl-modem-series-1091/1365/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Reboot ZOOM X7N ADSL Modem Series 1091, How To",
+      "url": "https://www.hardreset.info/devices/zoom/zoom-x7n-adsl-modem-series-10912/faq/reboot/reboot-router/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom X7N ADSL Modem Series 1091 Router Login and Password",
+      "url": "https://modemly.com/Zoom-X7N-ADSL-Modem-Series-1091-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zoom Telephonics X7N ADSL Wireless-N Modem/Router - B&H Photo",
+      "url": "https://www.bhphotovideo.com/c/product/830987-REG/Zoom_Telephonics_5790_00_00AG_X7N_ADSL_Wireless_N_Modem_Router.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from provided sources.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

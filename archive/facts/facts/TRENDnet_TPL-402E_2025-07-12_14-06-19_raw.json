@@ -1,0 +1,65 @@
+{
+  "id": "8229eac3-63b4-44de-9ce1-a6a9bc060f9a",
+  "model": "sonar-pro",
+  "created": 1752343579,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://downloads.trendnet.com/TPL-402E/manuals/RU_Web_TPL-402E_TPL-402E2K(1.01).pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.trendnet.com/support/support-detail.asp?prod=110_TPL-402E",
+    "https://www.trendnet.com/support/view-faq.asp?ToDo=view&questId=2405&catId=617",
+    "https://www.bhphotovideo.com/c/product/837379-REG/Trendnet_TPL_402E_TPL_402E_500Mbps_Powerline_AV.html"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RU_Web_TPL-402E_TPL-402E2K(1.01).pdf - TRENDnet",
+      "url": "http://downloads.trendnet.com/TPL-402E/manuals/RU_Web_TPL-402E_TPL-402E2K(1.01).pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Powerline 500 AV Adapter with Built-In Outlet - TRENDnet TPL-402E",
+      "url": "https://www.trendnet.com/support/support-detail.asp?prod=110_TPL-402E",
+      "date": null,
+      "last_updated": "2024-10-01"
+    },
+    {
+      "title": "How do I reset the TPL-402E? - TRENDnet",
+      "url": "https://www.trendnet.com/support/view-faq.asp?ToDo=view&questId=2405&catId=617",
+      "date": "2011-04-22",
+      "last_updated": "2025-04-17"
+    },
+    {
+      "title": "TRENDnet TPL-402E 500Mbps Powerline AV Adapter w/ Bonus Outlet",
+      "url": "https://www.bhphotovideo.com/c/product/837379-REG/Trendnet_TPL_402E_TPL_402E_500Mbps_Powerline_AV.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTPL402E  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

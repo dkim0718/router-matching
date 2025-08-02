@@ -1,0 +1,65 @@
+{
+  "id": "58dd2637-dc50-4c61-990d-f64ef565ff57",
+  "model": "sonar-pro",
+  "created": 1752331701,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Hawking_HWR54G_rev_R",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Hawking",
+    "https://deviwiki.com/wiki/ZyXEL_P-330W_v1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Hawking_HWR54G"
+  ],
+  "search_results": [
+    {
+      "title": "Hawking HWR54G rev R - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Hawking_HWR54G_rev_R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Hawking",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Hawking",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL P-330W v1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_P-330W_v1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Hawking HWR54G - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Hawking_HWR54G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MQ4WR254  \nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

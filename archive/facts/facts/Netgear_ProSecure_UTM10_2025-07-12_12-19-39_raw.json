@@ -1,0 +1,65 @@
+{
+  "id": "48e5f552-c991-4506-9bca-08a741969833",
+  "model": "sonar-pro",
+  "created": 1752337179,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 88,
+    "total_tokens": 150,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.netstoredirect.com/netgear-utm-series/3923-netgear-prosecure-utm10-0606449061673.html",
+    "https://fcc.report/FCC-ID/PY318300430",
+    "https://www.downloads.netgear.com/files/GDC/UTM10/utm_series_DS.pdf",
+    "https://www.192-168-0-1login.org/router/netgear/prosecure-utm10/2831/",
+    "https://www.downloads.netgear.com/files/GDC/datasheet/en/UTM.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear Prosecure UTM10 | Netgear UTM Series - Netstore Direct",
+      "url": "https://www.netstoredirect.com/netgear-utm-series/3923-netgear-prosecure-utm10-0606449061673.html",
+      "date": null,
+      "last_updated": "2024-08-19"
+    },
+    {
+      "title": "PY318300430 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY318300430",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] ProSecure\u00ae Unified Threat Management Appliance Data Sheet ...",
+      "url": "https://www.downloads.netgear.com/files/GDC/UTM10/utm_series_DS.pdf",
+      "date": null,
+      "last_updated": "2025-01-29"
+    },
+    {
+      "title": "Netgear ProSecure UTM10 Router Login Information",
+      "url": "https://www.192-168-0-1login.org/router/netgear/prosecure-utm10/2831/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] ProSECURE\u00ae Unified Threat Management Firewall",
+      "url": "https://www.downloads.netgear.com/files/GDC/datasheet/en/UTM.pdf",
+      "date": null,
+      "last_updated": "2025-02-14"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5][4][2]\n\nThe search results confirm that the Netgear ProSecure UTM10 has FCC Class A certification but do not list a specific FCC ID for the device[1][3][5]. If you require the exact FCC ID for legal or regulatory purposes, it is advisable to check the physical label on the device itself or consult official FCC databases directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

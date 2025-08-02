@@ -1,0 +1,65 @@
+{
+  "id": "a7281742-f5d1-4a68-9cb0-b9d06e85fef9",
+  "model": "sonar-pro",
+  "created": 1752331194,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netronix_W440A",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.en.techinfodepot.shoutwiki.com/wiki/Netronix",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/FCC-ID/NOI-W440"
+  ],
+  "search_results": [
+    {
+      "title": "Netronix W440A",
+      "url": "https://wikidevi.wi-cat.ru/Netronix_W440A",
+      "date": "2020-10-09",
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netronix",
+      "url": "https://www.en.techinfodepot.shoutwiki.com/wiki/Netronix",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "NOI-W440 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NOI-W440",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NOI-W440; NOI-W441A  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "66ad14d8-3bcf-4489-aacc-934276dac88d",
+  "model": "sonar-pro",
+  "created": 1752340936,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/GL.iNet",
+    "https://docs.gl-inet.com/router/en/4/faq/where_to_find_the_device_id_mac_sn/",
+    "https://fcc.report/FCC-ID/2AFIW-E750C4",
+    "https://fcc.report/FCC-ID/2AFIW-X750V2",
+    "https://fcc.report/FCC-ID/2AFIW-E750V2C6/6812241.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "GL.iNet - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/GL.iNet",
+      "date": "2024-07-13",
+      "last_updated": "2025-06-13"
+    },
+    {
+      "title": "Find device info - GL.iNet Router Docs 4",
+      "url": "https://docs.gl-inet.com/router/en/4/faq/where_to_find_the_device_id_mac_sn/",
+      "date": "2000-01-01",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "2AFIW-E750C4 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AFIW-E750C4",
+      "date": "2019-11-27",
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "2AFIW-X750V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AFIW-X750V2",
+      "date": "2021-07-01",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "[PDF] 6812241.pdf - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2AFIW-E750V2C6/6812241.pdf",
+      "date": null,
+      "last_updated": "2025-05-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AFIW-E750C4  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

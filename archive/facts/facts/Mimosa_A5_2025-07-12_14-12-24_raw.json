@@ -1,0 +1,65 @@
+{
+  "id": "07187174-c72a-4bc4-8bd9-fa81353e1583",
+  "model": "sonar-pro",
+  "created": 1752343944,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 20,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2ABZJ-100-00085",
+    "https://www.hardreset.info/devices/mimosa/mimosa-a5/faq/default-wi-fi-password/default-wifi-password/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/mimosa-networks",
+    "https://www.youtube.com/watch?v=Ufxa3pyT37E"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID 2ABZJ-100-00085 - Mimosa Networks, Inc.",
+      "url": "https://fccid.io/2ABZJ-100-00085",
+      "date": "2018-10-25",
+      "last_updated": "2024-09-27"
+    },
+    {
+      "title": "Mimosa A5 Default Wi-Fi Password, How To",
+      "url": "https://www.hardreset.info/devices/mimosa/mimosa-a5/faq/default-wi-fi-password/default-wifi-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Mimosa Networks, Inc. Device Database",
+      "url": "https://device.report/mimosa-networks",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Mimosa A5c + C5x (PTMP) Setup: Unboxing, Configuring ...",
+      "url": "https://www.youtube.com/watch?v=Ufxa3pyT37E",
+      "date": null,
+      "last_updated": "2024-11-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2ABZJ-100-00014  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

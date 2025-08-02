@@ -1,0 +1,65 @@
+{
+  "id": "091f1d4f-f6b6-482c-b6bf-5bc84f61c5e0",
+  "model": "sonar-pro",
+  "created": 1752341959,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 136,
+    "total_tokens": 198,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6600",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "LevelOne WBR-6600 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/LevelOne_WBR-6600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_LevelOne_Wireless_Devices",
+      "date": "2020-08-27",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of LevelOne Wireless Devices",
+      "url": "https://deviwiki.com/wiki/List_of_LevelOne_Wireless_Devices",
+      "date": "2016-10-18",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The FCC ID for the **LevelOne WBR-6600** is not explicitly listed in the available search results. However, related LevelOne wireless routers manufactured by SerComm often use the grantee code \"P27\" (e.g., FCC ID: P270K3A for other LevelOne routers)[3][5]. Since the WBR-6600 is not directly associated with a confirmed FCCID in these sources and does not appear in the FCC\u2019s public device database based on searchable codes, the exact FCCID for the WBR-6600 could not be definitively determined from the current information.\n\nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

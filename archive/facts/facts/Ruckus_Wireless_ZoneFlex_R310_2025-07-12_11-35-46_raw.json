@@ -1,0 +1,65 @@
+{
+  "id": "f0a93e75-81df-4012-9b00-3b371f2494cd",
+  "model": "sonar-pro",
+  "created": 1752334546,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 23,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_R310",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ruckus_Wireless",
+    "https://webresources.ruckuswireless.com/datasheets/r310/ds-ruckus-r310.html",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Ruckus_Wireless",
+    "https://fccid.io/S9GR310/User-Manual/Users-Manual-2807142"
+  ],
+  "search_results": [
+    {
+      "title": "Ruckus Wireless ZoneFlex R310 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ruckus_Wireless_ZoneFlex_R310",
+      "date": "2015-11-10",
+      "last_updated": "2025-04-19"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Ruckus Wireless",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "R310: Indoor 802.11ac 2x2:2 Wi-Fi Access Point - RUCKUS Networks",
+      "url": "https://webresources.ruckuswireless.com/datasheets/r310/ds-ruckus-r310.html",
+      "date": "2019-01-01",
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Ruckus Wireless ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Ruckus_Wireless",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "R310 ZoneFlex R310 Access Point User Manual Ruckus Wireless, .",
+      "url": "https://fccid.io/S9GR310/User-Manual/Users-Manual-2807142",
+      "date": "2015-11-09",
+      "last_updated": "2024-11-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9GR310  \nsources: [1]; [2]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

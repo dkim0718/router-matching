@@ -1,0 +1,65 @@
+{
+  "id": "47fdcdfc-ec65-426a-b0a1-361f3c6972a4",
+  "model": "sonar-pro",
+  "created": 1752341370,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 17,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://openwrt.org/toh/intenso/memory_2_move",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Buffalo_MiniStation_Air_(HDW-P500U3)",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Intenso 2,5\" Memory 2 Move USB 3.0",
+      "url": "https://openwrt.org/toh/intenso/memory_2_move",
+      "date": null,
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Buffalo MiniStation Air (HDW-P500U3)",
+      "url": "https://deviwiki.com/wiki/Buffalo_MiniStation_Air_(HDW-P500U3)",
+      "date": "2017-03-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LD3WIFIDAS21\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

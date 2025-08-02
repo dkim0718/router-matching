@@ -1,0 +1,65 @@
+{
+  "id": "75cbc8d8-6cfd-48e2-91d6-5dc019cf3d1a",
+  "model": "sonar-pro",
+  "created": 1752331228,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 12,
+    "total_tokens": 71,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Xiaomi_MiWiFi_Mini",
+    "https://fccid.io/2AAF5-MWF01HD/RF-Exposure-Info/1470115R-RF-FCC-RF-Exposure-Mi-WiFi-R1D-V1-0-2014-9-23-2399352",
+    "https://device.report/xiaomi",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fcc.report/company/Xiaomi-Communications-Co-L-T-D"
+  ],
+  "search_results": [
+    {
+      "title": "Xiaomi MiWiFi Mini - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Xiaomi_MiWiFi_Mini",
+      "date": "2014-01-01",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "title": "MWF01HD Mi Wi-Fi RF Exposure Info Beijing Xiaomi Technology",
+      "url": "https://fccid.io/2AAF5-MWF01HD/RF-Exposure-Info/1470115R-RF-FCC-RF-Exposure-Mi-WiFi-R1D-V1-0-2014-9-23-2399352",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Xiaomi Device Database",
+      "url": "https://device.report/xiaomi",
+      "date": null,
+      "last_updated": "2023-11-08"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Xiaomi Communications Co., Ltd. FCC Filings",
+      "url": "https://fcc.report/company/Xiaomi-Communications-Co-L-T-D",
+      "date": null,
+      "last_updated": "2025-05-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

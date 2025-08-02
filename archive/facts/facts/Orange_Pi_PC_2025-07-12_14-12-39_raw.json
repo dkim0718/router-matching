@@ -1,0 +1,65 @@
+{
+  "id": "7056376b-1941-4b4b-8e24-5e35abe947db",
+  "model": "sonar-pro",
+  "created": 1752343959,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 12,
+    "total_tokens": 70,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Orange_Pi_series",
+    "https://techinfodepot.shoutwiki.com/wiki/Orange_Pi_PC_Plus",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/2AQ9Y-ORANGEPI3B"
+  ],
+  "search_results": [
+    {
+      "title": "Orange Pi series",
+      "url": "https://wikidevi.wi-cat.ru/Orange_Pi_series",
+      "date": "2025-06-18",
+      "last_updated": "2025-06-30"
+    },
+    {
+      "title": "Orange Pi PC Plus - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Orange_Pi_PC_Plus",
+      "date": "2023-05-05",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "2aq9y-orangepi3b - FCC ID",
+      "url": "https://fcc.report/FCC-ID/2AQ9Y-ORANGEPI3B",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

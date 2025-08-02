@@ -1,0 +1,65 @@
+{
+  "id": "06c2d61c-7620-499c-a659-7456bd41025c",
+  "model": "sonar-pro",
+  "created": 1752332934,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 112,
+    "total_tokens": 172,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+    "https://fcc.report/company/Motorola-Mobility-L-L-C"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Motorola - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Motorola",
+      "date": "2020-12-26",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Motorola Mobility LLC FCC Filings",
+      "url": "https://fcc.report/company/Motorola-Mobility-L-L-C",
+      "date": null,
+      "last_updated": "2025-03-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No definitive FCCID found for Motorola CyberSURFR Wave in the search results provided.  \nsources: [4][5]\n\nNo specific FCCID for the Motorola CyberSURFR Wave is listed in the available data. The search results include examples of other Motorola FCCIDs and methods to look up such numbers but do not reference the CyberSURFR Wave modem directly. To find the exact FCCID, examine the label on the physical device or use the FCC\u2019s advanced search if additional identifiers or product codes are available[3][4][5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

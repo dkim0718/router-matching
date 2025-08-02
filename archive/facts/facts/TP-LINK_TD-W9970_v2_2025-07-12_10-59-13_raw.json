@@ -1,0 +1,65 @@
+{
+  "id": "aec8cfa0-6957-471e-b915-43b7aff4b808",
+  "model": "sonar-pro",
+  "created": 1752332353,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/cac/home-networking/dsl-modem-router/td-w9970/",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://device.report/tp-link/td-w9970",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TD_series"
+  ],
+  "search_results": [
+    {
+      "title": "TD-W9970 | 300Mbps Wireless N USB VDSL/ADSL Modem Router",
+      "url": "https://www.tp-link.com/cac/home-networking/dsl-modem-router/td-w9970/",
+      "date": "2024-10-14",
+      "last_updated": "2024-10-14"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-LINK Technologies Co., Ltd. [China] TD W9970 - device.report",
+      "url": "https://device.report/tp-link/td-w9970",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TD series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TD_series",
+      "date": "2021-10-17",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW9970V1\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

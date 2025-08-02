@@ -1,0 +1,65 @@
+{
+  "id": "1c2310a2-e901-4f84-b3ac-74c3dd46b05f",
+  "model": "sonar-pro",
+  "created": 1752336419,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Smc-Networks-Inc",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/JI5-D3GN4",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://manuals.plus/m/d2a271ceff317cf3291ee43d6f349ca9313ff9bb9f8dbd0b0d2c8c8062c8ca9e"
+  ],
+  "search_results": [
+    {
+      "title": "SMC Networks Inc - FCC Report",
+      "url": "https://fcc.report/company/Smc-Networks-Inc",
+      "date": "2015-04-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "JI5-D3GN4 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/JI5-D3GN4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Label and Location - Manuals.plus",
+      "url": "https://manuals.plus/m/d2a271ceff317cf3291ee43d6f349ca9313ff9bb9f8dbd0b0d2c8c8062c8ca9e",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JI5-D3GN4  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

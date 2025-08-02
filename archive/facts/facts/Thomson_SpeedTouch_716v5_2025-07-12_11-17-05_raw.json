@@ -1,0 +1,65 @@
+{
+  "id": "5dd05723-299e-4117-ac5b-d159da36e516",
+  "model": "sonar-pro",
+  "created": 1752333425,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/Thomson_SpeedTouch_716v5",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.voiptalk.org/products/pdf/userguide_716wl.pdf",
+    "https://modemly.com/Thomson-SpeedTouch-716v5-router-setup",
+    "https://wikidevi.wi-cat.ru/Thomson"
+  ],
+  "search_results": [
+    {
+      "title": "Thomson SpeedTouch 716v5 - TechInfoDepot - ShoutWiki",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/Thomson_SpeedTouch_716v5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "SpeedTouch\u2122716v5 (WL) Installation and Setup Guide",
+      "url": "https://www.voiptalk.org/products/pdf/userguide_716wl.pdf",
+      "date": null,
+      "last_updated": "2024-06-19"
+    },
+    {
+      "title": "Thomson SpeedTouch 716v5 Router Login and Password",
+      "url": "https://modemly.com/Thomson-SpeedTouch-716v5-router-setup",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Thomson - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Thomson",
+      "date": "2020-01-15",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\n\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

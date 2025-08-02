@@ -1,0 +1,65 @@
+{
+  "id": "4909315c-1ecc-4157-b924-3d95a4307850",
+  "model": "sonar-pro",
+  "created": 1752341385,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 67,
+    "total_tokens": 128,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+    "https://wiki.dd-wrt.com/wiki/index.php/Buffalo_WBR-G54_WLA-G54_WLA-G54C_WBR2-G54_WBR2-G54S",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/buffalotechwla2/"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Buffalo",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Buffalo",
+      "date": "2013-05-14",
+      "last_updated": "2025-02-12"
+    },
+    {
+      "title": "Supported Devices 80211abgh - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_80211abgh",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo WBR-G54 WLA-G54 WLA-G54C WBR2-G54 WBR2-G54S",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Buffalo_WBR-G54_WLA-G54_WLA-G54C_WBR2-G54_WBR2-G54S",
+      "date": "2018-04-02",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Buffalo Tech WLA2-G54 Repeater Bridge reviewed - SmallNetBuilder",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/buffalotechwla2/",
+      "date": "2022-10-21",
+      "last_updated": "2024-09-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the search results for Buffalo WLA-G54C. Multiple references discuss the device and indicate that it should have an FCC ID on the device sticker itself, but none of the search results directly provide the FCC ID value[1][2][3].\n\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

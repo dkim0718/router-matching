@@ -1,0 +1,65 @@
+{
+  "id": "f0401da9-5326-4f04-b5e5-746687691735",
+  "model": "sonar-pro",
+  "created": 1752335263,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7C2600/Label/FCC-ID-Label-Location-2629078",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_vr2600v_v1",
+    "https://fccid.io/TE7",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fcc.report/FCC-ID/TE7C2600"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Technologies AC2600 Wireless Dual Band Gigabit Router",
+      "url": "https://fccid.io/TE7C2600/Label/FCC-ID-Label-Location-2629078",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link Archer VR2600v v1",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_vr2600v_v1",
+      "date": "2025-06-04",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "TP-Link Technologies Co., Ltd. FCC ID Applications (TE7)",
+      "url": "https://fccid.io/TE7",
+      "date": "2005-06-22",
+      "last_updated": "2025-01-02"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TE7C2600 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TE7C2600",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7C2600  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

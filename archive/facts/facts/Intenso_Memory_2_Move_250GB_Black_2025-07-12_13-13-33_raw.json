@@ -1,0 +1,65 @@
+{
+  "id": "034a2683-24bf-4bbb-a2fd-42e4e7a2f647",
+  "model": "sonar-pro",
+  "created": 1752340413,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 87,
+    "total_tokens": 152,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=SzVmMgBkn68",
+    "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_1TB_Black",
+    "https://openwrt.org/toh/intenso/memory_2_move",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.intenso.de/en/products/hard-drives/memory-case/"
+  ],
+  "search_results": [
+    {
+      "title": "Intenso Memory 2 Move - External hard drive with Wi-Fi ...",
+      "url": "https://www.youtube.com/watch?v=SzVmMgBkn68",
+      "date": null,
+      "last_updated": "2025-01-08"
+    },
+    {
+      "title": "Intenso Memory 2 Move 1TB Black - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intenso_Memory_2_Move_1TB_Black",
+      "date": "2022-03-07",
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "[OpenWrt Wiki] Intenso 2,5\" Memory 2 Move USB 3.0",
+      "url": "https://openwrt.org/toh/intenso/memory_2_move",
+      "date": null,
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Memory Case",
+      "url": "https://www.intenso.de/en/products/hard-drives/memory-case/",
+      "date": "2025-05-27",
+      "last_updated": "2025-07-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2][3][4]\n\nThere is no evidence in the available sources that the Intenso Memory 2 Move 250GB Black has an FCC ID. Technical documentation and device databases do not list an FCC ID for this model, and it may not have been submitted for FCC certification, or the product was not marketed in the United States requiring such certification[2][3][4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

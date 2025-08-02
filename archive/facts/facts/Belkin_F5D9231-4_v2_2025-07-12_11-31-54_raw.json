@@ -1,0 +1,65 @@
+{
+  "id": "685a0378-f049-443d-88ec-b7df7ac90dec",
+  "model": "sonar-pro",
+  "created": 1752334313,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/K7S-F5D9231V2/Label/label-info-1028416",
+    "https://fcc.report/FCC-ID/K7SF5D9231A/967465.pdf",
+    "https://fcc.report/FCC-ID/K7S-F5D9231V2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/belkin"
+  ],
+  "search_results": [
+    {
+      "title": "F5D9231V2 G+ Wireless Router Label Diagram Belkin .",
+      "url": "https://fccid.io/K7S-F5D9231V2/Label/label-info-1028416",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] belkin - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D9231A/967465.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7S-F5D9231V2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7S-F5D9231V2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "belkin Device Database",
+      "url": "https://device.report/belkin",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: K7S-F5D9231V2\nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

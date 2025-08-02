@@ -1,0 +1,65 @@
+{
+  "id": "07f45289-b4bd-48d0-bc7d-125eeb52901b",
+  "model": "sonar-pro",
+  "created": 1752334597,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 15,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR840N_v1",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR840N_v2",
+    "https://fccid.io/TE7WR840NV1",
+    "https://community.tp-link.com/en/home/forum/topic/74059",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR840N_v6"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR840N v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR840N_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TP-LINK TL-WR840N v2 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR840N_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "FCC ID TE7WR840NV1 - TP-Link Technologies Co., Ltd.",
+      "url": "https://fccid.io/TE7WR840NV1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "840N bricked - Home Network Community",
+      "url": "https://community.tp-link.com/en/home/forum/topic/74059",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR840N v6 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR840N_v6",
+      "date": "2021-04-24",
+      "last_updated": "2025-07-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR840N  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

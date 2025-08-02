@@ -1,0 +1,65 @@
+{
+  "id": "fa8d4ee9-1ee0-45e9-8591-caab85592a64",
+  "model": "sonar-pro",
+  "created": 1752342306,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 39,
+    "total_tokens": 104,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Embedded_Wireless_Dorin_Platform_Rev_1.2",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/N6C-IM100",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io"
+  ],
+  "search_results": [
+    {
+      "title": "Embedded Wireless Dorin Platform rev 1.2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Embedded_Wireless_Dorin_Platform_Rev_1.2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "N6C-IM100 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/N6C-IM100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from the provided information. No FCCID for the Embedded Wireless Dorin Platform Rev 1.2 was found in the search results.\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

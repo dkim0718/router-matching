@@ -1,0 +1,65 @@
+{
+  "id": "091ddf64-f3b3-4407-a99a-e2000638eb55",
+  "model": "sonar-pro",
+  "created": 1752331167,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 37,
+    "total_tokens": 98,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Airlink101_AR410W",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/X-Micro_XWL-11GRAG",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://en.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11g"
+  ],
+  "search_results": [
+    {
+      "title": "Airlink101 AR410W - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Airlink101_AR410W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "X-Micro XWL-11GRAG - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/X-Micro_XWL-11GRAG",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": null,
+      "last_updated": "2024-07-09"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Airlink101/802dot11g ...",
+      "url": "https://en.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11g",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O7J-WLRT2454-QA0; O7J-GL2454RT-QA0  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

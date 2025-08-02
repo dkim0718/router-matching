@@ -1,0 +1,65 @@
+{
+  "id": "7e813fed-9f08-477b-8cf5-f6b5269db27b",
+  "model": "sonar-pro",
+  "created": 1752343100,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_DGN1000",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_DGN1000",
+    "https://fcc.report/FCC-ID/PY318300430",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Netgear/802dot11n"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear DGN1000",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_DGN1000",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear DGN1000 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_DGN1000",
+      "date": "2024-11-27",
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "PY318300430 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY318300430",
+      "date": "2019-03-15",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DeviWiki:Network/Hardware Specific/Netgear/802dot11n",
+      "url": "https://deviwiki.com/wiki/DeviWiki:Network/Hardware_Specific/Netgear/802dot11n",
+      "date": "2016-06-08",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY309300114  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

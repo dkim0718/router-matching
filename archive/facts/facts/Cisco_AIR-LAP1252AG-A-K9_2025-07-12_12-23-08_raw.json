@@ -1,0 +1,65 @@
+{
+  "id": "e710a11f-5d40-40ad-be74-b829e0ab3d49",
+  "model": "sonar-pro",
+  "created": 1752337388,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Cisco_AIR-LAP1252AG-A-K9",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://www.plchardware.com/Products/CS-AIR-LAP1252AG-A-K9.aspx",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.radwell.ca/Buy/CISCO/CISCO/AIR-LAP1252AG-A-K9"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco AIR-LAP1252AG-A-K9",
+      "url": "https://wikidevi.wi-cat.ru/Cisco_AIR-LAP1252AG-A-K9",
+      "date": "2019-12-31",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Toll for check FCC ID",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "AIR-LAP1252AG-A-K9 - Cisco",
+      "url": "https://www.plchardware.com/Products/CS-AIR-LAP1252AG-A-K9.aspx",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AIR-LAP1252AG-A-K9 PLC Module/Rack by CISCO - Radwell.ca",
+      "url": "https://www.radwell.ca/Buy/CISCO/CISCO/AIR-LAP1252AG-A-K9",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102061; LDK102063  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

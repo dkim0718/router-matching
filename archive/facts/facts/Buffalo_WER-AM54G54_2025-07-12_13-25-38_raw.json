@@ -1,0 +1,65 @@
+{
+  "id": "ad340a7f-38d7-47d0-8308-55a71e6f29db",
+  "model": "sonar-pro",
+  "created": 1752341138,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/UIDG54",
+    "https://fccid.io/FDI",
+    "https://fccid.io/FDI-09101540-0"
+  ],
+  "search_results": [
+    {
+      "title": "Default SSID (2.4GHz) - FC MODEL: WHR-HP-G54",
+      "url": "https://fcc.report/FCC-ID/FDI-09101577-0/569032.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID UIDG54",
+      "url": "https://fcc.report/FCC-ID/UIDG54",
+      "date": "2023-07-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FDI - BUFFALO INC. FCC Wireless Applications",
+      "url": "https://fccid.io/FDI",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BUFFALO . Wireless Access Point 09101540-0 FCC ID FDI ...",
+      "url": "https://fccid.io/FDI-09101540-0",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101577-0\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

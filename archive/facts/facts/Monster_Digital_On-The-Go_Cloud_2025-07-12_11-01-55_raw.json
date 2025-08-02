@@ -1,0 +1,65 @@
+{
+  "id": "8ba918bc-a711-4b60-9c15-0f79f05f571d",
+  "model": "sonar-pro",
+  "created": 1752332515,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Monster_Digital_On-The-Go_Cloud",
+    "https://www.hardreset.info/devices/monster-digital/monster-digital-on-the-go-cloud/faq/default-wi-fi-password/default-wifi-password/",
+    "https://apps.apple.com/us/app/otg-cloud-by-monster-digital/id891237140",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://manuals.plus/m/7b0c81eaca8a4fe6911d90d71bfce300b6385f68eaf4bb2778a64c0569350d89"
+  ],
+  "search_results": [
+    {
+      "title": "Monster Digital On-The-Go Cloud - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Monster_Digital_On-The-Go_Cloud",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Monster Digital On-The-Go Cloud Default Wi-Fi Password, How To",
+      "url": "https://www.hardreset.info/devices/monster-digital/monster-digital-on-the-go-cloud/faq/default-wi-fi-password/default-wifi-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "OTG Cloud by Monster Digital 4+ - App Store",
+      "url": "https://apps.apple.com/us/app/otg-cloud-by-monster-digital/id891237140",
+      "date": "2015-01-07",
+      "last_updated": "2024-12-23"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "OTG Cloud Advanced User's Manual v1 041315",
+      "url": "https://manuals.plus/m/7b0c81eaca8a4fe6911d90d71bfce300b6385f68eaf4bb2778a64c0569350d89",
+      "date": "2014-01-01",
+      "last_updated": "2025-06-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AAFIMA96  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

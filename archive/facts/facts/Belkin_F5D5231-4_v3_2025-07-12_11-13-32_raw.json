@@ -1,0 +1,65 @@
+{
+  "id": "69bda437-2a1d-46ec-9a5b-538a7d203cdb",
+  "model": "sonar-pro",
+  "created": 1752333212,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 109,
+    "total_tokens": 175,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/K7SF5D7231C/852562.pdf",
+    "https://fcc.report/FCC-ID/K7SF5D8231-4B",
+    "https://device.report/belkin/wireless-g-router",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] We, Belkin International Inc. Hereby, certify and ... - FCC Report",
+      "url": "https://fcc.report/FCC-ID/K7SF5D7231C/852562.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "K7SF5D8231-4B - FCC ID",
+      "url": "https://fcc.report/FCC-ID/K7SF5D8231-4B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wireless G Router/F5D7231-4 - belkin - device.report",
+      "url": "https://device.report/belkin/wireless-g-router",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Belkin - WikiDevi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Belkin",
+      "date": "2021-01-03",
+      "last_updated": "2025-03-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5]\n\nNo FCCID could be identified for the Belkin F5D5231-4 v3 from the search results. The provided sources list FCCIDs for similar Belkin models (such as the F5D7230-4 and F5D8233-4), but not explicitly for the F5D5231-4 v3. If you require the FCCID for this specific model, it may be necessary to consult the device label or the official FCC database directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "0de52730-9720-422a-8a96-fb54bb2a5ddb",
+  "model": "sonar-pro",
+  "created": 1752339148,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 43,
+    "total_tokens": 101,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/QISHG532C/amp",
+    "https://wikidevi.wi-cat.ru/Huawei_HG532",
+    "https://fcc.report/company/Huawei-Technologies-Co-L-T-D",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG532s"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID QISHG532C Home Gateway by Huawei Technologies Co.,Ltd",
+      "url": "https://fccid.io/QISHG532C/amp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Huawei HG532 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Huawei_HG532",
+      "date": "2022-04-24",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Huawei Technologies Co.,Ltd FCC Filings",
+      "url": "https://fcc.report/company/Huawei-Technologies-Co-L-T-D",
+      "date": "2022-01-26",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Huawei HG532s - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG532s",
+      "date": "2021-06-02",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISHG532C; QISHG532D; QISHG532E; QISHG532S; QISHG532T  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

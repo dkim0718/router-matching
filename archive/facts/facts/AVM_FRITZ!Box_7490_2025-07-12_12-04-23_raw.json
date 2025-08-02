@@ -1,0 +1,65 @@
+{
+  "id": "97a9e99d-8450-4623-bac7-7e5b51bd1d5d",
+  "model": "sonar-pro",
+  "created": 1752336263,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fritz.com/fileadmin/user_upload/Global/Produkte/FRITZBox/7490/Special_en/7490_special_en.html",
+    "https://www.internode.on.net/support/guides/internet_access/nbn/fttc/avm_fritz!box/",
+    "https://www.techradar.com/reviews/pc-mac/networking-and-wi-fi/modem-routers/avm-fritzbox-7490-1235627/review",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://gzhls.at/blob/ldb/4/1/c/c/7d32f583150f9615f6c384222475870b856a.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "FRITZ!Box 7490",
+      "url": "https://fritz.com/fileadmin/user_upload/Global/Produkte/FRITZBox/7490/Special_en/7490_special_en.html",
+      "date": "2014-04-21",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "Guides :: Internet Access :: NBN :: FTTC :: AVM FRITZ!Box - Internode",
+      "url": "https://www.internode.on.net/support/guides/internet_access/nbn/fttc/avm_fritz!box/",
+      "date": "2024-01-01",
+      "last_updated": "2024-12-12"
+    },
+    {
+      "title": "AVM Fritz!Box 7490 review",
+      "url": "https://www.techradar.com/reviews/pc-mac/networking-and-wi-fi/modem-routers/avm-fritzbox-7490-1235627/review",
+      "date": "2014-04-03",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FRITZ!Box 7490",
+      "url": "https://gzhls.at/blob/ldb/4/1/c/c/7d32f583150f9615f6c384222475870b856a.pdf",
+      "date": null,
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XGV-FB7490  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

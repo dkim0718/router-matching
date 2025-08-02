@@ -1,0 +1,65 @@
+{
+  "id": "fa3215af-ae6a-4ce8-8108-84fe0e9e885a",
+  "model": "sonar-pro",
+  "created": 1752337867,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 65,
+    "total_tokens": 125,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fcc.report/FCC-ID/UIDG54",
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WCR-G54",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/FDI-09101577-0/User-Manual/Manual-4-569043"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID UIDG54",
+      "url": "https://fcc.report/FCC-ID/UIDG54",
+      "date": "2023-07-03",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Buffalo WCR-G54 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WCR-G54",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "BUFFALO . Air Station (High Power Wireless Router) - FCC ID",
+      "url": "https://fccid.io/FDI-09101577-0/User-Manual/Manual-4-569043",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No specific FCCID found for Buffalo WCR-G54 in the provided search results. TechInfoDepot explicitly states \"FCC ID, none specified\" for this model[3]. No other authoritative sources in the search results supply an FCCID for the WCR-G54.\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

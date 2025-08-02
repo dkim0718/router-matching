@@ -1,0 +1,65 @@
+{
+  "id": "f202b455-a429-442f-add2-20d27b875692",
+  "model": "sonar-pro",
+  "created": 1752339807,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 119,
+    "total_tokens": 178,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.sharetechnote.com/html/Electronics_FCC_Search.html",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.manualslib.com/manual/153119/Simpletech-Simpleshare.html",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Electronics | ShareTechnote",
+      "url": "https://www.sharetechnote.com/html/Electronics_FCC_Search.html",
+      "date": null,
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "[PDF] How to look up an FCC ID number - EI Wellspring",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "SimpleTech SimpleShare User Manual - ManualsLib",
+      "url": "https://www.manualslib.com/manual/153119/Simpletech-Simpleshare.html",
+      "date": "2012-05-14",
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4]\n\nThe available search results, including the SimpleTech SimpleShare user manual, do not provide or display an FCC ID for the SimpleTech SimpleShare device[4]. No direct evidence of a wireless module or FCC certification for this device is shown in the provided material. If the device does contain any wireless functionality and has an FCC ID, it should be physically labeled on the product. If you have access to the device, check its label for an FCC ID code. Otherwise, based on current public resources, the FCC ID cannot be confirmed."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

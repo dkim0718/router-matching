@@ -1,0 +1,65 @@
+{
+  "id": "c3a9e5c2-717c-4fc1-80ea-bd8f9ee00909",
+  "model": "sonar-pro",
+  "created": 1752339428,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Edgewater_Networks_EdgeMarc_200AW",
+    "https://fccid.io/X6G250/Letter/Coverletter-General-declaration-X6G250-1286769",
+    "https://wikidevi.wi-cat.ru/Edgewater",
+    "https://wikidevi.wi-cat.ru/Colubris_Networks_MSC-3200",
+    "https://wikidevi.wi-cat.ru/Edgewater_Networks_EdgeMarc_200AE2"
+  ],
+  "search_results": [
+    {
+      "title": "Edgewater Networks EdgeMarc 200AW - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Edgewater_Networks_EdgeMarc_200AW",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "250 Network Services Gateway Cover Letter Edgewater Networks .",
+      "url": "https://fccid.io/X6G250/Letter/Coverletter-General-declaration-X6G250-1286769",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Edgewater",
+      "url": "https://wikidevi.wi-cat.ru/Edgewater",
+      "date": "2021-02-14",
+      "last_updated": "2025-03-09"
+    },
+    {
+      "title": "Colubris Networks MSC-3200 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Colubris_Networks_MSC-3200",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "Edgewater Networks EdgeMarc 200AE2",
+      "url": "https://wikidevi.wi-cat.ru/Edgewater_Networks_EdgeMarc_200AE2",
+      "date": "2021-02-14",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NKRCMA; NKRCM9  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "1a1db869-25a9-48e4-8208-7d3db7c3c93a",
+  "model": "sonar-pro",
+  "created": 1752336844,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 99,
+    "total_tokens": 159,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+    "https://fccid.io/2A3R7-POWER200X",
+    "https://device.report/manual/756872"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of PowerLine Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    },
+    {
+      "title": "fcc id 2a3r7-power200x",
+      "url": "https://fccid.io/2A3R7-POWER200X",
+      "date": "2025-03-25",
+      "last_updated": null
+    },
+    {
+      "title": "MONSTER DIGIT 3D LED Art Panels User Guide",
+      "url": "https://device.report/manual/756872",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3]\n\nThe Monster PowerNet 200 does not appear to have an FCC ID listed in public databases or on specialized lists of powerline devices. The available sources note the device, but indicate \"no FCC\" for its entry[3]. If you have the device physically, you can check its label for any possible FCC ID marking, as required for devices subject to FCC certification, but public records do not show an FCC ID for this product."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

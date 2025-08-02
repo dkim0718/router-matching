@@ -1,0 +1,65 @@
+{
+  "id": "10781f2b-f3d4-4b08-a840-64bfdee53a72",
+  "model": "sonar-pro",
+  "created": 1752337632,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Aerohive_HiveAP_141",
+    "https://deviwiki.com/wiki/Aerohive_HiveAP_141",
+    "https://www.barcodesinc.com/media/pdf/Aerohive-Networks/ap141.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Aerohive",
+    "https://www.4gon.co.uk/documents/Aerohive_Datasheet_AP141.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Aerohive HiveAP 141",
+      "url": "https://wikidevi.wi-cat.ru/Aerohive_HiveAP_141",
+      "date": "2021-10-16",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "Aerohive HiveAP 141 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Aerohive_HiveAP_141",
+      "date": "2014-03-28",
+      "last_updated": null
+    },
+    {
+      "title": "Aerohive AP141",
+      "url": "https://www.barcodesinc.com/media/pdf/Aerohive-Networks/ap141.pdf",
+      "date": null,
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "Aerohive - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Aerohive",
+      "date": "2018-08-30",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Aerohive AP141",
+      "url": "https://www.4gon.co.uk/documents/Aerohive_Datasheet_AP141.pdf",
+      "date": null,
+      "last_updated": "2025-03-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: WBV-HIVEAP1X1  \nsources: [1];[2];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d151bc21-e963-4c22-bcd9-d79e616bd93c",
+  "model": "sonar-pro",
+  "created": 1752337469,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 19,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SerComm_IP806GA/GB_v4",
+    "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+    "https://deviwiki.com/wiki/SerComm_IP806GA/GB_v2",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/SerComm_IP806GA/GB_v1"
+  ],
+  "search_results": [
+    {
+      "title": "SerComm IP806GA/GB v4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SerComm_IP806GA/GB_v4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SerComm - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SerComm",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SerComm IP806GA/GB v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SerComm_IP806GA/GB_v2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SerComm IP806GA/GB v1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SerComm_IP806GA/GB_v1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27IP806GAV4  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

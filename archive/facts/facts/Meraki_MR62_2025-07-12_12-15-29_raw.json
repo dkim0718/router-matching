@@ -1,0 +1,65 @@
+{
+  "id": "29c77a78-7c3d-4377-95bf-43cc3f231c13",
+  "model": "sonar-pro",
+  "created": 1752336929,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 18,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Meraki_MR62",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Meraki",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/UDX-60083010",
+    "https://documentation.meraki.com/General_Administration/Support/Locating_the_Meraki_Customer_Number_or_Support_Passcode"
+  ],
+  "search_results": [
+    {
+      "title": "Meraki MR62 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Meraki_MR62",
+      "date": "2024-07-18",
+      "last_updated": "2025-05-27"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Meraki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Meraki",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID UDX-60083010 - Cisco Systems, Inc.",
+      "url": "https://fccid.io/UDX-60083010",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Locating the Meraki Customer Number or Support Passcode",
+      "url": "https://documentation.meraki.com/General_Administration/Support/Locating_the_Meraki_Customer_Number_or_Support_Passcode",
+      "date": "2025-03-11",
+      "last_updated": "2024-11-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UDX-60018010  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

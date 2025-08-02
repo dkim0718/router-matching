@@ -1,0 +1,65 @@
+{
+  "id": "f249fcb6-9524-4ce6-8ccf-201810d1d494",
+  "model": "sonar-pro",
+  "created": 1752341430,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 96,
+    "total_tokens": 158,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://infodepot.fandom.com/wiki/Valemount_WAR1-CPE",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices - DD-WRT | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Valemount WAR1-CPE | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Valemount_WAR1-CPE",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][3][5]\n\nThe provided search results do not list a specific FCC ID for the Valemount WAR1-CPE. None of the referenced lists or technical wikis contain the FCCID associated with this device, and no official FCC record was located in these results. If you require the FCCID for compliance or verification, check the device label or documentation directly, or use the FCC\u2019s official search tool for further research."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

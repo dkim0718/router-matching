@@ -1,0 +1,65 @@
+{
+  "id": "efa1e16d-ca0a-4fb2-8312-128b277893f2",
+  "model": "sonar-pro",
+  "created": 1752337434,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Cellvision_CAS-200W",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Cellvision_CAS-200W",
+    "https://wikidevi.wi-cat.ru/List_of_Camera_Devices",
+    "https://deviwiki.com/wiki/Cellvision_CAS-200W"
+  ],
+  "search_results": [
+    {
+      "title": "Cellvision CAS-200W - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cellvision_CAS-200W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cellvision CAS-200W",
+      "url": "https://wikidevi.wi-cat.ru/Cellvision_CAS-200W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Camera Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Camera_Devices",
+      "date": "2024-11-17",
+      "last_updated": "2025-04-18"
+    },
+    {
+      "title": "Cellvision CAS-200W",
+      "url": "https://deviwiki.com/wiki/Cellvision_CAS-200W",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QTRCAS10001; MXF-C900924  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

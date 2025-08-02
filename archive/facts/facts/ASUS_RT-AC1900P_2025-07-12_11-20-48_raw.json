@@ -1,0 +1,65 @@
+{
+  "id": "827747d5-3807-4c9f-a861-7deab74a9c39",
+  "model": "sonar-pro",
+  "created": 1752333648,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-AC1900",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC1900",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC1900P",
+    "https://wdi.rfwel.com/wireless-devices-info/asus-rt-ac1900.html/",
+    "https://manuals.plus/asin/B091D6Y78G"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC1900 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC1900",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "ASUS RT-AC1900 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC1900",
+      "date": "2016-08-04",
+      "last_updated": "2025-07-03"
+    },
+    {
+      "title": "ASUS RT-AC1900P - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC1900P",
+      "date": "2022-09-19",
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "ASUS RT-AC1900 Dual band Wireless Router",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/asus-rt-ac1900.html/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS AC1900 WiFi Router (RT-AC67P) - Dual Band Wireless ...",
+      "url": "https://manuals.plus/asin/B091D6Y78G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTACHC00  \nsources: [1];[2];[3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

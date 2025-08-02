@@ -1,0 +1,65 @@
+{
+  "id": "1b771b0c-129f-4aa2-b039-8448ce053081",
+  "model": "sonar-pro",
+  "created": 1752333314,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/A8J-ESR300",
+    "https://fccid.io/A8J-EAP1300",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+    "https://fccid.io/document.php?id=3411134",
+    "https://fcc.report/FCC-ID/A8JETA1305/2103417.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius Technologies Wireless N300 Router ESR300 FCC ID A8J ...",
+      "url": "https://fccid.io/A8J-ESR300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID A8J-EAP1300 - EnGenius Technologies",
+      "url": "https://fccid.io/A8J-EAP1300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EAP1300 Dual Band Indoor Access Point RF Exposure Info (MPE)_ ...",
+      "url": "https://fccid.io/document.php?id=3411134",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] EnGenius\u00ae Wireless Tape Access Point ETA1305 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/A8JETA1305/2103417.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8JETA1305  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "25f4e60d-6a72-4fea-877d-1f9d15b8d04b",
+  "model": "sonar-pro",
+  "created": 1752336036,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DAP-3310_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DAP-3310_rev_A1",
+    "https://www.dlink.com/uk/en/products/dap-3520-wireless-n-dual-band-poe-outdoor-access-point",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlinkmea.com/index.php/product/details?det=T2JESkxtYSsyaEtNQk5SMEFJdnRpZz09"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-3310 rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DAP-3310_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP-3310 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-3310_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DAP-3520 Wireless N Dual-Band PoE Outdoor Access Point",
+      "url": "https://www.dlink.com/uk/en/products/dap-3520-wireless-n-dual-band-poe-outdoor-access-point",
+      "date": "2020-07-09",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wireless N Dual Band Outdoor Access Point - D-Link",
+      "url": "https://www.dlinkmea.com/index.php/product/details?det=T2JESkxtYSsyaEtNQk5SMEFJdnRpZz09",
+      "date": null,
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP3520A1  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

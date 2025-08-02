@@ -1,0 +1,65 @@
+{
+  "id": "0ef6821d-15cb-4f69-8eae-fe0cfd72e4a0",
+  "model": "sonar-pro",
+  "created": 1752337196,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-518L_rev_A1",
+    "https://fccid.io",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-518L_rev_A1",
+    "https://wiki.mikrotik.com/Supported_Hardware",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-518L rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-518L_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "D-Link DIR-518L rev A1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-518L_rev_A1",
+      "date": "2013-12-10",
+      "last_updated": null
+    },
+    {
+      "title": "Supported Hardware",
+      "url": "https://wiki.mikrotik.com/Supported_Hardware",
+      "date": "2021-03-07",
+      "last_updated": "2024-10-22"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR518LA1  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

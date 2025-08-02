@@ -1,0 +1,65 @@
+{
+  "id": "039da958-29a9-4948-9da5-b868b92be6bf",
+  "model": "sonar-pro",
+  "created": 1752335189,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/XU8TEW635-657",
+    "https://www.idm.net.lb/assets/tutorials/Trendnet-TEW-657BRM.pdf",
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-657BRM",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Trendnet-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "XU8TEW635-657 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/XU8TEW635-657",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Trendnet TEW-657BRM - IDM",
+      "url": "https://www.idm.net.lb/assets/tutorials/Trendnet-TEW-657BRM.pdf",
+      "date": null,
+      "last_updated": "2025-05-11"
+    },
+    {
+      "title": "TRENDnet TEW-657BRM - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-657BRM",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TRENDNET, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Trendnet-Inc",
+      "date": "2024-01-31",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27AD1006D  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "37747877-76f0-4ba5-ba6c-f11df4e3a4ee",
+  "model": "sonar-pro",
+  "created": 1752337052,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 17,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/List_of_Netgear_NAS_Devices",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+    "https://community.netgear.com/discussions/readynas-general/dead-rnd4000-readynas-nv/2249863",
+    "https://www.netgear.com/support/product/rnd4000v2_readynas_nv_plus_v2/",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Netgear_NAS_Devices/NAS"
+  ],
+  "search_results": [
+    {
+      "title": "List of Netgear NAS Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Netgear_NAS_Devices",
+      "date": "2025-01-28",
+      "last_updated": null
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": "2016-05-14",
+      "last_updated": "2025-01-23"
+    },
+    {
+      "title": "Dead RND4000 (ReadyNAS NV+) - the NETGEAR Community",
+      "url": "https://community.netgear.com/discussions/readynas-general/dead-rnd4000-readynas-nv/2249863",
+      "date": "2022-08-19",
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "RND4000v2 - READYNAS NV+ v2 (Diskless) - Netgear",
+      "url": "https://www.netgear.com/support/product/rnd4000v2_readynas_nv_plus_v2/",
+      "date": "2025-01-02",
+      "last_updated": "2025-03-11"
+    },
+    {
+      "title": "List of Netgear NAS Devices/NAS - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Netgear_NAS_Devices/NAS",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY311400179  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

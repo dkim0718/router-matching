@@ -1,0 +1,65 @@
+{
+  "id": "bc973f37-ddfc-4237-9998-b87bf1f2deb5",
+  "model": "sonar-pro",
+  "created": 1752333669,
+  "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 24,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-1-1-ip.co/manuals/4799.pdf",
+    "https://fcc.report/FCC-ID/V7R-TINAVAP3/1991915.pdf",
+    "https://education.ti.com/download/en/ed-tech/E8DCBEFA676D43549C03B5E1FE9D4A66/0FA11432F5F54FC69BDA763DDEC091DF/TI-Nspire_CX_Navigator_Guidebook_EN.pdf",
+    "https://fccid.io/V7R-TINAVAP2/User-Manual/V7R-TINAVAP2-UserManual-Rev1-1635388",
+    "https://fcc.report/FCC-ID/V7R-TINAVAP2"
+  ],
+  "search_results": [
+    {
+      "title": "Setting Up the TI-Nspire\u2122 Navigator\u2122 Teacher Software",
+      "url": "https://www.192-168-1-1-ip.co/manuals/4799.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] TINAVAP3-2 Brand: TEXAS INSTRUMENTS - FCC Report",
+      "url": "https://fcc.report/FCC-ID/V7R-TINAVAP3/1991915.pdf",
+      "date": null,
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "TI-Nspire\u2122 CX Navigator\u2122 System Guidebook - TI Education",
+      "url": "https://education.ti.com/download/en/ed-tech/E8DCBEFA676D43549C03B5E1FE9D4A66/0FA11432F5F54FC69BDA763DDEC091DF/TI-Nspire_CX_Navigator_Guidebook_EN.pdf",
+      "date": null,
+      "last_updated": "2024-07-04"
+    },
+    {
+      "title": "TINAVAP2 Navigator Access Point User Manual NavigatorAP.book ...",
+      "url": "https://fccid.io/V7R-TINAVAP2/User-Manual/V7R-TINAVAP2-UserManual-Rev1-1635388",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "v7r-tinavap2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/V7R-TINAVAP2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7R-TINAVAP2  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "9027bc01-c098-484d-ae67-3d73354b2942",
+  "model": "sonar-pro",
+  "created": 1752333295,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edimax_PCB_ID",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/NDD9564281409",
+    "https://fcc.report/FCC-ID/NDD9562281408",
+    "https://fcc.report/FCC-ID/NDD9563240808/977308.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_PCB_ID",
+      "date": "2021-11-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NDD9564281409 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564281409",
+      "date": "2015-03-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NDD9562281408 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9562281408",
+      "date": "2015-03-16",
+      "last_updated": "2025-03-31"
+    },
+    {
+      "title": "FCC RADIO TEST REPORT",
+      "url": "https://fcc.report/FCC-ID/NDD9563240808/977308.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9563240808  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

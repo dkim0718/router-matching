@@ -1,0 +1,65 @@
+{
+  "id": "46e07303-da94-4817-8e8c-84f5ef6c4814",
+  "model": "sonar-pro",
+  "created": 1752332153,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_NanoStation_Loco_M2",
+    "https://fccid.io/SWX-NS2",
+    "https://fcc.report/FCC-ID/SWX-M2N",
+    "https://fccid.io/SWX-NS2/User-Manual/User-Guide-909027",
+    "https://fcc.report/FCC-ID/SWX-M2N/1491498.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks NanoStation Loco M2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks_NanoStation_Loco_M2",
+      "date": "2022-03-07",
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "Ubiquiti Networks, . NanoStation2 NS2 FCC ID SWX-NS2",
+      "url": "https://fccid.io/SWX-NS2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SWX-M2N - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-M2N",
+      "date": "2011-06-28",
+      "last_updated": "2025-04-26"
+    },
+    {
+      "title": "NS2 NanoStation2 User Manual NS2datasheet.graffle Ubiquiti ...",
+      "url": "https://fccid.io/SWX-NS2/User-Manual/User-Guide-909027",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NanoStation 2 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/SWX-M2N/1491498.pdf",
+      "date": null,
+      "last_updated": "2025-06-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: SWX-NS2; SWX-M2N  \nsources: [2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4bda7309-afbb-4adb-818f-6ea2827e8566",
+  "model": "sonar-pro",
+  "created": 1752336527,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PQRDS540-APDL/User-Manual/Manual-462021",
+    "https://fcc.report/FCC-ID/PQRDS540-APDLAP",
+    "https://fcc.report/FCC-ID/PQRDS540-APDLAP/814849.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Contec_FX-DS540-APW2"
+  ],
+  "search_results": [
+    {
+      "title": "DS540-APDL Wireless LAN Access Point User Manual A-46 ...",
+      "url": "https://fccid.io/PQRDS540-APDL/User-Manual/Manual-462021",
+      "date": "2004-08-20",
+      "last_updated": "2025-02-03"
+    },
+    {
+      "title": "FCC ID PQRDS540-APDLAP",
+      "url": "https://fcc.report/FCC-ID/PQRDS540-APDLAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NAME",
+      "url": "https://fcc.report/FCC-ID/PQRDS540-APDLAP/814849.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Contec FX-DS540-APW2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Contec_FX-DS540-APW2",
+      "date": "2004-01-01",
+      "last_updated": "2025-03-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PQRDS540-APDLAP\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ee79c789-9188-4b23-b71c-b86c61164d90",
+  "model": "sonar-pro",
+  "created": 1752336251,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/Q87-WAP54GV3",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+    "https://fccid.io/Q87-WVC54GCA",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://downloads.linksys.com/downloads/userguide/1224638359578/WVC54GC_user_guide_Rev_NC_web.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "LINKSYS Wireless-G Access Point WAP54GV3 FCC ID Q87 ...",
+      "url": "https://fccid.io/Q87-WAP54GV3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Linksys/Linksys ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Linksys/Linksys_Page_3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Q87-WVC54GCA Wireless-G Internet Home Monitoring ...",
+      "url": "https://fccid.io/Q87-WVC54GCA",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] Compact - Linksys",
+      "url": "https://downloads.linksys.com/downloads/userguide/1224638359578/WVC54GC_user_guide_Rev_NC_web.pdf",
+      "date": null,
+      "last_updated": "2024-08-18"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WVC54GC  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

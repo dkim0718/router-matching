@@ -1,0 +1,65 @@
+{
+  "id": "5d22b8d6-09bc-4a12-a5e0-38a791fd9553",
+  "model": "sonar-pro",
+  "created": 1752341735,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/2A52YMK7E",
+    "http://7thzero.com/blog/getting-started-wifi-pineapple-mark-v",
+    "https://techinfodepot.shoutwiki.com/wiki/Hak5_WiFi_Pineapple_Mark_V",
+    "https://wikidevi.wi-cat.ru/Hak5_WiFi_Pineapple_Mark_V",
+    "https://www.youtube.com/watch?v=6O7cFZ1zqAI"
+  ],
+  "search_results": [
+    {
+      "title": "Hak5 WiFi Pineapple MK7E FCC ID 2A52YMK7E",
+      "url": "https://fccid.io/2A52YMK7E",
+      "date": "2022-04-24",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "Getting started with Wifi Pineapple Mark V - 7th Zero",
+      "url": "http://7thzero.com/blog/getting-started-wifi-pineapple-mark-v",
+      "date": "2024-09-11",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "Hak5 WiFi Pineapple Mark V - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Hak5_WiFi_Pineapple_Mark_V",
+      "date": "2013-10-27",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "Hak5 WiFi Pineapple Mark V",
+      "url": "https://wikidevi.wi-cat.ru/Hak5_WiFi_Pineapple_Mark_V",
+      "date": "2023-01-15",
+      "last_updated": null
+    },
+    {
+      "title": "UnBoxing the WiFi Pineapple Mark VII (Setup + First ...",
+      "url": "https://www.youtube.com/watch?v=6O7cFZ1zqAI",
+      "date": "2023-03-25",
+      "last_updated": "2025-06-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AA52MK5  \nsources: [3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

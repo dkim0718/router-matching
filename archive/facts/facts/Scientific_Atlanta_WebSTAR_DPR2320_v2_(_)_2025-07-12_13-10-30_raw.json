@@ -1,0 +1,65 @@
+{
+  "id": "592afc74-4dd3-4d01-89d9-9698848355b2",
+  "model": "sonar-pro",
+  "created": 1752340230,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 105,
+    "total_tokens": 170,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Scientific_Atlanta_WebSTAR_DPR2320_v2_(%3F)",
+    "https://www.192-168-0-1login.org/router/scientific-atlanta/webstar-dpr2320-v2/917/",
+    "https://wikidevi.wi-cat.ru/Scientific_Atlanta_WebSTAR_DPR2320_v1_(%3F)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Scientific_Atlanta_WebSTAR_DPR2320_v2_(%3F)"
+  ],
+  "search_results": [
+    {
+      "title": "Scientific Atlanta WebSTAR DPR2320 v2 (?) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Scientific_Atlanta_WebSTAR_DPR2320_v2_(%3F)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Scientific Atlanta WebSTAR DPR2320 v2 (?) Router Login Information",
+      "url": "https://www.192-168-0-1login.org/router/scientific-atlanta/webstar-dpr2320-v2/917/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Scientific Atlanta WebSTAR DPR2320 v1 (?) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Scientific_Atlanta_WebSTAR_DPR2320_v1_(%3F)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Scientific Atlanta WebSTAR DPR2320 v2 (?) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Scientific_Atlanta_WebSTAR_DPR2320_v2_(%3F)",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No specific FCCID could be found for the Scientific Atlanta WebSTAR DPR2320 v2 from the available sources. \nsources: [1][2][3][5]\n\nThe search results reference the product and related documentation but do not explicitly provide an FCCID. Although FCC photos and manuals are mentioned, the FCCID itself is not stated in these sources. To find the exact FCCID, you may need to check the device label or perform an advanced search on the FCC\u2019s official database[4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

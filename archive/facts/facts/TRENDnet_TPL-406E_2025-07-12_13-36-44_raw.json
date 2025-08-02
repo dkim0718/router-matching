@@ -1,0 +1,65 @@
+{
+  "id": "05eb360c-f4f8-46fb-9427-27d5e3168ec5",
+  "model": "sonar-pro",
+  "created": 1752341804,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.trendnet.com/products/powerline-500/TPL-406E",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.egauge.net/media/support/docs/trendnet-tpl-406E.pdf",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://www.barcodesinc.com/trendnet/part-tpl-406e.htm"
+  ],
+  "search_results": [
+    {
+      "title": "Powerline 500 AV Nano Adapter - TRENDnet TPL-406E",
+      "url": "https://www.trendnet.com/products/powerline-500/TPL-406E",
+      "date": null,
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] TRENDnet User's Guide Cover Page - eGauge",
+      "url": "https://www.egauge.net/media/support/docs/trendnet-tpl-406E.pdf",
+      "date": null,
+      "last_updated": "2025-06-01"
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "TRENDnet TPL-406E Products - Barcodes, Inc.",
+      "url": "https://www.barcodesinc.com/trendnet/part-tpl-406e.htm",
+      "date": null,
+      "last_updated": "2025-06-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTPL406E  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

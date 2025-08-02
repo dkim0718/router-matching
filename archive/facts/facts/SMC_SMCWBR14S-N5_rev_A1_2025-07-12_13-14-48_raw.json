@@ -1,0 +1,65 @@
+{
+  "id": "d3288bce-86fd-4c8d-bff5-9d8da710f946",
+  "model": "sonar-pro",
+  "created": 1752340488,
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 53,
+    "total_tokens": 121,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N5_rev_A1",
+    "https://router-network.com/smc/smcwbr14s-n5-rev-a1",
+    "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W411_v2.1.0"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14S-N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/SMC - WikiDevi.Wi ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/SMC",
+      "date": "2020-12-23",
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14S-N5 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N5_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "SMC - SMCWBR14S-N5 rev A1 Default Login and Password",
+      "url": "https://router-network.com/smc/smcwbr14s-n5-rev-a1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ALFA Network AIP-W411 v2.1.0 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ALFA_Network_AIP-W411_v2.1.0",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YZKSMCWBR14SN5; TE7WR741NDV2; UL9WNRT617V1; UQ2W411; W6RRNX-N150RT  \nsources: [2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

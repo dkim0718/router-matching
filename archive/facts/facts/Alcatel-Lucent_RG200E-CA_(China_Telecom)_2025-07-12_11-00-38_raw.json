@@ -1,0 +1,65 @@
+{
+  "id": "5de96c01-259b-4e84-a2f4-73da113eb910",
+  "model": "sonar-pro",
+  "created": 1752332438,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 28,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://router-network.com/alcatel-lucent/rg200e-ca",
+    "https://www.192-168-1-1-ip.co/router/alcatel-lucent/rg200e-ca-china-telecom/24390/",
+    "https://www.hardreset.info/devices/alcatel-lucent/alcatel-lucent-rg200e-ca/faq/factory-password/router-factory-password/",
+    "https://deviwiki.com/wiki/NCR",
+    "https://wikidevi.wi-cat.ru/Shenzhen_Gongjin_Electronics"
+  ],
+  "search_results": [
+    {
+      "title": "Alcatel-Lucent - RG200E-CA Default Login and Password",
+      "url": "https://router-network.com/alcatel-lucent/rg200e-ca",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Alcatel-Lucent RG200E-CA (China Telecom) Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/alcatel-lucent/rg200e-ca-china-telecom/24390/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Alcatel-Lucent RG200E-CA Factory Password, How To",
+      "url": "https://www.hardreset.info/devices/alcatel-lucent/alcatel-lucent-rg200e-ca/faq/factory-password/router-factory-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Agere - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/NCR",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen Gongjin Electronics - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Shenzhen_Gongjin_Electronics",
+      "date": "2019-03-31",
+      "last_updated": "2025-03-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: IMR; V4VAP699E8N37U31C\nsources: [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

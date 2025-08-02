@@ -1,0 +1,65 @@
+{
+  "id": "ea3fcf8f-4b30-43d9-974e-56f28db1f04a",
+  "model": "sonar-pro",
+  "created": 1752333453,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7TDW9980V1/Label/Label-Sample-2340905",
+    "https://fcc.report/company/Tp-Link-Technologies-Co-L-T-D",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_td-w9980",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://static.tp-link.com/res/down/doc/TD-W9980_V1_UG.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TDW9980V1 N600 Wireless Dual Band Gigabit VDSL2 ... - FCC ID",
+      "url": "https://fccid.io/TE7TDW9980V1/Label/Label-Sample-2340905",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Technologies Co., Ltd.",
+      "url": "https://fcc.report/company/Tp-Link-Technologies-Co-L-T-D",
+      "date": "2022-03-25",
+      "last_updated": "2024-09-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link TD-W9980",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_td-w9980",
+      "date": "2025-05-27",
+      "last_updated": "2025-03-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TD-W9980 - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TD-W9980_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TDW9980V1  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

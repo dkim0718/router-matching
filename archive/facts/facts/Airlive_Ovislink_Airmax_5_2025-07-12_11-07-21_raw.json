@@ -1,0 +1,65 @@
+{
+  "id": "acaca11e-beec-47d8-9823-53838c42356b",
+  "model": "sonar-pro",
+  "created": 1752332841,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 25,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.dd-wrt.com/wiki/index.php/Talk:Supported_Devices/sortable",
+    "https://fccid.io/ODMAIRMAX2",
+    "https://fcc.report/FCC-ID/ODMAIRMAX5X",
+    "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+    "https://fccid.io/ODMAIRMAX5N"
+  ],
+  "search_results": [
+    {
+      "title": "Talk:Supported Devices/sortable - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Talk:Supported_Devices/sortable",
+      "date": "2009-11-26",
+      "last_updated": null
+    },
+    {
+      "title": "OvisLink Corp. 802.11G Wireless Outdoor CPE AIRMAX2 - FCC ID",
+      "url": "https://fccid.io/ODMAIRMAX2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "odmairmax5x - FCC ID",
+      "url": "https://fcc.report/FCC-ID/ODMAIRMAX5X",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Supported Devices - DD-WRT | PDF | Ieee 802.11 - Scribd",
+      "url": "https://www.scribd.com/doc/76994897/Supported-Devices-DD-WRT",
+      "date": "2025-04-27",
+      "last_updated": "2025-04-27"
+    },
+    {
+      "title": "OvisLink . 802.11a/n 1T1R Wireless Outdoor CPE ... - FCC ID",
+      "url": "https://fccid.io/ODMAIRMAX5N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ODMAIRMAX5N; ODMAIRMAX5X  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

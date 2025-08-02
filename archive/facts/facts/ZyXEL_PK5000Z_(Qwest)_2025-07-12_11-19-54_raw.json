@@ -1,0 +1,65 @@
+{
+  "id": "094b2d3a-04c4-455b-bfe3-c4ef5f4ba8e0",
+  "model": "sonar-pro",
+  "created": 1752333594,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_PK5000Z_(Qwest)",
+    "https://fcc.report/FCC-ID/I88PK5001Z",
+    "https://fccid.io/I88PK5000Z/Label/label-position-1226175",
+    "https://community.zyxel.com/en/discussion/11430/setup-instructions-for-pk5001z-modem-router",
+    "https://www.centurylink.com/home/help/internet/modems-and-routers/zyxel-pk5000z.html"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL PK5000Z (Qwest) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_PK5000Z_(Qwest)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "I88PK5001Z - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88PK5001Z",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PK5000Z 802.11g Wireless ADSL 2+ 4-port Gateway Label ...",
+      "url": "https://fccid.io/I88PK5000Z/Label/label-position-1226175",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Setup instructions for PK5001Z modem router - Zyxel Community",
+      "url": "https://community.zyxel.com/en/discussion/11430/setup-instructions-for-pk5001z-modem-router",
+      "date": "2021-08-21",
+      "last_updated": "2025-02-26"
+    },
+    {
+      "title": "PK5000Z Modem User Guide",
+      "url": "https://www.centurylink.com/home/help/internet/modems-and-routers/zyxel-pk5000z.html",
+      "date": null,
+      "last_updated": "2025-06-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88PK5000Z  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

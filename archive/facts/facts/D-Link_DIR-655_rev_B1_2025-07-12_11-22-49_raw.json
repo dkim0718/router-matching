@@ -1,0 +1,65 @@
+{
+  "id": "e6922ed6-ca02-4805-895c-504c67f31dc5",
+  "model": "sonar-pro",
+  "created": 1752333769,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-655_rev_A1/A2",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-655_rev_A3",
+    "https://www.dlink.com/uk/en/products/dir-655-wireless-n-gigabit-router",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-655_rev_C1",
+    "https://support.8x8.com/helpcenter/viewArticle.html?d=8e9d7bde-9536-43fa-9ff8-ed175ecdc8df"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-655 rev A1/A2",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-655_rev_A1/A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-655 rev A3",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-655_rev_A3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DIR-655 Wireless N Gigabit Router",
+      "url": "https://www.dlink.com/uk/en/products/dir-655-wireless-n-gigabit-router",
+      "date": "2018-05-14",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "D-Link DIR-655 rev C1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-655_rev_C1",
+      "date": "2013-06-26",
+      "last_updated": "2025-04-14"
+    },
+    {
+      "title": "Configure a D-Link DIR-655 Router for VoIP Services",
+      "url": "https://support.8x8.com/helpcenter/viewArticle.html?d=8e9d7bde-9536-43fa-9ff8-ed175ecdc8df",
+      "date": "2024-05-14",
+      "last_updated": "2025-05-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR655B1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

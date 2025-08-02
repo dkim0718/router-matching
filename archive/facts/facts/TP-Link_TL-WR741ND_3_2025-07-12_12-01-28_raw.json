@@ -1,0 +1,65 @@
+{
+  "id": "a3bfd89e-3890-4975-a598-da00dbd68da2",
+  "model": "sonar-pro",
+  "created": 1752336088,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v4.3",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR741ND_v4.3",
+    "https://fccid.io/TE7WR741NDV2/Label/TL-WR741ND-Lable-and-location-1392508",
+    "https://fccid.io/TE7WR741NDV2",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=671793"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR741ND v4.3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v4.3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "TP-LINK TL-WR741ND v4.3 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR741ND_v4.3",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "WR741NDV2 150Mbps Wireless N Router Label Diagram TL ...",
+      "url": "https://fccid.io/TE7WR741NDV2/Label/TL-WR741ND-Lable-and-location-1392508",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7WR741NDV2 150Mbps Wireless N Router by TP-Link ...",
+      "url": "https://fccid.io/TE7WR741NDV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "View topic - TP-Link WR741ND Firmware. - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=671793",
+      "date": "2012-02-28",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR741NDV4  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

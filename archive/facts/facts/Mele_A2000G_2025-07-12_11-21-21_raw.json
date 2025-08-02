@@ -1,0 +1,65 @@
+{
+  "id": "c85e069b-f268-4255-9b16-6c8a9fb00102",
+  "model": "sonar-pro",
+  "created": 1752333681,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/WF7PCG02202001",
+    "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+    "https://techinfodepot.shoutwiki.com/wiki/Mele_A2000G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/List_of_Media_Players"
+  ],
+  "search_results": [
+    {
+      "title": "WF7PCG02202001 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/WF7PCG02202001",
+      "date": "2021-07-15",
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "Where to find an FCC ID?",
+      "url": "https://fccid.io/blog/2016/07/25/find-fcc-id/",
+      "date": "2016-07-25",
+      "last_updated": "2025-01-27"
+    },
+    {
+      "title": "Mele A2000G - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Mele_A2000G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "List of Media Players - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/List_of_Media_Players",
+      "date": "2019-04-23",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

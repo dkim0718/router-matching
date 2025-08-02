@@ -1,0 +1,65 @@
+{
+  "id": "249a728d-b24a-4f91-a90e-9eb27a2bf5bf",
+  "model": "sonar-pro",
+  "created": 1752334621,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 24,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/SWX-M5N",
+    "https://fccid.io/SWX-NS5AC",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/SWX-U6LR"
+  ],
+  "search_results": [
+    {
+      "title": "Ubiquiti Networks, . NanoStationM5 M5N FCC ID SWX-M5N",
+      "url": "https://fccid.io/SWX-M5N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti . NanoStation AC NS5AC FCC ID SWX-NS5AC",
+      "url": "https://fccid.io/SWX-NS5AC",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubiquiti Networks - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubiquiti_Networks",
+      "date": "2019-05-01",
+      "last_updated": "2025-01-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SWX-U6LR - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SWX-U6LR",
+      "date": "2020-05-20",
+      "last_updated": "2024-10-31"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1]; [2]; [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

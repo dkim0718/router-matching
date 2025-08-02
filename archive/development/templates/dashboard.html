@@ -1,0 +1,295 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Router Matching Review{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <h1><i class="fas fa-tachometer-alt"></i> Review Dashboard</h1>
+        <p class="lead">Welcome to the Router Matching Manual Review System</p>
+    </div>
+</div>
+
+<div class="row">
+    <!-- Quick Start -->
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-rocket"></i> Quick Start</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h6>Select Review Strategy</h6>
+                        <select id="strategySelect" class="form-select mb-3">
+                            <option value="high_disagreement">Method Disagreements</option>
+                            <option value="low_confidence">Low Confidence Matches</option>
+                            <option value="ground_truth_failures">Ground Truth Failures</option>
+                            <option value="brand_mismatches">Brand Mismatches</option>
+                            <option value="random_sample">Random Sample</option>
+                        </select>
+                        
+                        <div class="mb-3">
+                            <label for="queueSize" class="form-label">Queue Size</label>
+                            <input type="range" class="form-range" id="queueSize" 
+                                   min="10" max="500" value="100" step="10">
+                            <div class="d-flex justify-content-between">
+                                <small>10</small>
+                                <small id="queueSizeValue">100</small>
+                                <small>500</small>
+                            </div>
+                        </div>
+                        
+                        <button id="startReviewBtn" class="btn btn-primary btn-lg">
+                            <i class="fas fa-play"></i> Start Review Session
+                        </button>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <h6>Strategy Descriptions</h6>
+                        <div id="strategyDescription" class="small text-muted">
+                            <strong>Method Disagreements:</strong> Cases where different reranking methods 
+                            significantly disagree on the top candidates.
+                        </div>
+                        
+                        <div class="mt-3">
+                            <h6>Current Session</h6>
+                            <div id="currentSession">
+                                <div class="spinner-border spinner-border-sm" role="status">
+                                    <span class="visually-hidden">Loading...</span>
+                                </div>
+                                Loading session...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Statistics -->
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-chart-bar"></i> Your Statistics</h5>
+            </div>
+            <div class="card-body">
+                <div id="userStats">
+                    <div class="spinner-border spinner-border-sm" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    Loading statistics...
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mt-3">
+            <div class="card-header">
+                <h5><i class="fas fa-download"></i> Export</h5>
+            </div>
+            <div class="card-body">
+                <p class="small">Export your annotations for analysis</p>
+                <button id="exportBtn" class="btn btn-outline-secondary">
+                    <i class="fas fa-file-csv"></i> Export CSV
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-info-circle"></i> System Overview</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="text-center">
+                            <div class="display-6 text-primary">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h6>Data Sources</h6>
+                            <p class="small text-muted">
+                                Ground truth validation, method disagreements, and stratified samples
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="text-center">
+                            <div class="display-6 text-success">
+                                <i class="fas fa-sort-amount-down"></i>
+                            </div>
+                            <h6>Prioritization</h6>
+                            <p class="small text-muted">
+                                Smart queuing based on confidence scores and method disagreements
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="text-center">
+                            <div class="display-6 text-warning">
+                                <i class="fas fa-balance-scale"></i>
+                            </div>
+                            <h6>Comparison</h6>
+                            <p class="small text-muted">
+                                Side-by-side view of wiki entries and candidate matches
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="text-center">
+                            <div class="display-6 text-info">
+                                <i class="fas fa-edit"></i>
+                            </div>
+                            <h6>Annotation</h6>
+                            <p class="small text-muted">
+                                Rich annotation interface with quality scoring and notes
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+$(document).ready(function() {
+    const strategyDescriptions = {
+        'high_disagreement': 'Cases where different reranking methods significantly disagree on the top candidates.',
+        'low_confidence': 'Matches with low ensemble confidence scores (< 0.5) that need expert validation.',
+        'ground_truth_failures': 'Cases where we know the correct answer but our system failed to find it.',
+        'brand_mismatches': 'Potential cases where the predicted brand differs from the wiki brand.',
+        'random_sample': 'Random sample across all available data for general quality assessment.'
+    };
+    
+    // Update strategy description
+    $('#strategySelect').change(function() {
+        const strategy = $(this).val();
+        $('#strategyDescription').html(`<strong>${$(this).find('option:selected').text()}:</strong> ${strategyDescriptions[strategy]}`);
+    });
+    
+    // Update queue size display
+    $('#queueSize').on('input', function() {
+        $('#queueSizeValue').text($(this).val());
+    });
+    
+    // Load current session info
+    function loadSessionInfo() {
+        $.get('/api/progress')
+            .done(function(data) {
+                if (data.total_items > 0) {
+                    const progress = Math.round((data.current_index / data.total_items) * 100);
+                    $('#currentSession').html(`
+                        <div class="progress mb-2">
+                            <div class="progress-bar" style="width: ${progress}%">${progress}%</div>
+                        </div>
+                        <small>
+                            Strategy: ${data.strategy}<br>
+                            Progress: ${data.current_index}/${data.total_items}<br>
+                            Reviewed: ${data.items_reviewed}
+                        </small>
+                        <div class="mt-2">
+                            <a href="/review" class="btn btn-sm btn-success">
+                                <i class="fas fa-play"></i> Continue Session
+                            </a>
+                        </div>
+                    `);
+                } else {
+                    $('#currentSession').html('<small class="text-muted">No active session</small>');
+                }
+            })
+            .fail(function() {
+                $('#currentSession').html('<small class="text-danger">Error loading session</small>');
+            });
+    }
+    
+    // Load user statistics
+    function loadUserStats() {
+        $.get('/api/stats/user')
+            .done(function(data) {
+                let qualityHtml = '';
+                for (const [quality, count] of Object.entries(data.quality_distribution || {})) {
+                    qualityHtml += `<div class="d-flex justify-content-between">
+                        <span>${quality}:</span>
+                        <span class="badge bg-secondary">${count}</span>
+                    </div>`;
+                }
+                
+                $('#userStats').html(`
+                    <div class="row text-center mb-3">
+                        <div class="col">
+                            <div class="h4 text-primary">${data.total_annotations || 0}</div>
+                            <small>Total Annotations</small>
+                        </div>
+                        <div class="col">
+                            <div class="h4 text-success">${data.unique_entries || 0}</div>
+                            <small>Unique Entries</small>
+                        </div>
+                    </div>
+                    <div class="mb-2">
+                        <h6>Quality Distribution</h6>
+                        ${qualityHtml || '<small class="text-muted">No annotations yet</small>'}
+                    </div>
+                    <div>
+                        <small><strong>Avg Review Time:</strong> ${Math.round(data.average_review_time || 0)}s</small>
+                    </div>
+                `);
+            })
+            .fail(function() {
+                $('#userStats').html('<small class="text-danger">Error loading statistics</small>');
+            });
+    }
+    
+    // Start review session
+    $('#startReviewBtn').click(function() {
+        const strategy = $('#strategySelect').val();
+        const maxItems = $('#queueSize').val();
+        
+        $(this).prop('disabled', true).html('<i class="fas fa-spinner fa-spin"></i> Loading...');
+        
+        $.get(`/api/queue/${strategy}?max_items=${maxItems}`)
+            .done(function(data) {
+                showAlert(`Created queue with ${data.total_items} items using ${strategy} strategy`, 'success');
+                setTimeout(() => {
+                    window.location.href = '/review';
+                }, 1000);
+            })
+            .fail(function(xhr) {
+                showAlert('Error creating review queue: ' + (xhr.responseJSON?.error || 'Unknown error'), 'danger');
+                $('#startReviewBtn').prop('disabled', false).html('<i class="fas fa-play"></i> Start Review Session');
+            });
+    });
+    
+    // Export annotations
+    $('#exportBtn').click(function() {
+        $(this).prop('disabled', true).html('<i class="fas fa-spinner fa-spin"></i> Exporting...');
+        
+        $.get('/api/export/annotations')
+            .done(function(data) {
+                showAlert(`Exported ${data.total_annotations} annotations to ${data.filename}`, 'success');
+            })
+            .fail(function(xhr) {
+                showAlert('Error exporting annotations: ' + (xhr.responseJSON?.error || 'Unknown error'), 'danger');
+            })
+            .always(function() {
+                $('#exportBtn').prop('disabled', false).html('<i class="fas fa-file-csv"></i> Export CSV');
+            });
+    });
+    
+    // Load initial data
+    loadSessionInfo();
+    loadUserStats();
+    
+    // Auto-refresh every 30 seconds
+    setInterval(function() {
+        loadSessionInfo();
+        loadUserStats();
+    }, 30000);
+});
+</script>
+{% endblock %}

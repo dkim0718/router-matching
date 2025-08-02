@@ -1,0 +1,65 @@
+{
+  "id": "44c5e8eb-8ba5-45a5-bd58-7182ad5bbe22",
+  "model": "sonar-pro",
+  "created": 1752341026,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Arcadyan_AR7516AAW22",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+    "https://fccid.io",
+    "https://fccid.io/RAXKVD21"
+  ],
+  "search_results": [
+    {
+      "title": "Arcadyan AR7516AAW22 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Arcadyan_AR7516AAW22",
+      "date": "2020-09-15",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Arcadyan - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Arcadyan",
+      "date": "2015-06-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Arcadyan Technology 5G Gateway KVD21 FCC ID RAXKVD21",
+      "url": "https://fccid.io/RAXKVD21",
+      "date": "2021-11-05",
+      "last_updated": "2025-01-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXARV7519RW22\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

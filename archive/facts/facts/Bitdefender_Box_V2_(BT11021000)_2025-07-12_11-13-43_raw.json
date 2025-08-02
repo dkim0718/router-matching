@@ -1,0 +1,65 @@
+{
+  "id": "1aa176ef-2d3e-4578-bc69-cbc4bb12b976",
+  "model": "sonar-pro",
+  "created": 1752333223,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 22,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Bitdefender_Box_V1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/2AMAP-BT11021000EN/User-Manual/User-Manual-3620166",
+    "https://www.hardreset.info/devices/bitdefender/bitdefender-box/faq/find-router-mac-address/find-router-mac-address/",
+    "https://fcc.report/FCC-ID/2AMAP-BT11021000EN/3620166.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Bitdefender Box V1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Bitdefender_Box_V1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "BT11021000EN Bitdefender BOX 2 Smart Home Cybersecurity Hub ...",
+      "url": "https://fccid.io/2AMAP-BT11021000EN/User-Manual/User-Manual-3620166",
+      "date": "2017-10-26",
+      "last_updated": "2024-10-06"
+    },
+    {
+      "title": "Bitdefender Box MAC Address, How To - HardReset.info",
+      "url": "https://www.hardreset.info/devices/bitdefender/bitdefender-box/faq/find-router-mac-address/find-router-mac-address/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Bitdefender BOXv2 User's Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/2AMAP-BT11021000EN/3620166.pdf",
+      "date": null,
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AMAP-BT11021000EN  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

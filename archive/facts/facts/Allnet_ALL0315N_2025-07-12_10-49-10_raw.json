@@ -1,0 +1,65 @@
+{
+  "id": "9528ef98-044a-4e2a-9c17-7c319f730aa9",
+  "model": "sonar-pro",
+  "created": 1752331750,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ALLNET_ALL0315N",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://device.report/linksys/wrt160nl",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Allnet_ALL0305"
+  ],
+  "search_results": [
+    {
+      "title": "Allnet ALL0315N - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ALLNET_ALL0315N",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "linksys WRT160NL",
+      "url": "https://device.report/linksys/wrt160nl",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Allnet ALL0305 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Allnet_ALL0305",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

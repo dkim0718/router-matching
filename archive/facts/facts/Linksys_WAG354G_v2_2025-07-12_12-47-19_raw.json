@@ -1,0 +1,65 @@
+{
+  "id": "7841e0b0-db2c-4378-94f8-12819db3c3f0",
+  "model": "sonar-pro",
+  "created": 1752338839,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Linksys_WRTP54G",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=666073",
+    "https://wikidevi.wi-cat.ru/List_of_Linksys_Wireless_Devices",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.manualslib.com/manual/667522/Linksys-Wag354g-Eu.html"
+  ],
+  "search_results": [
+    {
+      "title": "Linksys WRTP54G",
+      "url": "https://deviwiki.com/wiki/Linksys_WRTP54G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cfe collection project -See Pg 9 for FTP server info - DD-WRT Forum",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=666073",
+      "date": "2011-09-30",
+      "last_updated": null
+    },
+    {
+      "title": "List of Linksys Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Linksys_Wireless_Devices",
+      "date": "2021-04-09",
+      "last_updated": "2025-04-03"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Linksys WAG354G (EU) User Manual",
+      "url": "https://www.manualslib.com/manual/667522/Linksys-Wag354g-Eu.html",
+      "date": "2014-04-22",
+      "last_updated": "2025-03-24"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q87-WAG54GV2M  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

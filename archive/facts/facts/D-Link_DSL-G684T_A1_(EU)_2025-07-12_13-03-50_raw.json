@@ -1,0 +1,65 @@
+{
+  "id": "8f3a8bff-13a7-466d-b9c0-7caad6659a1e",
+  "model": "sonar-pro",
+  "created": 1752339830,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 144,
+    "total_tokens": 210,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-G624T_rev_A1",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://ftp.dlink.de/dsl/dsl-g684t/documentation/DSL-G684T_man_en_Manual.pdf",
+    "http://blog.chinaunix.net/uid-12473351-id-2933826.html",
+    "https://icecat.biz/p/d-link/dsl-g684t-e/wireless+routers-dsl-g684t+adsl2++wlan+router+-annex+b-790300.html"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-G624T rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-G624T_rev_A1",
+      "date": "2024-12-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip - YouTube",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DSL-G684T Wireless ADSL2+ Router User Guide - DLink FTP",
+      "url": "https://ftp.dlink.de/dsl/dsl-g684t/documentation/DSL-G684T_man_en_Manual.pdf",
+      "date": null,
+      "last_updated": "2024-12-23"
+    },
+    {
+      "title": "D-Link",
+      "url": "http://blog.chinaunix.net/uid-12473351-id-2933826.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Specs D-Link DSL-G684T ADSL2+ WLAN Router (Annex B ...",
+      "url": "https://icecat.biz/p/d-link/dsl-g684t-e/wireless+routers-dsl-g684t+adsl2++wlan+router+-annex+b-790300.html",
+      "date": "2022-10-21",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the provided sources.\n\nsources: [1][3][4][5]\n\nThere is no FCCID listed in the available data for the D-Link DSL-G684T A1 (EU) in the supplied results. This is likely because the **DSL-G684T A1 (EU)** is a model intended for the European market, where FCC certification is not required; instead, it would be certified under the relevant European (CE) standards. If you need the FCCID for a US model, the closest related model would be the D-Link DSL-G624T, but even for that model, no FCCID is provided in the given search results[1]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

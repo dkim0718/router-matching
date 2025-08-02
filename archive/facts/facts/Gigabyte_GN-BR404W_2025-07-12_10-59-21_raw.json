@@ -1,0 +1,65 @@
+{
+  "id": "5457137d-00c6-4cbc-be82-93a56b8af9ee",
+  "model": "sonar-pro",
+  "created": 1752332361,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 19,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://services.gigabyte.com/warranty/en-us/",
+    "https://wikidevi.wi-cat.ru/Gigabyte_GN-WMAG",
+    "https://gigabyte.manymanuals.com/hardware/aircruiser-g-gn-br01g/user-manual-12014/64",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gigabyte"
+  ],
+  "search_results": [
+    {
+      "title": "Identify your product - Consumer - GIGABYTE Service",
+      "url": "https://services.gigabyte.com/warranty/en-us/",
+      "date": null,
+      "last_updated": "2024-09-26"
+    },
+    {
+      "title": "Gigabyte GN-WMAG",
+      "url": "https://wikidevi.wi-cat.ru/Gigabyte_GN-WMAG",
+      "date": "2021-11-29",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "Gigabyte AirCruiser G GN-BR01G User Manual Page 64",
+      "url": "https://gigabyte.manymanuals.com/hardware/aircruiser-g-gn-br01g/user-manual-12014/64",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Gigabyte - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gigabyte",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JCK-GN-WMAG  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

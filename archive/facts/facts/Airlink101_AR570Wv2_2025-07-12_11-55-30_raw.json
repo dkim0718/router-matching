@@ -1,0 +1,65 @@
+{
+  "id": "a0da5eb3-1ca3-499a-954c-e15b35eb605c",
+  "model": "sonar-pro",
+  "created": 1752335730,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 18,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11n",
+    "https://www.192-168-0-1login.org/router/airlink-101/ar570wv2/4954/",
+    "https://techinfodepot.shoutwiki.com/wiki/Airlink101_AR570W",
+    "https://www.youtube.com/watch?v=8gKmheVv3Go",
+    "https://router-network.com/default-ip-addresses"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Airlink101/802dot11n ...",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Airlink101/802dot11n",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Airlink 101 AR570Wv2 Router Login Information - 192.168.0.1",
+      "url": "https://www.192-168-0-1login.org/router/airlink-101/ar570wv2/4954/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Airlink101 AR570W - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Airlink101_AR570W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search for WLAN Chip",
+      "url": "https://www.youtube.com/watch?v=8gKmheVv3Go",
+      "date": "2010-12-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Default IP Addresses",
+      "url": "https://router-network.com/default-ip-addresses",
+      "date": "2010-10-10",
+      "last_updated": "2025-06-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9562250907  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

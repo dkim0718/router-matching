@@ -1,0 +1,65 @@
+{
+  "id": "da44fa7b-beff-4676-8546-29086a89b199",
+  "model": "sonar-pro",
+  "created": 1752341365,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 27,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/huawei/huawei_hg556a_b",
+    "https://openwrt.org/toh/huawei/hg556a",
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG556a_C",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei HG556a B - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/huawei/huawei_hg556a_b",
+      "date": "2025-02-15",
+      "last_updated": "2025-04-15"
+    },
+    {
+      "title": "[OpenWrt Wiki] Huawei EchoLife HG556a",
+      "url": "https://openwrt.org/toh/huawei/hg556a",
+      "date": null,
+      "last_updated": "2025-05-18"
+    },
+    {
+      "title": "Huawei HG556a C - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_HG556a_C",
+      "date": "2023-05-05",
+      "last_updated": "2025-04-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Huawei - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei",
+      "date": "2013-03-06",
+      "last_updated": "2025-07-08"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified (no FCC ID found for Huawei HG556a B)\nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

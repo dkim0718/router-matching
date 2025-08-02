@@ -1,0 +1,65 @@
+{
+  "id": "13fea578-997f-4595-b44a-3a05130e6a76",
+  "model": "sonar-pro",
+  "created": 1752331262,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Edimax",
+    "https://fcc.report/FCC-ID/NDD9564240809",
+    "https://www.edimax.com/edimax/mw/cufiles/files/download/manual/EW-7288APC_User_Manual_English.pdf",
+    "https://fcc.report/FCC-ID/NDD9578892207",
+    "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "Edimax - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Edimax",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NDD9564240809 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9564240809",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EW-7288APC User Manual",
+      "url": "https://www.edimax.com/edimax/mw/cufiles/files/download/manual/EW-7288APC_User_Manual_English.pdf",
+      "date": null,
+      "last_updated": "2025-01-21"
+    },
+    {
+      "title": "FCC ID NDD9578892207",
+      "url": "https://fcc.report/FCC-ID/NDD9578892207",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of Edimax Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_Edimax_Wireless_Devices",
+      "date": "2022-07-16",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KPWL-0300  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "58ae9038-9894-43bc-a41c-61ae20ee20ff",
+  "model": "sonar-pro",
+  "created": 1752335125,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 16,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W303V_Typ_B",
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/frequency-explorer.php?lower=285&upper=303",
+    "https://wikidevi.wi-cat.ru/T-Com"
+  ],
+  "search_results": [
+    {
+      "title": "T-Com Speedport W303V Typ B - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W303V_Typ_B",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "285 MHz to 303 MHz Wireless Frequency Explorer - FCC ID",
+      "url": "https://fccid.io/frequency-explorer.php?lower=285&upper=303",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T-Com",
+      "url": "https://wikidevi.wi-cat.ru/T-Com",
+      "date": "2023-07-18",
+      "last_updated": "2025-03-11"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

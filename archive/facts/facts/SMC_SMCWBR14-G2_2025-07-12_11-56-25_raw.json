@@ -1,0 +1,65 @@
+{
+  "id": "1da18707-0641-4e2a-b6a8-0ea1de00c090",
+  "model": "sonar-pro",
+  "created": 1752335785,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+    "https://deviwiki.com/wiki/SMC_SMCWBR14-G2",
+    "https://www.mhzshop.com/pdf/en/SMC-SMCWBR14-G2.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCWBR14-G2"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMCWBR14S-N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "SMC SMCWBR14-G2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14-G2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] SMCWBR14-G2 www.smc.com - MHz Shop",
+      "url": "https://www.mhzshop.com/pdf/en/SMC-SMCWBR14-G2.pdf",
+      "date": null,
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMCWBR14-G2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCWBR14-G2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWG4005F  \nsources: [2][5][1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

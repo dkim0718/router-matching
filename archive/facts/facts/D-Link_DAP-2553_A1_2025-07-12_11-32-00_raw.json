@@ -1,0 +1,65 @@
+{
+  "id": "a2320ed0-4322-4500-b0d4-1d76f911cd19",
+  "model": "sonar-pro",
+  "created": 1752334320,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dap-2553-airpremier-n-dual-band-poe-access-point-reviewed/",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+    "https://wikidevi.wi-cat.ru/D-Link_DAP-2553_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link",
+      "date": "2020-05-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DAP-2553 AirPremier N Dual Band PoE Access Point ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/d-link-dap-2553-airpremier-n-dual-band-poe-access-point-reviewed/",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-2553 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DAP-2553_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP2553A1  \nsources: [1]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

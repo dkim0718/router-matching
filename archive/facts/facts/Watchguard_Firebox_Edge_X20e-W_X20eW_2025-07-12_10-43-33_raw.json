@@ -1,0 +1,65 @@
+{
+  "id": "c960023c-edce-4746-89db-dbdd80801f82",
+  "model": "sonar-pro",
+  "created": 1752331413,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 23,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/WatchGuard_Firebox_Edge_X20e-W",
+    "https://fcc.report/FCC-ID/Q6G-MF16S32E9W",
+    "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_Firebox_Edge_X20e-W",
+    "https://www.andovercg.com/datasheets/watchguard-edge-x55e-x20e-z10e-hardwareguide.pdf",
+    "https://fcc.report/FCC-ID/Q6G-XP2E6W/617667.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "WatchGuard Firebox Edge X20e-W - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/WatchGuard_Firebox_Edge_X20e-W",
+      "date": "2024-07-16",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "Q6G-MF16S32E9W - FCC ID",
+      "url": "https://fcc.report/FCC-ID/Q6G-MF16S32E9W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WatchGuard Firebox Edge X20e-W - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/WatchGuard_Firebox_Edge_X20e-W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Firebox X Edge e-Series Hardware Guide",
+      "url": "https://www.andovercg.com/datasheets/watchguard-edge-x55e-x20e-z10e-hardwareguide.pdf",
+      "date": "2008-10-13",
+      "last_updated": "2025-07-10"
+    },
+    {
+      "title": "[PDF] WatchGuard Firebox X Edge User Guide - FCC Report",
+      "url": "https://fcc.report/FCC-ID/Q6G-XP2E6W/617667.pdf",
+      "date": null,
+      "last_updated": "2024-07-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q6G-XP2E6W  \nsources: ; [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

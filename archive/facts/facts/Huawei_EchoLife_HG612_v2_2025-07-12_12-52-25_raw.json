@@ -1,0 +1,65 @@
+{
+  "id": "d82ee276-363e-48e8-886a-eb571dfc6dc5",
+  "model": "sonar-pro",
+  "created": 1752339145,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://kitz.co.uk/routers/hg612unlock.htm",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://support.aa.net.uk/Router_-_EchoLife_HG612",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Huawei_EchoLife_HG612_v2"
+  ],
+  "search_results": [
+    {
+      "title": "Huawei HG612 FTTC Modem & Line Stats",
+      "url": "https://kitz.co.uk/routers/hg612unlock.htm",
+      "date": null,
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Router - EchoLife HG612 - AAISP Support Site",
+      "url": "https://support.aa.net.uk/Router_-_EchoLife_HG612",
+      "date": "2021-11-11",
+      "last_updated": "2025-06-02"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Huawei EchoLife HG612 v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Huawei_EchoLife_HG612_v2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QISHG612\n\nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

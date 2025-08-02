@@ -1,0 +1,65 @@
+{
+  "id": "ccf2e9e6-82bf-45f8-8eb3-7c8c725f18ef",
+  "model": "sonar-pro",
+  "created": 1752332577,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 18,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dovado",
+    "https://wikidevi.wi-cat.ru/List_of_OpenWrt_firmware_supported_devices",
+    "https://wdi.rfwel.com/wireless-devices-info/?page=29&category=cellular-routers-gateways"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID Search",
+      "url": "https://fccid.io",
+      "date": "2025-01-29",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Dovado",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Dovado",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of OpenWrt firmware supported devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_OpenWrt_firmware_supported_devices",
+      "date": "2021-03-08",
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "Wireless Devices Information Database | Rfwel WDI",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/?page=29&category=cellular-routers-gateways",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [4][3][1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "62bcee49-5272-4ab5-9e06-05023bdf609b",
+  "model": "sonar-pro",
+  "created": 1752333017,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/TE7WR1042ND/Letter/TL-WR1042ND-FCC-Authorization-Letter-1641924",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://fccid.io/TE7WR1042ND/Internal-Photos/TL-WR1042ND-Intphoto-1641929",
+    "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR1042ND"
+  ],
+  "search_results": [
+    {
+      "title": "TP-Link Technologies 300Mbps Wireless N Gigabit Router - FCC ID",
+      "url": "https://fccid.io/TE7WR1042ND/Letter/TL-WR1042ND-FCC-Authorization-Letter-1641924",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TP-Link Technologies 300Mbps Wireless N Gigabit Router - FCC ID",
+      "url": "https://fccid.io/TE7WR1042ND/Internal-Photos/TL-WR1042ND-Intphoto-1641929",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TP-LINK_PCB_ID",
+      "date": "2024-07-19",
+      "last_updated": "2025-05-16"
+    },
+    {
+      "title": "TP-LINK TL-WR1042ND - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR1042ND",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR1042ND  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

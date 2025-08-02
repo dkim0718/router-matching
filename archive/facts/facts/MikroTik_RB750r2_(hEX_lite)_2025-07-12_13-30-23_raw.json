@@ -1,0 +1,65 @@
+{
+  "id": "f8ed4d5e-6d8b-455b-b927-c392d7be2f47",
+  "model": "sonar-pro",
+  "created": 1752341423,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 16,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.mikrotik-store.eu/en/mikrotik-rb750r2-hex-lite",
+    "https://www.streakwave.com/mikrotik-rb750r2-hex-lite-850mhz-64mb-5xlan-soho-l4",
+    "https://mikrotik.com/product/RB750r2",
+    "https://help.mikrotik.com/docs/spaces/QG/pages/247169272/Quick+Guide+G1-d",
+    "https://openwrt.org/toh/mikrotik/rb750_r2"
+  ],
+  "search_results": [
+    {
+      "title": "MikroTik RB750r2 - hEX lite",
+      "url": "https://www.mikrotik-store.eu/en/mikrotik-rb750r2-hex-lite",
+      "date": "2023-07-18",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "MikroTik RB750r2 hEX lite 850MHz 64MB 5xLAN SOHO L4",
+      "url": "https://www.streakwave.com/mikrotik-rb750r2-hex-lite-850mhz-64mb-5xlan-soho-l4",
+      "date": null,
+      "last_updated": "2024-02-24"
+    },
+    {
+      "title": "hEX lite - MikroTik Routers and Wireless - Products",
+      "url": "https://mikrotik.com/product/RB750r2",
+      "date": null,
+      "last_updated": "2025-06-03"
+    },
+    {
+      "title": "Quick Guide G1-d - Quick Guides - MikroTik Documentation",
+      "url": "https://help.mikrotik.com/docs/spaces/QG/pages/247169272/Quick+Guide+G1-d",
+      "date": "2025-04-23",
+      "last_updated": "2025-05-26"
+    },
+    {
+      "title": "[OpenWrt Wiki] MikroTik RouterBoard RB750r2 (hEX lite)",
+      "url": "https://openwrt.org/toh/mikrotik/rb750_r2",
+      "date": "2024-02-12",
+      "last_updated": "2025-04-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TV7RB750R2  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

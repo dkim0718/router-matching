@@ -1,0 +1,65 @@
+{
+  "id": "6d594c66-07ee-48d3-ab82-bae768cf78b9",
+  "model": "sonar-pro",
+  "created": 1752333019,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2750U",
+    "https://www.hardreset.info/devices/d-link/d-link-dsl-2740e-rev-v1/faq/default-password/default-password/",
+    "https://fcc.report/FCC-ID/KA2SL2750EV1/2294437.pdf",
+    "https://deviwiki.com/wiki/D-Link_DSL-2640_series",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2750U - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2750U",
+      "date": "2020-08-24",
+      "last_updated": "2025-01-12"
+    },
+    {
+      "title": "D-LINK DSL-2740E rev V1 Default Password, How To",
+      "url": "https://www.hardreset.info/devices/d-link/d-link-dsl-2740e-rev-v1/faq/default-password/default-password/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC RF EXPOSURE REPORT",
+      "url": "https://fcc.report/FCC-ID/KA2SL2750EV1/2294437.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSL-2640 series - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DSL-2640_series",
+      "date": "2016-11-22",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2SL2750EV1\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

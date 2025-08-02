@@ -1,0 +1,65 @@
+{
+  "id": "54a33df4-91cd-48d2-93f3-5feddfb1e052",
+  "model": "sonar-pro",
+  "created": 1752334686,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_R7900P",
+    "https://wikidevi.wi-cat.ru/Netgear_R8000P",
+    "https://fcc.report/FCC-ID/PY323400615",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fccid.io/NCC/CCAF15LP0360T9"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear R7900P - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_R7900P",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear R8000P - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_R8000P",
+      "date": "2019-07-05",
+      "last_updated": "2024-11-21"
+    },
+    {
+      "title": "PY323400615 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY323400615",
+      "date": "2024-07-22",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "NETGEAR R8000 NCC CCAF15LP0360T9 - FCC ID",
+      "url": "https://fccid.io/NCC/CCAF15LP0360T9",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316400363  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

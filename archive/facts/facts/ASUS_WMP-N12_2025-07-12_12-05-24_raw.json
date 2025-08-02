@@ -1,0 +1,65 @@
+{
+  "id": "7455f253-078e-4f74-931b-0279e849964d",
+  "model": "sonar-pro",
+  "created": 1752336324,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 16,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-N12_rev_C1",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_WMP-N12",
+    "https://fcc.report/FCC-ID/MSQ-RTBE6M00",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N12 rev C1",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-N12_rev_C1",
+      "date": "2022-09-17",
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS WMP-N12 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_WMP-N12",
+      "date": "2015-10-12",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "MSQ-RTBE6M00 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTBE6M00",
+      "date": "2024-07-22",
+      "last_updated": "2025-04-21"
+    },
+    {
+      "title": "ASUS PCB ID - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+      "date": "2021-02-17",
+      "last_updated": "2025-06-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-WMPR300  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

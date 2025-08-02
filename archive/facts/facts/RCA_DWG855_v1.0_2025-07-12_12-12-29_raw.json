@@ -1,0 +1,65 @@
+{
+  "id": "d861f4ef-2e3e-4470-bd6b-9f340c5f25af",
+  "model": "sonar-pro",
+  "created": 1752336749,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/RCA_DWG855_v2.1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Thomson_TWG850-4U",
+    "https://techinfodepot.shoutwiki.com/wiki/Askey",
+    "https://www.speedguide.net/routers/technicolor-thomson-dwg855-wireless-voip-cable-876"
+  ],
+  "search_results": [
+    {
+      "title": "RCA DWG855 v2.1",
+      "url": "https://wikidevi.wi-cat.ru/RCA_DWG855_v2.1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Thomson TWG850-4U",
+      "url": "https://deviwiki.com/wiki/Thomson_TWG850-4U",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Askey - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Askey",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SG :: Technicolor / Thomson DWG855 Cable Gateway",
+      "url": "https://www.speedguide.net/routers/technicolor-thomson-dwg855-wireless-voip-cable-876",
+      "date": "2010-02-17",
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8NDWG855  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "55f36811-5814-4ee4-bbb1-ae4dff6e61c6",
+  "model": "sonar-pro",
+  "created": 1752337600,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 97,
+    "total_tokens": 158,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/A3LSMG736B",
+    "https://www.youtube.com/watch?v=GKuG9CYM014",
+    "https://fccid.io/E2XSM30P",
+    "https://r2.community.samsung.com/t5/Galaxy-A/FCC-ID-Number/td-p/8097145",
+    "https://device.report/fccid/A3LMG14H3020"
+  ],
+  "search_results": [
+    {
+      "title": "Samsung Electronics Mobile Phone SMG736B FCC ID A3LSMG736B",
+      "url": "https://fccid.io/A3LSMG736B",
+      "date": "2022-06-02",
+      "last_updated": "2024-12-09"
+    },
+    {
+      "title": "How to Locate FCC Certification in SAMSUNG Galaxy S21+",
+      "url": "https://www.youtube.com/watch?v=GKuG9CYM014",
+      "date": null,
+      "last_updated": "2023-12-29"
+    },
+    {
+      "title": "FCC ID E2XSM30P WIRELESS PRESENTER MOUSE by Samsung ...",
+      "url": "https://fccid.io/E2XSM30P",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number",
+      "url": "https://r2.community.samsung.com/t5/Galaxy-A/FCC-ID-Number/td-p/8097145",
+      "date": "2021-04-27",
+      "last_updated": "2025-02-08"
+    },
+    {
+      "title": "Microwave Oven - device.report",
+      "url": "https://device.report/fccid/A3LMG14H3020",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [1][5]\n\nThe search results do not contain an FCC ID specifically for the Samsung SMT-G3020. Most provided FCC IDs are for different Samsung models or unrelated products. If you require the FCC ID for regulatory or import purposes, it may be found on the device label itself or in the \"About Phone\" > \"Status Information\" section in the device's settings, but no direct match is available in the current results."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

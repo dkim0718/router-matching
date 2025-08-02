@@ -1,0 +1,65 @@
+{
+  "id": "e386805e-77be-4ce6-a604-32891ae00516",
+  "model": "sonar-pro",
+  "created": 1752335097,
+  "usage": {
+    "prompt_tokens": 75,
+    "completion_tokens": 18,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://blog.danman.eu/lede-added-support-for-kimax-u25awf-h1/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/MediaTek_MT7620",
+    "https://techinfodepot.shoutwiki.com/wiki/Kimax_KI-U25AWF",
+    "https://deviwiki.com/wiki/MediaTek_MT7620"
+  ],
+  "search_results": [
+    {
+      "title": "LEDE: added support for Kimax U25AWF-H1 - danman's blog",
+      "url": "https://blog.danman.eu/lede-added-support-for-kimax-u25awf-h1/",
+      "date": "2017-10-14",
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "MediaTek MT7620",
+      "url": "https://wikidevi.wi-cat.ru/MediaTek_MT7620",
+      "date": "2019-05-05",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "Kimax KI-U25AWF - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Kimax_KI-U25AWF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MediaTek MT7620 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/MediaTek_MT7620",
+      "date": "2021-09-24",
+      "last_updated": "2025-05-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

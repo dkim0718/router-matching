@@ -1,0 +1,65 @@
+{
+  "id": "6bd6464a-c7ca-4696-a21c-0ad515b4f106",
+  "model": "sonar-pro",
+  "created": 1752337629,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 14,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://fccid.io/PY320100490",
+    "https://fcc.report/FCC-ID/PY314100257",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://fcc.report/FCC-ID/PY310200135"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "FCC ID PY320100490 Nighthawk AX4 AX3000 4-Stream WiFi ...",
+      "url": "https://fccid.io/PY320100490",
+      "date": "2020-07-24",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "PY314100257 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY314100257",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PY310200135 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY310200135",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY308400076  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

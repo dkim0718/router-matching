@@ -1,0 +1,65 @@
+{
+  "id": "63d68ff5-0427-4cf9-b32c-4ff159ee84c4",
+  "model": "sonar-pro",
+  "created": 1752343545,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Inventel_Livebox_1_DV4210",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://aparcar.org/openwrt-devices/devices/inventel_livebox1_dv4210/",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Inventel_Livebox_1.2(Mini)_BlueDSL_8G"
+  ],
+  "search_results": [
+    {
+      "title": "Inventel Livebox 1 DV4210 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Inventel_Livebox_1_DV4210",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Info about inventel_livebox1_dv4210 | OpenWrt devices",
+      "url": "https://aparcar.org/openwrt-devices/devices/inventel_livebox1_dv4210/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Inventel Livebox 1.2(Mini) BlueDSL 8G - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Inventel_Livebox_1.2(Mini)_BlueDSL_8G",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none specified  \nsources: [1][5][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b3bd0ab4-4dd5-45a2-a9e0-45494788abaa",
+  "model": "sonar-pro",
+  "created": 1752341702,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/T58DL4305R",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://fccid.io/T58DL4322R1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis_DL4305D"
+  ],
+  "search_results": [
+    {
+      "title": "T58DL4305R - FCC ID",
+      "url": "https://fcc.report/FCC-ID/T58DL4305R",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID T58DL4322R1 300Mpbs Wireless N ADSL2+ Modem ...",
+      "url": "https://fccid.io/T58DL4322R1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Netis DL4305D - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis_DL4305D",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T58DL4305R  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

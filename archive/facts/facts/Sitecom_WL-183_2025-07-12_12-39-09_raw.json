@@ -1,0 +1,65 @@
+{
+  "id": "69f25352-4b9d-4d35-b89c-8d5f8d2fa439",
+  "model": "sonar-pro",
+  "created": 1752338349,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 34,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://portforward.com/sitecom/passwords/",
+    "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-183"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Sitecom",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Sitecom",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Sitecom Passwords - Port Forward",
+      "url": "https://portforward.com/sitecom/passwords/",
+      "date": "2024-11-05",
+      "last_updated": "2024-11-23"
+    },
+    {
+      "title": "Sitecom WL-183 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Sitecom_WL-183",
+      "date": "2010-11-21",
+      "last_updated": "2025-06-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not specified or not found in available public records for the Sitecom WL-183[5][1].  \nsources: [5]; [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "45ab490f-9889-4ca3-9ae6-3c8502f1e4e3",
+  "model": "sonar-pro",
+  "created": 1752333023,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 91,
+    "total_tokens": 156,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2740B_rev_F1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2740B_rev_E1",
+    "https://manuals.plus/m/12712c1274cf133988988935a1a807cffb6714c84326006be101c8199eaadabd.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2740B_rev_F1",
+    "https://aparcar.org/openwrt-devices/devices/d-link_dsl-2740u_c2/"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-2740B rev F1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2740B_rev_F1",
+      "date": "2024-01-20",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "D-Link DSL-2740B rev E1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2740B_rev_E1",
+      "date": "2025-05-03",
+      "last_updated": null
+    },
+    {
+      "title": "Table of Content D-Link DSL-2740U User Manual 1",
+      "url": "https://manuals.plus/m/12712c1274cf133988988935a1a807cffb6714c84326006be101c8199eaadabd.pdf",
+      "date": null,
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "D-Link DSL-2740B rev F1 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSL-2740B_rev_F1",
+      "date": "2014-04-01",
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "Info about d-link_dsl-2740u_c2 | OpenWrt devices - aparcar",
+      "url": "https://aparcar.org/openwrt-devices/devices/d-link_dsl-2740u_c2/",
+      "date": "2018-06-02",
+      "last_updated": "2024-12-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the provided sources. However, the D-Link DSL-2740U C2 is identified as having identical hardware to the DSL-2740B C2, which is closely related to the DSL-2740B (rev F1) whose FCCID is KA2SL2740BF1[5][2][4][1].\n\nsources: [5]; [2]; [4]; [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "65b26e6b-ac34-48c0-bcaf-7fb513685315",
+  "model": "sonar-pro",
+  "created": 1752337096,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 100,
+    "total_tokens": 159,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.shhangou.com/author/admin/page/660/",
+    "https://xmws001.jdzj.com/supplyinfo-3-43410568.html",
+    "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Delta_Networks"
+  ],
+  "search_results": [
+    {
+      "title": "admin - 660/880 - \u4e0a\u6d77\u822a\u6b27\u673a\u7535\u8bbe\u5907\u6709\u9650\u516c\u53f8",
+      "url": "https://www.shhangou.com/author/admin/page/660/",
+      "date": "2025-05-02",
+      "last_updated": "2025-06-08"
+    },
+    {
+      "title": "\u5a01\u5c14\u514b\u68ee\u8c03\u8282\u5668\u4fee\u7406\u5305RRP-95-733 - \u53a6\u95e8\u4e07\u53cc\u8d38\u6613\u6709\u9650\u516c\u53f8",
+      "url": "https://xmws001.jdzj.com/supplyinfo-3-43410568.html",
+      "date": "2025-04-03",
+      "last_updated": "2025-04-04"
+    },
+    {
+      "title": "Netgear PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_PCB_ID",
+      "date": "2025-03-01",
+      "last_updated": "2025-03-19"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Delta Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Delta_Networks",
+      "date": "2020-09-27",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine from search results.\n\nsources: [3][4]\n\nNone of the provided search results explicitly confirm the FCCID for the BCM BR-N150 device. The references to Broadcom (BCM) and similar network equipment in the results do not specifically match the model BR-N150, nor do they provide concrete FCCID information for this exact device. If you require the FCCID, you may need to check the physical label on the device or consult the manufacturer's documentation directly."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

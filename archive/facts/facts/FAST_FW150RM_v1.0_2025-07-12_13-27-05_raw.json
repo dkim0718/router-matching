@@ -1,0 +1,65 @@
+{
+  "id": "280752d3-ac69-4ee7-9553-04de58071d90",
+  "model": "sonar-pro",
+  "created": 1752341225,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 100,
+    "total_tokens": 163,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.router-reset.com/info/FAST/FW150RM-v10",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Atheros_AR9331",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/FAST_FW150RM_v1.0"
+  ],
+  "search_results": [
+    {
+      "title": "FAST FW150RM v1.0 Default Password & Login, and ... - RouterReset",
+      "url": "https://www.router-reset.com/info/FAST/FW150RM-v10",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Atheros AR9331 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Atheros_AR9331",
+      "date": "2021-03-19",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FAST FW150RM v1.0 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/FAST_FW150RM_v1.0",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found in provided sources\n\nsources: [1][3][5]\n\nNone of the provided search results list an explicit FCCID for the FAST FW150RM v1.0 device. The references indicate its chipset and similarity to devices such as the TP-LINK TL-WR700N, but do not confirm a specific FCCID. To determine the FCCID, you may need to check the device label physically or search the FCC database using the manufacturer's details[2]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

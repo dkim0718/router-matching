@@ -1,0 +1,65 @@
+{
+  "id": "9234eabc-7f20-4bfe-9a19-4d3bd7f49c56",
+  "model": "sonar-pro",
+  "created": 1752343582,
+  "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 12,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.olimex.com/Products/OLinuXino/RT5350F/RT5350F-OLinuXino/resources/RTF5350F-OLinuXino-UM.pdf",
+    "https://www.tme.eu/en/details/rt5350f-olx-evb/single-board-computers/olimex/rt5350f-olinuxino-evb/",
+    "https://techinfodepot.shoutwiki.com/wiki/Olimex_RT5350F-OLinuXino-EVB_rev_A",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.olimex.com/Products/OLinuXino/RT5350F/RT5350F-OLinuXino/open-source-hardware"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RT5350F-OLinuXino - USER'S MANUAL - Olimex",
+      "url": "https://www.olimex.com/Products/OLinuXino/RT5350F/RT5350F-OLinuXino/resources/RTF5350F-OLinuXino-UM.pdf",
+      "date": "2017-06-07",
+      "last_updated": "2025-06-27"
+    },
+    {
+      "title": "RT5350F-OLINUXINO-EVB OLIMEX - Single-board computer",
+      "url": "https://www.tme.eu/en/details/rt5350f-olx-evb/single-board-computers/olimex/rt5350f-olinuxino-evb/",
+      "date": "2024-11-25",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "Olimex RT5350F-OLinuXino-EVB rev A - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Olimex_RT5350F-OLinuXino-EVB_rev_A",
+      "date": "2022-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "RT5350F-OLinuXino - Open Source Hardware Board - Olimex",
+      "url": "https://www.olimex.com/Products/OLinuXino/RT5350F/RT5350F-OLinuXino/open-source-hardware",
+      "date": null,
+      "last_updated": "2025-02-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

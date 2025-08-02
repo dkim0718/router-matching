@@ -1,0 +1,65 @@
+{
+  "id": "918916b5-4b88-4098-80a7-02df6adc0b41",
+  "model": "sonar-pro",
+  "created": 1752331409,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 21,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/ZTT-AP300/Label/Label-1680748",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Amped_Wireless_AP300",
+    "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Amped_Wireless",
+    "https://ampedwireless.com/ap300.html?support"
+  ],
+  "search_results": [
+    {
+      "title": "AP300 ROUTER Label Diagram IC LABEL Amped Wireless - FCC ID",
+      "url": "https://fccid.io/ZTT-AP300/Label/Label-1680748",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Amped Wireless AP300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Amped_Wireless_AP300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WikiDevi.Wi-Cat.RU:Network/Hardware Specific/Amped Wireless ...",
+      "url": "https://wikidevi.wi-cat.ru/WikiDevi.Wi-Cat.RU:Network/Hardware_Specific/Amped_Wireless",
+      "date": "2021-01-03",
+      "last_updated": null
+    },
+    {
+      "title": "High Power Wireless-300N Smart Access Point",
+      "url": "https://ampedwireless.com/ap300.html?support",
+      "date": "2011-01-01",
+      "last_updated": "2025-05-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: ZTT-AP300  \nsources: [1];[3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

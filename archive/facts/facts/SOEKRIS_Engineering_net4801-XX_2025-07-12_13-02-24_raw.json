@@ -1,0 +1,65 @@
+{
+  "id": "cefe73ed-7e46-479c-bde3-7391adaccfbd",
+  "model": "sonar-pro",
+  "created": 1752339744,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 126,
+    "total_tokens": 191,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://infodepot.fandom.com/wiki/Soekris_Engineering_net4801-XX",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+    "https://manualzz.com/doc/965748/mikrotik-routeros-user-guide",
+    "https://strugglers.net/posts/2024/farewell-soekris-old-friend/"
+  ],
+  "search_results": [
+    {
+      "title": "Soekris Engineering net4801-XX - InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Soekris_Engineering_net4801-XX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Supported Devices Needing Activation - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_Needing_Activation",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Mikrotik RouterOS Guide: AI Chat & PDF Access - Manualzz",
+      "url": "https://manualzz.com/doc/965748/mikrotik-routeros-user-guide",
+      "date": "2013-04-01",
+      "last_updated": "2025-02-25"
+    },
+    {
+      "title": "Farewell Soekris, old friend - strugglers.net",
+      "url": "https://strugglers.net/posts/2024/farewell-soekris-old-friend/",
+      "date": "2024-01-05",
+      "last_updated": "2024-08-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available  \nsources: [1][3][5]\n\nThe provided search results do not contain a valid FCC ID for the SOEKRIS Engineering net4801-XX device. Multiple sources specifically list the FCC ID field as unknown or blank for this model[1][3], and there is no evidence in the results that the net4801-XX ever received an FCC ID directly. It is possible that since the net4801-XX itself does not have integrated wireless capabilities, any FCC ID would be associated with optional wireless modules installed in its mini-PCI slots, not the main unit itself."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

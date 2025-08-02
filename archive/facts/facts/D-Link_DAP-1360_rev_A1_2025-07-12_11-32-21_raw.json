@@ -1,0 +1,65 @@
+{
+  "id": "22be4f1c-dac6-4c65-af84-60f4e7339443",
+  "model": "sonar-pro",
+  "created": 1752334341,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 20,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/uk/en/products/dap-1360-wireless-n-open-source-access-point-router",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+    "https://www.dlink.com/me/sr/products/dap-1360-wireless-n-open-source-access-point-router",
+    "https://deviwiki.com/wiki/D-Link_DAP-1360_rev_C1",
+    "https://wikidevi.wi-cat.ru/D-Link_DAP-1360_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "DAP-1360 Wireless N Range Extender | D-Link UK",
+      "url": "https://www.dlink.com/uk/en/products/dap-1360-wireless-n-open-source-access-point-router",
+      "date": null,
+      "last_updated": "2025-05-14"
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DAP-1360 Wireless N Range Extender - D-Link",
+      "url": "https://www.dlink.com/me/sr/products/dap-1360-wireless-n-open-source-access-point-router",
+      "date": null,
+      "last_updated": "2025-04-25"
+    },
+    {
+      "title": "D-Link DAP-1360 rev C1",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-1360_rev_C1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-1360 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DAP-1360_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP1360A1  \nsources: [2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

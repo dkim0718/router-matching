@@ -1,0 +1,65 @@
+{
+  "id": "1516fe8c-8387-4f7a-9096-2649c578fd76",
+  "model": "sonar-pro",
+  "created": 1752332245,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 14,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://fccid.io/PY3WG102",
+    "https://fccid.io/PY3WG102/Label/ID-Label-and-Location-486083",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=caJsfiZT_K8"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Netgear Incorporated ProSafe 802.11g Wireless Access Point WG102",
+      "url": "https://fccid.io/PY3WG102",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear orporated ProSafe 802.11g Wireless Access Point - FCC ID",
+      "url": "https://fccid.io/PY3WG102/Label/ID-Label-and-Location-486083",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Serial Number and Model of Your Netgear Router | Where to Find",
+      "url": "https://www.youtube.com/watch?v=caJsfiZT_K8",
+      "date": "2025-01-18",
+      "last_updated": "2025-02-10"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY3WE102  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

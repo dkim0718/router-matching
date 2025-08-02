@@ -1,0 +1,65 @@
+{
+  "id": "39be4fe1-48a4-400d-9f3d-50af212b4898",
+  "model": "sonar-pro",
+  "created": 1752333217,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 25,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Billion_BiPAC_6300VNOZ",
+    "https://fcc.report/FCC-ID/QI3BIL-6300VNOZ/2132317.pdf",
+    "https://fcc.report/FCC-ID/QI3BIL-6300VNOZ/2324541.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/billion-electric/bil-4500vnoz"
+  ],
+  "search_results": [
+    {
+      "title": "Billion BiPAC 6300VNOZ",
+      "url": "https://deviwiki.com/wiki/Billion_BiPAC_6300VNOZ",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC 47 CFR PART 15 SUBPART C AND ANSI C63.4 ... - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QI3BIL-6300VNOZ/2132317.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "4G/LTE VoIP Wireless-N VPN Broadband Router Billion / BiPAC ...",
+      "url": "https://fcc.report/FCC-ID/QI3BIL-6300VNOZ/2324541.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Billion Electric Co., Ltd. BIL 4500VNOZ",
+      "url": "https://device.report/billion-electric/bil-4500vnoz",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3BIL-6300VNOZ  \nsources: [1][2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

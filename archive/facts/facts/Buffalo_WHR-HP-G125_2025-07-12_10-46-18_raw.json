@@ -1,0 +1,65 @@
+{
+  "id": "3c8225d1-3837-46fd-b6f6-8243c9b84312",
+  "model": "sonar-pro",
+  "created": 1752331578,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 29,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WHR-G125",
+    "https://wikidevi.wi-cat.ru/Buffalo",
+    "https://github.com/mirror/dd-wrt/blob/master/src/router/shared/utils.h",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://device.report/buffalo/whr-g125"
+  ],
+  "search_results": [
+    {
+      "title": "Buffalo WHR-G125 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Buffalo_WHR-G125",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Buffalo - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Buffalo",
+      "date": "2022-12-03",
+      "last_updated": "2025-03-21"
+    },
+    {
+      "title": "dd-wrt/src/router/shared/utils.h at master - GitHub",
+      "url": "https://github.com/mirror/dd-wrt/blob/master/src/router/shared/utils.h",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "BUFFALO AirStation WHR-G125 - device.report",
+      "url": "https://device.report/buffalo/whr-g125",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: FDI-09101584-0; FDI-09101588-0  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "96d4fcee-5498-46a9-89dd-0b7a29a22bdb",
+  "model": "sonar-pro",
+  "created": 1752331444,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/LDKDPC3939DECT",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_DPC3940CMAD",
+    "https://wdi.rfwel.com/wireless-devices-info/cisco-dpc3929cad/",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_DPC3929CMAD"
+  ],
+  "search_results": [
+    {
+      "title": "ldkdpc3939dect - FCC ID",
+      "url": "https://fcc.report/FCC-ID/LDKDPC3939DECT",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Toll for check FCC ID",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "Cisco DPC3940CMAD - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_DPC3940CMAD",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco DPC3929CAD - Wireless Devices - Rfwel Engineering",
+      "url": "https://wdi.rfwel.com/wireless-devices-info/cisco-dpc3929cad/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Cisco DPC3929CMAD - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_DPC3929CMAD",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUIDPC3929CM  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

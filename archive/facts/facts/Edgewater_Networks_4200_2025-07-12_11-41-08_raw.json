@@ -1,0 +1,65 @@
+{
+  "id": "923008df-0bc5-473c-8e22-33af1fe04693",
+  "model": "sonar-pro",
+  "created": 1752334868,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 12,
+    "total_tokens": 73,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Edgewater_Networks_EdgeMarc_4200",
+    "https://fccid.io/QXO-4200/Test-Report/DFS-report-2973862",
+    "https://www.govinfo.gov/content/pkg/GPO-FCC-Rcd-V38No6/pdf/GPO-FCC-Rcd-V38No6.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/atxewc24gwfr1"
+  ],
+  "search_results": [
+    {
+      "title": "Edgewater Networks EdgeMarc 4200 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edgewater_Networks_EdgeMarc_4200",
+      "date": "2021-02-14",
+      "last_updated": null
+    },
+    {
+      "title": "4200 Wireless 802.11 ac/a + b/g/n Access Point Test Report DFS ...",
+      "url": "https://fccid.io/QXO-4200/Test-Report/DFS-report-2973862",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC Record - GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-FCC-Rcd-V38No6/pdf/GPO-FCC-Rcd-V38No6.pdf",
+      "date": "2023-06-08",
+      "last_updated": "2024-05-31"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "FCC ID atxewc24gwfr1",
+      "url": "https://fcc.report/FCC-ID/atxewc24gwfr1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: none available  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

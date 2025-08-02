@@ -1,0 +1,65 @@
+{
+  "id": "4807d3d4-5fdb-4235-889e-f0ad6682538f",
+  "model": "sonar-pro",
+  "created": 1752332388,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 31,
+    "total_tokens": 94,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Enterasys_WS-AP3660",
+    "https://wikidevi.wi-cat.ru/Extreme_Networks_AP3825i",
+    "https://fcc.report/FCC-ID/QXO-OAP36B/1736853.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/QXO-OAP36C/1838594.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Enterasys WS-AP3660 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Enterasys_WS-AP3660",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Extreme Networks AP3825i - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Extreme_Networks_AP3825i",
+      "date": "2022-09-24",
+      "last_updated": "2024-11-15"
+    },
+    {
+      "title": "FCC ID: QXO-OAP36B and IC: 4138AOAP36B Enterasys",
+      "url": "https://fcc.report/FCC-ID/QXO-OAP36B/1736853.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Enterasys Wireless Outdoor Access Point WS-AP3660 ...",
+      "url": "https://fcc.report/FCC-ID/QXO-OAP36C/1838594.pdf",
+      "date": null,
+      "last_updated": "2025-05-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QXO-OAP36C; QXO-OAP36B  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

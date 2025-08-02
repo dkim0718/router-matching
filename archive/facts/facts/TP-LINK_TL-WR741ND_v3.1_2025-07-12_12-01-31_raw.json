@@ -1,0 +1,65 @@
+{
+  "id": "2f2ead74-09b5-4ec4-bc89-115e744c7e1f",
+  "model": "sonar-pro",
+  "created": 1752336091,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 78,
+    "total_tokens": 145,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v3.1",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v4.3",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR741ND_v3.1",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR741ND_v1.9",
+    "https://openwrt.org/toh/tp-link/tl-wr741nd"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR741ND v3.1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v3.1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR741ND v4.3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR741ND_v4.3",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "TP-LINK TL-WR741ND v3.1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR741ND_v3.1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR741ND v1.9 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR741ND_v1.9",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "[OpenWrt Wiki] TP-Link TL-WR741ND",
+      "url": "https://openwrt.org/toh/tp-link/tl-wr741nd",
+      "date": "2024-02-12",
+      "last_updated": "2025-05-19"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR741NDV2\n\nSources: \nWikidevi.Wi-Cat.RU[1]; DeviWiki (ex WikiDevi)[3]; OpenWrt Wiki (for earlier remark: though listing v2.4 and v3.1 similarly, primary sources for v3.1 specify TE7WR741NDV2)[5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

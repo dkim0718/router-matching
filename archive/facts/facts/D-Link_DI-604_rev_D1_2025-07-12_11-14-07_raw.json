@@ -1,0 +1,65 @@
+{
+  "id": "dbb466fe-9b5d-454f-bf6c-7f2b3eaa6d88",
+  "model": "sonar-pro",
+  "created": 1752333247,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 110,
+    "total_tokens": 174,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DI-604",
+    "https://ftp.dlink.ru/pub/Router/DI-604/Description/di604_manual_203.pdf",
+    "https://fcc.report/FCC-ID/XMR201906EM06A/4229588.pdf",
+    "https://fccid.io/document.php?id=1047072"
+  ],
+  "search_results": [
+    {
+      "title": "DI-604 IP Router for DSL/Cable Modems with 4-Port 10 ... - D-Link",
+      "url": "https://www.dlink.com/uk/en/products/di-604-4-port-broadband-router",
+      "date": null,
+      "last_updated": "2025-05-20"
+    },
+    {
+      "title": "D-Link DI-604 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DI-604",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Express EtherNetwork DI-604 - D-Link",
+      "url": "https://ftp.dlink.ru/pub/Router/DI-604/Description/di604_manual_203.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] EM06 Hardware Design - FCC Report",
+      "url": "https://fcc.report/FCC-ID/XMR201906EM06A/4229588.pdf",
+      "date": null,
+      "last_updated": "2025-02-25"
+    },
+    {
+      "title": "DIR605B1 Wireless N Router Label Diagram FCC LABEL ...",
+      "url": "https://fccid.io/document.php?id=1047072",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: The specific FCCID for the D-Link DI-604 rev D1 is not directly stated in the provided search results. However, based on common D-Link FCCID formats for similar products and the manufacturer (AMIT), the most likely FCCID is **KA2DI604D1** or **KA2DI604**. For absolute confirmation, you would need to check the physical label on the device or official FCC documentation, as it is not explicitly listed in the search results[2].\n\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

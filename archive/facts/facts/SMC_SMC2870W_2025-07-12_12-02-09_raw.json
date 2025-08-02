@@ -1,0 +1,65 @@
+{
+  "id": "d20fe744-8c35-465e-8cba-7d4f613e0c49",
+  "model": "sonar-pro",
+  "created": 1752336129,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 22,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/SMC_SMC2870W",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://www.scribd.com/document/240559074/Smc2870w-Mn",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/AirVast_WN360g"
+  ],
+  "search_results": [
+    {
+      "title": "SMC SMC2870W - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMC2870W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Smc2870w MN | PDF | Wireless Lan | Computer Network - Scribd",
+      "url": "https://www.scribd.com/document/240559074/Smc2870w-Mn",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AirVast WN360g - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/AirVast_WN360g",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QDWWN360G  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

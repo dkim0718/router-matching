@@ -1,0 +1,65 @@
+{
+  "id": "06846299-4a84-43dd-9e07-be9e93bf6156",
+  "model": "sonar-pro",
+  "created": 1752341640,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 34,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Siemens_Gigaset_SX762",
+    "https://techinfodepot.shoutwiki.com/wiki/Siemens_Gigaset_SX763",
+    "https://deviwiki.com/wiki/Siemens_Gigaset_SX763",
+    "https://fcc.report/FCC-ID/TVU-SX762-SX765-D",
+    "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/"
+  ],
+  "search_results": [
+    {
+      "title": "Siemens Gigaset SX762 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Siemens_Gigaset_SX762",
+      "date": "2021-12-22",
+      "last_updated": null
+    },
+    {
+      "title": "Siemens Gigaset SX763 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Siemens_Gigaset_SX763",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Siemens Gigaset SX763 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Siemens_Gigaset_SX763",
+      "date": "2019-07-05",
+      "last_updated": "2025-06-26"
+    },
+    {
+      "title": "FCC ID TVU-SX762-SX765-D",
+      "url": "https://fcc.report/FCC-ID/TVU-SX762-SX765-D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How To Search An FCC ID",
+      "url": "https://fccid.io/blog/2016/05/14/how-to-find-details-on-a-fcc-id/",
+      "date": null,
+      "last_updated": "2025-01-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TVU-SX762-SX765; TVU-SX762-SX765-D  \nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

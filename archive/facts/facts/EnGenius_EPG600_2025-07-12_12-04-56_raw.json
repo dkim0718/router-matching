@@ -1,0 +1,65 @@
+{
+  "id": "27b7909b-8675-4891-8080-a91c27f496a5",
+  "model": "sonar-pro",
+  "created": 1752336296,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EPG600",
+    "https://fcc.report/company/Engenius-Technologies",
+    "https://fccid.io/A8J-EAP600",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/A8J-EPG600/2158274.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius EPG600 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_EPG600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Technologies FCC Filings",
+      "url": "https://fcc.report/company/Engenius-Technologies",
+      "date": "2024-05-21",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "FCC ID A8J-EAP600 - EnGenius Technologies",
+      "url": "https://fccid.io/A8J-EAP600",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/A8J-EPG600/2158274.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-EPG600  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

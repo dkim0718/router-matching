@@ -1,0 +1,65 @@
+{
+  "id": "4e5ae4fa-7ef8-4aa0-b33f-d3fe0ff1fb3a",
+  "model": "sonar-pro",
+  "created": 1752340055,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 27,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-AC68UF",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC_series",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC68_series",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC68UF"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC68UF - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-AC68UF",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS RT-AC series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC68 series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC68_series",
+      "date": "2020-06-10",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS PCB ID",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "title": "ASUS RT-AC68UF - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC68UF",
+      "date": "2016-03-30",
+      "last_updated": "2025-03-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTAC68UV2  \nsources: [1]; [2]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

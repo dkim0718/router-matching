@@ -1,0 +1,65 @@
+{
+  "id": "9eb60988-a1dc-492a-87c1-080639bc6dd4",
+  "model": "sonar-pro",
+  "created": 1752332528,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 27,
+    "total_tokens": 93,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-655_rev_A1/A2",
+    "https://deviwiki.com/wiki/D-Link_DIR-855_rev_A1",
+    "https://fcc.report/FCC-ID/KA2DIR655A3/850273.pdf",
+    "https://wikidevi.wi-cat.ru/Ubicom",
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-655_rev_A3"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-655 rev A1/A2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-655_rev_A1/A2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-855 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-855_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] DIR-655 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/KA2DIR655A3/850273.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Ubicom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubicom",
+      "date": "2019-03-01",
+      "last_updated": "2025-06-28"
+    },
+    {
+      "title": "D-Link DIR-655 rev A3 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-655_rev_A3",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR635A1; PPD-AR5BMB71\nsources: [1][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

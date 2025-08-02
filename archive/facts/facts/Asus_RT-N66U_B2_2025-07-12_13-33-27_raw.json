@@ -1,0 +1,65 @@
+{
+  "id": "52f33d23-7c73-46f2-b74f-dd686b933cf4",
+  "model": "sonar-pro",
+  "created": 1752341607,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 19,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-N66U_C1",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC66U_B1",
+    "https://openwrt.org/toh/hwdata/asus/asus_rt-n66u_b1",
+    "https://www.linksysinfo.org/index.php?threads%2Fr6400v2-and-ac68u-ac66u-b1-files-for-testing.74879%2Fpage-6",
+    "https://fcc.report/FCC-ID/MSQ-RTN66U"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-N66U C1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-N66U_C1",
+      "date": null,
+      "last_updated": "2025-03-08"
+    },
+    {
+      "title": "ASUS RT-AC66U B1",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC66U_B1",
+      "date": "2022-09-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS RT-N66U B1, B2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/asus/asus_rt-n66u_b1",
+      "date": "2025-05-03",
+      "last_updated": "2025-04-07"
+    },
+    {
+      "title": "R6400v2 and AC68U/AC66U B1 Files for testing. | Page 6",
+      "url": "https://www.linksysinfo.org/index.php?threads%2Fr6400v2-and-ac68u-ac66u-b1-files-for-testing.74879%2Fpage-6",
+      "date": "2019-08-25",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID MSQ-RTN66U",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTN66U",
+      "date": "2014-07-17",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTN66U\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

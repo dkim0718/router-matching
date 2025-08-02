@@ -1,0 +1,65 @@
+{
+  "id": "32efedc7-896c-4785-9518-f0307566e773",
+  "model": "sonar-pro",
+  "created": 1752337280,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 24,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.bestbuy.com/site/insignia-infocast-8-internet-media-display-multi/9854795.p?skuId=9854795",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Chumby_8",
+    "https://techinfodepot.shoutwiki.com/wiki/Insignia_Infocast_NS-DP8CH",
+    "https://deviwiki.com/wiki/Chumby_8"
+  ],
+  "search_results": [
+    {
+      "title": "Insignia\u2122 - Infocast 8\" Internet Media Display - Multi",
+      "url": "https://www.bestbuy.com/site/insignia-infocast-8-internet-media-display-multi/9854795.p?skuId=9854795",
+      "date": "2022-11-15",
+      "last_updated": "2024-11-29"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Chumby 8 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Chumby_8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Insignia Infocast NS-DP8CH - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Insignia_Infocast_NS-DP8CH",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Chumby 8",
+      "url": "https://deviwiki.com/wiki/Chumby_8",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: N9ZNS-DP8CH  \nsources: [3]; [4]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

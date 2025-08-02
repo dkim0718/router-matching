@@ -1,0 +1,65 @@
+{
+  "id": "b7308bb6-34c1-4565-bf67-3904bfc026cc",
+  "model": "sonar-pro",
+  "created": 1752333469,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.tp-link.com/us/home-networking/powerline/tl-wpa7510-kit/",
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wa7510n_v1",
+    "https://fccid.io/TE7WPA7510/User-Manual/User-Manual-3469664",
+    "https://www.tp-link.com/ph/support/faq/46/",
+    "https://www.tp-link.com/hk/home-networking/powerline/tl-wpa7510-kit/"
+  ],
+  "search_results": [
+    {
+      "title": "TL-WPA7510 KIT | AV1000 Gigabit Powerline ac Wi-Fi Kit",
+      "url": "https://www.tp-link.com/us/home-networking/powerline/tl-wpa7510-kit/",
+      "date": "2025-06-09",
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "TP-Link TL-WA7510N v1 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wa7510n_v1",
+      "date": "2025-05-17",
+      "last_updated": "2025-01-03"
+    },
+    {
+      "title": "WPA7510 AC750 Wi-Fi Range Extender, AV1000 Powerline ...",
+      "url": "https://fccid.io/TE7WPA7510/User-Manual/User-Manual-3469664",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/ph/support/faq/46/",
+      "date": "2024-12-19",
+      "last_updated": "2025-04-09"
+    },
+    {
+      "title": "TL-WPA7510 KIT | AV1000 Gigabit Powerline ac Wi-Fi Kit",
+      "url": "https://www.tp-link.com/hk/home-networking/powerline/tl-wpa7510-kit/",
+      "date": "2024-12-30",
+      "last_updated": "2025-02-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WPA7510  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

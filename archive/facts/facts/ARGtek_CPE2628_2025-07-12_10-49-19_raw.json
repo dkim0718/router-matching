@@ -1,0 +1,65 @@
+{
+  "id": "5acd220d-288e-48a4-937a-be0b35f9ac61",
+  "model": "sonar-pro",
+  "created": 1752331759,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/ARGtek",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ARGtek_CPE2628",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/VYXWIFI-010/User-Manual/User-Manual-1401485"
+  ],
+  "search_results": [
+    {
+      "title": "ARGtek - TechInfoDepot",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/ARGtek",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ARGtek CPE2628 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ARGtek_CPE2628",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "WIFI-010 CPE 2628 User Manual 11a CPE ARGtek Communication .",
+      "url": "https://fccid.io/VYXWIFI-010/User-Manual/User-Manual-1401485",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VYXWIFI-010\nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

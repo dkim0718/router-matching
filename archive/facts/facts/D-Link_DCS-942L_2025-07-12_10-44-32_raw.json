@@ -1,0 +1,65 @@
+{
+  "id": "9121d4bd-4df6-44e4-9ed9-1d413ee17654",
+  "model": "sonar-pro",
+  "created": 1752331472,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 16,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/D-Link_DCS-933L_rev_A2",
+    "https://ftp.dlink.ru/pub/Multimedia/DCS-942L/Description/DCS-942L_B1_Manual_v2.00(WW).pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DCS-942L"
+  ],
+  "search_results": [
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DCS-933L rev A2",
+      "url": "https://deviwiki.com/wiki/D-Link_DCS-933L_rev_A2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "User Manual",
+      "url": "https://ftp.dlink.ru/pub/Multimedia/DCS-942L/Description/DCS-942L_B1_Manual_v2.00(WW).pdf",
+      "date": "2014-06-18",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DCS-942L",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCS-942L",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2CS942LA1\n\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

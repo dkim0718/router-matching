@@ -1,0 +1,65 @@
+{
+  "id": "68987f14-45fa-4ed9-a7d7-42ba7c8b7dae",
+  "model": "sonar-pro",
+  "created": 1752340738,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/zbt/zbt_wg3526_16m",
+    "https://techinfodepot.shoutwiki.com/wiki/ZBT",
+    "https://www.524wifi.com/index.php/gateways-routers/routers-lte-cat-20-12-6-4/4g-lte-router-wg3526-mt7621-880mhz-1200mbps-5x1gb-1xusb-3-0-1-sim-1-sd-1-sata-3-0-ieee802-11ac-n-g-b-a-sdk-4-2.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.zbtlink.com/products/wg3526-smart-wifi-wireless-router-4g-dual-band-gigabit-long-range-router-with-sim-card"
+  ],
+  "search_results": [
+    {
+      "title": "Techdata: ZBT WG3526 16M",
+      "url": "https://openwrt.org/toh/hwdata/zbt/zbt_wg3526_16m",
+      "date": "2025-02-15",
+      "last_updated": "2025-03-17"
+    },
+    {
+      "title": "ZBT - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZBT",
+      "date": "2018-06-12",
+      "last_updated": "2025-03-10"
+    },
+    {
+      "title": "4G LTE router ZBT WG3526 MT7621 880MHZ 1200Mbps ...",
+      "url": "https://www.524wifi.com/index.php/gateways-routers/routers-lte-cat-20-12-6-4/4g-lte-router-wg3526-mt7621-880mhz-1200mbps-5x1gb-1xusb-3-0-1-sim-1-sd-1-sata-3-0-ieee802-11ac-n-g-b-a-sdk-4-2.html",
+      "date": "2003-01-01",
+      "last_updated": "2024-11-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "WG3526 Smart WiFi Wireless 4G Gigabit Router with ... - Zbtlink",
+      "url": "https://www.zbtlink.com/products/wg3526-smart-wifi-wireless-router-4g-dual-band-gigabit-long-range-router-with-sim-card",
+      "date": "2023-05-22",
+      "last_updated": "2024-10-01"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AC47-ZBT-WE1326\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

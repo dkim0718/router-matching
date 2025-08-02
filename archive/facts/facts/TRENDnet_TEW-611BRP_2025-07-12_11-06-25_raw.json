@@ -1,0 +1,65 @@
+{
+  "id": "ca2a2dec-94f5-443f-93a2-62b2269533d7",
+  "model": "sonar-pro",
+  "created": 1752332785,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-611BRP",
+    "https://fccid.io/XU8",
+    "https://downloads.trendnet.com/Certifications/TEW-231BRP/TEW-231BRP(FCC).pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/company/Trendnet-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-611BRP - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-611BRP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TRENDNET, Inc. FCC ID Applications (XU8)",
+      "url": "https://fccid.io/XU8",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] FCC CERTIFICATION",
+      "url": "https://downloads.trendnet.com/Certifications/TEW-231BRP/TEW-231BRP(FCC).pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TRENDNET, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Trendnet-Inc",
+      "date": "2024-01-31",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTEW610-611\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

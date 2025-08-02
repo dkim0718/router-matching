@@ -1,0 +1,65 @@
+{
+  "id": "d3ece3ef-c8dd-49c1-bc1d-42b85a7697b6",
+  "model": "sonar-pro",
+  "created": 1752339977,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 22,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RS3DB120-WL",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/RS3DB120-WL/Schematics/Schematics-906154",
+    "https://fcc.report/FCC-ID/V2CVX-VER170WR/913898.pdf",
+    "https://fccid.io/RS3DB120-WL/User-Manual/User-manaual-906151"
+  ],
+  "search_results": [
+    {
+      "title": "RS3DB120-WL - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RS3DB120-WL",
+      "date": "2008-02-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DB120-WL ADSL Modem/ADSL2+Router Schematics T004 ...",
+      "url": "https://fccid.io/RS3DB120-WL/Schematics/Schematics-906154",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "2008-02-28 \uff08DB120-WL\uff09",
+      "url": "https://fcc.report/FCC-ID/V2CVX-VER170WR/913898.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DB120-WL ADSL Modem/ADSL2+Router User Manual ...",
+      "url": "https://fccid.io/RS3DB120-WL/User-Manual/User-manaual-906151",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RS3DB120-WL  \nsources: [1][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

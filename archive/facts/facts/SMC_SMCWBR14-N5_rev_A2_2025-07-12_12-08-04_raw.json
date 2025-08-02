@@ -1,0 +1,65 @@
+{
+  "id": "83c20c64-868e-427e-85b6-141af714fe95",
+  "model": "sonar-pro",
+  "created": 1752336484,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 25,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/YZKSMCWBR14SN5/User-Manual/User-Manual-1529079",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+    "https://router-network.com/smc/smcwbr14-n5-rev-a2",
+    "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCWBR14-N5_rev_A2"
+  ],
+  "search_results": [
+    {
+      "title": "Edgecore Networks 300 Mbps 4-port Wireless Broadband Router",
+      "url": "https://fccid.io/YZKSMCWBR14SN5/User-Manual/User-Manual-1529079",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SMC SMCWBR14S-N - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/SMC_SMCWBR14S-N",
+      "date": null,
+      "last_updated": "2024-07-19"
+    },
+    {
+      "title": "SMC - SMCWBR14-N5 rev A2 Default Login and Password",
+      "url": "https://router-network.com/smc/smcwbr14-n5-rev-a2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14-N5 rev A2 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SMC_SMCWBR14-N5_rev_A2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: YZKSMCWBR14N5V2  \nsources: ; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

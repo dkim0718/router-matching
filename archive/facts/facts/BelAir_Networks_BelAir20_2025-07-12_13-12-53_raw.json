@@ -1,0 +1,65 @@
+{
+  "id": "fd8d0c00-4665-4963-8c18-5a55c37f11b2",
+  "model": "sonar-pro",
+  "created": 1752340373,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 24,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RAR40002001/1669281.pdf",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://deviwiki.com/wiki/BelAir_Networks_BelAir20EO-11",
+    "https://fcc.report/FCC-ID/RAR30002001/1246902.pdf",
+    "https://wikidevi.wi-cat.ru/BelAir_Networks_BelAir20E-11"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] BelAir20E - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RAR40002001/1669281.pdf",
+      "date": "2012-04-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "BelAir Networks BelAir20EO-11 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/BelAir_Networks_BelAir20EO-11",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] B2CH112AA-A A01 Product Manual DRU 2.4 GHz WLAN Radio ...",
+      "url": "https://fcc.report/FCC-ID/RAR30002001/1246902.pdf",
+      "date": "2010-02-09",
+      "last_updated": null
+    },
+    {
+      "title": "BelAir Networks BelAir20E-11 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/BelAir_Networks_BelAir20E-11",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAR-40005001; RAR40005011  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

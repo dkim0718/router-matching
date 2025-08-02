@@ -1,0 +1,65 @@
+{
+  "id": "6dbd7632-9da8-43ca-91dd-4c5528616497",
+  "model": "sonar-pro",
+  "created": 1752341218,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_WL-530g",
+    "https://wikidevi.wi-cat.ru/ASUS_WL-530g",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_WL-530gV2",
+    "https://fccid.io/MSQWL500GPV2",
+    "https://wikidevi.wi-cat.ru/ASUS_PCB_ID"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS WL-530g - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_WL-530g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS WL-530g - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_WL-530g",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS WL-530gV2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_WL-530gV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID MSQWL500GPV2 ASUS WIRELESS ROUTER by ASUSTeK ...",
+      "url": "https://fccid.io/MSQWL500GPV2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_PCB_ID",
+      "date": "2024-11-14",
+      "last_updated": "2025-03-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQWL530G  \nsources: [2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

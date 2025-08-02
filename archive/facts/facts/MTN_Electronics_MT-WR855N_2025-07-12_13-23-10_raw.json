@@ -1,0 +1,65 @@
+{
+  "id": "7028ceb2-b0dc-4f6b-a54e-57391fc22fc8",
+  "model": "sonar-pro",
+  "created": 1752340990,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 20,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+    "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+    "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_MTN_Electronics",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/MTN_Electronics",
+    "https://infodepot.fandom.com/wiki/MTN_MT-WR855N"
+  ],
+  "search_results": [
+    {
+      "title": "Supported Devices 802.11n - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+      "date": "2025-02-12",
+      "last_updated": "2024-12-27"
+    },
+    {
+      "title": "Supported Devices 802.11n - DD-WRT Wiki",
+      "url": "https://forum.dd-wrt.com/wiki/index.php/Supported_Devices_802.11n",
+      "date": "2025-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Shenzhen MTN Electronics - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Shenzhen_MTN_Electronics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/MTN Electronics",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/MTN_Electronics",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "MTN MT-WR855N - InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/MTN_MT-WR855N",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "4360b04f-059a-4dbc-a0e4-e1cc5021d6ab",
+  "model": "sonar-pro",
+  "created": 1752333208,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 21,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC56S",
+    "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-AC56U",
+    "https://fccid.io/MSQ-USBAC56",
+    "https://fcc.report/FCC-ID/MSQ-USBAC56",
+    "https://fcc.report/FCC-ID/msqrtac56ua/2626696.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC56S - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC56S",
+      "date": "2023-12-01",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "Asus RT-AC56U - DD-WRT Wiki",
+      "url": "https://wiki.dd-wrt.com/wiki/index.php/Asus_RT-AC56U",
+      "date": "2018-01-05",
+      "last_updated": "2025-02-17"
+    },
+    {
+      "title": "FCC ID MSQ-USBAC56 USB-AC56 dual-bank wireless adapter by ...",
+      "url": "https://fccid.io/MSQ-USBAC56",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID MSQ-USBAC56",
+      "url": "https://fcc.report/FCC-ID/MSQ-USBAC56",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] \\\\s-hc-fsr\\EMC Report\\2014\\3\u6708\\1430420R\u83ef\u78a9(RT-AC56S)\\\u6280\u8853 ...",
+      "url": "https://fcc.report/FCC-ID/msqrtac56ua/2626696.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTAC56UA  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

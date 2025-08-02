@@ -1,0 +1,65 @@
+{
+  "id": "cf6b60a8-a59e-4b75-ad69-3b0f45420ce7",
+  "model": "sonar-pro",
+  "created": 1752337056,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 31,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC58U_v2",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC_series",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-AC58U",
+    "https://fcc.report/FCC-ID/MSQ-RTAX5000"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-AC58U v2",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC58U_v2",
+      "date": "2019-12-18",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ASUS PCB ID - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_PCB_ID",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-AC_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ASUS RT-AC58U",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-AC58U",
+      "date": "2020-10-23",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "MSQ-RTAX5000 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/MSQ-RTAX5000",
+      "date": "2022-01-31",
+      "last_updated": "2024-11-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTACRH01; MSQ-RTACRH00  \nsources: [1]; [3]; [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

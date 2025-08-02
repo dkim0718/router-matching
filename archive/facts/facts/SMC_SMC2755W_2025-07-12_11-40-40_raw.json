@@ -1,0 +1,65 @@
+{
+  "id": "c1fce3d6-c01c-4598-945e-6fcb3f44a6b9",
+  "model": "sonar-pro",
+  "created": 1752334840,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/SMC-7K5",
+    "https://fcc.report/FCC-ID/SMC-EXPLORER",
+    "https://deviwiki.com/wiki/Motorola",
+    "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+    "https://techinfodepot.shoutwiki.com/wiki/Accton_WA4101"
+  ],
+  "search_results": [
+    {
+      "title": "SMC-7K5 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SMC-7K5",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "smc-explorer - FCC ID",
+      "url": "https://fcc.report/FCC-ID/SMC-EXPLORER",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Motorola - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Motorola",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SMC SMCWBR14-GM - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SMC_SMCWBR14-GM",
+      "date": "2019-12-14",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Accton WA4101 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Accton_WA4101",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDACCWA5001\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

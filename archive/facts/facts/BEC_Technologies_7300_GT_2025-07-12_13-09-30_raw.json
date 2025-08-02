@@ -1,0 +1,65 @@
+{
+  "id": "b63d6730-f5ba-4353-977d-15d26b203e1b",
+  "model": "sonar-pro",
+  "created": 1752340170,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/TrendChip",
+    "https://wikidevi.wi-cat.ru/MSI_MP54G5_(MS-6833B)",
+    "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2100G",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2700VG"
+  ],
+  "search_results": [
+    {
+      "title": "TrendChip - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/TrendChip",
+      "date": null,
+      "last_updated": "2024-01-02"
+    },
+    {
+      "title": "MSI MP54G5 (MS-6833B) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/MSI_MP54G5_(MS-6833B)",
+      "date": "2018-03-02",
+      "last_updated": null
+    },
+    {
+      "title": "DrayTek Vigor 2100G",
+      "url": "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2100G",
+      "date": "2022-07-31",
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "DrayTek Vigor 2700VG",
+      "url": "https://wikidevi.wi-cat.ru/DrayTek_Vigor_2700VG",
+      "date": "2023-02-27",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I4L-MS6833B  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

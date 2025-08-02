@@ -1,0 +1,65 @@
+{
+  "id": "59373071-30f0-4219-bf7e-450716f148a7",
+  "model": "sonar-pro",
+  "created": 1752339505,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSM_series",
+    "https://files.dlink.com.au/products/DSM-320/REV_A/Manuals/v1.00/DSM-320_Manual_v1.00.pdf",
+    "https://wikidevi.wi-cat.ru/D-Link_DSA-3200"
+  ],
+  "search_results": [
+    {
+      "title": "D Link Corporation FCC Filings",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DSM series - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DSM_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] D-Link DSM-320",
+      "url": "https://files.dlink.com.au/products/DSM-320/REV_A/Manuals/v1.00/DSM-320_Manual_v1.00.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DSA-3200",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSA-3200",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK2003120027-1\n\nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

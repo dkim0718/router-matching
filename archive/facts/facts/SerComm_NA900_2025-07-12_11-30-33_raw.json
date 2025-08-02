@@ -1,0 +1,65 @@
+{
+  "id": "17c87a32-8413-4b75-8705-d36a802d9d86",
+  "model": "sonar-pro",
+  "created": 1752334233,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 15,
+    "total_tokens": 74,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/P27NA900A/User-Manual/Users-Manual-1499300",
+    "https://fcc.report/FCC-ID/P27NA930ZW2G",
+    "https://techinfodepot.shoutwiki.com/wiki/SerComm_AD1003",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "NA900A Home Monitoring Gateway User Manual NA900__2011-06 ...",
+      "url": "https://fccid.io/P27NA900A/User-Manual/Users-Manual-1499300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "P27NA930ZW2G - FCC ID",
+      "url": "https://fcc.report/FCC-ID/P27NA930ZW2G",
+      "date": "2013-09-17",
+      "last_updated": "2024-11-17"
+    },
+    {
+      "title": "SerComm AD1003 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SerComm_AD1003",
+      "date": "2024-11-27",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: P27NA900A  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

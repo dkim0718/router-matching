@@ -1,0 +1,65 @@
+{
+  "id": "b7be1678-5f1c-4fbf-bc25-9611ec24ff1a",
+  "model": "sonar-pro",
+  "created": 1752331906,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-G624T_rev_A1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+    "https://www.dlink.com/se/sv/products/dsl-g624t-wireless-4-port-adsl-router-with-firewall-qos-control-adsl-2-2-compliant",
+    "https://www.chinadsl.net/archiver/tid-57605.html"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DSL-G624T rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-G624T_rev_A1",
+      "date": "2024-12-09",
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DSL-2640 series - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DSL-2640_series",
+      "date": "2024-01-21",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "DSL-G624T Wireless 4-Port ADSL Router with Firewall/ ...",
+      "url": "https://www.dlink.com/se/sv/products/dsl-g624t-wireless-4-port-adsl-router-with-firewall-qos-control-adsl-2-2-compliant",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link\u300e \u8def\u7531\u5668\u6280\u672f\u4ea4\u6d41\u533a \u300f - Powered by Discuz! Archiver",
+      "url": "https://www.chinadsl.net/archiver/tid-57605.html",
+      "date": "2011-04-27",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RRK20031200281  \nsources: [1][2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c9d9e5eb-d94f-47bd-8a79-1a17332d5cae",
+  "model": "sonar-pro",
+  "created": 1752333527,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 18,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TRENDnet_TEW-652BRP_V3.xR",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+    "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=409800",
+    "https://openwrt.org/toh/trendnet/tew632brp?s%5B%5D=lunzn%2A&s%5B%5D=fastrhino%2A&s%5B%5D=r68s%2A"
+  ],
+  "search_results": [
+    {
+      "title": "TRENDnet TEW-652BRP V3.xR",
+      "url": "https://wikidevi.wi-cat.ru/TRENDnet_TEW-652BRP_V3.xR",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/TRENDnet",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/TRENDnet",
+      "date": "2014-03-07",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "TRENDnet TEW-652BRP 1.0R, 1.1R",
+      "url": "https://openwrt.org/toh/hwdata/trendnet/trendnet_tew-652brp",
+      "date": "2025-05-16",
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "View topic - Tew-652brp V2.1r DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=409800",
+      "date": "2010-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "[OpenWrt Wiki] TRENDnet TEW-632BRP & TEW-652BRP",
+      "url": "https://openwrt.org/toh/trendnet/tew632brp?s%5B%5D=lunzn%2A&s%5B%5D=fastrhino%2A&s%5B%5D=r68s%2A",
+      "date": "2021-12-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: S9ZTEW652BRP  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

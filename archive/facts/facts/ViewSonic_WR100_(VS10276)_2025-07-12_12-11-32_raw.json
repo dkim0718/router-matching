@@ -1,0 +1,65 @@
+{
+  "id": "beae4a8b-e0bd-438c-b691-423a5c551731",
+  "model": "sonar-pro",
+  "created": 1752336692,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/ViewSonic",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/ViewSonic_WR100_(VS10276)",
+    "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+    "https://fccid.io/GSS-VS10276/User-Manual/User-Manual-455623"
+  ],
+  "search_results": [
+    {
+      "title": "ViewSonic - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ViewSonic",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ViewSonic WR100 (VS10276) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ViewSonic_WR100_(VS10276)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "What is an FCCID and where do I find it? (Plus Circuit ...",
+      "url": "https://tomskeycompany.gorgias.help/en-US/what-is-an-fccid-and-where-do-i-find-it-(plus-circuit-board-information)-458935",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "VS10276 ViewSonic Wirelss 802.11g Router User Manual UG ...",
+      "url": "https://fccid.io/GSS-VS10276/User-Manual/User-Manual-455623",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: GSS-VS10276  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

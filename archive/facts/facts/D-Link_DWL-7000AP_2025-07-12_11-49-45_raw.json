@@ -1,0 +1,65 @@
+{
+  "id": "8904d01c-4cdc-4c6a-88b1-078cd2480bd2",
+  "model": "sonar-pro",
+  "created": 1752335385,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 36,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/KA2DWL700AP-A2/375522.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DWL_series",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G730AP_rev_A1",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-7000AP"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link Corporation",
+      "url": "https://fcc.report/FCC-ID/KA2DWL700AP-A2/375522.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "D-Link DWL series",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL_series",
+      "date": "2024-08-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DWL-G730AP rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-G730AP_rev_A1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-7000AP - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DWL-7000AP",
+      "date": "2006-09-03",
+      "last_updated": "2025-02-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DWL700AP-A2; KA22002090029-1; KA22002020012-1  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

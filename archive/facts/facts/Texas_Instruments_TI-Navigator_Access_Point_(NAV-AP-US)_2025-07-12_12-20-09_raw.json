@@ -1,0 +1,65 @@
+{
+  "id": "a42827f4-5421-40ad-86ee-a30d2a879b6c",
+  "model": "sonar-pro",
+  "created": 1752337209,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 33,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/V7R-TINAVAP2/1635390.pdf",
+    "https://www.192-168-1-1-ip.co/manuals/18306.pdf",
+    "https://fcc.report/FCC-ID/V7R-TINAVAP3/1991915.pdf",
+    "https://wikidevi.wi-cat.ru/Texas_Instruments_TI-Navigator_Access_Point_(AP-201A)",
+    "https://education.ti.com/download/en/ed-tech/E8DCBEFA676D43549C03B5E1FE9D4A66/0FA11432F5F54FC69BDA763DDEC091DF/TI-Nspire_CX_Navigator_Guidebook_EN.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "TINAVAP2 Brand: TEXAS INSTRUMENTS",
+      "url": "https://fcc.report/FCC-ID/V7R-TINAVAP2/1635390.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Setting up the TI-Nspire\u2122 Navigator\u2122 Teacher Software",
+      "url": "https://www.192-168-1-1-ip.co/manuals/18306.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TINAVAP3-2 Brand: TEXAS INSTRUMENTS",
+      "url": "https://fcc.report/FCC-ID/V7R-TINAVAP3/1991915.pdf",
+      "date": null,
+      "last_updated": "2025-02-05"
+    },
+    {
+      "title": "Texas Instruments TI-Navigator Access Point (AP-201A)",
+      "url": "https://wikidevi.wi-cat.ru/Texas_Instruments_TI-Navigator_Access_Point_(AP-201A)",
+      "date": "2020-12-16",
+      "last_updated": null
+    },
+    {
+      "title": "TI-Nspire\u2122 CX Navigator\u2122 System Guidebook - TI Education",
+      "url": "https://education.ti.com/download/en/ed-tech/E8DCBEFA676D43549C03B5E1FE9D4A66/0FA11432F5F54FC69BDA763DDEC091DF/TI-Nspire_CX_Navigator_Guidebook_EN.pdf",
+      "date": null,
+      "last_updated": "2024-07-04"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V7R-TINAVAP; POTAP-201A; M4Y-0XI330  \nsources: [2][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

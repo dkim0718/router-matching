@@ -1,0 +1,65 @@
+{
+  "id": "7306af1a-8094-4810-b66c-653b7329a7be",
+  "model": "sonar-pro",
+  "created": 1752339101,
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 18,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Acer",
+    "https://fcc.report/company/Acer-Inc",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o"
+  ],
+  "search_results": [
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Acer - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Acer",
+      "date": "2024-11-29",
+      "last_updated": null
+    },
+    {
+      "title": "Acer Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Acer-Inc",
+      "date": "2025-06-11",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: HEDWG3004A-17\nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

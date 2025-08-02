@@ -1,0 +1,65 @@
+{
+  "id": "da8f33e2-f1e8-44fd-a322-3dfc7f7e112c",
+  "model": "sonar-pro",
+  "created": 1752343827,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 22,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+    "https://forum.doozan.com/read.php?3%2C62704%2C62704",
+    "https://fcc.report/FCC-ID/VUIPOGOPLUG",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)"
+  ],
+  "search_results": [
+    {
+      "title": "Cloud Engines Pogoplug V3 (POGO-P21) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_V3_(POGO-P21)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Anyone has the link to show me the process of update in a pogoplug ...",
+      "url": "https://forum.doozan.com/read.php?3%2C62704%2C62704",
+      "date": "2018-06-30",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID VUIPOGOPLUG",
+      "url": "https://fcc.report/FCC-ID/VUIPOGOPLUG",
+      "date": "2010-10-13",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Cloud Engines Pogoplug Pro (POGO-P01) - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cloud_Engines_Pogoplug_Pro_(POGO-P01)",
+      "date": "2023-05-05",
+      "last_updated": "2025-04-21"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VUIPOGOPLUG  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

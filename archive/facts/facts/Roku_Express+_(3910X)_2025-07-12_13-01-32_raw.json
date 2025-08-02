@@ -1,0 +1,65 @@
+{
+  "id": "6d41d6c9-9287-4369-9b69-4ff873c79f41",
+  "model": "sonar-pro",
+  "created": 1752339692,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Roku_Express+_(3910X)",
+    "https://wikidevi.wi-cat.ru/Roku_Express_(3700X)",
+    "https://wikidevi.wi-cat.ru/Roku_Express+_(3710X)",
+    "https://support.roku.com/article/360010968833",
+    "https://wikidevi.wi-cat.ru/Roku"
+  ],
+  "search_results": [
+    {
+      "title": "Roku Express+ (3910X) - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Roku_Express+_(3910X)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Roku Express (3700X)",
+      "url": "https://wikidevi.wi-cat.ru/Roku_Express_(3700X)",
+      "date": "2019-08-28",
+      "last_updated": null
+    },
+    {
+      "title": "Roku Express+ (3710X) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku_Express+_(3710X)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find the serial number or device ID for your Roku ...",
+      "url": "https://support.roku.com/article/360010968833",
+      "date": "2023-05-09",
+      "last_updated": null
+    },
+    {
+      "title": "Roku - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Roku",
+      "date": "2024-08-06",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TC2-R1019  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

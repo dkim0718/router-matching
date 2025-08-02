@@ -1,0 +1,65 @@
+{
+  "id": "ba1bcac5-a7ca-4ef4-943b-bd85933abbc7",
+  "model": "sonar-pro",
+  "created": 1752336281,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 19,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.192-168-1-1-ip.co/manuals/231.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/RAR40065006/2316015.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb",
+    "https://device.report/ericsson"
+  ],
+  "search_results": [
+    {
+      "title": "AP 6321 Quick Install Guide",
+      "url": "https://www.192-168-1-1-ip.co/manuals/231.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Ericsson Wi-Fi",
+      "url": "https://fcc.report/FCC-ID/RAR40065006/2316015.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wistron NeWeb - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Wistron_NeWeb",
+      "date": "2020-08-14",
+      "last_updated": "2025-05-28"
+    },
+    {
+      "title": "Ericsson AB Device Database",
+      "url": "https://device.report/ericsson",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAR40065006  \nsources: [1][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

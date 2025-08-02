@@ -1,0 +1,65 @@
+{
+  "id": "5ed4867c-48e5-4274-9880-9a287881b3c2",
+  "model": "sonar-pro",
+  "created": 1752333667,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://up1.wi-cat.ru/Prism2_usb",
+    "https://fcc.report/FCC-ID/M82-ARK2250L/3959405.pdf",
+    "https://manuals.plus/m/8f24cf5de2f798a2bcdb5c106d144ee77d4d82046d662df8b0d6a675a148ee07.pdf",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Z-Com"
+  ],
+  "search_results": [
+    {
+      "title": "prism2 usb - WikiDevi.Wi-Cat.RU",
+      "url": "https://up1.wi-cat.ru/Prism2_usb",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] User Manual ARK-2250 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/M82-ARK2250L/3959405.pdf",
+      "date": null,
+      "last_updated": "2025-01-17"
+    },
+    {
+      "title": "[PDF] TEST REPORT - Manuals.plus",
+      "url": "https://manuals.plus/m/8f24cf5de2f798a2bcdb5c106d144ee77d4d82046d662df8b0d6a675a148ee07.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Z-Com",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Z-Com",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-002250  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "17f781dd-69cd-4efa-9cf2-1a673c8d3bc1",
+  "model": "sonar-pro",
+  "created": 1752340336,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 18,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ZyXEL_NBG6616",
+    "https://fcc.report/FCC-ID/I88P661HNUF1",
+    "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG6616",
+    "https://community.zyxel.com/en/discussion/8839/nbg6616-ip-address-setting",
+    "https://community.zyxel.com/en/discussion/8931/how-to-access-the-nbg6616-after-its-changed-to-ap-mode"
+  ],
+  "search_results": [
+    {
+      "title": "ZyXEL NBG6616 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ZyXEL_NBG6616",
+      "date": "2019-07-05",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "I88P661HNUF1 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/I88P661HNUF1",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZyXEL NBG6616 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZyXEL_NBG6616",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "NBG6616 IP address setting - Zyxel Community",
+      "url": "https://community.zyxel.com/en/discussion/8839/nbg6616-ip-address-setting",
+      "date": "2020-05-10",
+      "last_updated": "2025-07-08"
+    },
+    {
+      "title": "How to access the NBG6616 after it's changed to AP mode?",
+      "url": "https://community.zyxel.com/en/discussion/8931/how-to-access-the-nbg6616-after-its-changed-to-ap-mode",
+      "date": "2020-05-29",
+      "last_updated": "2025-06-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: I88NBG6616  \nsources: [1][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

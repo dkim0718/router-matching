@@ -1,0 +1,65 @@
+{
+  "id": "0003d171-c697-465f-980c-cb71b61cc2d7",
+  "model": "sonar-pro",
+  "created": 1752333220,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 22,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "http://support.billion.com/_Internet/usermanual/7402WUM071304154c.pdf",
+    "https://www.manualslib.com/products/Billion-Bipac-7402x-Series-2199547.html",
+    "https://techinfodepot.shoutwiki.com/wiki/Billion_BiPAC_7402GX",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+    "https://www.speedguide.net/routers/billion-bipac-7402gx-3gadsl2-80211g-wireless-vpn-2771"
+  ],
+  "search_results": [
+    {
+      "title": "(Wireless) ADSL VPN Firewall Router with 3DES Accelerator",
+      "url": "http://support.billion.com/_Internet/usermanual/7402WUM071304154c.pdf",
+      "date": null,
+      "last_updated": "2024-01-06"
+    },
+    {
+      "title": "Billion BiPAC 7402X Series Manuals - ManualsLib",
+      "url": "https://www.manualslib.com/products/Billion-Bipac-7402x-Series-2199547.html",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Billion BiPAC 7402GX - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Billion_BiPAC_7402GX",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Billion - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Billion",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SG :: Billion BiPAC 7402GX DSL Wireless Router",
+      "url": "https://www.speedguide.net/routers/billion-bipac-7402gx-3gadsl2-80211g-wireless-vpn-2771",
+      "date": "2012-11-27",
+      "last_updated": "2025-05-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3BIL-7402GX  \nsources: [3];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

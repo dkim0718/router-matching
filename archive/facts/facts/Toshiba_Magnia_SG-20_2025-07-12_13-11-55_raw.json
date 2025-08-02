@@ -1,0 +1,65 @@
+{
+  "id": "bbddf632-facb-4d6b-bee3-0941cd188db3",
+  "model": "sonar-pro",
+  "created": 1752340315,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 22,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://usermanual.com/support/toshiba/document/sg20-specification",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://flecom.net/yahoo-groups/magnia_sg20/files/27_Magnia-SG20-General-Customization-Guide.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://infodepot.fandom.com/wiki/Toshiba_Magnia_SG-20"
+  ],
+  "search_results": [
+    {
+      "title": "Toshiba SG20 Specifications",
+      "url": "https://usermanual.com/support/toshiba/document/sg20-specification",
+      "date": "2003-02-07",
+      "last_updated": "2025-04-11"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Magnia SG20 General Customization Guide - FLECOM.net",
+      "url": "https://flecom.net/yahoo-groups/magnia_sg20/files/27_Magnia-SG20-General-Customization-Guide.pdf",
+      "date": null,
+      "last_updated": "2025-04-10"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Toshiba Magnia SG-20 | InfoDepot Wiki - Fandom",
+      "url": "https://infodepot.fandom.com/wiki/Toshiba_Magnia_SG-20",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in the available sources.\n\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

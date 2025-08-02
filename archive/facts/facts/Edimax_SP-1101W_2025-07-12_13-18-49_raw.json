@@ -1,0 +1,65 @@
+{
+  "id": "be733975-c8bb-450c-b279-23f275fc67f4",
+  "model": "sonar-pro",
+  "created": 1752340729,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.edimax.com/edimax/mw/cufiles/files/download/manual/transfer/HomeAutomation/SP-1101W/SP-1101W_manual.pdf",
+    "https://www.edimax.com/app/edismart/download/SP-2101W_SP-1101W_QIG_English_EN.pdf",
+    "https://wikidevi.wi-cat.ru/Edimax_PCB_ID",
+    "https://fcc.report/FCC-ID/NDD9577110812",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] SP-1101W User Manual - EDIMAX",
+      "url": "https://www.edimax.com/edimax/mw/cufiles/files/download/manual/transfer/HomeAutomation/SP-1101W/SP-1101W_manual.pdf",
+      "date": null,
+      "last_updated": "2025-01-12"
+    },
+    {
+      "title": "[PDF] SP-1101W V2 / SP-2101W V2 Quick Installation Guide - EDIMAX",
+      "url": "https://www.edimax.com/app/edismart/download/SP-2101W_SP-1101W_QIG_English_EN.pdf",
+      "date": null,
+      "last_updated": "2025-01-13"
+    },
+    {
+      "title": "Edimax PCB ID - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Edimax_PCB_ID",
+      "date": "2021-11-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "NDD9577110812 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NDD9577110812",
+      "date": "2008-11-07",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NDD9577110812\nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

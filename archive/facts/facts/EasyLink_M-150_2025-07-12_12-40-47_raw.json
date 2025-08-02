@@ -1,0 +1,58 @@
+{
+  "id": "c346de4b-196b-4275-9362-e549f257ec50",
+  "model": "sonar-pro",
+  "created": 1752338447,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 12,
+    "total_tokens": 72,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.youtube.com/watch?v=_WmJW77VHA0",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://tomskey.com/products/nissan-infiniti-4-button-smart-key-fob-remote-select-vehicles-nisk-e4tz0sk",
+    "https://northcoastkeyless.com/product/1999-2001-volkswagen-golf-keyless-entry-remote-fcc-id-nbg735868t-pn-hlo1j0959753t/"
+  ],
+  "search_results": [
+    {
+      "title": "Find the Right Toyota Key Fob by FCC ID [Tom's Key] - YouTube",
+      "url": "https://www.youtube.com/watch?v=_WmJW77VHA0",
+      "date": "2021-09-14",
+      "last_updated": "2025-07-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Nissan & INFINITI 4 Button Smart Key Fob Remote for Select Vehicles",
+      "url": "https://tomskey.com/products/nissan-infiniti-4-button-smart-key-fob-remote-select-vehicles-nisk-e4tz0sk",
+      "date": "2025-05-22",
+      "last_updated": "2025-05-22"
+    },
+    {
+      "title": "1999-2001 Volkswagen Golf Key Fob Remote (FCC",
+      "url": "https://northcoastkeyless.com/product/1999-2001-volkswagen-golf-keyless-entry-remote-fcc-id-nbg735868t-pn-hlo1j0959753t/",
+      "date": "2025-07-03",
+      "last_updated": "2025-07-05"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [2]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

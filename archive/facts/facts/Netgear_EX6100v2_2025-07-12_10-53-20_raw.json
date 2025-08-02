@@ -1,0 +1,65 @@
+{
+  "id": "f578b667-4906-4194-9d28-86f7f89fc0fa",
+  "model": "sonar-pro",
+  "created": 1752332000,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 16,
+    "total_tokens": 78,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Netgear_EX6100v2",
+    "https://fccid.io/PY314300283/User-Manual/Reviced-user-manual-2740498",
+    "https://fcc.report/FCC-ID/PY321400546",
+    "https://fccid.io/PY314300283/User-Manual/User-Manual-pdf-2501031",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX6100v2"
+  ],
+  "search_results": [
+    {
+      "title": "Netgear EX6100v2 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_EX6100v2",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "Netgear orporated AC1200 WiFi Range Extender - 14300283",
+      "url": "https://fccid.io/PY314300283/User-Manual/Reviced-user-manual-2740498",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY321400546 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY321400546",
+      "date": "2022-01-13",
+      "last_updated": "2024-11-04"
+    },
+    {
+      "title": "Netgear orporated AC1200 WiFi Range Extender - FCC ID",
+      "url": "https://fccid.io/PY314300283/User-Manual/User-Manual-pdf-2501031",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear EX6100v2 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_EX6100v2",
+      "date": "2017-10-17",
+      "last_updated": "2025-06-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY316100333  \nsources: [1][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

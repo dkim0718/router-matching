@@ -1,0 +1,65 @@
+{
+  "id": "f688e4d4-f1f1-4ffa-8162-804b53f33369",
+  "model": "sonar-pro",
+  "created": 1752343165,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 14,
+    "total_tokens": 76,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/RRK2005100093",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks_ASL-26555",
+    "https://www.hardreset.info/devices/alpha/alpha-asl-26555/faq/admin-page/admin-page/",
+    "https://openwrt.org/toh/hwdata/alpha_networks/alpha_networks_asl-26555"
+  ],
+  "search_results": [
+    {
+      "title": "RRK2005100093 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/RRK2005100093",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Alpha Networks ASL-26555 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Alpha_Networks_ASL-26555",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to open up admin on ALPHA ASL-26555?",
+      "url": "https://www.hardreset.info/devices/alpha/alpha-asl-26555/faq/admin-page/admin-page/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Alpha Networks ASL-26555 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/alpha_networks/alpha_networks_asl-26555",
+      "date": "2025-04-27",
+      "last_updated": "2025-01-22"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

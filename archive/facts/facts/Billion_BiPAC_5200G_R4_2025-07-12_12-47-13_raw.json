@@ -1,0 +1,65 @@
+{
+  "id": "f152834d-ed13-4fb9-8586-e158198b7256",
+  "model": "sonar-pro",
+  "created": 1752338833,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 26,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Billion_BiPAC_5200G_R4",
+    "http://support.billion.com/_Internet/usermanual/BIPAC5200seriesUM.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/Billion_BiPAC_5200G_R4",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/QI3BIL-5200GR4/843947.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Billion BiPAC 5200G R4 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Billion_BiPAC_5200G_R4",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] BiPAC 5200 Series",
+      "url": "http://support.billion.com/_Internet/usermanual/BIPAC5200seriesUM.pdf",
+      "date": null,
+      "last_updated": "2025-04-16"
+    },
+    {
+      "title": "Billion BiPAC 5200G R4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Billion_BiPAC_5200G_R4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] Billion Electric Co., Ltd. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QI3BIL-5200GR4/843947.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QI3BIL-5200GR4  \nsources: [1];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

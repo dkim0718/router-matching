@@ -1,0 +1,65 @@
+{
+  "id": "97089749-8181-4b75-8397-a6117d7cbe28",
+  "model": "sonar-pro",
+  "created": 1752335222,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 16,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_d7_v1",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://wikidevi.wi-cat.ru/TP-LINK_Archer_D7_v1.x",
+    "https://fccid.io/TE7C7V2",
+    "https://deviwiki.com/wiki/TP-LINK_Archer_D7_v1.x"
+  ],
+  "search_results": [
+    {
+      "title": "[OpenWrt Wiki] Techdata: TP-Link Archer D7 v1",
+      "url": "https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_d7_v1",
+      "date": "2025-04-24",
+      "last_updated": "2025-03-24"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TP-LINK Archer D7 v1.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_Archer_D7_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID TE7C7V2 AC1750 Wireless Dual Band Gigabit Router ...",
+      "url": "https://fccid.io/TE7C7V2",
+      "date": "2017-10-08",
+      "last_updated": "2024-10-24"
+    },
+    {
+      "title": "TP-LINK Archer D7 v1.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_Archer_D7_v1.x",
+      "date": "2019-07-05",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7D7V1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

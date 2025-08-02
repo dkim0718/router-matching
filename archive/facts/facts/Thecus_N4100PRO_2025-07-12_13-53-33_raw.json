@@ -1,0 +1,65 @@
+{
+  "id": "a2d1647f-ad90-4bd1-b562-ab37186f527a",
+  "model": "sonar-pro",
+  "created": 1752342813,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 60,
+    "total_tokens": 121,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/NM82QA4100",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.attingo.at/assets/Blog-Haftung-bei-Datenverlust/Thecus.pdf",
+    "https://deskthority.net/wiki/FCC_ID_quick_reference",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "NM82QA4100 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/NM82QA4100",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "[PDF] Thecus N4100PRO Bedienungsanleitung",
+      "url": "https://www.attingo.at/assets/Blog-Haftung-bei-Datenverlust/Thecus.pdf",
+      "date": null,
+      "last_updated": "2024-10-19"
+    },
+    {
+      "title": "FCC ID quick reference",
+      "url": "https://deskthority.net/wiki/FCC_ID_quick_reference",
+      "date": "2024-06-14",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [3]\n\nNo FCC ID specific to the Thecus N4100PRO appears in the search results. While the device is described as compliant with FCC regulations in its manual, no explicit FCC ID is provided in the documentation or external records searched[3]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

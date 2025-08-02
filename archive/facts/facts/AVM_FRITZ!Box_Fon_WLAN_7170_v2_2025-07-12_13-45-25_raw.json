@@ -1,0 +1,65 @@
+{
+  "id": "b806ca58-2d4b-4212-a2c3-c321cae9f665",
+  "model": "sonar-pro",
+  "created": 1752342324,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 20,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.provu.co.uk/media/AVM/fritz_7170/fritz_7170.pdf",
+    "https://device.report/m/dd45d2790e52141ea9366f677ee74ec497bb313da79ece0bc51765ebbc4aa7ac.pdf",
+    "https://www.scribd.com/document/122322194/Manual-Fritzbox-Fon-Wlan-7170",
+    "https://fritzbox-info.nl/images/handleiding-fritzbox-fon-wlan-7170.pdf",
+    "https://router-network.com/avm/fritz-box-fon-wlan-7170-v2"
+  ],
+  "search_results": [
+    {
+      "title": "FRITZ!Box Fon WLAN 7170",
+      "url": "https://www.provu.co.uk/media/AVM/fritz_7170/fritz_7170.pdf",
+      "date": null,
+      "last_updated": "2024-11-06"
+    },
+    {
+      "title": "FRITZ!Box Fon WLAN 7170",
+      "url": "https://device.report/m/dd45d2790e52141ea9366f677ee74ec497bb313da79ece0bc51765ebbc4aa7ac.pdf",
+      "date": null,
+      "last_updated": "2025-06-23"
+    },
+    {
+      "title": "Manual Fritzbox Fon Wlan 7170 | PDF | Wireless Lan",
+      "url": "https://www.scribd.com/document/122322194/Manual-Fritzbox-Fon-Wlan-7170",
+      "date": "2025-06-23",
+      "last_updated": "2025-06-23"
+    },
+    {
+      "title": "FRITZ!Box Fon WLAN 7270",
+      "url": "https://fritzbox-info.nl/images/handleiding-fritzbox-fon-wlan-7170.pdf",
+      "date": null,
+      "last_updated": "2024-08-04"
+    },
+    {
+      "title": "FRITZ!Box Fon WLAN 7170 v2 Default Login and Password",
+      "url": "https://router-network.com/avm/fritz-box-fon-wlan-7170-v2",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: XNA-FB7170\n\nsources: [2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

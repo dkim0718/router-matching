@@ -1,0 +1,65 @@
+{
+  "id": "bbb1ff3e-d1cd-4b91-94b4-e05d89c48833",
+  "model": "sonar-pro",
+  "created": 1752336171,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 17,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Gigabyte_GN-AP03G",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gigabyte",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://download1.gigabyte.com/Files/Manual/comm_manual_gn-ap03g_e.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "Gigabyte GN-AP03G",
+      "url": "https://wikidevi.wi-cat.ru/Gigabyte_GN-AP03G",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Gigabyte - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Gigabyte",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "GN-AP03G AirCruiser G Range Extender User's Manual",
+      "url": "https://download1.gigabyte.com/Files/Manual/comm_manual_gn-ap03g_e.pdf",
+      "date": null,
+      "last_updated": "2025-03-15"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: JCK-GN-MD01  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

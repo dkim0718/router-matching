@@ -1,0 +1,65 @@
+{
+  "id": "9b4add2f-ce0a-4b5b-b998-0ac82eca1c60",
+  "model": "sonar-pro",
+  "created": 1752342592,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 30,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Motorola-Solutions-Inc",
+    "https://fcc.report/FCC-ID/AZ489FT7144",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/ABZ89FC3773"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola Solutions, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Motorola-Solutions-Inc",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "AZ489FT7144 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/AZ489FT7144",
+      "date": null,
+      "last_updated": "2024-03-13"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Motorola Solutions, . 89FC3773 FCC ID ABZ89FC3773",
+      "url": "https://fccid.io/ABZ89FC3773",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No specific FCCID found for Motorola Solutions KHUSB601 in the provided search results.\n\nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

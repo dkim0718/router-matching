@@ -1,0 +1,65 @@
+{
+  "id": "462d2997-f820-42a3-b7b2-e7cf7676afbf",
+  "model": "sonar-pro",
+  "created": 1752338087,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 29,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/ASUS_RT-G32_rev_B1",
+    "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+    "https://wikidevi.wi-cat.ru/ASUS_RT-G32_rev_B1",
+    "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-G32_rev_B1"
+  ],
+  "search_results": [
+    {
+      "title": "ASUS RT-G32 rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/ASUS_RT-G32_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-02"
+    },
+    {
+      "title": "List of Asus routers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asus_routers",
+      "date": "2008-04-09",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ASUS RT-G32 rev B1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ASUS_RT-G32_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-09"
+    },
+    {
+      "title": "How to look up an FCC ID number",
+      "url": "https://www.eiwellspring.org/tech/FCC_ID.pdf",
+      "date": null,
+      "last_updated": "2024-11-14"
+    },
+    {
+      "title": "ASUS RT-G32 rev B1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ASUS_RT-G32_rev_B1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MSQ-RTG32; RXZ-WR750RL  \nsources: [1][2][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

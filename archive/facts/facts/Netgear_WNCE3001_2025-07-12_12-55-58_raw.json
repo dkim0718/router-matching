@@ -1,0 +1,65 @@
+{
+  "id": "ff60387a-408f-41ab-a026-41365370d423",
+  "model": "sonar-pro",
+  "created": 1752339358,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/PY311100157/User-Manual/User-manual-1762504",
+    "https://wikidevi.wi-cat.ru/Netgear_WNCE3001",
+    "https://fcc.report/FCC-ID/PY318300427",
+    "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+    "https://www.fcc.gov/oet/ea/fccid"
+  ],
+  "search_results": [
+    {
+      "title": "11100157 Universal Dual Band Wifi Internet Adapter User Manual ...",
+      "url": "https://fccid.io/PY311100157/User-Manual/User-manual-1762504",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netgear WNCE3001 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Netgear_WNCE3001",
+      "date": "2020-04-07",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID PY318300427",
+      "url": "https://fcc.report/FCC-ID/PY318300427",
+      "date": "2020-01-24",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear PCB ID - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netgear_PCB_ID",
+      "date": "2019-12-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: PY311100157  \nsources: [1];[2];[4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

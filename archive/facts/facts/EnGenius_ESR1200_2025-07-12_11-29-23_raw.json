@@ -1,0 +1,65 @@
+{
+  "id": "0c4101b7-d6bc-4e17-8ef4-49758421fb68",
+  "model": "sonar-pro",
+  "created": 1752334163,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 23,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/A8JESR1200/2121328.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR1200",
+    "https://www.smallnetbuilder.com/wireless/wireless-reviews/engenius-dual-band-wireless-ac1750-cloud-gigabit-router-with-usb-port-and-enshare-reviewed/",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/A8JESR1200/2121302.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] RF EXPOSURE REPORT - FCC Report",
+      "url": "https://fcc.report/FCC-ID/A8JESR1200/2121328.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ESR1200 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ESR1200",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Dual Band Wireless AC1750 Cloud Gigabit Router with ...",
+      "url": "https://www.smallnetbuilder.com/wireless/wireless-reviews/engenius-dual-band-wireless-ac1750-cloud-gigabit-router-with-usb-port-and-enshare-reviewed/",
+      "date": "2013-10-02",
+      "last_updated": "2024-09-18"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] 20 x 25 ???? \\(1\\) - FCC Report",
+      "url": "https://fcc.report/FCC-ID/A8JESR1200/2121302.pdf",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8JESR1200\nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

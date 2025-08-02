@@ -1,0 +1,65 @@
+{
+  "id": "01a289fc-160e-413c-b833-12e05a786a7a",
+  "model": "sonar-pro",
+  "created": 1752335173,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 23,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/ZTE_ZXDSL_531B(II)",
+    "https://fccid.io/Q78-ZXDSL831II",
+    "https://wikidevi.wi-cat.ru/ZTE",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE"
+  ],
+  "search_results": [
+    {
+      "title": "ZTE ZXDSL 531BII - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/ZTE_ZXDSL_531B(II)",
+      "date": "2025-04-14",
+      "last_updated": null
+    },
+    {
+      "title": "ZTE ADSL CPE ZXDSL831II FCC ID Q78-ZXDSL831II",
+      "url": "https://fccid.io/Q78-ZXDSL831II",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ZTE - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/ZTE",
+      "date": "2024-08-26",
+      "last_updated": "2025-01-19"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/ZTE",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/ZTE",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: H8N-RTA103XW\nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

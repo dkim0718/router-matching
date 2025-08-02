@@ -1,0 +1,65 @@
+{
+  "id": "216b404f-0505-4663-a228-66ea400b3191",
+  "model": "sonar-pro",
+  "created": 1752342961,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 33,
+    "total_tokens": 95,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5530-single-board-computer/",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://trac.gateworks.com/wiki/faq",
+    "https://router-network.com/default-ip-addresses",
+    "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5510-single-board-computer/"
+  ],
+  "search_results": [
+    {
+      "title": "Ventana GW5530 Single Board Computer - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5530-single-board-computer/",
+      "date": null,
+      "last_updated": "2025-07-06"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "faq - Gateworks Wiki",
+      "url": "https://trac.gateworks.com/wiki/faq",
+      "date": "2025-06-19",
+      "last_updated": "2025-06-24"
+    },
+    {
+      "title": "Default IP Addresses - Router Network",
+      "url": "https://router-network.com/default-ip-addresses",
+      "date": "2010-10-10",
+      "last_updated": "2025-06-09"
+    },
+    {
+      "title": "Ventana GW5510 Single Board Computer - Gateworks Corporation",
+      "url": "https://www.gateworks.com/products/industrial-single-board-computers/imx6-single-board-computer-gateworks-ventana-family/gw5510-single-board-computer/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not listed (no FCCID is provided for the Gateworks Ventana GW5510 in the available sources)\nsources: [5][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6862cd23-885b-4c72-bcaf-218cb1acbbac",
+  "model": "sonar-pro",
+  "created": 1752334347,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 20,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fccid.io/V8YFIU816202T00W",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://techinfodepot.shoutwiki.com/wiki/Accton_WR6202",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/hwdata/smc/smc_smcwbr11s-3gn"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID V8YFIU816202T00W 150Mbps Wireless-N Mini 3G ...",
+      "url": "https://fccid.io/V8YFIU816202T00W",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Accton WR6202 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Accton_WR6202",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] Techdata: SMC SMCWBR11S-3GN",
+      "url": "https://openwrt.org/toh/hwdata/smc/smc_smcwbr11s-3gn",
+      "date": "2025-05-15",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: V8YFIU816202T00W\n\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

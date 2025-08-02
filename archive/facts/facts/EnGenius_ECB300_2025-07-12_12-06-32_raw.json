@@ -1,0 +1,65 @@
+{
+  "id": "1a215038-9d91-45d2-b61a-9b5dbafa6210",
+  "model": "sonar-pro",
+  "created": 1752336392,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 19,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.ebay.ca/itm/255418166030",
+    "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ECB300",
+    "https://fcc.report/company/Engenius-Technologies",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/A8J-ESR300/RF-Exposure-Info/RF-Exposure-Info-MPE-2238580"
+  ],
+  "search_results": [
+    {
+      "title": "EnGenius Wireless-N 300Mbps Long Range Multi-Function ECB300 ...",
+      "url": "https://www.ebay.ca/itm/255418166030",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius ECB300 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/EnGenius_ECB300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "EnGenius Technologies FCC Filings",
+      "url": "https://fcc.report/company/Engenius-Technologies",
+      "date": "2024-05-21",
+      "last_updated": "2025-03-15"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "ESR300 Wireless N300 Router RF Exposure Info EnGenius ...",
+      "url": "https://fccid.io/A8J-ESR300/RF-Exposure-Info/RF-Exposure-Info-MPE-2238580",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8J-ECB300\nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

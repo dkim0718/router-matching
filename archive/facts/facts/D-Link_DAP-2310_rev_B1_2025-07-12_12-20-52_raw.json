@@ -1,0 +1,65 @@
+{
+  "id": "ba47ccf9-50da-4c56-91d4-c2d7a20608e2",
+  "model": "sonar-pro",
+  "created": 1752337252,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 19,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.dlink.com/-/media/business_products/dap/dap-2310/manual/dap_2310_b1_manual_v2-00_ww.pdf",
+    "https://wikidevi.wi-cat.ru/Alpha_Networks",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/D-Link_DAP-2310_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "2 D-Link DAP-2310 User Manual Table of Contents",
+      "url": "https://www.dlink.com/-/media/business_products/dap/dap-2310/manual/dap_2310_b1_manual_v2-00_ww.pdf",
+      "date": null,
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "Alpha Networks - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Alpha_Networks",
+      "date": "2017-09-21",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DAP series - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DAP_series",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-2310 rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-2310_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-03-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP2310B1  \nsources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

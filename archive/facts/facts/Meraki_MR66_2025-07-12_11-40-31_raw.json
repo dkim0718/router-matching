@@ -1,0 +1,65 @@
+{
+  "id": "89b6bb37-ddfd-494f-850e-d224e6c6b36b",
+  "model": "sonar-pro",
+  "created": 1752334831,
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 16,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Meraki",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/UDX-MERAKI-OTDR",
+    "https://meraki.cisco.com/lib/pdf/meraki_setup_MR62_66.pdf",
+    "https://fccid.io/UDX-60083010"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Meraki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Meraki",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "udx-meraki-otdr - FCC ID",
+      "url": "https://fcc.report/FCC-ID/UDX-MERAKI-OTDR",
+      "date": "2007-10-17",
+      "last_updated": "2024-12-24"
+    },
+    {
+      "title": "Meraki MR62/66",
+      "url": "https://meraki.cisco.com/lib/pdf/meraki_setup_MR62_66.pdf",
+      "date": null,
+      "last_updated": "2025-04-29"
+    },
+    {
+      "title": "FCC ID UDX-60083010 - Cisco Systems, Inc.",
+      "url": "https://fccid.io/UDX-60083010",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UDX-60019010  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

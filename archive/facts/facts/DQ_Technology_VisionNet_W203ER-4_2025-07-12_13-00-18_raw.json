@@ -1,0 +1,65 @@
+{
+  "id": "08ca0a74-c353-45ce-a3e1-43e673dee0d2",
+  "model": "sonar-pro",
+  "created": 1752339618,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 16,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.192-168-1-1-ip.co/router/dq-technology/visionnet-w203-4/13586/",
+    "https://techinfodepot.shoutwiki.com/wiki/DQ_Technology_VisionNet_TW207er-4",
+    "https://router-network.com/dq-technology/visionnet-w203er-4",
+    "https://fcc.report/company/Dq-Technology-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "DQ Technology VisionNet W203-4 Default Router Login",
+      "url": "https://www.192-168-1-1-ip.co/router/dq-technology/visionnet-w203-4/13586/",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DQ Technology VisionNet TW207er-4 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/DQ_Technology_VisionNet_TW207er-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DQ Technology - VisionNet W203ER-4 Default Login and Password",
+      "url": "https://router-network.com/dq-technology/visionnet-w203er-4",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "DQ Technology, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Dq-Technology-Inc",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: D6XAW4038\nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

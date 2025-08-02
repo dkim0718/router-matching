@@ -1,0 +1,65 @@
+{
+  "id": "b48b4306-ff5e-4fe6-b59b-da6a5f37ba7b",
+  "model": "sonar-pro",
+  "created": 1752332630,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 13,
+    "total_tokens": 75,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/QZE632/1151168.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fcc.report/FCC-ID/QZE302/1061114.pdf",
+    "https://fccid.io/QZE301/User-Manual/Manual-658115",
+    "https://fccid.io/QZE520/User-Manual/Indoor-Mobility-Point-QSG-Rev-H-1371391"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] Outdoor Mobility Point Quick Start Guide v.7.1 - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QZE632/1151168.pdf",
+      "date": null,
+      "last_updated": "2025-05-07"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[PDF] Trapeze Networks, Inc. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/QZE302/1061114.pdf",
+      "date": null,
+      "last_updated": "2024-12-31"
+    },
+    {
+      "title": "301 Dual mode 2.4GHz/5GHz Access Point User Manual Trapeze ...",
+      "url": "https://fccid.io/QZE301/User-Manual/Manual-658115",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "520 Enterprise Access Point User Manual Trapeze Manual ... - FCC ID",
+      "url": "https://fccid.io/QZE520/User-Manual/Indoor-Mobility-Point-QSG-Rev-H-1371391",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: QZE302  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

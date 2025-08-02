@@ -1,0 +1,65 @@
+{
+  "id": "fd353c0e-7dce-4527-a043-40e5e515c336",
+  "model": "sonar-pro",
+  "created": 1752337295,
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 12,
+    "total_tokens": 81,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://boxmatrix.info/wiki/Speedport_W_503V",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://openwrt.org/toh/views/toh_admin_antennas",
+    "https://www.scribd.com/document/670214402/Groups-158",
+    "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W503V_Typ_A"
+  ],
+  "search_results": [
+    {
+      "title": "Speedport W 503V - BoxMatrix",
+      "url": "https://boxmatrix.info/wiki/Speedport_W_503V",
+      "date": "2020-02-16",
+      "last_updated": "2025-06-23"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "[OpenWrt Wiki] Table of Hardware: Antennas",
+      "url": "https://openwrt.org/toh/views/toh_admin_antennas",
+      "date": "2024-02-12",
+      "last_updated": null
+    },
+    {
+      "title": "Groups 158 | PDF | Games & Activities - Scribd",
+      "url": "https://www.scribd.com/document/670214402/Groups-158",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T-Com Speedport W503V Typ A - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/T-Com_Speedport_W503V_Typ_A",
+      "date": "2009-01-01",
+      "last_updated": "2025-01-28"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified  \nSources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

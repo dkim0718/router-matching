@@ -1,0 +1,65 @@
+{
+  "id": "a498e203-c1cf-471a-8cd3-871d3a0e3feb",
+  "model": "sonar-pro",
+  "created": 1752334783,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 143,
+    "total_tokens": 204,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/Ubee",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://fccid.io/XCNUBC1322",
+    "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+    "https://techinfodepot.shoutwiki.com/wiki/Ubee"
+  ],
+  "search_results": [
+    {
+      "title": "Ubee - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Ubee",
+      "date": "2019-05-10",
+      "last_updated": "2024-09-27"
+    },
+    {
+      "title": "How to find public information on an FCC ID",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "Ubee Interactive . Wireless eMTA UBC1322 FCC ID XCNUBC1322",
+      "url": "https://fccid.io/XCNUBC1322",
+      "date": null,
+      "last_updated": "2023-12-13"
+    },
+    {
+      "title": "License Search - FCC - Federal Communications Commission",
+      "url": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+      "date": null,
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "Ubee - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Ubee",
+      "date": "2019-02-14",
+      "last_updated": "2025-07-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Unable to determine definitively from provided sources.\n\nsources: [1]; [5]\n\nThe search results indicate that Ubee Interactive Corp. is the manufacturer for the Ubee U10C022, and their devices commonly use the grantee code \"XCN\" for FCC IDs[5]. However, neither source [1] nor [5] provides a full, specific FCC ID for the Ubee U10C022 model. The format would be \"XCN\" followed by a product-specific code, but that suffix is not listed in the available data. If you have access to the physical device, check the label for the full FCC ID or consult the manufacturer\u2019s support documentation for confirmation."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "b7cf286c-420b-4819-9d1c-b2634fc47ac3",
+  "model": "sonar-pro",
+  "created": 1752337852,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/Asoka_PL9520-WAP",
+    "https://deviwiki.com/wiki/Senao_SL-2511CF",
+    "https://fcc.report/FCC-ID/T37PL8350-WAP",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/Zonet_ZCF1100"
+  ],
+  "search_results": [
+    {
+      "title": "Asoka PL9520-WAP - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Asoka_PL9520-WAP",
+      "date": "2018-03-17",
+      "last_updated": null
+    },
+    {
+      "title": "Senao SL-2511CF",
+      "url": "https://deviwiki.com/wiki/Senao_SL-2511CF",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "T37PL8350-WAP - FCC ID",
+      "url": "https://fcc.report/FCC-ID/T37PL8350-WAP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Zonet ZCF1100 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Zonet_ZCF1100",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: NI3-2511CF  \nsources: [1][2][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

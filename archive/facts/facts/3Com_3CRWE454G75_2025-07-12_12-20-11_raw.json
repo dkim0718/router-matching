@@ -1,0 +1,65 @@
+{
+  "id": "7193efe0-9cb6-475e-a9cc-733a4f752ac7",
+  "model": "sonar-pro",
+  "created": 1752337211,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 25,
+    "total_tokens": 90,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.newegg.com/3com-3crwe454g75/p/N82E16833105016",
+    "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWE454G75",
+    "https://fcc.report/FCC-ID/O9C-WL524/642830.pdf",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://www.manualslib.com/manual/1469416/3com-Officeconnect-3crwe454g75.html"
+  ],
+  "search_results": [
+    {
+      "title": "3com 3CRWE454G75 OfficeConnect Wireless 54 Mbps 802.11g ...",
+      "url": "https://www.newegg.com/3com-3crwe454g75/p/N82E16833105016",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "3Com 3CRWE454G75 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/3Com_3CRWE454G75",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] 990-100-0011R-P1-V1.0 Model (1) - FCC Report",
+      "url": "https://fcc.report/FCC-ID/O9C-WL524/642830.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "3Com OfficeConnect 3CRWE454G75 Quick Start Manuals",
+      "url": "https://www.manualslib.com/manual/1469416/3com-Officeconnect-3crwe454g75.html",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: O9C-WL524; 2299L-WL524 sources: [2][3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

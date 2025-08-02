@@ -1,0 +1,65 @@
+{
+  "id": "b700d34e-52d3-42be-b768-7632431d0baa",
+  "model": "sonar-pro",
+  "created": 1752335979,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 74,
+    "total_tokens": 135,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/PY314200267",
+    "https://fcc.report/FCC-ID/PY320200497",
+    "https://fcc.report/FCC-ID/PY320100478",
+    "https://www.downloads.netgear.com/files/XAV1601_IG_5MAY2011.pdf",
+    "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "PY314200267 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY314200267",
+      "date": "2014-06-30",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "PY320200497 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320200497",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "PY320100478 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/PY320100478",
+      "date": "2020-10-02",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "[PDF] LED and Button Descriptions Powerline AV+ 200 Nano XAV1601 ...",
+      "url": "https://www.downloads.netgear.com/files/XAV1601_IG_5MAY2011.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of PowerLine Devices - WikiDevi",
+      "url": "https://wikidevi.wi-cat.ru/List_of_PowerLine_Devices",
+      "date": "2021-12-01",
+      "last_updated": "2025-05-23"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not found  \nsources: [5][4]\n\nThe available search results do not list an FCC ID for the Netgear XAV1601. Wikidevi confirms the device model but shows \"unk.\" (unknown) for the FCC ID field, and the official Netgear quick start guide does not reference an FCC ID either[5][4]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

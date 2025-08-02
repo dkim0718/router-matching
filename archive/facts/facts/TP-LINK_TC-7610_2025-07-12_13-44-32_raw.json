@@ -1,0 +1,65 @@
+{
+  "id": "739e364b-7174-4486-b316-d728e0bc68bf",
+  "model": "sonar-pro",
+  "created": 1752342272,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://static.tp-link.com/res/down/doc/TC-7610(US)_V1_UG.pdf",
+    "https://static.tp-link.com/res/down/doc/TC-7610(EU)_V1_UG.pdf",
+    "https://static.tp-link.com/New_TC-7610(US)%202.0.pdf",
+    "https://www.tp-link.com/us/support/faq/46/",
+    "https://www.tp-link.com/us/home-networking/cable-modem-router/tc-7610/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] TC-7610 DOCSIS 3.0 Cable Modem - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TC-7610(US)_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-04-24"
+    },
+    {
+      "title": "TC-7610 DOCSIS 3.0 Cable Modem - TP-Link",
+      "url": "https://static.tp-link.com/res/down/doc/TC-7610(EU)_V1_UG.pdf",
+      "date": null,
+      "last_updated": "2025-05-07"
+    },
+    {
+      "title": "[PDF] DOCSIS 3.0 Cable Modem TC-7610 - TP-Link",
+      "url": "https://static.tp-link.com/New_TC-7610(US)%202.0.pdf",
+      "date": null,
+      "last_updated": "2025-06-29"
+    },
+    {
+      "title": "How to find the hardware version on a TP-Link device",
+      "url": "https://www.tp-link.com/us/support/faq/46/",
+      "date": "2023-06-15",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "TC-7610 | DOCSIS 3.0 Cable Modem - TP-Link",
+      "url": "https://www.tp-link.com/us/home-networking/cable-modem-router/tc-7610/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7TC7610  \nsources: [4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "8c14afde-aed1-4cfc-85e7-b5b0ced0d605",
+  "model": "sonar-pro",
+  "created": 1752339700,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 18,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://objects.eanixter.com/PD382999.PDF",
+    "https://wikidevi.wi-cat.ru/Atheros_AR9344",
+    "https://fcc.report/FCC-ID/RAR40002001/1669281.pdf",
+    "https://fcc.report/FCC-ID/RAR80005111/2315430.pdf",
+    "https://deviwiki.com/wiki/BelAir_Networks_BelAir20EO-11"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] BelAir 20Eo",
+      "url": "https://objects.eanixter.com/PD382999.PDF",
+      "date": null,
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "Atheros AR9344",
+      "url": "https://wikidevi.wi-cat.ru/Atheros_AR9344",
+      "date": "2021-03-19",
+      "last_updated": "2025-06-07"
+    },
+    {
+      "title": "[PDF] BelAir20E - FCC Report",
+      "url": "https://fcc.report/FCC-ID/RAR40002001/1669281.pdf",
+      "date": "2012-04-02",
+      "last_updated": "2024-05-21"
+    },
+    {
+      "title": "BelAir20EO and AP 511x Series Quick Install Guide",
+      "url": "https://fcc.report/FCC-ID/RAR80005111/2315430.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "BelAir Networks BelAir20EO-11 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/BelAir_Networks_BelAir20EO-11",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAR40005011\n\nsources: [2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

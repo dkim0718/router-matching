@@ -1,0 +1,65 @@
+{
+  "id": "423a8a8f-aa71-4238-a773-2491b3b3b725",
+  "model": "sonar-pro",
+  "created": 1752333242,
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 17,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DAP-2690_rev_B1",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.dlink.com/en/-/media/business_products/dap/dap-2690/datasheet/dap_2690_datasheet_en_eu.pdf",
+    "https://support.dlink.com/productinfo.aspx?m=DAP-2690",
+    "https://media.dlink.eu/support/products/dap/dap-2690/documentation/dap-2690_b1_manual_v3-11_eu.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DAP-2690 rev B1",
+      "url": "https://deviwiki.com/wiki/D-Link_DAP-2690_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Wireless N Simultaneous Dual-Band PoE Access Point",
+      "url": "https://www.dlink.com/en/-/media/business_products/dap/dap-2690/datasheet/dap_2690_datasheet_en_eu.pdf",
+      "date": null,
+      "last_updated": "2024-10-18"
+    },
+    {
+      "title": "DAP-2690",
+      "url": "https://support.dlink.com/productinfo.aspx?m=DAP-2690",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DAP-2690 User Manual",
+      "url": "https://media.dlink.eu/support/products/dap/dap-2690/documentation/dap-2690_b1_manual_v3-11_eu.pdf",
+      "date": null,
+      "last_updated": "2024-09-29"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2AP2690B1  \nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

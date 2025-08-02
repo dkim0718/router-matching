@@ -1,0 +1,65 @@
+{
+  "id": "0660167f-8846-4ab4-90e9-73fc7d6af798",
+  "model": "sonar-pro",
+  "created": 1752332720,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 17,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.plchardware.com/Products/CS-AIR-BR350-A-K9-NSO.aspx",
+    "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+    "https://techinfodepot.shoutwiki.com/wiki/Cisco_AIR-BR350-A-K9",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Cisco_AIR-PCM350"
+  ],
+  "search_results": [
+    {
+      "title": "Cisco AIR-BR350-A-K9, Surplus Open Pre-owned - PLC Hardware",
+      "url": "https://www.plchardware.com/Products/CS-AIR-BR350-A-K9-NSO.aspx",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Toll for check FCC ID",
+      "url": "https://community.cisco.com/t5/technical-documentation-ideas/toll-for-check-fcc-id/td-p/2901616",
+      "date": "2019-03-20",
+      "last_updated": "2024-09-20"
+    },
+    {
+      "title": "Cisco AIR-BR350-A-K9 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Cisco_AIR-BR350-A-K9",
+      "date": null,
+      "last_updated": "2025-03-25"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Cisco AIR-PCM350 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Cisco_AIR-PCM350",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: LDK102040  \nsources: [3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

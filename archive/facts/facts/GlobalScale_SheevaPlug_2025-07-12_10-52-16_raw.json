@@ -1,0 +1,65 @@
+{
+  "id": "8657e6c4-2b9c-4dfb-b812-ead013e5056c",
+  "model": "sonar-pro",
+  "created": 1752331936,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 29,
+    "total_tokens": 89,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/GlobalScale",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.sharetechnote.com/html/Electronics_FCC_Search.html",
+    "https://fccid.io/YCJ003-DS2XXXW/User-Manual/Users-Manual-1437848",
+    "https://www.science.gov/topicpages/l/loading+and+unloading"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/GlobalScale",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/GlobalScale",
+      "date": null,
+      "last_updated": "2024-03-26"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Electronics",
+      "url": "https://www.sharetechnote.com/html/Electronics_FCC_Search.html",
+      "date": null,
+      "last_updated": "2025-05-19"
+    },
+    {
+      "title": "003-DS2XXXW DREAMPLUG WIFI User Manual ... - FCC ID",
+      "url": "https://fccid.io/YCJ003-DS2XXXW/User-Manual/Users-Manual-1437848",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "loading and unloading: Topics by ...",
+      "url": "https://www.science.gov/topicpages/l/loading+and+unloading",
+      "date": "2018-07-01",
+      "last_updated": "2025-04-20"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: No FCCID found in search results for GlobalScale SheevaPlug.\n\nsources: [1][2][3][4]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

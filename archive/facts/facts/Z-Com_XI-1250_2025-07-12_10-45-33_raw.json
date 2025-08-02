@@ -1,0 +1,65 @@
+{
+  "id": "3652795d-6e60-4c0d-bc29-a060867da517",
+  "model": "sonar-pro",
+  "created": 1752331533,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 21,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Z-Com",
+    "https://fcc.report/FCC-ID/M4Y-0835C",
+    "https://fcc.report/FCC-ID/M4Y-0001250/242252.pdf",
+    "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+    "https://wikidevi.wi-cat.ru/AirVast_WA-2100"
+  ],
+  "search_results": [
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Z-Com",
+      "url": "https://www.techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Z-Com",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "M4Y-0835C - FCC ID",
+      "url": "https://fcc.report/FCC-ID/M4Y-0835C",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Untitled - FCC Report",
+      "url": "https://fcc.report/FCC-ID/M4Y-0001250/242252.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TechInfoDepot:Network/Hardware Specific/Netgear",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/TechInfoDepot:Network/Hardware_Specific/Netgear",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AirVast WA-2100 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/AirVast_WA-2100",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: M4Y-0001250  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

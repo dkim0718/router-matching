@@ -1,0 +1,65 @@
+{
+  "id": "7af3fd2b-974c-42cb-b3ec-05043273ec44",
+  "model": "sonar-pro",
+  "created": 1752336935,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 96,
+    "total_tokens": 158,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Netgear_NAS_Devices/NAS",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://manuals.plus/m/5d742681cb8cb16b9eb5419bfa991c796503f0f19572f640152a98ff2e72bf2b",
+    "https://fcc.report/company/Netgear-Inc",
+    "https://deviwiki.com/wiki/Netgear_Stora_MS2110"
+  ],
+  "search_results": [
+    {
+      "title": "List of Netgear NAS Devices/NAS - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Netgear_NAS_Devices/NAS",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "NETGEAR Stora User Manual",
+      "url": "https://manuals.plus/m/5d742681cb8cb16b9eb5419bfa991c796503f0f19572f640152a98ff2e72bf2b",
+      "date": "2011-01-01",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "title": "Netgear Incorporated FCC Filings",
+      "url": "https://fcc.report/company/Netgear-Inc",
+      "date": "2025-06-17",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Netgear Stora MS2110 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/Netgear_Stora_MS2110",
+      "date": "2019-07-05",
+      "last_updated": "2024-12-02"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None found  \nsources: [1][5]\n\nThe Netgear Stora MS2110 does not appear to have an FCC ID assigned, as it is likely a purely wired NAS (Network Attached Storage) device without built-in radio frequency functionality, which would exempt it from requiring FCC certification. None of the referenced databases or documentation list an FCC ID for this specific model, though other Netgear devices with wireless capability do have FCC IDs listed[1][5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

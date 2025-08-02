@@ -1,0 +1,65 @@
+{
+  "id": "9e3e1421-d203-45fe-9cd9-b1ca7c0c4905",
+  "model": "sonar-pro",
+  "created": 1752337170,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 22,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-819_rev_A1",
+    "https://openwrt.org/toh/hwdata/d-link/d-link_dir-825",
+    "https://www.dlink.com/middle-east/en/products/dir-819-wireless-ac750-dual-band-router",
+    "https://fccid.io/KA2IR819A1/Test-Report/Test-Report-3233570",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-819 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-819_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-01-05"
+    },
+    {
+      "title": "D-Link DIR-825 B1, B2 - [OpenWrt Wiki] Techdata",
+      "url": "https://openwrt.org/toh/hwdata/d-link/d-link_dir-825",
+      "date": "2025-04-12",
+      "last_updated": "2025-04-21"
+    },
+    {
+      "title": "DIR-819 Wireless AC750 Dual Band Router - D-Link",
+      "url": "https://www.dlink.com/middle-east/en/products/dir-819-wireless-ac750-dual-band-router",
+      "date": null,
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "IR819A1 Wireless AC750 Dual Band Router Test Report ... - FCC ID",
+      "url": "https://fccid.io/KA2IR819A1/Test-Report/Test-Report-3233570",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR819A1  \nsources: [1];[4];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

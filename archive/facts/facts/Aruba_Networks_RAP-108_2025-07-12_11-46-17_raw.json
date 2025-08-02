@@ -1,0 +1,65 @@
+{
+  "id": "418766c3-776f-4f83-80e7-759b6be7c280",
+  "model": "sonar-pro",
+  "created": 1752335177,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/Q9DAPINR108109/2024728.pdf",
+    "https://fccid.io/Q9DAPINR108109/Test-Report/UNII-3-Attestation-3022481",
+    "https://arubanetworking.hpe.com/techdocs/hardware/raps/rap100/ig/RAP-10x%20Installation%20Guide_CN.pdf",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://deviwiki.com/wiki/Aruba_Networks"
+  ],
+  "search_results": [
+    {
+      "title": "Aruba RAP-108 and RAP-109 Remote Access Point",
+      "url": "https://fcc.report/FCC-ID/Q9DAPINR108109/2024728.pdf",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "APINR108109 APINR108, APINR109 Wireless LAN Access ...",
+      "url": "https://fccid.io/Q9DAPINR108109/Test-Report/UNII-3-Attestation-3022481",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Aruba RAP-108 \u548cRAP-109 \u8fdc\u7a0b\u63a5\u5165\u70b9- \u5b89\u88c5\u6307\u5357",
+      "url": "https://arubanetworking.hpe.com/techdocs/hardware/raps/rap100/ig/RAP-10x%20Installation%20Guide_CN.pdf",
+      "date": null,
+      "last_updated": "2025-03-14"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Aruba Networks",
+      "url": "https://deviwiki.com/wiki/Aruba_Networks",
+      "date": "2019-05-15",
+      "last_updated": "2025-01-07"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Q9DAPINR108109  \nsources: [1]; [2]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "259d99e6-463d-4593-a717-d72448a63412",
+  "model": "sonar-pro",
+  "created": 1752334694,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 18,
+    "total_tokens": 83,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/TWS-WAP-001R2",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://fcc.report/FCC-ID/TWS-WAP-001",
+    "https://www.woodleyequipment.com/docs/system_manual_english.pdf",
+    "https://fccid.io/TWS-WAP-001/User-Manual/User-Manual-1276488"
+  ],
+  "search_results": [
+    {
+      "title": "TWS-WAP-001R2 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/TWS-WAP-001R2",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "FCC ID TWS-WAP-001 - Handlink Technologies Inc. - FCC Report",
+      "url": "https://fcc.report/FCC-ID/TWS-WAP-001",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "epoc System Manual - English",
+      "url": "https://www.woodleyequipment.com/docs/system_manual_english.pdf",
+      "date": null,
+      "last_updated": "2024-02-01"
+    },
+    {
+      "title": "WAP-001 IN WALL BOX ACCESS POINT User Manual ... - FCC ID",
+      "url": "https://fccid.io/TWS-WAP-001/User-Manual/User-Manual-1276488",
+      "date": null,
+      "last_updated": "2024-06-26"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TWS-WAP-001  \nsources: [3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

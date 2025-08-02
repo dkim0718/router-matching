@@ -1,0 +1,65 @@
+{
+  "id": "395600e1-448b-4afb-98a5-9fad09c2f671",
+  "model": "sonar-pro",
+  "created": 1752331225,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 35,
+    "total_tokens": 96,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/T58WF2409ER",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis",
+    "https://fccid.io/T58WF2409ER",
+    "https://techinfodepot.shoutwiki.com/wiki/Netis_WF-2409",
+    "https://device.report/netis/wf2409"
+  ],
+  "search_results": [
+    {
+      "title": "T58WF2409ER - FCC ID",
+      "url": "https://fcc.report/FCC-ID/T58WF2409ER",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netis - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID T58WF2409ER 300Mbps Wireless N Router by NETIS ...",
+      "url": "https://fccid.io/T58WF2409ER",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Netis WF-2409 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Netis_WF-2409",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "netis-systems WF2409 - device.report",
+      "url": "https://device.report/netis/wf2409",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: T58WF2409ER; T58WF2409B  \nsources: [1];[2];[4];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

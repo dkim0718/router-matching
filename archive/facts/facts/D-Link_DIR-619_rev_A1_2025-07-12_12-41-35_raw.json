@@ -1,0 +1,65 @@
+{
+  "id": "4c87babf-2a22-424e-8cfe-f923ae3b4d03",
+  "model": "sonar-pro",
+  "created": 1752338495,
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 20,
+    "total_tokens": 84,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DIR-619L_rev_B1",
+    "https://deviwiki.com/wiki/D-Link_DIR-619_rev_A1",
+    "https://router-network.com/d-link/dir-619-rev-a1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-619_rev_A1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-619L rev B1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-619L_rev_B1",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-12"
+    },
+    {
+      "title": "D-Link DIR-619 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-619_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link - DIR-619 rev A1 Default Login and Password - Router Network",
+      "url": "https://router-network.com/d-link/dir-619-rev-a1",
+      "date": null,
+      "last_updated": "2025-06-11"
+    },
+    {
+      "title": "List of D-Link Wireless Devices - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "D-Link DIR-619 rev A1 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/D-Link_DIR-619_rev_A1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2IR619A1  \nsources: [2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

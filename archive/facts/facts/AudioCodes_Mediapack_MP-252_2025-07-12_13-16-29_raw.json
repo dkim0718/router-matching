@@ -1,0 +1,65 @@
+{
+  "id": "b652844f-c4c2-48e3-8a1e-364b906c4731",
+  "model": "sonar-pro",
+  "created": 1752340589,
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 25,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.logitel.gr/wp-content/uploads/2011/05/MP-252-DS.pdf",
+    "https://fcc.report/company/Audiocodes-L-T-D",
+    "https://blog.tmcnet.com/itexpo/2010/10/audiocodes-mediapack-252-all-in-one-gateway-sweetness-1.html",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://www.voipsupply.com/blog/voip-insider/audiocodes-mp-252/"
+  ],
+  "search_results": [
+    {
+      "title": "[PDF] MP-252 - Logitel",
+      "url": "https://www.logitel.gr/wp-content/uploads/2011/05/MP-252-DS.pdf",
+      "date": null,
+      "last_updated": "2025-02-02"
+    },
+    {
+      "title": "AudioCodes Ltd. FCC Filings",
+      "url": "https://fcc.report/company/Audiocodes-L-T-D",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "AudioCodes MediaPack 252 All-In-One Gateway Sweetness!",
+      "url": "https://blog.tmcnet.com/itexpo/2010/10/audiocodes-mediapack-252-all-in-one-gateway-sweetness-1.html",
+      "date": "2010-10-05",
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "AudioCodes MP-252 All-In-One Home Multimedia Gateway",
+      "url": "https://www.voipsupply.com/blog/voip-insider/audiocodes-mp-252/",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not available in the provided search results.\n\nsources: [1][2][3][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

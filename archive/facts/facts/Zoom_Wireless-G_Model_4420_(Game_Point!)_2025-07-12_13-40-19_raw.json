@@ -1,0 +1,65 @@
+{
+  "id": "58505b24-84cf-4061-bed2-57114bf6e887",
+  "model": "sonar-pro",
+  "created": 1752342019,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 23,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://techinfodepot.shoutwiki.com/wiki/Intersil_ISL3893",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/Zoom_Wireless-G_Model_4420_(Game_Point!)",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Thomson_SpeedTouch_180"
+  ],
+  "search_results": [
+    {
+      "title": "Intersil ISL3893 - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/Intersil_ISL3893",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Zoom Wireless-G Model 4420 (Game Point!)",
+      "url": "https://wikidevi.wi-cat.ru/Zoom_Wireless-G_Model_4420_(Game_Point!)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "Thomson SpeedTouch 180",
+      "url": "https://wikidevi.wi-cat.ru/Thomson_SpeedTouch_180",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: RAXWA4001AARC  \nsources: [1]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

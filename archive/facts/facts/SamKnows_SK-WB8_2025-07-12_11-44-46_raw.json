@@ -1,0 +1,65 @@
+{
+  "id": "72734e98-d6a2-421f-bbf3-1a7ca741c6d8",
+  "model": "sonar-pro",
+  "created": 1752335086,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 38,
+    "total_tokens": 100,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://openwrt.org/toh/samknows/sk-wb8",
+    "https://fccid.io/2AGPP-SKWB8V3",
+    "https://fccid.io/2AGPP-SK-WB8V2/User-Manual/user-manual-3072986",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/SamKnows_SK-WB8"
+  ],
+  "search_results": [
+    {
+      "title": "SamKnows SK-WB8",
+      "url": "https://openwrt.org/toh/samknows/sk-wb8",
+      "date": "2024-05-05",
+      "last_updated": "2025-04-23"
+    },
+    {
+      "title": "FCC ID 2AGPP-SKWB8V3 SamKnows Whitebox 8.0+ with ...",
+      "url": "https://fccid.io/2AGPP-SKWB8V3",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SK-WB8V2 SamKnows Whitebox 8.0 User Manual ... - FCC ID",
+      "url": "https://fccid.io/2AGPP-SK-WB8V2/User-Manual/user-manual-3072986",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "SamKnows SK-WB8 - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SamKnows_SK-WB8",
+      "date": "2009-01-01",
+      "last_updated": "2025-02-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AGPP-SKWB8V3; 2AGPP-SK-WB8V2\nsources: [2];[3];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

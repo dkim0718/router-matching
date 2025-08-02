@@ -1,0 +1,65 @@
+{
+  "id": "89468c7f-62bf-49fe-b2fa-543827ee94e9",
+  "model": "sonar-pro",
+  "created": 1752336315,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 31,
+    "total_tokens": 91,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/company/Benq-Corp",
+    "https://deviwiki.com/wiki/USI_WM-N-BM-14",
+    "https://techinfodepot.shoutwiki.com/wiki/BenQ",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://techinfodepot.shoutwiki.com/wiki/BenQ_GH680F"
+  ],
+  "search_results": [
+    {
+      "title": "Benq Corporation FCC Filings",
+      "url": "https://fcc.report/company/Benq-Corp",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "USI WM-N-BM-14 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/USI_WM-N-BM-14",
+      "date": "2017-10-05",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "title": "BenQ - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BenQ",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": "2025-03-16"
+    },
+    {
+      "title": "BenQ GH680F - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/BenQ_GH680F",
+      "date": "2013-09-11",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: 2AAD3AA0D0; COFWMNBM11  \nsources: [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

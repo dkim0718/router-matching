@@ -1,0 +1,65 @@
+{
+  "id": "267881ce-1291-46b9-8624-144c587f556e",
+  "model": "sonar-pro",
+  "created": 1752340289,
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 95,
+    "total_tokens": 157,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/LevelOne_WBR-6803",
+    "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+    "https://www.scribd.com/document/158027777/LevelOne-Portable-Wireless-Router-WBR-6802-UM-V1-0",
+    "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+    "https://download.level1.info/datasheet/WBR-6802-V1_SPEC_V1.1.pdf"
+  ],
+  "search_results": [
+    {
+      "title": "LevelOne WBR-6803",
+      "url": "https://wikidevi.wi-cat.ru/LevelOne_WBR-6803",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "How to find public information on an FCC ID - YouTube",
+      "url": "https://www.youtube.com/watch?v=0-gu2L-2i0o",
+      "date": "2023-05-30",
+      "last_updated": "2025-07-09"
+    },
+    {
+      "title": "LevelOne Portable Wireless Router WBR-6802 - UM - V1.0",
+      "url": "https://www.scribd.com/document/158027777/LevelOne-Portable-Wireless-Router-WBR-6802-UM-V1-0",
+      "date": "2025-06-23",
+      "last_updated": "2025-06-23"
+    },
+    {
+      "title": "List of Wireless Modules Devices - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Wireless_Modules_Devices",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "150Mbps Wireless Travel Router - LevelOne",
+      "url": "https://download.level1.info/datasheet/WBR-6802-V1_SPEC_V1.1.pdf",
+      "date": null,
+      "last_updated": "2024-02-27"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: Not explicitly listed in the available search results.\n\nsources: [3][5]\n\nThere is no direct FCCID provided in the available documentation for the LevelOne WBR-6802. The user manual and datasheet confirm the model and reference FCC compliance, but do not specify the actual FCC ID. If you need the precise FCCID, it is typically found on the device label, packaging, or by searching the official FCC database using the model number."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

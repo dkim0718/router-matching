@@ -1,0 +1,65 @@
+{
+  "id": "43c8ffe5-496d-497d-ae68-55f2e1c850c6",
+  "model": "sonar-pro",
+  "created": 1752334242,
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 26,
+    "total_tokens": 86,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://fcc.report/FCC-ID/VW7WR300",
+    "https://techinfodepot.shoutwiki.com/wiki/SmartRG_SR700ac",
+    "https://wikidevi.wi-cat.ru/SmartRG_SR900ac",
+    "https://techinfodepot.shoutwiki.com/wiki/SmartRG",
+    "https://fccid.io/VW7SR700A/User-Manual/User-manual-3458834"
+  ],
+  "search_results": [
+    {
+      "title": "VW7WR300 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/VW7WR300",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SmartRG SR700ac - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SmartRG_SR700ac",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SmartRG SR900ac - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/SmartRG_SR900ac",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SmartRG - TechInfoDepot",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/SmartRG",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "SR700A 802.11ac LTE/VDSL2 GATEWAY User Manual My SmartRG, .",
+      "url": "https://fccid.io/VW7SR700A/User-Manual/User-manual-3458834",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: VW7SR700A; N7NMC7355  \nsources: [2][4][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

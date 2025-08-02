@@ -1,0 +1,65 @@
+{
+  "id": "99615ce0-6c4d-4878-be4a-f9a42e416003",
+  "model": "sonar-pro",
+  "created": 1752341831,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 16,
+    "total_tokens": 77,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wirelessunits.com/motorola-solutions-ap-8232-802-11ac-access-point/",
+    "https://www.barcodesinc.com/motorola/ap-8232.htm",
+    "https://fccid.io/UZ7KHAP800/Letter/Authorization-Letter-2095219.pdf",
+    "https://fccid.io/ABZ89FT7629/User-Manual/User-Guide-Part-5-866916",
+    "https://fcc.report/company/Motorola-Solutions-Inc"
+  ],
+  "search_results": [
+    {
+      "title": "Motorola Solutions - AP 8232 802.11ac Access Point - Wireless Units",
+      "url": "https://wirelessunits.com/motorola-solutions-ap-8232-802-11ac-access-point/",
+      "date": "2025-03-04",
+      "last_updated": "2025-03-04"
+    },
+    {
+      "title": "Motorola AP 8232 Access Point - Barcodes, Inc.",
+      "url": "https://www.barcodesinc.com/motorola/ap-8232.htm",
+      "date": null,
+      "last_updated": "2025-06-18"
+    },
+    {
+      "title": "[PDF] Regulatory Engineering - FCC ID",
+      "url": "https://fccid.io/UZ7KHAP800/Letter/Authorization-Letter-2095219.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "89FT7629 Access Point/CPE User Manual User Guide Part 5 ...",
+      "url": "https://fccid.io/ABZ89FT7629/User-Manual/User-Guide-Part-5-866916",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Motorola Solutions, Inc. FCC Filings",
+      "url": "https://fcc.report/company/Motorola-Solutions-Inc",
+      "date": null,
+      "last_updated": "2025-03-03"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: UZ7KHAP800  \nsources: [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

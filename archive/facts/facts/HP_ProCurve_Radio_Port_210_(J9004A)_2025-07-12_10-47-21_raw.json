@@ -1,0 +1,65 @@
+{
+  "id": "65fdd27c-83ab-4a42-a99b-297117a9e794",
+  "model": "sonar-pro",
+  "created": 1752331641,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 25,
+    "total_tokens": 92,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/HP_ProCurve_Radio_Port_210_(J9004A)",
+    "https://techinfodepot.shoutwiki.com/wiki/HP_ProCurve_Radio_Port_210_(J9004A)",
+    "http://ftp.hp.com/pub/networking/software/RP220-Install-Sep2007-59918628.pdf",
+    "https://support.hpe.com/connect/s/product?language=en_US&kmpmoid=1847675&tab=manuals",
+    "https://fccid.io/B94RSVLC-0502"
+  ],
+  "search_results": [
+    {
+      "title": "HP ProCurve Radio Port 210 (J9004A) - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/HP_ProCurve_Radio_Port_210_(J9004A)",
+      "date": "2019-07-05",
+      "last_updated": "2025-05-13"
+    },
+    {
+      "title": "HP ProCurve Radio Port 210 (J9004A) - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/HP_ProCurve_Radio_Port_210_(J9004A)",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "[PDF] ProCurve Radio Port 220 Installation and Getting Started Guide",
+      "url": "http://ftp.hp.com/pub/networking/software/RP220-Install-Sep2007-59918628.pdf",
+      "date": null,
+      "last_updated": "2024-08-23"
+    },
+    {
+      "title": "HPE ProCurve 210 Radio Port Device | Product Support",
+      "url": "https://support.hpe.com/connect/s/product?language=en_US&kmpmoid=1847675&tab=manuals",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "HP Inc. 802.11 b/g WLAN Radio Port 210 RSVLC-0502 - FCC ID",
+      "url": "https://fccid.io/B94RSVLC-0502",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: B94RSVLC-0502  \nsources: ;[1];[2];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

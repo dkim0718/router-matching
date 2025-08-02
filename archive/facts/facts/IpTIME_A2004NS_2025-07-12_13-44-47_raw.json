@@ -1,0 +1,65 @@
+{
+  "id": "02f73ffb-7788-4e06-871c-46d1d205b486",
+  "model": "sonar-pro",
+  "created": 1752342287,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 55,
+    "total_tokens": 116,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://en.ipshu.com/router/2537",
+    "https://www.radioworld.com/industry/fcc-id-number-lookup",
+    "https://techinfodepot.shoutwiki.com/wiki/IpTIME_A2004NS",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/Zioncom"
+  ],
+  "search_results": [
+    {
+      "title": "ipTIME A2004NS Login Page Username Password - IPshu",
+      "url": "https://en.ipshu.com/router/2537",
+      "date": "2022-08-17",
+      "last_updated": "2025-02-01"
+    },
+    {
+      "title": "FCC ID Number Lookup - Radio World",
+      "url": "https://www.radioworld.com/industry/fcc-id-number-lookup",
+      "date": "2013-08-15",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "ipTIME A2004NS - TechInfoDepot - ShoutWiki",
+      "url": "https://techinfodepot.shoutwiki.com/wiki/IpTIME_A2004NS",
+      "date": "2013-08-15",
+      "last_updated": "2025-06-21"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "Zioncom - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/Zioncom",
+      "date": "2021-12-29",
+      "last_updated": "2024-11-17"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: None specified for ipTIME A2004NS; TOTOLINK A2004NS (which appears to be a hardware variant or closely related model) has FCCID: X7D-IP04227  \nsources: [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

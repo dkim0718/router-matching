@@ -1,0 +1,65 @@
+{
+  "id": "e99dece1-d94d-4084-ab89-14110b0dc398",
+  "model": "sonar-pro",
+  "created": 1752340909,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 15,
+    "total_tokens": 80,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://deviwiki.com/wiki/D-Link_DI-713P_rev_A1",
+    "http://legacyfiles.us.dlink.com/DI-713/REVA/DI-713_MANUAL_1.00_EN.PDF",
+    "https://ftp.dlink.ru/pub/Router/DI-713/Description/DI-713+Manual+US.PDF",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://wikidevi.wi-cat.ru/D-Link_DCS-1000W"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DI-713P rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DI-713P_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DI-713 User' s Manual",
+      "url": "http://legacyfiles.us.dlink.com/DI-713/REVA/DI-713_MANUAL_1.00_EN.PDF",
+      "date": null,
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DI-713 User's Manual - D-Link",
+      "url": "https://ftp.dlink.ru/pub/Router/DI-713/Description/DI-713+Manual+US.PDF",
+      "date": null,
+      "last_updated": "2025-05-24"
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DCS-1000W",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DCS-1000W",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: MXF-C900924  \nsources: [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

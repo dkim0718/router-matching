@@ -1,0 +1,65 @@
+{
+  "id": "8980c521-96fa-4965-9513-6ef58fc7183d",
+  "model": "sonar-pro",
+  "created": 1752336192,
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 18,
+    "total_tokens": 79,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://reports.fccidlookup.com/fcc-id/A8J/EIR900/1772020.pdf",
+    "https://fccid.io/A8JESR900/User-Manual/User-Manual-pdf-1988120",
+    "https://fcc.report/FCC-ID/A8J-EAP900",
+    "https://www.youtube.com/watch?v=iFQy19CPNmM",
+    "https://wikidevi.wi-cat.ru/EnGenius_EIR900"
+  ],
+  "search_results": [
+    {
+      "title": "FCC TEST REPORT (15.407) - FCC ID Lookup",
+      "url": "https://reports.fccidlookup.com/fcc-id/A8J/EIR900/1772020.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "ESR900 Wireless Device User Manual ESR600H UM EnGenius ...",
+      "url": "https://fccid.io/A8JESR900/User-Manual/User-Manual-pdf-1988120",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "A8J-EAP900 - FCC ID",
+      "url": "https://fcc.report/FCC-ID/A8J-EAP900",
+      "date": "2013-09-25",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "Performing an FCC ID Search - YouTube",
+      "url": "https://www.youtube.com/watch?v=iFQy19CPNmM",
+      "date": "2016-09-06",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "EnGenius EIR900",
+      "url": "https://wikidevi.wi-cat.ru/EnGenius_EIR900",
+      "date": "2021-03-20",
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: A8JEIR900  \nsources: [1];[5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

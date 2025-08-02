@@ -1,0 +1,65 @@
+{
+  "id": "f82ba9c8-bc83-4821-aed1-a9dde28c8acd",
+  "model": "sonar-pro",
+  "created": 1752333843,
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 20,
+    "total_tokens": 87,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DWL-6600AP_rev_A1",
+    "https://support.dlink.com/productinfo.aspx?m=DWL-6600AP",
+    "https://deviwiki.com/wiki/D-Link_DWL-6600AP_rev_A1",
+    "https://fcc.report/company/D-Link-Corp",
+    "https://www.dlink.com/uk/en/products/dwl-6600ap-unified-wireless-n-simultaneous-dual-band-poe-access-point"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWL-6600AP rev A1",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWL-6600AP_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "DWL-6600AP - D-Link Technical Support",
+      "url": "https://support.dlink.com/productinfo.aspx?m=DWL-6600AP",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DWL-6600AP rev A1",
+      "url": "https://deviwiki.com/wiki/D-Link_DWL-6600AP_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D Link Corporation - FCC Report",
+      "url": "https://fcc.report/company/D-Link-Corp",
+      "date": "2025-06-16",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "DWL-6600AP, DWL-6600AP/PC Unified Wireless N ...",
+      "url": "https://www.dlink.com/uk/en/products/dwl-6600ap-unified-wireless-n-simultaneous-dual-band-poe-access-point",
+      "date": "2024-07-29",
+      "last_updated": "2025-03-13"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WL6600APA1  \nsources: [1]; [3]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

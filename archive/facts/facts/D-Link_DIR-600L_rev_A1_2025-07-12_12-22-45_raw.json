@@ -1,0 +1,65 @@
+{
+  "id": "654a5daf-5a81-476d-af14-d1acedc45c38",
+  "model": "sonar-pro",
+  "created": 1752337365,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 20,
+    "total_tokens": 85,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DIR-600_rev_A1",
+    "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+    "https://deviwiki.com/wiki/D-Link_DIR-600_rev_A1",
+    "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+    "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=399277&sid=fb4f160c0e2ac943f14fe3b988894d35"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DIR-600 rev A1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DIR-600_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": null
+    },
+    {
+      "title": "D-Link DIR-600 rev B1/B2",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-600_rev_B1/B2",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-12"
+    },
+    {
+      "title": "D-Link DIR-600 rev A1 - DeviWiki (ex WikiDevi)",
+      "url": "https://deviwiki.com/wiki/D-Link_DIR-600_rev_A1",
+      "date": "2019-07-05",
+      "last_updated": "2024-05-08"
+    },
+    {
+      "title": "List of D-Link Wireless Devices",
+      "url": "https://wikidevi.wi-cat.ru/List_of_D-Link_Wireless_Devices",
+      "date": "2024-01-03",
+      "last_updated": "2025-03-03"
+    },
+    {
+      "title": "View topic - DIR-600 Rev A1 - DD-WRT",
+      "url": "https://forum.dd-wrt.com/phpBB2/viewtopic.php?p=399277&sid=fb4f160c0e2ac943f14fe3b988894d35",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2DIR600A1  \nsources: [1][3][5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

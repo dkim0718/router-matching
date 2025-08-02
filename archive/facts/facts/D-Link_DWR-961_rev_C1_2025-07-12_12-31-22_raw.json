@@ -1,0 +1,65 @@
+{
+  "id": "502de1fc-89ef-4e2a-91ef-5116da084fd8",
+  "model": "sonar-pro",
+  "created": 1752337882,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 23,
+    "total_tokens": 88,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/D-Link_DWR-961_rev_C1",
+    "https://fcc.report/FCC-ID/ka2wr961c1/3608892.pdf",
+    "https://fccid.io/KA2WR961C1/Label/label-and-Label-location-3608848",
+    "https://www.fcc.gov/oet/ea/fccid",
+    "https://fccid.io/KA2WR961C1"
+  ],
+  "search_results": [
+    {
+      "title": "D-Link DWR-961 rev C1 - WikiDevi.Wi-Cat.RU",
+      "url": "https://wikidevi.wi-cat.ru/D-Link_DWR-961_rev_C1",
+      "date": "2020-09-17",
+      "last_updated": "2025-06-14"
+    },
+    {
+      "title": "[PDF] User Manual - FCC Report",
+      "url": "https://fcc.report/FCC-ID/ka2wr961c1/3608892.pdf",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "D-Link Wireless AC1200 4G LTE Router - WR961C1 - FCC ID",
+      "url": "https://fccid.io/KA2WR961C1/Label/label-and-Label-location-3608848",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID Search | Federal Communications Commission",
+      "url": "https://www.fcc.gov/oet/ea/fccid",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "FCC ID KA2WR961C1 Wireless AC1200 4G LTE Router by D-Link ...",
+      "url": "https://fccid.io/KA2WR961C1",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: KA2WR961C1; N7NEM7455\nsources: [1]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}

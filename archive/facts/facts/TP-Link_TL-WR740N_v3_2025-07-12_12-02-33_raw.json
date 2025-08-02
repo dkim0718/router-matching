@@ -1,0 +1,65 @@
+{
+  "id": "e11043c5-d392-44f2-a951-e4bf528a53c7",
+  "model": "sonar-pro",
+  "created": 1752336153,
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 32,
+    "total_tokens": 97,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR740N_v3.x",
+    "https://fccid.io/TE7WR740N/Label/TL-WR740N-Label-Label-Location-1196131",
+    "https://deviwiki.com/wiki/TP-LINK_TL-WR740N_v3.x",
+    "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR740N_v4.x",
+    "https://forum.dd-wrt.com/forum/viewtopic.php?p=617259&sid=67ef10e8dd481e055d4626521cb714ba"
+  ],
+  "search_results": [
+    {
+      "title": "TP-LINK TL-WR740N v3.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR740N_v3.x",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-Link Technologies 150Mbps Wireless Lite N Router - FCC ID",
+      "url": "https://fccid.io/TE7WR740N/Label/TL-WR740N-Label-Label-Location-1196131",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR740N v3.x",
+      "url": "https://deviwiki.com/wiki/TP-LINK_TL-WR740N_v3.x",
+      "date": null,
+      "last_updated": null
+    },
+    {
+      "title": "TP-LINK TL-WR740N v4.x",
+      "url": "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR740N_v4.x",
+      "date": "2019-07-05",
+      "last_updated": "2025-07-04"
+    },
+    {
+      "title": "View topic - tp-link wr740n v3/v4 support",
+      "url": "https://forum.dd-wrt.com/forum/viewtopic.php?p=617259&sid=67ef10e8dd481e055d4626521cb714ba",
+      "date": null,
+      "last_updated": null
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "FCCID: TE7WR741NDV2; TE7WR740N  \nsources: [1]; [2]; [3]; [5]"
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}
