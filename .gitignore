@@ -1,0 +1,35 @@
+# Large files
+# embeddings.pkl is tracked by Git LFS
+*.pkl
+embeddings.pkl
+
+# Archive directory with 8000+ files
+archive/
+
+# Excel temporary files
+~$*.xlsx
+
+# Environment files
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Large result files (optional - uncomment if needed)
+# final_fccid_results*.xlsx
+# complete_results*.csv
